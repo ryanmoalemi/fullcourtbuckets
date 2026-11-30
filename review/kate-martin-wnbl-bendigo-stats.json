@@ -1,0 +1,94 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Kate Martin has 47 WNBL points in four games, two short of her 2026 WNBA total",
+  "url_path": "/news/kate-martin-wnbl-bendigo-stats/",
+  "files": [
+    "news/kate-martin-wnbl-bendigo-stats/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Every WNBL number was rebuilt from the official WNBL game centre box scores and stats feed. WNBA 2026 numbers come from FCB player data and all 15 rows matched Basketball-Reference; Martin's career line matches Basketball Australia (95 G, 4.2 ppg). Quotes are verbatim from basketball.com.au and wnbl.com.au. Title, meta, alt text and photo descriptions checked against the Commons files."
+      },
+      {
+        "name": "Information gain",
+        "score": 9,
+        "max": 10,
+        "reason": "No other outlet has: 47 WNBL points vs 49 WNBA points in 2026, per-40 20.6 vs 13.4, Bendigo +50 on / -10 off, her +21.9 per 40 ranking 2nd of 74, and the 15-player WNBA-to-WNBL list with 14 of 15 scoring more per 40."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Own dataset of 15 players and four game rows with source links, custom chart, two CSVs and a data dictionary. No first-hand reporting or own photos."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "Angle is the on-off split and role-vs-level read, not a rewrite of the CC1 or Unrivaled stories."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline linked to Ryan's author page; FCB covers the WNBA daily. No WNBL-specific beat history."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Answer in the first two lines, table first, sortable tables with headshots, one chart, short sections."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Standard how-made note, methods and data-through date under each table, Left off section, credited CC BY-SA photos."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "No em dashes, plain voice, real subheads, external links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "Answers how Martin is doing in Australia, why she went, and how to watch from the US."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Short declaratives, one stated opinion, small-sample caveats in plain words, no AI cliches found."
+      }
+    ],
+    "info_gain": [
+      "47 WNBL points in 4 games vs 49 in 19 WNBA games in 2026",
+      "20.6 points per 40 in the WNBL vs 13.4 in 2026 WNBA and 13.0 career",
+      "Bendigo +50 in her 91:15, -10 in the 68:45 she sat",
+      "+21.9 per 40 is 2nd of 74 WNBL27 players with 80+ minutes, behind Teonni Key",
+      "15 players from the 2026 WNBA season are in WNBL27; 14 score more per 40 in Australia"
+    ],
+    "ai_flags": []
+  },
+  "unique": [
+    "Martin on/off split built from official plus-minus and final margins",
+    "15-player WNBA-to-WNBL dataset with per-40 comparison (CSV, CC0)"
+  ],
+  "unverified": [
+    "Caitlin Clark's reply ('that makes my whole world') is Martin's account; no public Clark post found.",
+    "A Nov. 28 X post's buzzer-beater claim could not be matched to a play and is not used.",
+    "Brondello's named Australian prospects were only found on aggregator sites and are not used.",
+    "Reddit could not be checked (blocked from the box)."
+  ]
+}

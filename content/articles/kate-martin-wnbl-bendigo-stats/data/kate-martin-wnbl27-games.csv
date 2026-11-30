@@ -1,0 +1,5 @@
+date_utc,opponent,result,started,minutes,pts,fgm,fga,tpm,tpa,ftm,fta,reb,ast,stl,blk,tov,plus_minus,team_margin,match_id,source
+2026-11-14T04:00:00,Sydney Flames,W 97-70,False,21:29,5,2,4,1,2,0,0,2,0,2,0,1,26,27,69e60906-7351-11f1-b206-273e9abae28c,https://www.wnbl.com.au/game?id=69e60906-7351-11f1-b206-273e9abae28c
+2026-11-22T04:00:00,at Townsville Fire,L 72-92,True,25:21,11,3,7,1,3,4,4,4,3,1,2,2,-15,-20,69eb392f-7351-11f1-8742-1d5775919810,https://www.wnbl.com.au/game?id=69eb392f-7351-11f1-8742-1d5775919810
+2026-11-26T08:00:00,Tasmania Jewels,W 90-69,True,24:36,19,7,12,2,4,3,3,5,0,1,1,1,20,21,69ec20ba-7351-11f1-a1ca-6b900aeef199,https://www.wnbl.com.au/game?id=69ec20ba-7351-11f1-a1ca-6b900aeef199
+2026-11-29T02:00:00,at Southside Melbourne Flyers,W 83-71,True,19:49,12,5,7,1,2,1,2,4,0,0,0,3,19,12,69ee36b5-7351-11f1-816d-2d08c8a91f99,https://www.wnbl.com.au/game?id=69ee36b5-7351-11f1-816d-2d08c8a91f99
