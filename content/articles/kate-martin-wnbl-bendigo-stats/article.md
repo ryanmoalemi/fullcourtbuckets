@@ -4,7 +4,7 @@ seo_title: "Kate Martin WNBL stats: 47 points in 4 Bendigo games"
 slug: kate-martin-wnbl-bendigo-stats
 date: 2026-11-30
 category: news
-description: "Kate Martin has 47 points in four WNBL games for Bendigo, two shy of her 49 in 19 WNBA games in 2026. Bendigo is +50 with her on the floor, -10 without her."
+description: "Kate Martin has 47 points in four WNBL games for Bendigo, two shy of her 49 in 19 WNBA games in 2026. Bendigo is +50 with her on court, -10 without her."
 tags:
   - wnbl
   - kate martin
