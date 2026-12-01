@@ -598,5 +598,165 @@
     "alt": "Bree Stephens of the Townsville Fire, from the official WNBL player listing.",
     "credit": "Photo: official WNBL player listing.",
     "source": "https://images.dc.connect.sportradar.com/b1jrd/1e65bf188d094a788936e57399c218d4?size=800&format=webp"
+  },
+  "aspen-crase": {
+    "src": "/images/wnbl/players/aspen-crase.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Aspen Crase of the Adelaide Lightning, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/920837f50cf6406ab65e84e8f0ac0501?size=800&format=webp"
+  },
+  "coco-hodges": {
+    "src": "/images/wnbl/players/coco-hodges.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Coco Hodges of the Adelaide Lightning, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/dff04fb263bb42caac1ce88f31713f08?size=800&format=webp"
+  },
+  "abbey-jones": {
+    "src": "/images/wnbl/players/abbey-jones.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Abbey Jones of the Adelaide Lightning, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/db1517224d7743bf80c60496d9260298?size=800&format=webp"
+  },
+  "sienna-lehmann": {
+    "src": "/images/wnbl/players/sienna-lehmann.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Sienna Lehmann of the Adelaide Lightning, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/4b05da692e6d49278a6b1088968b70b6?size=800&format=webp"
+  },
+  "mia-harvey": {
+    "src": "/images/wnbl/players/mia-harvey.webp",
+    "width": 567,
+    "height": 567,
+    "alt": "Mia Harvey of the Bendigo Spirit, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/56197f0d723c4a429e07d8ebf4dd92a7?size=800&format=webp"
+  },
+  "millie-mccarthy": {
+    "src": "/images/wnbl/players/millie-mccarthy.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Millie McCarthy of the Geelong Venom, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/f367f16481a84e5d9164bb22fe1333c1?size=800&format=webp"
+  },
+  "reece-anticevic": {
+    "src": "/images/wnbl/players/reece-anticevic.webp",
+    "width": 499,
+    "height": 499,
+    "alt": "Reece Anticevic of the Perth Lynx, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/8127d346165c4eae97a526513986631a?size=800&format=webp"
+  },
+  "brooke-malone": {
+    "src": "/images/wnbl/players/brooke-malone.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Brooke Malone of the Perth Lynx, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/4534ca8be2594f98bbe1974c6a7cdd47?size=800&format=webp"
+  },
+  "kyana-weir": {
+    "src": "/images/wnbl/players/kyana-weir.webp",
+    "width": 621,
+    "height": 621,
+    "alt": "Kyana Weir of the Perth Lynx, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/120c9bb8da6c4f2f911cae20b1321997?size=800&format=webp"
+  },
+  "macey-boyle": {
+    "src": "/images/wnbl/players/macey-boyle.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Macey Boyle of the Southside Melbourne Flyers, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/efdeb4b556f649d691406cc7e02f188a?size=800&format=webp"
+  },
+  "holly-griffiths": {
+    "src": "/images/wnbl/players/holly-griffiths.webp",
+    "width": 752,
+    "height": 752,
+    "alt": "Holly Griffiths of the Southside Melbourne Flyers, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/6a81eaf420b242038d088171d30cf462?size=800&format=webp"
+  },
+  "zoey-miller": {
+    "src": "/images/wnbl/players/zoey-miller.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Zoey Miller of the Sydney Flames, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/a7bfd42705ba41c598cd81f16720bfc4?size=800&format=webp"
+  },
+  "ava-mcdonald": {
+    "src": "/images/wnbl/players/ava-mcdonald.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Ava McDonald of the Tasmania Jewels, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/3d464b11a9e34ba6899a92cbcf086d26?size=800&format=webp"
+  },
+  "taylor-mole": {
+    "src": "/images/wnbl/players/taylor-mole.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Taylor Mole of the Tasmania Jewels, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/7cda88fc15534edcbfe2bebb6a412fd8?size=800&format=webp"
+  },
+  "mikaela-ruef": {
+    "src": "/images/wnbl/players/mikaela-ruef.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Mikaela Ruef of the Tasmania Jewels, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/e84e4e9c289f4aadb6644d9f4d4bc959?size=800&format=webp"
+  },
+  "georgia-taylor": {
+    "src": "/images/wnbl/players/georgia-taylor.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Georgia Taylor of the Tasmania Jewels, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/fa88aa487d3545bea2ee6b7c0a56a25c?size=800&format=webp"
+  },
+  "cheyenne-bobongie": {
+    "src": "/images/wnbl/players/cheyenne-bobongie.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Cheyenne Bobongie of the Townsville Fire, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/0a8aa280637544feb5b0f3673020effe?size=800&format=webp"
+  },
+  "antoniette-emma-nnopu": {
+    "src": "/images/wnbl/players/antoniette-emma-nnopu.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Antoniette Emma-Nnopu of the Townsville Fire, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/6e636c522a0c4675819d566849a6f7b0?size=800&format=webp"
+  },
+  "catelyn-van-es": {
+    "src": "/images/wnbl/players/catelyn-van-es.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Catelyn Van Es of the Townsville Fire, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/822b3bd2889e4e30807d3822357759a6?size=800&format=webp"
+  },
+  "caitlyn-jones": {
+    "src": "/images/wnbl/players/caitlyn-jones.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Caitlyn Jones of the UC Capitals, from the official WNBL player listing.",
+    "credit": "Photo: official WNBL player listing.",
+    "source": "https://images.dc.connect.sportradar.com/b1jrd/4387e45bff8344a4bef74b1178d4b6c8?size=800&format=webp"
   }
 }

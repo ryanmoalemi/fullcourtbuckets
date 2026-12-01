@@ -41,7 +41,7 @@ class WnblDataTests(unittest.TestCase):
         curated = json.loads((ROOT / 'data/wnbl/players-curated.json').read_text(encoding='utf-8'))
         stats = json.loads((ROOT / 'data/wnbl/players.json').read_text(encoding='utf-8'))
         self.assertNotIn('ppg', json.dumps(curated['players']['haley-peters']))
-        self.assertEqual(len(curated['players']), 75)
+        self.assertEqual(len(curated['players']), 95)
         self.assertEqual(data.jersey_text(4.0), '4')
         self.assertEqual(data.jersey_text('4.0'), '4')
         self.assertEqual(data.jersey_text('12'), '12')
@@ -85,6 +85,34 @@ class WnblDataTests(unittest.TestCase):
                 self.assertNotIn('\u2014', item['question'] + item['answer'], slug)
             self.assertNotIn('\u2014', entry['bio'], slug)
         self.assertEqual(len(questions), len(set(questions)))
+        batch_four = (
+            'aspen-crase', 'coco-hodges', 'abbey-jones', 'sienna-lehmann',
+            'mia-harvey', 'millie-mccarthy', 'reece-anticevic', 'brooke-malone',
+            'kyana-weir', 'macey-boyle', 'holly-griffiths', 'zoey-miller',
+            'ava-mcdonald', 'taylor-mole', 'mikaela-ruef', 'georgia-taylor',
+            'cheyenne-bobongie', 'antoniette-emma-nnopu', 'catelyn-van-es',
+            'caitlyn-jones',
+        )
+        self.assertEqual(curated['selection']['batches'][-1]['id'], 4)
+        self.assertEqual(curated['selection']['batches'][-1]['count'], 20)
+        questions_four = []
+        for slug in batch_four:
+            entry = curated['players'][slug]
+            overview = entry['overview']
+            self.assertGreater(len(overview), 80, slug)
+            self.assertIn('official WNBL player record', overview, slug)
+            self.assertGreater(len(entry.get('bio') or ''), 80, slug)
+            self.assertGreaterEqual(len(entry.get('highlights') or []), 3, slug)
+            self.assertGreaterEqual(len(entry.get('faqs') or []), 3, slug)
+            self.assertTrue(entry.get('sources'), slug)
+            for item in entry['faqs']:
+                questions_four.append(item['question'])
+                self.assertNotIn(item['question'], questions, slug)
+                self.assertNotIn('\u2014', item['question'] + item['answer'], slug)
+            self.assertNotIn('\u2014', entry['bio'], slug)
+            self.assertNotIn('\u2014', overview, slug)
+        self.assertEqual(len(questions_four), len(set(questions_four)))
+        self.assertEqual(len(batch_four), 20)
 
     def test_refresh_does_not_rewrite_curated_copy(self):
         path = ROOT / 'data/wnbl/players-curated.json'
@@ -127,7 +155,7 @@ class WnblPageTests(unittest.TestCase):
             self.assertEqual(len(re.findall(r'<h1[\s>]', html)), 1, slug)
             self.assertNotIn('\u2014', html[html.index('<!--wnbl-season-->'):html.index('<!--/wnbl-season-->')])
 
-    def test_fifty_player_pages(self):
+    def test_curated_player_pages(self):
         curated = json.loads((ROOT / 'data/wnbl/players-curated.json').read_text(encoding='utf-8'))
         sitemap = (ROOT / 'pages-sitemap.xml').read_text(encoding='utf-8')
         html_map = (ROOT / 'sitemap/index.html').read_text(encoding='utf-8')
@@ -136,9 +164,9 @@ class WnblPageTests(unittest.TestCase):
         stats = json.loads((ROOT / 'data/wnbl/players.json').read_text(encoding='utf-8'))
         by_slug = {player['slug']: player for player in stats['players']}
         self.assertIn('https://fullcourtbuckets.com/wnbl/</loc>', sitemap)
-        self.assertIn('75 profiles outside those 15 WNBA crossovers', hub)
-        self.assertIn('Seventy-five player pages outside the 15 WNBA crossovers', directory)
-        self.assertEqual(len(curated['players']), 75)
+        self.assertIn('every non-WNBA player in this season, outside the 15 WNBA crossovers', hub)
+        self.assertIn('Every non-WNBA player on the season line has a page', directory)
+        self.assertEqual(len(curated['players']), 95)
         for slug, entry in curated['players'].items():
             page = ROOT / 'wnbl/players' / slug / 'index.html'
             html = page.read_text(encoding='utf-8')

@@ -244,7 +244,7 @@ def teammates_html(player: dict, players: list[dict], published: set[str]) -> st
     return (
         f'<section class="section" id="teammates"><h2>Teammates</h2>'
         f'<p>{esc(player["name"])} is listed with the {esc(player["team"])}. '
-        f'Names with a page are linked. The others are on the roster and do not have a player page yet.</p>'
+        f'Names with a page are linked. A repeated name without a link is an extra period row in the feed, not another player.</p>'
         f'<ul class="teammate-list">{items}</ul></section>'
     )
 
@@ -472,8 +472,8 @@ def directory_body(players: list[dict], published: set[str], label: str, updated
         )
     title = page_title(f'{label} WNBL player stats and bios')
     description = page_desc(
-        f'Seventy-five {label} WNBL player pages outside the 15 WNBA crossovers, '
-        'with games, minutes, shooting, plus-minus and league rank from the official feed.'
+        f'Every remaining non-WNBA player in the {label} WNBL now has a page, '
+        'with games, minutes, shooting, plus-minus and rank from the official feed.'
     )
     trail = [('Home', '/'), ('WNBL', '/wnbl/'), ('Players', '/wnbl/players/')]
     route = '/wnbl/players/'
@@ -481,10 +481,12 @@ def directory_body(players: list[dict], published: set[str], label: str, updated
         crumbs(trail)
         + '<header class="wnbl-hero"><div>'
         + f'<h1>{esc(label)} WNBL players</h1>'
-        + '<p class="lede">Seventy-five player pages outside the 15 WNBA crossovers. '
-        + 'Twenty-five are the highest official efficiency per game with at least five games. '
-        + 'Twenty-five more are the highest total minutes among players who did not already have a page. '
-        + 'Twenty-five more are the next highest total points on the season line.</p>'
+        + '<p class="lede">Every non-WNBA player on the season line has a page. '
+        + 'The 15 WNBA crossovers stay on their WNBA pages. '
+        + 'The first 25 pages were the highest official efficiency per game with at least five games. '
+        + 'The next 25 were the highest total minutes among players who did not already have a page. '
+        + 'The next 25 were the next highest total points. '
+        + 'The last group is every remaining unique player.</p>'
         + '</div></header>'
         + '<section class="section"><h2>Published pages</h2>'
         + f'<ul class="wnbl-directory">{"".join(items)}</ul></section>'
@@ -621,7 +623,7 @@ def hub_body(players: list[dict], published: set[str], wnba_lines: dict, label: 
         + '<a href="https://www.9now.com.au/" target="_blank" rel="noopener">9Now</a> '
         + 'and on ESPN through Disney+.</p>'
         + '<p>League site: <a href="https://www.wnbl.com.au/" target="_blank" rel="noopener">wnbl.com.au</a>. '
-        + f'<a href="/wnbl/players/">Player pages</a> cover 75 profiles outside those 15 WNBA crossovers.</p>'
+        + f'<a href="/wnbl/players/">Player pages</a> cover every non-WNBA player in this season, outside the 15 WNBA crossovers.</p>'
         + '</section>'
         + source_note(label, data.parse_updated(updated))
     )
