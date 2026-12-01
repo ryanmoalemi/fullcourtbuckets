@@ -41,7 +41,10 @@ class WnblDataTests(unittest.TestCase):
         curated = json.loads((ROOT / 'data/wnbl/players-curated.json').read_text(encoding='utf-8'))
         stats = json.loads((ROOT / 'data/wnbl/players.json').read_text(encoding='utf-8'))
         self.assertNotIn('ppg', json.dumps(curated['players']['haley-peters']))
-        self.assertEqual(len(curated['players']), 50)
+        self.assertEqual(len(curated['players']), 75)
+        self.assertEqual(data.jersey_text(4.0), '4')
+        self.assertEqual(data.jersey_text('4.0'), '4')
+        self.assertEqual(data.jersey_text('12'), '12')
         self.assertEqual(len(stats['players']), 115)
         self.assertNotIn('\u2014', json.dumps(curated))
         self.assertNotIn('&mdash;', json.dumps(curated).lower())
@@ -58,6 +61,30 @@ class WnblDataTests(unittest.TestCase):
             overview = curated['players'][slug]['overview']
             self.assertGreater(len(overview), 80, slug)
             self.assertIn('official WNBL player record', overview, slug)
+        batch_three = (
+            'bec-cole', 'unique-thompson', 'mia-jacobs', 'charlotte-whittaker',
+            'isabel-palmer', 'carley-ernst', 'samantha-ashby', 'sara-rose-smith',
+            'darcy-rees', 'kiara-waite', 'gemma-potter', 'shyla-heal',
+            'charlise-dunn', 'kelsey-rees', 'marianela-fakalata', 'georgia-booth',
+            'isabella-brancatisano', 'teige-morrell', 'isabelle-morgan',
+            'wanglai-zhang', 'olivia-olechnowicz', 'chloe-forster',
+            'chloe-broomhall', 'isobelle-wightman', 'bree-stephens',
+        )
+        questions = []
+        for slug in batch_three:
+            entry = curated['players'][slug]
+            overview = entry['overview']
+            self.assertGreater(len(overview), 80, slug)
+            self.assertIn('official WNBL player record', overview, slug)
+            self.assertGreater(len(entry.get('bio') or ''), 80, slug)
+            self.assertGreaterEqual(len(entry.get('highlights') or []), 3, slug)
+            self.assertGreaterEqual(len(entry.get('faqs') or []), 3, slug)
+            self.assertTrue(entry.get('sources'), slug)
+            for item in entry['faqs']:
+                questions.append(item['question'])
+                self.assertNotIn('\u2014', item['question'] + item['answer'], slug)
+            self.assertNotIn('\u2014', entry['bio'], slug)
+        self.assertEqual(len(questions), len(set(questions)))
 
     def test_refresh_does_not_rewrite_curated_copy(self):
         path = ROOT / 'data/wnbl/players-curated.json'
@@ -106,14 +133,31 @@ class WnblPageTests(unittest.TestCase):
         html_map = (ROOT / 'sitemap/index.html').read_text(encoding='utf-8')
         hub = (ROOT / 'wnbl/index.html').read_text(encoding='utf-8')
         directory = (ROOT / 'wnbl/players/index.html').read_text(encoding='utf-8')
+        stats = json.loads((ROOT / 'data/wnbl/players.json').read_text(encoding='utf-8'))
+        by_slug = {player['slug']: player for player in stats['players']}
         self.assertIn('https://fullcourtbuckets.com/wnbl/</loc>', sitemap)
-        self.assertIn('50 profiles outside those 15 WNBA crossovers', hub)
-        self.assertIn('Fifty player pages outside the 15 WNBA crossovers', directory)
-        self.assertEqual(len(curated['players']), 50)
+        self.assertIn('75 profiles outside those 15 WNBA crossovers', hub)
+        self.assertIn('Seventy-five player pages outside the 15 WNBA crossovers', directory)
+        self.assertEqual(len(curated['players']), 75)
         for slug, entry in curated['players'].items():
             page = ROOT / 'wnbl/players' / slug / 'index.html'
             html = page.read_text(encoding='utf-8')
             self.assertIn(htmlmod.escape(entry['overview'], quote=True), html, slug)
+            if entry.get('bio'):
+                self.assertIn('id="career"', html, slug)
+                self.assertIn('id="highlights"', html, slug)
+                self.assertIn('id="faq"', html, slug)
+                self.assertIn(htmlmod.escape(entry['bio'], quote=True), html, slug)
+                self.assertIn('FAQPage', html, slug)
+                player = by_slug[slug]
+                self.assertIn(
+                    f"The official 2026-27 WNBL feed lists {player['g']} games and {player['gs']} starts",
+                    html,
+                    slug,
+                )
+                self.assertIn(f"{data.num(player.get('ppg'))} points", html, slug)
+            else:
+                self.assertNotIn('id="career"', html, slug)
             self.assertIn('Official player record', html, slug)
             self.assertIn('Where this line ranks', html, slug)
             self.assertIn('class="wnbl-photo"', html, slug)

@@ -242,6 +242,16 @@ def fetch_leaders(season_id: str) -> list:
     return list(payload.get('data') or [])
 
 
+def jersey_text(value) -> str | None:
+    """Official jersey values sometimes arrive as 4.0. Show 4."""
+    if value is None or value == '':
+        return None
+    text = str(value).strip()
+    if re.fullmatch(r'\d+\.0', text):
+        text = text[:-2]
+    return text or None
+
+
 def fetch_profile(player_id: str) -> dict:
     payload = fetch_json(PLAYER_URL.format(player_id=player_id))
     rows = payload.get('data') or []
@@ -254,7 +264,7 @@ def fetch_profile(player_id: str) -> dict:
         'height_cm': whole(row.get('height')),
         'nationality_code': (row.get('nationality_code') or '') or None,
         'position': (row.get('latest_playing_position') or row.get('playing_position') or '') or None,
-        'jersey': (str(row.get('latest_jersey_number') or row.get('jersey_number') or '') or None),
+        'jersey': jersey_text(row.get('latest_jersey_number') or row.get('jersey_number')),
         'gender': row.get('gender') or None,
     }
 

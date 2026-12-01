@@ -18,6 +18,11 @@
 .team-block{margin:0 0 14px;padding:10px 12px 4px}
 .team-block h3{margin:0 0 6px}
 .team-block .wnbl-roster li{border:0;border-top:1px solid #e2ddd6;border-radius:0;padding:8px 0;background:transparent}
+.career-notes{margin:8px 0 0;padding-left:1.2rem}
+.career-notes li{margin:0 0 6px}
+.faq-item{border-top:1px solid #e2ddd6;padding:10px 0}
+.faq-item h3{margin:0 0 4px;font-size:16px;line-height:1.35}
+.faq-item p{margin:0}
 @media(max-width:700px){
   .wnbl-hero{grid-template-columns:1fr;align-items:start}
   .wnbl-hero h1{font-size:34px}

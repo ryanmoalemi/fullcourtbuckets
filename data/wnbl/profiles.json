@@ -448,5 +448,230 @@
     "position": "GF",
     "jersey": "10",
     "gender": "FEMALE"
+  },
+  "bec-cole": {
+    "id": "7fcdd1f0-ef95-49f7-8ff3-2917cbe61ec1",
+    "birth_date": "1992-03-19",
+    "height_cm": 178,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "1",
+    "gender": "FEMALE"
+  },
+  "unique-thompson": {
+    "id": "73844b68-c176-48c9-b910-b1d0b6c4f986",
+    "birth_date": "1999-07-27",
+    "height_cm": 190,
+    "nationality_code": "USA",
+    "position": "FC",
+    "jersey": "52",
+    "gender": "FEMALE"
+  },
+  "mia-jacobs": {
+    "id": "52434e9b-77eb-40ba-a1c7-fbebd6182a4b",
+    "birth_date": "2004-03-25",
+    "height_cm": 184,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "7",
+    "gender": "FEMALE"
+  },
+  "charlotte-whittaker": {
+    "id": "1c860a41-408e-4cdd-9f96-f6edbdc27643",
+    "birth_date": "2000-08-12",
+    "height_cm": 190,
+    "nationality_code": "NZL",
+    "position": "F",
+    "jersey": "45",
+    "gender": "FEMALE"
+  },
+  "isabel-palmer": {
+    "id": "0cff7b2b-250d-4dba-a264-15c2ed3a047a",
+    "birth_date": "2001-02-04",
+    "height_cm": 178,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "4",
+    "gender": "FEMALE"
+  },
+  "carley-ernst": {
+    "id": "255b943d-1a3a-4de4-abdc-4907cc329c1b",
+    "birth_date": "1994-08-01",
+    "height_cm": 196,
+    "nationality_code": "AUS",
+    "position": "FC",
+    "jersey": "11",
+    "gender": "FEMALE"
+  },
+  "samantha-ashby": {
+    "id": "cd1754a1-1d34-4e5b-a560-7b1fc9fcc569",
+    "birth_date": "2001-03-22",
+    "height_cm": 183,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "30",
+    "gender": "FEMALE"
+  },
+  "sara-rose-smith": {
+    "id": "4edf9d22-de61-4706-b959-1be32bca6769",
+    "birth_date": "2001-06-19",
+    "height_cm": 185,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "45",
+    "gender": "FEMALE"
+  },
+  "darcy-rees": {
+    "id": "f0d23cb2-1e59-4db5-85d6-c3eb625c0ff5",
+    "birth_date": "2000-01-28",
+    "height_cm": 193,
+    "nationality_code": "AUS",
+    "position": "C",
+    "jersey": "53",
+    "gender": "FEMALE"
+  },
+  "kiara-waite": {
+    "id": "6ca65f31-33ac-4f43-b5eb-e6d5dee8acd6",
+    "birth_date": "2006-12-08",
+    "height_cm": 191,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "9",
+    "gender": "FEMALE"
+  },
+  "gemma-potter": {
+    "id": "18f10bdd-3d9b-4fef-9e6c-8cd2211f8212",
+    "birth_date": "2002-02-27",
+    "height_cm": 185,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "10",
+    "gender": "FEMALE"
+  },
+  "shyla-heal": {
+    "id": "2cb0b8c3-b6d8-4a80-8368-d8d131a78f81",
+    "birth_date": "2001-09-19",
+    "height_cm": 167,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "4",
+    "gender": "FEMALE"
+  },
+  "charlise-dunn": {
+    "id": "62b5663d-63b4-4c0b-8c14-bba17ddd58b1",
+    "birth_date": "2003-11-30",
+    "height_cm": 184,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "21",
+    "gender": "FEMALE"
+  },
+  "kelsey-rees": {
+    "id": "2f98fc44-d13e-4101-bbe9-68ccdf19cd15",
+    "birth_date": "2002-02-14",
+    "height_cm": 196,
+    "nationality_code": "AUS",
+    "position": "FC",
+    "jersey": "53",
+    "gender": "FEMALE"
+  },
+  "marianela-fakalata": {
+    "id": "2b1f4cf2-8d67-4c03-a1cd-010c48286bf5",
+    "birth_date": "2009-11-03",
+    "height_cm": 168,
+    "nationality_code": "AUS",
+    "position": "PG",
+    "jersey": "20",
+    "gender": "FEMALE"
+  },
+  "georgia-booth": {
+    "id": "2d44db91-1f0d-4fd2-bd99-345fafcf3db7",
+    "birth_date": "2003-01-17",
+    "height_cm": 178,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "3",
+    "gender": "FEMALE"
+  },
+  "isabella-brancatisano": {
+    "id": "a8dd5583-90cf-4d53-9e45-669b99022140",
+    "birth_date": "1994-11-09",
+    "height_cm": 170,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "24",
+    "gender": "FEMALE"
+  },
+  "teige-morrell": {
+    "id": "6a8e9f92-26a6-465a-b746-39d470f70bb0",
+    "birth_date": "1995-12-08",
+    "height_cm": 191,
+    "nationality_code": "USA",
+    "position": "F",
+    "jersey": "3",
+    "gender": "FEMALE"
+  },
+  "isabelle-morgan": {
+    "id": "aa809ab2-0d17-4834-a6f1-3013be17da03",
+    "birth_date": "2002-10-16",
+    "height_cm": 185,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "2",
+    "gender": "FEMALE"
+  },
+  "wanglai-zhang": {
+    "id": "71e36d24-578f-4eab-b18e-3e8319b5e45b",
+    "birth_date": "1994-02-01",
+    "height_cm": 177,
+    "nationality_code": "CHN",
+    "position": "G",
+    "jersey": "3",
+    "gender": "FEMALE"
+  },
+  "olivia-olechnowicz": {
+    "id": "009cdb69-824c-438c-9522-b1c00955c09f",
+    "birth_date": "2009-02-07",
+    "height_cm": 177,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "6",
+    "gender": "FEMALE"
+  },
+  "chloe-forster": {
+    "id": "a876f30a-b559-4cdc-99cb-797126e3c76d",
+    "birth_date": "2003-05-07",
+    "height_cm": 178,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "11",
+    "gender": "FEMALE"
+  },
+  "chloe-broomhall": {
+    "id": "9f7f19b5-b9c8-43cd-90c5-3cf28c91ab16",
+    "birth_date": "2007-05-11",
+    "height_cm": 175,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "2",
+    "gender": "FEMALE"
+  },
+  "isobelle-wightman": {
+    "id": "aec5ed29-ee94-46a9-b88e-199e3901c9d4",
+    "birth_date": "2007-10-30",
+    "height_cm": 180,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "6",
+    "gender": "FEMALE"
+  },
+  "bree-stephens": {
+    "id": "c3c6d2a2-41d4-462b-a64f-b584d87abce5",
+    "birth_date": "2003-05-03",
+    "height_cm": 183,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "2",
+    "gender": "FEMALE"
   }
 }
