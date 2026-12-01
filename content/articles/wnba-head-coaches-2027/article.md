@@ -3,7 +3,7 @@ title: "Liberty fire Chris DeMarco: only 3 WNBA coaches have lasted more than tw
 seo_title: "Only 3 of 15 WNBA coaches have lasted past two seasons"
 slug: wnba-head-coaches-2027
 date: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-01
 category: news
 description: "Only 3 of 15 WNBA head coaches have lasted more than two seasons. Reeve has 17 with the Lynx. Six coaches at two seasons and four at one have 16 combined."
 tags:
@@ -45,7 +45,7 @@ Cheryl Reeve, [Becky Hammon](/wnba/becky-hammon/) and Nate Tibbetts are the thre
 | [Dallas Wings](/wnba/teams/dallas-wings/) | Jose Fernandez | [Oct. 27, 2025](https://wings.wnba.com/news/jose-fernandez-named-head-coach) | 1 | 27-17 | .614 | 1-2 |
 | [Toronto Tempo](/wnba/teams/toronto-tempo/) | Sandy Brondello | [Nov. 4, 2025](https://tempo.wnba.com/news/toronto-tempo-name-sandy-brondello-as-inaugural-head-coach) | 1 | 11-33 | .250 | Missed |
 | [Portland Fire](/wnba/teams/portland-fire/) | Alex Sarama | [Oct. 17, 2025](https://fire.wnba.com/news/portland-fire-names-alex-sarama-as-head-coach) | 1 | 17-27 | .386 | Missed |
-| [Seattle Storm](/wnba/teams/seattle-storm/) | Sonia Raman | [Oct. 28, 2025](https://storm.wnba.com/news/coach-sonia-raman) | 1 | 8-36 | .182 | Missed |
+| [Seattle Storm](/wnba/teams/seattle-storm/) | Sonia Raman | [Oct. 29, 2025](https://storm.wnba.com/news/coach-sonia-raman) | 1 | 8-36 | .182 | Missed |
 | [New York Liberty](/wnba/teams/new-york-liberty/) | Vacant | [Nov. 3, 2026](https://x.com/nyliberty/status/2117607590326644854) | 0 |  |  |  |
 | [Los Angeles Sparks](/wnba/teams/los-angeles-sparks/) | Vacant | [Sept. 25, 2026](https://sparks.wnba.com/news/los-angeles-sparks-part-ways-with-head-coach-lynne-roberts) | 0 |  |  |  |
 
@@ -93,7 +93,7 @@ Connecticut's row is 22-66. The Sun were 11-33 in 2026, so 2025 was 11-33 too. [
 
 ## Hires whose first season was 2026
 
-Five of those hires have a date on a release: [Alex Sarama](https://fire.wnba.com/news/portland-fire-names-alex-sarama-as-head-coach) (Oct. 17, 2025), Fernandez (Oct. 27, 2025), [Sonia Raman](https://storm.wnba.com/news/coach-sonia-raman) (Oct. 28, 2025), [Sandy Brondello](https://tempo.wnba.com/news/toronto-tempo-name-sandy-brondello-as-inaugural-head-coach) (Nov. 4, 2025) and DeMarco (Dec. 3, 2025). The Fire release is dated Oct. 17, 2025 on the team's news list. DeMarco's job is the one that opened on Nov. 3.
+Five of those hires have a date on a release: [Alex Sarama](https://fire.wnba.com/news/portland-fire-names-alex-sarama-as-head-coach) (Oct. 17, 2025), Fernandez (Oct. 27, 2025), [Sonia Raman](https://storm.wnba.com/news/coach-sonia-raman) (Oct. 29, 2025), [Sandy Brondello](https://tempo.wnba.com/news/toronto-tempo-name-sandy-brondello-as-inaugural-head-coach) (Nov. 4, 2025) and DeMarco (Dec. 3, 2025). The Fire release is dated Oct. 17, 2025 on the team's news list. DeMarco's job is the one that opened on Nov. 3.
 
 ## Los Angeles
 
@@ -104,3 +104,5 @@ The [Sparks](/wnba/teams/los-angeles-sparks/) parted ways with Lynne Roberts on 
 Tenure is the number of WNBA regular seasons in the current uninterrupted stint, through Nov. 4, 2026. Vacancies are rows, and they are left out of the median. Stephanie White is counted from 2025. The files are free to use and republish (CC0). Column definitions are in the [data dictionary](/news/wnba-head-coaches-2027/data/data-dictionary.txt).
 
 Correction, Nov. 4, 2026: Liberty seeds are the league playoff seeds. An earlier version of this page added an East tag. In 2023 the Liberty were first in the East and the No. 2 seed, per the team history page.
+
+Correction, Dec. 1, 2026: Sonia Raman's hire date is Oct. 29, 2025. The Seattle Times said she was officially hired that Wednesday morning. An earlier version of this page said Oct. 28, 2025.
