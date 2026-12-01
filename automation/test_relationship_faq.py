@@ -168,12 +168,19 @@ class RelationshipFaqTests(unittest.TestCase):
 
     def test_players_without_a_couples_entry_keep_their_wording(self):
         mapped = build_couples.couples_by_slug(ROOT)
-        self.assertNotIn('angel-reese', mapped)
+        self.assertIn('angel-reese', mapped)
         self.assertNotIn('aaliyah-edwards', mapped)
         angel = _faq_json('angel-reese')
-        angel_questions = [item['question'] for item in angel['items']]
-        self.assertNotIn('Who is Angel Reese dating?', angel_questions)
-        self.assertNotIn('Wendell Carter', ' '.join(item['answer'] for item in angel['items']))
+        angel_answers = {item['question']: item['answer'] for item in angel['items']}
+        self.assertIn('Who is Angel Reese dating?', angel_answers)
+        self.assertIn('Wendell Carter Jr.', angel_answers['Who is Angel Reese dating?'])
+        self.assertEqual(
+            build_couples.relationship_faq_conflict(
+                'Dating', 'Wendell Carter Jr.',
+                'Who is Angel Reese dating?', angel_answers['Who is Angel Reese dating?'],
+            ),
+            '',
+        )
         edwards = _faq_json('aaliyah-edwards')
         # Without a Couples entry, the FAQ either leaves relationship questions out
         # or keeps the cautious no-public-record wording. It never names a partner.

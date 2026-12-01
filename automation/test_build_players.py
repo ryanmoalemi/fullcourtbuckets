@@ -1473,7 +1473,8 @@ class BuildTests(unittest.TestCase):
                 self.assertIn('22.3 points', html_text)
             else:
                 self.assertIn('16.4 points', html_text)
-                self.assertNotIn('Wendell Carter', html_text)
+                self.assertIn('Wendell Carter Jr.', html_text)
+                self.assertIn('dating Wendell Carter Jr.', html_text)
             name = b.player_name(profile)
             season = b.answer_related_query(profile, f"What are {name}'s stats / points per game?", root)
             row = b.headline(profile)

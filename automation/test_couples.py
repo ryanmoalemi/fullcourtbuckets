@@ -18,9 +18,10 @@ class CouplesPageTests(unittest.TestCase):
     def test_page_uses_only_confirmed_couples(self):
         html = PAGE.read_text(encoding='utf-8')
         body = main_text()
-        self.assertEqual(body.count('class="couple-card"'), 16)
+        self.assertEqual(body.count('class="couple-card"'), 20)
         self.assertEqual(body.count('<h1>'), 1)
-        self.assertIn('Last checked November 11, 2026', body)
+        self.assertIn('Last checked December 1, 2026', body)
+        self.assertIn('Updated December 1, 2026', body)
         self.assertIn('they are no longer together', body)
         self.assertNotIn('Paige Bueckers and Azzi Fudd are dating', body)
         self.assertIn('Both have played in the WNBA', body)
@@ -29,10 +30,13 @@ class CouplesPageTests(unittest.TestCase):
             self.assertIn(f'"@type": "{kind}"', html)
         self.assertNotIn('\u2014', html)
         for phrase in (
-            'Megan Rapinoe', 'Sue Bird', 'Cherelle', 'Wendell Carter', 'Jana',
+            'Megan Rapinoe', 'Sue Bird', 'Jana',
             'Airr', 'Lailaa', 'USA Basketball', 'WNBA bubble', 'permission to marry',
         ):
             self.assertNotIn(phrase, body, phrase)
+        current = body.split('id="former-couples"', 1)[0]
+        self.assertIn('Wendell Carter Jr.', current)
+        self.assertNotIn('Cherelle', current)
         for block in re.findall(r'<ul class="chips">(.*?)</ul>', body):
             self.assertIn('href="http', block)
             self.assertNotIn('href=""', block)
@@ -52,7 +56,11 @@ class CouplesPageTests(unittest.TestCase):
         self.assertNotIn('id="paige-bueckers-azzi-fudd"', before)
         former_data = build_couples.load_former_couples(ROOT)
         self.assertEqual([(c['a'], c['b'], c['status']) for c in former_data],
-                         [('Paige Bueckers', 'Azzi Fudd', 'Split')])
+                         [('Paige Bueckers', 'Azzi Fudd', 'Split'),
+                          ('Brittney Griner', 'Cherelle Griner', 'Split')])
+        self.assertIn('Cherelle Griner', former)
+        self.assertIn('usatoday.com/story/sports/wnba/2026/07/31/', former)
+        self.assertNotIn('custody', former.casefold())
         self.assertNotIn('paige-bueckers', build_couples.couples_by_slug(ROOT))
         css = build_couples.PAGE_CSS.split('.former{', 1)[1]
         for size in re.findall(r'font-size:(\d+)px', css):
@@ -72,7 +80,10 @@ class CouplesPageTests(unittest.TestCase):
         note = build_couples.note_for_slug(ROOT, 'breanna-stewart')
         self.assertIn('/wnba/couples/#breanna-stewart-marta-xargay-casademont', note)
         self.assertIn('Married to', note)
-        self.assertEqual(build_couples.note_for_slug(ROOT, 'angel-reese'), '')
+        reese = build_couples.note_for_slug(ROOT, 'angel-reese')
+        self.assertIn('Dating Wendell Carter Jr. ', reese)
+        self.assertIn('/wnba/couples/#angel-reese-wendell-carter-jr', reese)
+        self.assertNotIn('Jr..', reese)
         page = (ROOT / 'wnba' / 'breanna-stewart' / 'index.html').read_text(encoding='utf-8')
         self.assertIn('class="relationship-note"', page)
         self.assertLessEqual(page.count('class="inline-link"'), 8)
