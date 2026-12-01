@@ -84,7 +84,7 @@ class AuthorPageTests(unittest.TestCase):
         self.assertIn('class="author-links"', page)
         self.assertIn('href="https://www.linkedin.com/in/ryan-moalemi-552654446/" target="_blank" rel="noopener me">LinkedIn</a>', page)
         self.assertIn('href="https://lnk.bio/ryanmoalemi" target="_blank" rel="noopener me">Lnk.Bio</a>', page)
-        self.assertIn('href="https://app.qwoted.com/sources/ryan-moalemi" target="_blank" rel="noopener me">Qwoted</a>', page)
+        self.assertNotIn('qwoted', page.casefold())
         self.assertIn('href="https://www.sourcebottle.com/profile/19170/Ryan-Moalemi" target="_blank" rel="noopener me">SourceBottle</a>', page)
         self.assertNotIn('TODO: add a LinkedIn sameAs link', page)
         bio_end = page.find('inspires more people to become fans.')
