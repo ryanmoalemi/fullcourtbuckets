@@ -1,0 +1,71 @@
+name: Full Court Buckets WNBL updater
+on:
+  schedule:
+    # 6:30 p.m. Sydney, daily. The script exits without a commit outside the season.
+    - cron: '30 18 * * *'
+      timezone: Australia/Sydney
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Update even outside the WNBL season window
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: fcb-wnbl
+  cancel-in-progress: false
+jobs:
+  dispatch-to-production:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Dispatch to main, never publish from another branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh api --method POST "repos/$REPO/actions/workflows/fcb-wnbl.yml/dispatches" -f ref=main -F inputs[force]=false
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image tools
+        run: python -m pip install --timeout 60 --retries 3 'pillow>=11.3,<13'
+      - name: Refresh WNBL pages from the official feed
+        env:
+          FORCE_REFRESH: ${{ inputs.force || false }}
+        run: |
+          if [ "$FORCE_REFRESH" = true ]; then
+            python automation/wnbl_sync.py --force
+          else
+            python automation/wnbl_sync.py
+          fi
+      - name: Commit updated WNBL pages
+        run: |
+          git config user.name 'Full Court Buckets updater'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/wnbl wnbl images/wnbl images/search-thumbs search-index.json pages-sitemap.xml sitemap/index.html
+          git add -- wnba/georgia-amoore/index.html wnba/gianna-kneepkens/index.html wnba/madina-okot/index.html wnba/maddy-westbeld/index.html wnba/isobel-borlase/index.html wnba/jade-melbourne/index.html wnba/miela-sowah/index.html wnba/stephanie-talbot/index.html wnba/anneli-maley/index.html wnba/shay-ciezki/index.html wnba/teonni-key/index.html wnba/nyadiew-puoch/index.html wnba/kate-martin/index.html wnba/han-xu/index.html wnba/alex-wilson/index.html
+          git add -u -- '*.html'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh 2026-27 WNBL stats and pages'
+            for attempt in 1 2 3; do
+              if git pull --rebase -X ours origin main && git push origin HEAD:main; then break; fi
+              git rebase --abort 2>/dev/null || true
+              [ "$attempt" = 3 ] && exit 1
+              sleep $((attempt * 5))
+            done
+          fi

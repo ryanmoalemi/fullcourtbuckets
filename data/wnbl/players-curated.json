@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "selection": {
+    "published": "2026-12-01",
+    "minimum_games": 5,
+    "metric": "efficiency_average",
+    "rule": "Highest official efficiency per game among 2026-27 WNBL players with at least five games, excluding the 15 WNBA players who already have a WNBL section on their WNBA page. The set stays fixed when the feed refreshes. Later batches add slugs here without rewriting these overviews."
+  },
+  "players": {
+    "zitina-aokuso": {
+      "overview": "Zitina Aokuso is listed as a power forward in the official WNBL player record. That record gives a birth date of November 23, 1998, a height of 194 cm, Australian nationality, and jersey number 12."
+    },
+    "courtney-woods": {
+      "overview": "Courtney Woods appears in the official WNBL player record as a guard who wears number 7. Her listed birth date is March 24, 1997, her listed height is 183 cm, and her listed nationality is Australia."
+    },
+    "alexandra-fowler": {
+      "overview": "On the official WNBL player record, Alexandra Fowler is a forward in jersey 12, born July 21, 2001. The record lists her height at 183 cm and her nationality as Australia."
+    },
+    "abbey-ellis": {
+      "overview": "Abbey Ellis is a guard in the official WNBL player record, wearing 23. The listing shows a birth date of January 22, 2001, a height of 168 cm, and Australian nationality."
+    },
+    "stephanie-reid": {
+      "overview": "Stephanie Reid's official WNBL player record calls her a guard and assigns jersey 12. She is listed as born on July 22, 1996, at 168 cm, with Australian nationality."
+    },
+    "megan-mcconnell": {
+      "overview": "The official WNBL player record lists Megan McConnell as a guard, jersey 16, born November 12, 2001. Her listed height is 170 cm and her listed nationality is the United States."
+    },
+    "jazmin-shelley": {
+      "overview": "Jazmin Shelley is carried on the official WNBL player record as a guard in jersey 3. The record lists May 13, 2000 as her birth date, 175 cm as her height, and Australia as her nationality."
+    },
+    "tess-heal": {
+      "overview": "Tess Heal is a guard, jersey 34, on the official WNBL player record. Her listed birth date is February 4, 2004, her listed height is 178 cm, and her listed nationality is Australia."
+    },
+    "marianna-tolo": {
+      "overview": "Marianna Tolo is listed as a center in the official WNBL player record, wearing 12. The record shows July 2, 1989, a height of 196 cm, and Australian nationality."
+    },
+    "haley-peters": {
+      "overview": "Haley Peters is a forward, jersey 33, in the official WNBL player record. The listing gives September 17, 1992, a height of 190 cm, and United States nationality."
+    },
+    "lauren-nicholson": {
+      "overview": "Lauren Nicholson shows up in the official WNBL player record as a guard wearing number 1. Her birth date is listed as March 26, 1993, her height as 183 cm, and her nationality as Australia."
+    },
+    "isabelle-bourne": {
+      "overview": "Isabelle Bourne is a forward on the official WNBL player record, jersey 34. The record lists November 21, 2000, a height of 188 cm, and Australian nationality."
+    },
+    "kelsey-griffin": {
+      "overview": "The official WNBL player record lists Kelsey Griffin as a forward in jersey 23. It gives a birth date of July 2, 1987, a height of 188 cm, and Australian nationality."
+    },
+    "amy-atwell": {
+      "overview": "Amy Atwell is listed as a guard, jersey 25, on the official WNBL player record. The record shows June 30, 1998, a height of 183 cm, and Australian nationality."
+    },
+    "alicia-froling": {
+      "overview": "Alicia Froling is a forward, jersey 9, according to the official WNBL player record. Her listed birth date is January 30, 1996, her listed height is 191 cm, and her listed nationality is Australia."
+    },
+    "tayla-brazel": {
+      "overview": "Tayla Brazel appears as a guard, jersey 41, in the official WNBL player record. The record lists March 9, 2004, a height of 185 cm, and Australian nationality."
+    },
+    "olivia-pollerd": {
+      "overview": "Olivia Pollerd is a forward wearing 7 on the official WNBL player record. That record lists November 1, 2002, a height of 191 cm, and Australian nationality."
+    },
+    "marie-gulich": {
+      "overview": "Marie Gülich is listed as a center, jersey 21, in the official WNBL player record. The record gives May 28, 1994, a height of 196 cm, and Germany as her nationality."
+    },
+    "maddison-rocci": {
+      "overview": "Maddison Rocci is a guard, jersey 5, in the official WNBL player record. She is listed as born June 1, 1998, at 169 cm, with Australian nationality."
+    },
+    "brooke-basham": {
+      "overview": "Brooke Basham's official WNBL player record lists a forward in jersey 3. The birth date on that record is December 16, 1997, the height is 178 cm, and the nationality is Australia."
+    },
+    "alex-ciabattoni": {
+      "overview": "Alex Ciabattoni is listed as a forward, jersey 8, on the official WNBL player record. The record shows June 1, 1994, a height of 180 cm, and Australian nationality."
+    },
+    "keely-froling": {
+      "overview": "Keely Froling is a forward, jersey 21, in the official WNBL player record. Her listed birth date is January 31, 1996, her listed height is 188 cm, and her listed nationality is Australia."
+    },
+    "darcee-garbin": {
+      "overview": "Darcee Garbin appears in the official WNBL player record as a forward wearing 14. The record lists June 24, 1994, a height of 188 cm, and Australian nationality."
+    },
+    "madison-ryan": {
+      "overview": "Madison Ryan is a guard, jersey 53, on the official WNBL player record. The record lists a birth date of March 31, 2009, a height of 191 cm, and Australian nationality."
+    },
+    "hannah-hank": {
+      "overview": "Hannah Hank is listed as a forward in jersey 12 on the official WNBL player record. Her birth date is listed as January 23, 2001, her height as 188 cm, and her nationality as Australia."
+    }
+  }
+}

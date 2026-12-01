@@ -1,0 +1,27 @@
+/* WNBL pages sit on the shared light theme. Layout only. */
+.wnbl-hero{display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:18px;align-items:end;margin:0 0 8px}
+.wnbl-hero h1{margin:0 0 8px;font:800 clamp(32px,5vw,52px)/1.05 Barlow,Inter,sans-serif;letter-spacing:-.4px;color:#2a1458}
+.wnbl-hero .lede{margin:0;max-width:42rem;font-size:17px;line-height:1.45;color:#151413}
+.wnbl-figure{margin:0}
+.wnbl-photo{display:block;width:148px;height:185px;object-fit:cover;object-position:center 15%;border-radius:8px;background:#ece8f3}
+.wnbl-figure figcaption,.wnbl-note{color:#5a554e;font-size:13px;line-height:1.45}
+.wnbl-record{margin:8px 0 0}
+.wnbl-record div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #e2ddd6;padding:8px 0;font-size:14px}
+.wnbl-record dt{color:#5a554e}
+.wnbl-record dd{margin:0;font-weight:600;text-align:right}
+.rank-list,.wnbl-directory,.wnbl-roster{list-style:none;padding:0;margin:0}
+.rank-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.rank-list li,.wnbl-directory li,.team-block{background:#fff;border:1px solid #e2ddd6;border-radius:8px}
+.rank-list li{padding:8px 10px;font-size:14px;line-height:1.4}
+.wnbl-directory li,.wnbl-roster li{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:8px 10px;border-bottom:1px solid #e2ddd6}
+.wnbl-directory li span,.wnbl-roster li span{color:#5a554e;font-size:13px;white-space:nowrap}
+.team-block{margin:0 0 14px;padding:10px 12px 4px}
+.team-block h3{margin:0 0 6px}
+.team-block .wnbl-roster li{border:0;border-top:1px solid #e2ddd6;border-radius:0;padding:8px 0;background:transparent}
+@media(max-width:700px){
+  .wnbl-hero{grid-template-columns:1fr;align-items:start}
+  .wnbl-hero h1{font-size:34px}
+  .wnbl-photo{width:120px;height:150px;margin-top:12px}
+  .wnbl-directory li,.wnbl-roster li{align-items:flex-start}
+  .wnbl-directory li span,.wnbl-roster li span{white-space:normal;text-align:right}
+}

@@ -1,0 +1,115 @@
+"""WNBL hub, crossover sections, and curated player pages."""
+from __future__ import annotations
+
+import html as htmlmod
+import json
+import re
+import unittest
+from pathlib import Path
+
+import wnbl_data as data
+import wnbl_pages as pages
+
+ROOT = Path(__file__).resolve().parents[1]
+FIFTEEN = data.FIFTEEN
+
+
+class WnblDataTests(unittest.TestCase):
+    def test_height_and_dates_use_the_feed_numbers(self):
+        self.assertEqual(data.height_label(190), '190 cm (6 ft 3 in)')
+        self.assertEqual(data.height_label(211), '211 cm (6 ft 11 in)')
+        self.assertEqual(data.long_date('1992-09-17'), 'September 17, 1992')
+        self.assertEqual(data.country_name('DEU'), 'Germany')
+        self.assertIsNone(data.country_name('ZZZ'))
+
+    def test_rank_puts_the_high_value_first(self):
+        ranks = data.rank_map([('a', 10), ('b', 30), ('c', 10)])
+        self.assertEqual(ranks['b']['rank'], 1)
+        self.assertEqual(ranks['a']['rank'], 2)
+        self.assertEqual(ranks['a']['percentile'], ranks['c']['percentile'])
+        self.assertGreater(ranks['b']['percentile'], ranks['a']['percentile'])
+
+    def test_split_wnba_season_is_weighted_by_games(self):
+        root = ROOT
+        line = data.wnba_line(root, 'maddy-westbeld')
+        self.assertIsNotNone(line)
+        self.assertEqual(line['g'], 10)
+        self.assertEqual(len(line['teams']), 2)
+        self.assertAlmostEqual(line['ppg'], round((3.3 * 7 + 1 * 3) / 10, 1))
+
+    def test_curated_file_is_not_a_stats_payload(self):
+        curated = json.loads((ROOT / 'data/wnbl/players-curated.json').read_text(encoding='utf-8'))
+        stats = json.loads((ROOT / 'data/wnbl/players.json').read_text(encoding='utf-8'))
+        self.assertNotIn('ppg', json.dumps(curated['players']['haley-peters']))
+        self.assertEqual(len(curated['players']), 25)
+        self.assertEqual(len(stats['players']), 115)
+        self.assertNotIn('\u2014', json.dumps(curated))
+
+    def test_refresh_does_not_rewrite_curated_copy(self):
+        path = ROOT / 'data/wnbl/players-curated.json'
+        before = path.read_text(encoding='utf-8')
+        data.write_json(ROOT / 'data/wnbl/meta.json', data.read_json(ROOT / 'data/wnbl/meta.json', {}))
+        self.assertEqual(path.read_text(encoding='utf-8'), before)
+
+
+class WnblPageTests(unittest.TestCase):
+    def test_hub_tracker_leaders_rosters_and_watch(self):
+        html = (ROOT / 'wnbl/index.html').read_text(encoding='utf-8')
+        self.assertEqual(len(re.findall(r'<h1[\s>]', html)), 1)
+        self.assertIn('2026-27 WNBL stats and rosters', html)
+        self.assertIn('id="tracker"', html)
+        self.assertIn('id="leaders"', html)
+        self.assertIn('id="rosters"', html)
+        self.assertIn('id="watch"', html)
+        self.assertIn('FIBA YouTube channel', html)
+        self.assertIn('9Now', html)
+        self.assertIn('Disney+', html)
+        self.assertNotIn('espn.com', html.lower())
+        self.assertNotIn('balldontlie', html.lower())
+        self.assertNotIn('\u2014', html)
+        for team in data.TEAMS:
+            self.assertIn(team, html)
+        for slug in FIFTEEN:
+            self.assertIn(f'href="/wnba/{slug}/"', html)
+            self.assertFalse((ROOT / 'wnbl/players' / slug / 'index.html').exists(), slug)
+        self.assertIn('family=Barlow:', html)
+        self.assertIn('href="/assets/site-nav.css"', html)
+        self.assertLess(html.index('class="breadcrumbs"'), html.index('<h1'))
+
+    def test_fifteen_wnba_pages_keep_their_own_section(self):
+        for slug in FIFTEEN:
+            html = (ROOT / 'wnba' / slug / 'index.html').read_text(encoding='utf-8')
+            self.assertEqual(html.count('id="wnbl-season"'), 1, slug)
+            self.assertIn('Side by side with 2026 WNBA', html, slug)
+            self.assertIn('href="/wnbl/"', html, slug)
+            self.assertIn('id="stats"', html, slug)
+            self.assertEqual(len(re.findall(r'<h1[\s>]', html)), 1, slug)
+            self.assertNotIn('\u2014', html[html.index('<!--wnbl-season-->'):html.index('<!--/wnbl-season-->')])
+
+    def test_twenty_five_player_pages(self):
+        curated = json.loads((ROOT / 'data/wnbl/players-curated.json').read_text(encoding='utf-8'))
+        sitemap = (ROOT / 'pages-sitemap.xml').read_text(encoding='utf-8')
+        html_map = (ROOT / 'sitemap/index.html').read_text(encoding='utf-8')
+        self.assertIn('https://fullcourtbuckets.com/wnbl/</loc>', sitemap)
+        for slug, entry in curated['players'].items():
+            page = ROOT / 'wnbl/players' / slug / 'index.html'
+            html = page.read_text(encoding='utf-8')
+            self.assertIn(htmlmod.escape(entry['overview'], quote=True), html, slug)
+            self.assertIn('Official player record', html, slug)
+            self.assertIn('Where this line ranks', html, slug)
+            self.assertIn('class="wnbl-photo"', html, slug)
+            self.assertIn('"@type": "Person"', html, slug)
+            self.assertIn('Home', html)
+            self.assertLess(html.index('class="breadcrumbs"'), html.index('<h1'))
+            self.assertEqual(len(re.findall(r'<h1[\s>]', html)), 1, slug)
+            self.assertNotIn('\u2014', html)
+            self.assertNotIn('balldontlie', html.lower())
+            loc = f'https://fullcourtbuckets.com/wnbl/players/{slug}/'
+            self.assertIn(loc, sitemap)
+            self.assertIn(f'href="/wnbl/players/{slug}/"', html_map)
+            photo = re.search(r'src="(/images/wnbl/players/[^"]+)"', html)
+            self.assertTrue(photo and (ROOT / photo.group(1).lstrip('/')).is_file(), slug)
+
+
+if __name__ == '__main__':
+    unittest.main()

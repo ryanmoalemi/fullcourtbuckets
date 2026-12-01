@@ -2300,6 +2300,21 @@ AI_NOTE = (
 PORTRAIT_SENTENCE = 'Portrait is an AI illustration.'
 
 
+def wnbl_season_html(slug, root) -> str:
+    """2026-27 WNBL block for a WNBA profile. Empty when this player is not in that set."""
+    if not slug or root is None:
+        return ''
+    try:
+        from wnbl_pages import wnba_season_section
+    except ImportError:
+        return ''
+    try:
+        return wnba_season_section(root, slug) or ''
+    except Exception as exc:
+        print(f'WNBL section skipped for {slug}: {exc}')
+        return ''
+
+
 def ai_disclosure_html(include_portrait=False) -> str:
     """One visible line under the stats. The portrait sentence is only for AI portraits."""
     portrait = f' {PORTRAIT_SENTENCE}' if include_portrait else ''
@@ -2439,10 +2454,11 @@ def archive_record_page(profile, root=None, linking=None, menu=None):
     )
     career = career_summary.section_html(profile, root) if use_career else ''
     column = f'{career}{statshtml}{partial}{games}{career_high_note(slug)}{history}{couple}'
+    wnbl = wnbl_season_html(slug, root)
     if aside:
-        body = hero + f'<div class="content-grid"><div>{column}</div>{aside}</div>'
+        body = hero + wnbl + f'<div class="content-grid"><div>{column}</div>{aside}</div>'
     else:
-        body = hero + column
+        body = hero + wnbl + column
     route = f'/wnba/{slug}/'
     title = player_title(name)
     webpage = {'@type': 'WebPage', 'name': title, 'url': BASE + route, 'about': {'@id': BASE + route + '#player'}}
@@ -2571,7 +2587,7 @@ def profile_page(profile, root=None, linking=None, menu=None):
     notes = player_facts_html(root, slug)
     overview_html=f'<section class="section" id="overview"><p class="eyebrow">Player overview</p><h2>{esc(name)}</h2>{overview}{notes}<div class="overview-strip"><div><b>{len(set(r["season"] for r in regular))}</b><span>Regular seasons on record</span></div><div><b>{esc(span)}</b><span>Available statistical years</span></div></div></section>'
     archive=f'<section class="archive-band"><div><p class="eyebrow">Full Court Buckets · Player archive</p><h2>WNBA players. Past and present.</h2><p>{esc(archive_line)}</p></div><a class="button" href="/wnba/">Browse players →</a></section>'
-    body=hero+f'<div class="content-grid"><div>{statshtml}{partial}{ai_disclosure_html()}{game_table(profile)}{career_high_note(slug)}{teammates}{overview_html}{history}</div><aside><section class="side-card"><p class="eyebrow">The essentials</p><h2>Player details</h2><dl>{detail_html}</dl></section><section class="freshness"><p class="eyebrow">Page status</p><h3>Last updated</h3><p>{esc(checked)}.</p>{last_game}<p class="small">Refreshed through the season, then less often once the season ends.</p></section><a class="button wide" href="/wnba/">Explore WNBA players →</a></aside></div>'+(faq_html or '')+sources+archive
+    body=hero+wnbl_season_html(slug, root)+f'<div class="content-grid"><div>{statshtml}{partial}{ai_disclosure_html()}{game_table(profile)}{career_high_note(slug)}{teammates}{overview_html}{history}</div><aside><section class="side-card"><p class="eyebrow">The essentials</p><h2>Player details</h2><dl>{detail_html}</dl></section><section class="freshness"><p class="eyebrow">Page status</p><h3>Last updated</h3><p>{esc(checked)}.</p>{last_game}<p class="small">Refreshed through the season, then less often once the season ends.</p></section><a class="button wide" href="/wnba/">Explore WNBA players →</a></aside></div>'+(faq_html or '')+sources+archive
     route=f'/wnba/{slug}/'
     title = player_title(name)
     webpage={'@type':'WebPage','name':title,'url':BASE+route,'about':{'@id':BASE+route+'#player'}}
@@ -3070,6 +3086,8 @@ def _sitemap_sections(root: Path, linking: dict, articles: list, player_rows: li
         ('/news/', 'News'),
         ('/wnba/', 'Players A-Z'),
         ('/wnba/teams/', 'Teams'),
+        ('/wnbl/', '2026-27 WNBL'),
+        ('/wnbl/players/', 'WNBL players'),
         ('/wnba/where-to-watch/', 'Where to watch WNBA games'),
         ('/wnba/viewership-attendance/', 'WNBA viewership and attendance'),
         ('/wnba/team-revenue/', 'WNBA team revenue, ranked'),
@@ -3201,6 +3219,31 @@ def _sitemap_sections(root: Path, linking: dict, articles: list, player_rows: li
     )
     if '<a ' in about:
         sections.append(f'<section class="section" id="sitemap-about"><h2>About FCB</h2>{about}</section>')
+
+    wnbl_names = {}
+    wnbl_stats = root / 'data' / 'wnbl' / 'players.json'
+    if wnbl_stats.is_file():
+        try:
+            for item in json.loads(wnbl_stats.read_text(encoding='utf-8')).get('players') or []:
+                if item.get('slug') and item.get('name'):
+                    wnbl_names[item['slug']] = item['name']
+        except (OSError, json.JSONDecodeError):
+            wnbl_names = {}
+    wnbl_pairs = []
+    curated_path = root / 'data' / 'wnbl' / 'players-curated.json'
+    if curated_path.is_file():
+        try:
+            curated_doc = json.loads(curated_path.read_text(encoding='utf-8'))
+        except (OSError, json.JSONDecodeError):
+            curated_doc = {}
+        for slug in (curated_doc.get('players') or {}):
+            href = f'/wnbl/players/{slug}/'
+            if href in page_set:
+                wnbl_pairs.append((href, wnbl_names.get(slug) or slug.replace('-', ' ').title()))
+    if wnbl_pairs:
+        block = link_list(wnbl_pairs)
+        if block:
+            sections.append(f'<section class="section" id="sitemap-wnbl"><h2>WNBL players</h2>{block}</section>')
 
     body = ''.join(sections)
     linked = set(re.findall(r'href="([^"]+)"', body))
