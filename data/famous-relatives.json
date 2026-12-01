@@ -1,7 +1,7 @@
 {
  "title": "Famous relatives of WNBA players",
  "page": "/news/wnba-players-famous-relatives/",
- "updated": "2026-11-24",
+ "updated": "2026-12-01",
  "corrections": "hello@fullcourtbuckets.com",
  "notes": "One row per WNBA player and relative pair. Team comes from FCB player data at build time. Every row links its sources; kind=report marks a news report used where no primary record exists.",
  "entries": [
@@ -820,7 +820,7 @@
    "relation": "Older brother",
    "relation_type": "sibling",
    "sport": "NFL",
-   "known_for": "NFL running back from Wisconsin. The Houston Texans signed him off the Las Vegas Raiders practice squad on Sept. 29, 2026. They waived him on Nov. 13 and signed him back to their practice squad the next day.",
+   "known_for": "NFL running back from Wisconsin. The Houston Texans signed him off the Las Vegas Raiders practice squad on Sept. 29, 2026. They waived him on Nov. 13, signed him back to their practice squad the next day and released him on Nov. 25.",
    "extra": null,
    "sources": [
     {
@@ -841,6 +841,11 @@
     {
      "label": "Houston Texans transactions, Nov. 14, 2026",
      "url": "https://www.houstontexans.com/news/houston-texans-transactions-11-14-2026",
+     "kind": "primary"
+    },
+    {
+     "label": "Houston Texans transactions, Nov. 25, 2026",
+     "url": "https://www.houstontexans.com/news/houston-texans-transactions-11-25-2026",
      "kind": "primary"
     }
    ],
@@ -3268,6 +3273,213 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Stephanie_Mavunga_1_Valencia_Basket_(women)_EuroLeague_Women_20250108_(2).jpg"
+   }
+  },
+  {
+   "rank": 89,
+   "player": "Isobel Borlase",
+   "player_slug": "isobel-borlase",
+   "relative": "Jenny Borlase (Jenny Kennett)",
+   "relative_slug": "jenny-borlase",
+   "relation": "Mother",
+   "relation_type": "parent",
+   "sport": "Netball",
+   "known_for": "Goal-circle shooter who represented Australia 70 times from 1989 to 1999. She won Netball World Cup titles with the Diamonds in 1991, 1995 and 1999 and Commonwealth Games gold in 1998.",
+   "extra": "Isobel's older sister, Ella, represented Australia in surfboat rowing, per the Australian Olympic Committee.",
+   "sources": [
+    {
+     "label": "Netball Australia Diamonds profile: Jennifer Borlase OAM",
+     "url": "https://netball.com.au/player/jennifer-borlase-oam",
+     "kind": "primary"
+    },
+    {
+     "label": "Australian Olympic Committee: Isobel Borlase",
+     "url": "https://www.olympics.com.au/olympians/isobel-borlase/",
+     "kind": "primary"
+    },
+    {
+     "label": "Adelaide Crows player profile: James Borlase",
+     "url": "https://www.afc.com.au/players/4050/james-borlase",
+     "kind": "primary"
+    },
+    {
+     "label": "Commonwealth Games Australia athlete record: Jenny Borlase",
+     "url": "https://commonwealthgames.com.au/athletes/jenny-borlase/",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-01",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/isobel-borlase.webp",
+    "author": "Michaelcohnphoto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Isobel_Borlase,_Atlanta_Dream,_24_May_2026.jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 90,
+   "player": "Isobel Borlase",
+   "player_slug": "isobel-borlase",
+   "relative": "Darryl Borlase",
+   "relative_slug": "darryl-borlase",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "Australian rules football",
+   "known_for": "Played 246 SANFL games for Port Adelaide and won four premierships, including one as captain in 1998.",
+   "extra": null,
+   "sources": [
+    {
+     "label": "Adelaide Crows player profile: James Borlase",
+     "url": "https://www.afc.com.au/players/4050/james-borlase",
+     "kind": "primary"
+    },
+    {
+     "label": "Australian Olympic Committee: Isobel Borlase",
+     "url": "https://www.olympics.com.au/olympians/isobel-borlase/",
+     "kind": "primary"
+    },
+    {
+     "label": "Basketball Australia feature: Making her own name, June 9, 2025",
+     "url": "https://www.australia.basketball/news/4281820/isobel-borlases-rise",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-01",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/isobel-borlase.webp",
+    "author": "Michaelcohnphoto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Isobel_Borlase,_Atlanta_Dream,_24_May_2026.jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 91,
+   "player": "Isobel Borlase",
+   "player_slug": "isobel-borlase",
+   "relative": "James Borlase",
+   "relative_slug": "james-borlase",
+   "relation": "Older brother",
+   "relation_type": "sibling",
+   "sport": "AFL",
+   "known_for": "Key defender for the Adelaide Crows. He made his AFL debut in Round 21 of 2023 and played 19 games in 2026, including two finals. He has signed a contract extension that keeps him at Adelaide through at least 2029.",
+   "extra": "Isobel is the youngest of the three Borlase children, per Basketball Australia.",
+   "sources": [
+    {
+     "label": "Adelaide Crows player profile: James Borlase",
+     "url": "https://www.afc.com.au/players/4050/james-borlase",
+     "kind": "primary"
+    },
+    {
+     "label": "Adelaide Crows release: Borlase signs contract extension",
+     "url": "https://www.afc.com.au/news/2104406/borlase-signs-contract-extension",
+     "kind": "primary"
+    },
+    {
+     "label": "Basketball Australia feature: Making her own name, June 9, 2025",
+     "url": "https://www.australia.basketball/news/4281820/isobel-borlases-rise",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-01",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/isobel-borlase.webp",
+    "author": "Michaelcohnphoto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Isobel_Borlase,_Atlanta_Dream,_24_May_2026.jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Yu Chu Chin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:James_Borlase_at_the_2026_AFL_Gather_Round_in_Rundle_Mall,_Adelaide_(028A1277).jpg"
+   }
+  },
+  {
+   "rank": 92,
+   "player": "Sarah Ashlee Barker",
+   "player_slug": "sarah-ashlee-barker",
+   "relative": "Jay Barker",
+   "relative_slug": "jay-barker",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "Football",
+   "known_for": "Quarterbacked Alabama to the 1992 national championship and won the 1994 Johnny Unitas Golden Arm Award, the same season he was SEC Player of the Year. He played briefly in the NFL for Green Bay, New England and Carolina, then for the CFL's Toronto Argonauts.",
+   "extra": "The Alabama Sports Hall of Fame inducted him in 2015.",
+   "sources": [
+    {
+     "label": "Georgia Athletics release: Georgia signs pair of highly touted prospects, Nov. 13, 2019",
+     "url": "https://georgiadogs.com/news/2019/11/13/womens-basketball-georgia-signs-pair-of-highly-touted-prospects",
+     "kind": "primary"
+    },
+    {
+     "label": "Alabama Athletics release: Three former Alabama standouts to be inducted into Alabama Sports Hall of Fame, May 11, 2015",
+     "url": "https://rolltide.com/news/2015/5/11/Three_Former_Alabama_Standouts_to_be_Inducted_into_Alabama_Sports_Hall_of_Fame",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-01",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/sarah-ashlee-barker.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sarah_Ashlee_Barker_Fire.jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 93,
+   "player": "Teja Oblak",
+   "player_slug": "teja-oblak",
+   "relative": "Jan Oblak",
+   "relative_slug": "jan-oblak",
+   "relation": "Brother",
+   "relation_type": "sibling",
+   "sport": "Soccer",
+   "known_for": "Atlético Madrid goalkeeper who won his sixth Zamora Trophy in 2024-25, the most in LaLiga history. He captains Slovenia's national team.",
+   "extra": "Teja captains Slovenia's women's national basketball team, per Delo. We found no official team or federation record of the sibling link, so it rests on two Slovenian news reports.",
+   "sources": [
+    {
+     "label": "Atlético de Madrid release: Oblak claims his sixth Zamora Trophy, May 25, 2025",
+     "url": "https://en.atleticodemadrid.com/noticias/oblak-claims-his-sixth-zamora-trophy-and-cements-his-place-in-laliga-history",
+     "kind": "primary"
+    },
+    {
+     "label": "Delo (STA) report, April 15, 2026",
+     "url": "https://www.delo.si/sport/kosarka/teja-oblak-kosarka-wnba-portland",
+     "kind": "report"
+    },
+    {
+     "label": "24ur report, Feb. 7, 2018",
+     "url": "https://www.24ur.com/sport/kosarka/nogomet-ji-je-blizu-a-kosarka-je-njeno-zivljenje-spoznajte-tejo-oblak-ki-ze-dolgo-ni-vec-v-senci-brata-jana.html",
+     "kind": "report"
+    }
+   ],
+   "date_added": "2026-12-01",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/teja-oblak.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Teja_Oblak_2026.jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Антон Зайцев",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_captain_of_Slovenia.jpg"
    }
   }
  ]
