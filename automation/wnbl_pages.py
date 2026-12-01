@@ -46,6 +46,25 @@ def page_title(base: str) -> str:
     return title
 
 
+def player_meta_title(name: str, label: str) -> str:
+    """Sentence-case title in the 50 to 60 character window.
+
+    The season stays in the title when the name is short enough. Longer names
+    drop the season so the title still fits, and the page H1 keeps the full name.
+    """
+    candidates = (
+        f'{name} WNBL stats, {label}',
+        f'{name} WNBL stats',
+        f'{name} {label} WNBL',
+    )
+    last = ''
+    for base in candidates:
+        last = base + SUFFIX
+        if 50 <= len(last) <= 60:
+            return page_title(base)
+    raise RuntimeError(f'Title length {len(last)}: {last}')
+
+
 def page_desc(core: str) -> str:
     text = ' '.join(core.split()).strip()
     if not text.endswith('.'):
@@ -273,7 +292,7 @@ def player_page_parts(root: Path, player: dict, profile: dict | None, ranks: dic
         lede = f"{position.capitalize()} for the {player['team']} in the {label} WNBL."
     else:
         lede = f"{player['team']} in the {label} WNBL."
-    title = page_title(f"{player['name']} WNBL stats, {label}")
+    title = player_meta_title(player['name'], label)
     description = page_desc(
         f"{player['name']} of the {player['team']} in the {label} WNBL. "
         'Games, minutes, shooting, plus-minus and league rank come from the official feed.'
@@ -368,8 +387,8 @@ def directory_body(players: list[dict], published: set[str], label: str, updated
         )
     title = page_title(f'{label} WNBL player stats and bios')
     description = page_desc(
-        f'{label} WNBL player pages for the highest official efficiency ratings '
-        'outside the 15 WNBA crossovers, with live stats from the league feed.'
+        f'Fifty {label} WNBL player pages outside the 15 WNBA crossovers, '
+        'with games, minutes, shooting, plus-minus and league rank from the official feed.'
     )
     trail = [('Home', '/'), ('WNBL', '/wnbl/'), ('Players', '/wnbl/players/')]
     route = '/wnbl/players/'
@@ -377,8 +396,9 @@ def directory_body(players: list[dict], published: set[str], label: str, updated
         crumbs(trail)
         + '<header class="wnbl-hero"><div>'
         + f'<h1>{esc(label)} WNBL players</h1>'
-        + '<p class="lede">The first 25 player pages, chosen by official efficiency per game '
-        + 'among players with at least five games, outside the 15 WNBA crossovers.</p>'
+        + '<p class="lede">Fifty player pages outside the 15 WNBA crossovers. '
+        + 'Twenty-five are the highest official efficiency per game with at least five games. '
+        + 'Twenty-five more are the highest total minutes among players who did not already have a page.</p>'
         + '</div></header>'
         + '<section class="section"><h2>Published pages</h2>'
         + f'<ul class="wnbl-directory">{"".join(items)}</ul></section>'
@@ -515,7 +535,7 @@ def hub_body(players: list[dict], published: set[str], wnba_lines: dict, label: 
         + '<a href="https://www.9now.com.au/" target="_blank" rel="noopener">9Now</a> '
         + 'and on ESPN through Disney+.</p>'
         + '<p>League site: <a href="https://www.wnbl.com.au/" target="_blank" rel="noopener">wnbl.com.au</a>. '
-        + f'<a href="/wnbl/players/">Player pages</a> cover the first 25 non-crossover profiles.</p>'
+        + f'<a href="/wnbl/players/">Player pages</a> cover 50 profiles outside those 15 WNBA crossovers.</p>'
         + '</section>'
         + source_note(label, data.parse_updated(updated))
     )

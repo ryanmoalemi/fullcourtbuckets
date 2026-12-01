@@ -2,9 +2,27 @@
   "version": 1,
   "selection": {
     "published": "2026-12-01",
-    "minimum_games": 5,
-    "metric": "efficiency_average",
-    "rule": "Highest official efficiency per game among 2026-27 WNBL players with at least five games, excluding the 15 WNBA players who already have a WNBL section on their WNBA page. The set stays fixed when the feed refreshes. Later batches add slugs here without rewriting these overviews."
+    "minimum_games": 1,
+    "metric": "minutes",
+    "rule": "Batch 1 is the highest official efficiency per game among 2026-27 WNBL players with at least five games, excluding the 15 WNBA players who already have a WNBL section on their WNBA page. Batch 2 is the next 25 by total official minutes among active players who are not in that crossover group and did not already have a page. The set stays fixed when the feed refreshes. Later batches add slugs here without rewriting these overviews. Role sentences are rebuilt from the live line on each sync and are not stored here.",
+    "batches": [
+      {
+        "id": 1,
+        "published": "2026-12-01",
+        "count": 25,
+        "minimum_games": 5,
+        "metric": "efficiency_average",
+        "rule": "Highest official efficiency per game among 2026-27 WNBL players with at least five games, excluding the 15 WNBA players who already have a WNBL section on their WNBA page."
+      },
+      {
+        "id": 2,
+        "published": "2026-12-01",
+        "count": 25,
+        "minimum_games": 1,
+        "metric": "minutes",
+        "rule": "Next 25 by total official minutes among active 2026-27 WNBL players who are not among the 15 WNBA crossovers and did not already have a /wnbl/players/ page."
+      }
+    ]
   },
   "players": {
     "zitina-aokuso": {
@@ -81,6 +99,81 @@
     },
     "hannah-hank": {
       "overview": "Hannah Hank is listed as a forward in jersey 12 on the official WNBL player record. Her birth date is listed as January 23, 2001, her height as 188 cm, and her nationality as Australia."
+    },
+    "alexandra-sharp": {
+      "overview": "Alexandra Sharp is listed as a guard-forward in the official WNBL player record. That record gives a birth date of February 4, 1997, a height of 185 cm, Australian nationality, and jersey number 9."
+    },
+    "lauren-jensen": {
+      "overview": "Lauren Jensen appears in the official WNBL player record as a guard who wears number 15. Her listed birth date is July 30, 2001, her listed height is 178 cm, and her listed nationality is the United States."
+    },
+    "lilly-rotunno": {
+      "overview": "On the official WNBL player record, Lilly Rotunno is a guard in jersey 2, born January 26, 2004. The record lists her height at 155 cm and her nationality as Australia."
+    },
+    "manuela-puoch": {
+      "overview": "Manuela Puoch is a forward in the official WNBL player record, wearing 32. The listing shows a birth date of October 5, 2006, a height of 185 cm, and Australian nationality."
+    },
+    "agnes-emma-nnopu": {
+      "overview": "Agnes Emma-Nnopu's official WNBL player record calls her a guard and assigns jersey 11. She is listed as born on May 8, 2001, at 180 cm, with Australian nationality."
+    },
+    "wang-siyu": {
+      "overview": "The official WNBL player record lists Wang Siyu as a point guard, jersey 1, born October 16, 1995. Her listed height is 180 cm and her listed nationality is China."
+    },
+    "maya-dodson": {
+      "overview": "Maya Dodson is carried on the official WNBL player record as a forward in jersey 0. The record lists February 16, 1999 as her birth date, 190 cm as her height, and the United States as her nationality."
+    },
+    "casey-samuels": {
+      "overview": "Casey Samuels is a forward, jersey 16, on the official WNBL player record. Her listed birth date is August 2, 1994, her listed height is 183 cm, and her listed nationality is Australia."
+    },
+    "haylee-andrews": {
+      "overview": "Haylee Andrews is listed as a point guard in the official WNBL player record. That record gives a birth date of March 9, 2000, a height of 178 cm, Australian nationality, and jersey number 10."
+    },
+    "indiah-bowyer": {
+      "overview": "Indiah Bowyer appears in the official WNBL player record as a guard who wears number 0. Her listed birth date is April 16, 2003, her listed height is 173 cm, and her listed nationality is Australia."
+    },
+    "sharne-robati": {
+      "overview": "On the official WNBL player record, Sharne Robati is a forward in jersey 11, born January 25, 2001. The record lists her height at 191 cm and her nationality as New Zealand."
+    },
+    "dakota-crichton": {
+      "overview": "Dakota Crichton is a forward in the official WNBL player record, wearing 16. The listing shows a birth date of May 5, 2005, a height of 185 cm, and Australian nationality."
+    },
+    "jessica-mcdowell-white": {
+      "overview": "Jessica McDowell-White's official WNBL player record calls her a guard and assigns jersey 4. She is listed as born on August 23, 2000, at 168 cm, with Australian nationality."
+    },
+    "yang-shuyu": {
+      "overview": "The official WNBL player record lists Yang Shuyu as a guard, jersey 10, born March 6, 2002. Her listed height is 183 cm and her listed nationality is China."
+    },
+    "lucy-cochrane": {
+      "overview": "Lucy Cochrane is carried on the official WNBL player record as a center in jersey 19. The record lists January 1, 1999 as her birth date, 194 cm as her height, and Australia as her nationality."
+    },
+    "mackenzie-clinch-hoycard": {
+      "overview": "Mackenzie Clinch Hoycard is a forward, jersey 12, on the official WNBL player record. Her listed birth date is October 29, 1998, her listed height is 191 cm, and her listed nationality is Australia."
+    },
+    "nicole-munger": {
+      "overview": "Nicole Munger is listed as a guard in the official WNBL player record. That record gives a birth date of August 19, 1997, a height of 180 cm, United States nationality, and jersey number 10."
+    },
+    "katie-deeble": {
+      "overview": "Katie Deeble appears in the official WNBL player record as a guard who wears number 4. Her listed birth date is August 19, 2003, her listed height is 172 cm, and her listed nationality is Australia."
+    },
+    "lara-edmanson": {
+      "overview": "On the official WNBL player record, Lara Edmanson is a forward in jersey 13, born July 23, 2001. The record lists her height at 183 cm and her nationality as Australia."
+    },
+    "stephanie-gorman": {
+      "overview": "Stephanie Gorman is a guard in the official WNBL player record, wearing 2. The listing shows a birth date of April 18, 2000, a height of 183 cm, and Australian nationality."
+    },
+    "kelly-wilson": {
+      "overview": "Kelly Wilson's official WNBL player record calls her a guard and assigns jersey 22. She is listed as born on January 1, 1984, at 170 cm, with Australian nationality."
+    },
+    "ella-tofaeono": {
+      "overview": "The official WNBL player record lists Ella Tofaeono as a center, jersey 34, born March 18, 1998. Her listed height is 191 cm and her listed nationality is Australia."
+    },
+    "abbey-wehrung": {
+      "overview": "Abbey Wehrung is carried on the official WNBL player record as a guard in jersey 13. The record lists December 28, 1995 as her birth date, 178 cm as her height, and Australia as her nationality."
+    },
+    "elissa-brett": {
+      "overview": "Elissa Brett is a guard, jersey 6, on the official WNBL player record. Her listed birth date is October 13, 2000, her listed height is 183 cm, and her listed nationality is Australia."
+    },
+    "chloe-hodges": {
+      "overview": "Chloe Hodges is listed as a guard-forward in the official WNBL player record. That record gives a birth date of May 30, 2002, a height of 183 cm, Australian nationality, and jersey number 10."
     }
   }
 }

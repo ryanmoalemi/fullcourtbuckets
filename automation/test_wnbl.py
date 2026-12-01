@@ -41,9 +41,23 @@ class WnblDataTests(unittest.TestCase):
         curated = json.loads((ROOT / 'data/wnbl/players-curated.json').read_text(encoding='utf-8'))
         stats = json.loads((ROOT / 'data/wnbl/players.json').read_text(encoding='utf-8'))
         self.assertNotIn('ppg', json.dumps(curated['players']['haley-peters']))
-        self.assertEqual(len(curated['players']), 25)
+        self.assertEqual(len(curated['players']), 50)
         self.assertEqual(len(stats['players']), 115)
         self.assertNotIn('\u2014', json.dumps(curated))
+        self.assertNotIn('&mdash;', json.dumps(curated).lower())
+        batch_two = (
+            'alexandra-sharp', 'lauren-jensen', 'lilly-rotunno', 'manuela-puoch',
+            'agnes-emma-nnopu', 'wang-siyu', 'maya-dodson', 'casey-samuels',
+            'haylee-andrews', 'indiah-bowyer', 'sharne-robati', 'dakota-crichton',
+            'jessica-mcdowell-white', 'yang-shuyu', 'lucy-cochrane',
+            'mackenzie-clinch-hoycard', 'nicole-munger', 'katie-deeble',
+            'lara-edmanson', 'stephanie-gorman', 'kelly-wilson', 'ella-tofaeono',
+            'abbey-wehrung', 'elissa-brett', 'chloe-hodges',
+        )
+        for slug in batch_two:
+            overview = curated['players'][slug]['overview']
+            self.assertGreater(len(overview), 80, slug)
+            self.assertIn('official WNBL player record', overview, slug)
 
     def test_refresh_does_not_rewrite_curated_copy(self):
         path = ROOT / 'data/wnbl/players-curated.json'
@@ -86,11 +100,16 @@ class WnblPageTests(unittest.TestCase):
             self.assertEqual(len(re.findall(r'<h1[\s>]', html)), 1, slug)
             self.assertNotIn('\u2014', html[html.index('<!--wnbl-season-->'):html.index('<!--/wnbl-season-->')])
 
-    def test_twenty_five_player_pages(self):
+    def test_fifty_player_pages(self):
         curated = json.loads((ROOT / 'data/wnbl/players-curated.json').read_text(encoding='utf-8'))
         sitemap = (ROOT / 'pages-sitemap.xml').read_text(encoding='utf-8')
         html_map = (ROOT / 'sitemap/index.html').read_text(encoding='utf-8')
+        hub = (ROOT / 'wnbl/index.html').read_text(encoding='utf-8')
+        directory = (ROOT / 'wnbl/players/index.html').read_text(encoding='utf-8')
         self.assertIn('https://fullcourtbuckets.com/wnbl/</loc>', sitemap)
+        self.assertIn('50 profiles outside those 15 WNBA crossovers', hub)
+        self.assertIn('Fifty player pages outside the 15 WNBA crossovers', directory)
+        self.assertEqual(len(curated['players']), 50)
         for slug, entry in curated['players'].items():
             page = ROOT / 'wnbl/players' / slug / 'index.html'
             html = page.read_text(encoding='utf-8')
@@ -100,15 +119,29 @@ class WnblPageTests(unittest.TestCase):
             self.assertIn('class="wnbl-photo"', html, slug)
             self.assertIn('"@type": "Person"', html, slug)
             self.assertIn('Home', html)
-            self.assertLess(html.index('class="breadcrumbs"'), html.index('<h1'))
+            main_at = html.index('<main')
+            h1_at = html.index('<h1>')
+            self.assertLess(html.index('class="breadcrumbs"'), h1_at, slug)
+            self.assertLess(h1_at, html.index('id="stats"'), slug)
+            self.assertLess(h1_at - main_at, 1200, slug)
             self.assertEqual(len(re.findall(r'<h1[\s>]', html)), 1, slug)
+            title = re.search(r'<title>(.*?)</title>', html).group(1)
+            self.assertTrue(50 <= len(htmlmod.unescape(title)) <= 60, f'{slug} title {len(title)} {title}')
+            desc = re.search(r'<meta name="description" content="([^"]*)"', html).group(1)
+            self.assertTrue(140 <= len(htmlmod.unescape(desc)) <= 155, f'{slug} desc {len(desc)}')
             self.assertNotIn('\u2014', html)
+            self.assertNotIn('&mdash;', html.lower())
             self.assertNotIn('balldontlie', html.lower())
+            self.assertNotIn('espn.com', html.lower())
             loc = f'https://fullcourtbuckets.com/wnbl/players/{slug}/'
             self.assertIn(loc, sitemap)
             self.assertIn(f'href="/wnbl/players/{slug}/"', html_map)
+            self.assertIn(f'href="/wnbl/players/{slug}/"', hub)
+            self.assertIn(f'href="/wnbl/players/{slug}/"', directory)
             photo = re.search(r'src="(/images/wnbl/players/[^"]+)"', html)
             self.assertTrue(photo and (ROOT / photo.group(1).lstrip('/')).is_file(), slug)
+            alt = re.search(r'class="wnbl-photo"[^>]*alt="([^"]*)"', html)
+            self.assertTrue(alt and alt.group(1).strip(), slug)
 
 
 if __name__ == '__main__':
