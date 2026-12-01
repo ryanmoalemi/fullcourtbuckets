@@ -73,6 +73,8 @@ def _type_for(url: str, page: str) -> str:
         return 'Game'
     if url.startswith('/authors/'):
         return 'Person'
+    if re.fullmatch(r'/wnbl/players/[a-z0-9-]+/', url):
+        return 'Player'
     if 'player-illustration' in page or re.search(r'"@type"\s*:\s*"Person"', page) and url.count('/') == 3 and url.startswith('/wnba/'):
         return 'Player'
     if url.startswith(('/standings/', '/wnba/viewership', '/wnba/')) or '<table' in page:
@@ -82,7 +84,10 @@ def _type_for(url: str, page: str) -> str:
 
 def _image_for(page: str, kind: str) -> str:
     if kind == 'Player':
-        m = re.search(r'<img\b[^>]*class="[^"]*player-illustration[^"]*"[^>]*\bsrc="([^"]+)"', page)
+        m = re.search(
+            r'<img\b[^>]*class="[^"]*(?:player-illustration|wnbl-photo)[^"]*"[^>]*\bsrc="([^"]+)"',
+            page,
+        )
         if m:
             return m.group(1)
     og = _meta(page, 'property', 'og:image')

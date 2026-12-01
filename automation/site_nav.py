@@ -199,6 +199,10 @@ def build_menu(root: Path, planned: set[str] | None = None) -> list[dict]:
     if exists('/standings/'):
         items.append({'label': 'Standings', 'href': '/standings/'})
 
+    # One link. Rosters and player pages stay on /wnbl/, not in this menu.
+    if exists('/wnbl/'):
+        items.append({'label': 'WNBL', 'href': '/wnbl/'})
+
     if exists('/wnba/data/'):
         items.append({'label': 'Data & research', 'href': '/wnba/data/'})
 
