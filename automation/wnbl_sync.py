@@ -229,10 +229,11 @@ def sync(root: Path = ROOT, force: bool = False) -> int:
             slug, player['name'], player['team'], player.get('image') or '',
             (profiles.get(slug) or {}).get('jersey'), player.get('team_color') or '',
         )
+    curated_players = data.load_curated(root).get('players') or {}
     digest = data.content_hash({
         'players': players,
         'profiles': profiles,
-        'overviews': {slug: (data.load_curated(root).get('players') or {}).get(slug, {}).get('overview') for slug in published},
+        'curated': {slug: curated_players.get(slug) for slug in published},
     })
     updated = data.stamp_updated(root, digest, today_iso())
     data.write_json(root / 'data' / 'wnbl' / 'season.json', season)

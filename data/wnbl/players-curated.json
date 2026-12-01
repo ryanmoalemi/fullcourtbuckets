@@ -4,7 +4,7 @@
     "published": "2026-12-01",
     "minimum_games": 1,
     "metric": "minutes",
-    "rule": "Batch 1 is the highest official efficiency per game among 2026-27 WNBL players with at least five games, excluding the 15 WNBA players who already have a WNBL section on their WNBA page. Batch 2 is the next 25 by total official minutes among active players who are not in that crossover group and did not already have a page. The set stays fixed when the feed refreshes. Later batches add slugs here without rewriting these overviews. Role sentences are rebuilt from the live line on each sync and are not stored here.",
+    "rule": "Batch 1 is the highest official efficiency per game among 2026-27 WNBL players with at least five games, excluding the 15 WNBA players who already have a WNBL section on their WNBA page. Batch 2 is the next 25 by total official minutes among active players who are not in that crossover group and did not already have a page. Batch 3 is the next 25 unique players by total points on the season-total line (period 0), excluding those groups, players already curated, and extra period rows for a player id that already has a season-total line. Ties break on points per game, then minutes. The set stays fixed when the feed refreshes. Later batches add slugs here without rewriting these overviews. Role sentences and the season question are rebuilt from the live line on each sync and are not stored here.",
     "batches": [
       {
         "id": 1,
@@ -21,6 +21,14 @@
         "minimum_games": 1,
         "metric": "minutes",
         "rule": "Next 25 by total official minutes among active 2026-27 WNBL players who are not among the 15 WNBA crossovers and did not already have a /wnbl/players/ page."
+      },
+      {
+        "id": 3,
+        "published": "2026-12-02",
+        "count": 25,
+        "minimum_games": 1,
+        "metric": "points",
+        "rule": "Next 25 unique players by total points on the season-total line (period 0) in the official 2026-27 WNBL leaders feed. Excludes the 15 WNBA crossovers, players already curated in batches 1 and 2, and extra period rows for a player id that already has a season-total line. Ties break on points per game, then minutes. Bree Stephens is the cutoff at 7 points. Aspen Crase is next at 6 points and is not included."
       }
     ]
   },
@@ -174,6 +182,779 @@
     },
     "chloe-hodges": {
       "overview": "Chloe Hodges is listed as a guard-forward in the official WNBL player record. That record gives a birth date of May 30, 2002, a height of 183 cm, Australian nationality, and jersey number 10."
+    },
+    "bec-cole": {
+      "overview": "Bec Cole is listed as a guard in the official WNBL player record. That record gives a birth date of March 19, 1992, a height of 178 cm, Australian nationality, and jersey number 1.",
+      "bio": "Bec Cole is a two-time WNBL champion who signed a two-year deal with the Geelong Venom for 2026-27 and 2027-28. The move reunites her with coach Cheryl Chambers from their seasons together at the Southside Flyers. The Geelong Times counted five Flyers seasons and both of those championships, and the club release says she has represented the Australian Opals.",
+      "highlights": [
+        "Two WNBL championships with the Southside Flyers",
+        "Two-year Geelong Venom deal for 2026-27 and 2027-28",
+        "Reunited with coach Cheryl Chambers from Southside"
+      ],
+      "faqs": [
+        {
+          "question": "Which team did Bec Cole join for 2026-27?",
+          "answer": "The Geelong Venom, on a two-year deal that also covers 2027-28. She previously played for the Southside Flyers under Cheryl Chambers, who is now the Venom coach."
+        },
+        {
+          "question": "Has Bec Cole won a WNBL championship?",
+          "answer": "Yes. The Venom called her a two-time WNBL championship player, and the Geelong Times said both titles came in her five seasons with the Southside Flyers."
+        },
+        {
+          "question": "Has Bec Cole played for the Opals?",
+          "answer": "Yes. The Geelong Venom signing release says she has worn the Opals jersey."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Geelong Venom signing",
+          "url": "https://geelongvenom.wnbl.com.au/news/cole-commits-bec-cole-to-join-geelong-venom-on-a-two-year-deal"
+        },
+        {
+          "label": "Geelong Times",
+          "url": "https://timesnewsgroup.com.au/geelongtimes/sport/cole-eyes-impact-in-first-season-with-venom/"
+        }
+      ]
+    },
+    "unique-thompson": {
+      "overview": "Unique Thompson appears in the official WNBL player record as a forward-center who wears number 52. Her listed birth date is July 27, 1999, her listed height is 190 cm, and her listed nationality is the United States.",
+      "bio": "Unique Thompson is an American forward who joined the Southside Melbourne Flyers in November 2026 after a 2025-26 season with the Sydney Flames. She played four seasons at Auburn, made the All-SEC first team in 2020 and the second team in 2021, and the Indiana Fever selected her 19th in the 2021 WNBA draft. The league said she averaged 16 points, 8 rebounds and 1.4 steals in 21 games for the Flames.",
+      "highlights": [
+        "Auburn forward, All-SEC first team in 2020 and second team in 2021",
+        "19th overall pick in the 2021 WNBA draft, Indiana Fever",
+        "Sydney Flames in 2025-26, then the Southside Melbourne Flyers"
+      ],
+      "faqs": [
+        {
+          "question": "Where did Unique Thompson play college basketball?",
+          "answer": "Auburn. The school lists four seasons, All-SEC first team in 2020, All-SEC second team in 2021, and selection by the Indiana Fever with the 19th pick of the 2021 WNBA draft."
+        },
+        {
+          "question": "Is Unique Thompson on a WNBA roster now?",
+          "answer": "The 2021 draft is the WNBA fact on her Auburn bio. She is not one of the 15 current WNBA players who have a WNBL section on a WNBA page here. Her 2026-27 team is the Southside Melbourne Flyers."
+        },
+        {
+          "question": "What did Unique Thompson average for the Sydney Flames?",
+          "answer": "The WNBL said she averaged 16 points, 8 rebounds and 1.4 steals across 21 games in 2025-26, the season before she joined the Flyers."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Flyers signing",
+          "url": "https://www.wnbl.com.au/news/southside-melbourne-flyers-unveil-new-import-centre-unique-thompson"
+        },
+        {
+          "label": "Auburn athletics",
+          "url": "https://auburntigers.com/sports/womens-basketball/roster/player/unique-thompson"
+        }
+      ]
+    },
+    "mia-jacobs": {
+      "overview": "On the official WNBL player record, Mia Jacobs is a forward in jersey 7, born March 25, 2004. The record lists her height at 184 cm and her nationality as Australia.",
+      "bio": "Mia Jacobs is making her WNBL debut with the Tasmania Jewels after four years of college basketball in the United States, including a season with the Oregon Ducks in the Big Ten. The Jewels said she was born in Canberra, scored 1,774 college points, including 623 and 19 double-doubles in 2024-25, and was playing for the Mandurah Magic in NBL1 West when she signed.",
+      "highlights": [
+        "WNBL debut with the Tasmania Jewels",
+        "Four college years in the United States, including Oregon",
+        "Born in Canberra, and with the Mandurah Magic in NBL1 West at signing"
+      ],
+      "faqs": [
+        {
+          "question": "Is 2026-27 Mia Jacobs's first WNBL season?",
+          "answer": "Yes. The Tasmania Jewels said she would make her WNBL debut with the club."
+        },
+        {
+          "question": "Where did Mia Jacobs play college basketball?",
+          "answer": "The Jewels said four years in the U.S. college system, including the Oregon Ducks in the Big Ten. They also listed 1,774 career college points."
+        },
+        {
+          "question": "Where was Mia Jacobs born?",
+          "answer": "Canberra, according to the Jewels signing note. She was living in Perth and playing for the Mandurah Magic when she committed."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tasmania Jewels signing",
+          "url": "https://www.tasmaniajewels.com.au/news/new-jewels-recruit-mia-jacobs-im-a-little-swiss-army-knife"
+        }
+      ]
+    },
+    "charlotte-whittaker": {
+      "overview": "Charlotte Whittaker is a forward in the official WNBL player record, wearing 45. The listing shows a birth date of August 12, 2000, a height of 190 cm, and New Zealand nationality.",
+      "bio": "Charlotte Whittaker is a New Zealand Tall Fern who signed a two-year deal with the UC Capitals after her first WNBL season as an injury replacement with the Adelaide Lightning. She played college basketball at Colorado, where the league said she played 114 Division I games and reached the NCAA Sweet 16 as a senior, then won a French second-division title with Toulouse Metropole Basket before playing for the Mainland Pouakai at home. She made her Tall Ferns debut in 2024 alongside her younger sister Lauren Whittaker.",
+      "highlights": [
+        "New Zealand Tall Fern, national-team debut in 2024",
+        "College at Colorado, 114 Division I games and an NCAA Sweet 16",
+        "Two-year UC Capitals deal after an injury-replacement season in Adelaide"
+      ],
+      "faqs": [
+        {
+          "question": "Which national team does Charlotte Whittaker play for?",
+          "answer": "The New Zealand Tall Ferns. The WNBL said she debuted in 2024 at a FIBA Women's Basketball World Cup pre-qualifying tournament, alongside her younger sister Lauren Whittaker."
+        },
+        {
+          "question": "Where did Charlotte Whittaker play before Canberra?",
+          "answer": "College at Colorado, then Toulouse Metropole Basket in France, the Mainland Pouakai in New Zealand, and a first WNBL season as an injury replacement with the Adelaide Lightning."
+        },
+        {
+          "question": "How long is her UC Capitals deal?",
+          "answer": "Two years, announced by the club on May 28, 2026, pending league review at the time. Fellow Tall Fern Sharne Robati was already on the Capitals roster."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Capitals signing",
+          "url": "https://www.wnbl.com.au/news/tall-fern-charlotte-whittaker-commits-to-uc-capitals"
+        }
+      ]
+    },
+    "isabel-palmer": {
+      "overview": "Isabel Palmer's official WNBL player record calls her a guard and assigns jersey 4. She is listed as born on February 4, 2001, at 178 cm, with Australian nationality.",
+      "bio": "Isabel Palmer is an Australian guard in her first WNBL season with the UC Capitals after college at Texas and Utah. Utah's bio lists a freshman year at Texas, a redshirt year, a Pac-12 regular-season title in 2022-23 and a Sweet 16 trip. Before college she was at the Basketball Australia Centre of Excellence, was the 2018 New South Wales Female Player of the Year, and captained Australia's under-17 team to a World Cup bronze.",
+      "highlights": [
+        "College guard at Texas, then Utah",
+        "Pac-12 regular-season champion in 2022-23",
+        "Captain of Australia's under-17 World Cup bronze team in 2018"
+      ],
+      "faqs": [
+        {
+          "question": "Where did Isabel Palmer play college basketball?",
+          "answer": "Texas as a freshman in 2019-20, then Utah. Utah lists a 2022-23 Pac-12 regular-season title and an NCAA Sweet 16."
+        },
+        {
+          "question": "Has Isabel Palmer played for Australia?",
+          "answer": "At junior level. Utah says she captained the under-17 World Cup team to bronze in 2018 and was the 2018 New South Wales Female Player of the Year. Her hometown on that bio is Newcastle."
+        },
+        {
+          "question": "Which WNBL team is Isabel Palmer on?",
+          "answer": "The UC Capitals. The league's completed WNBL27 roster lists her with the club. She goes by Issy as well as Isabel."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Utah athletics",
+          "url": "https://utahutes.com/sports/womens-basketball/roster/palmer-isabel/13954"
+        },
+        {
+          "label": "WNBL Capitals roster",
+          "url": "https://www.wnbl.com.au/news/uc-capitals-add-import-megan-mcconnell-to-complete-roster"
+        }
+      ]
+    },
+    "carley-ernst": {
+      "overview": "The official WNBL player record lists Carley Ernst as a forward-center, jersey 11, born August 1, 1994. Her listed height is 196 cm and her listed nationality is Australia.",
+      "bio": "Carley Ernst is a veteran Australian forward-center for the Southside Melbourne Flyers. Her published career summary lists a 2012 WNBL Rookie of the Year season, the 30th pick of the 2014 WNBA draft by the Washington Mystics, and WNBL championships in 2022 and 2024. That summary starts her league career with the Australian Institute of Sport in 2009.",
+      "highlights": [
+        "WNBL Rookie of the Year in 2012",
+        "30th overall pick in the 2014 WNBA draft, Washington Mystics",
+        "WNBL champion in 2022 and 2024"
+      ],
+      "faqs": [
+        {
+          "question": "Was Carley Ernst drafted into the WNBA?",
+          "answer": "Her published career summary lists the Washington Mystics taking her 30th overall in the 2014 WNBA draft."
+        },
+        {
+          "question": "Has Carley Ernst won a WNBL title?",
+          "answer": "The same career summary lists WNBL championships in 2022 and 2024. She is on the Southside Melbourne Flyers roster for 2026-27."
+        },
+        {
+          "question": "When was Carley Ernst WNBL Rookie of the Year?",
+          "answer": "2012, after an Australian Institute of Sport start, according to her published career summary."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Career summary",
+          "url": "https://en.wikipedia.org/wiki/Carley_Ernst"
+        }
+      ]
+    },
+    "samantha-ashby": {
+      "overview": "Samantha Ashby is carried on the official WNBL player record as a guard in jersey 30. The record lists March 22, 2001 as her birth date, 183 cm as her height, and Australia as her nationality.",
+      "bio": "Samantha Ashby is a Western Australian guard who committed to her hometown Perth Lynx for 2026-27. The club pointed to her 2026 NBL1 West season with the Perth Redbacks, listing 21.41 points, 6.06 rebounds, 4.06 assists and an NBL1 West All Second Team selection. The Lynx release traces that season through the WA pathway rather than a college team.",
+      "highlights": [
+        "Hometown signing for the Perth Lynx",
+        "2026 NBL1 West season with the Perth Redbacks",
+        "NBL1 West All Second Team in 2026"
+      ],
+      "faqs": [
+        {
+          "question": "Which club did Samantha Ashby play for before the Perth Lynx?",
+          "answer": "The Perth Redbacks in NBL1 West. The Lynx listed 21.41 points, 6.06 rebounds and 4.06 assists per game in 2026, plus an All Second Team selection."
+        },
+        {
+          "question": "Did the Lynx announcement name a college for Samantha Ashby?",
+          "answer": "No. The club called her a local guard who came through the WA pathway."
+        },
+        {
+          "question": "Is Samantha Ashby an import?",
+          "answer": "No. The official player record lists Australian nationality, and the Lynx called her a local signing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perth Lynx signing",
+          "url": "https://perthlynx.wnbl.com.au/news/local-sharpshooter-ashby-commits-to-perth-lynx-for-wnbl27"
+        }
+      ]
+    },
+    "sara-rose-smith": {
+      "overview": "Sara-Rose Smith is a forward, jersey 45, on the official WNBL player record. Her listed birth date is June 19, 2001, her listed height is 185 cm, and her listed nationality is Australia.",
+      "bio": "Sara-Rose Smith is an Australian forward in her first WNBL season with the Geelong Venom. She played five college seasons at Colorado, averaging 4.2 points and 5.4 rebounds in her final year, after two seasons with the Basketball Australia Centre of Excellence and a 2019 Australian Schools Championship at Lake Ginninderra. The league also listed a 2018 Youth Olympics bronze in 3x3 and a place at Australia's 2019 under-19 World Cup selection camp.",
+      "highlights": [
+        "First WNBL season, with the Geelong Venom",
+        "Five college seasons at Colorado",
+        "2018 Youth Olympics 3x3 bronze and a 2019 under-19 selection camp"
+      ],
+      "faqs": [
+        {
+          "question": "Is this Sara-Rose Smith's first WNBL season?",
+          "answer": "Yes. The WNBL signing called it her first WNBL season, and she said she was grateful for the chance to join the Venom."
+        },
+        {
+          "question": "Where did Sara-Rose Smith play college basketball?",
+          "answer": "Colorado, for five seasons. The league listed 4.2 points and 5.4 rebounds per game in her final college season."
+        },
+        {
+          "question": "Has Sara-Rose Smith played for the Opals?",
+          "answer": "The signing note does not say she has played for the senior Opals. It does list junior honors: 2018 Youth Olympics 3x3 bronze, and a spot at the 2019 under-19 World Cup selection camp."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Venom signing",
+          "url": "https://www.wnbl.com.au/news/geelong-venom-strike-deal-with-us-college-talent-sara-rose-smith"
+        }
+      ]
+    },
+    "darcy-rees": {
+      "overview": "Darcy Rees is listed as a center in the official WNBL player record. That record gives a birth date of January 28, 2000, a height of 193 cm, Australian nationality, and jersey number 53.",
+      "bio": "Darcy Rees is a 193 cm Australian center who completed the Sydney Flames roster for 2026-27. The league said she spent five seasons at the University of Washington and has also played in Switzerland, England and Germany. In NBL1 East she was with the Illawarra Hawks, where the same note listed 13.2 points, 11.5 rebounds and 1.5 blocks per game.",
+      "highlights": [
+        "Five seasons at the University of Washington",
+        "Professional stops in Switzerland, England and Germany",
+        "NBL1 East with the Illawarra Hawks before Sydney"
+      ],
+      "faqs": [
+        {
+          "question": "Where did Darcy Rees play college basketball?",
+          "answer": "The University of Washington, for five seasons, according to the Sydney Flames signing."
+        },
+        {
+          "question": "Has Darcy Rees played outside Australia?",
+          "answer": "Yes. The league listed seasons in Switzerland, England and Germany before she joined the Flames."
+        },
+        {
+          "question": "How tall is Darcy Rees?",
+          "answer": "The official player record lists 193 cm. The Flames signing called her 6 ft 4 in, the same height."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Flames signing",
+          "url": "https://www.wnbl.com.au/news/sydney-finalise-roster-with-64-talent-darcy-rees"
+        }
+      ]
+    },
+    "kiara-waite": {
+      "overview": "Kiara Waite appears in the official WNBL player record as a forward who wears number 9. Her listed birth date is December 8, 2006, her listed height is 191 cm, and her listed nationality is Australia.",
+      "bio": "Kiara Waite is an Australian forward born in 2006 and listed with the Adelaide Lightning for 2026-27. For the season before, the league's off-season tracker placed her with the Perth Lynx and named the Warwick Senators of NBL1 West as her state-league club. The notes checked for this profile do not include a college season.",
+      "highlights": [
+        "Adelaide Lightning forward in 2026-27",
+        "Listed with the Perth Lynx on the 2025-26 off-season tracker",
+        "NBL1 West club named on that tracker: Warwick Senators"
+      ],
+      "faqs": [
+        {
+          "question": "Which WNBL team is Kiara Waite on now?",
+          "answer": "The Adelaide Lightning. The club's season-launch note includes her on the WNBL27 roster."
+        },
+        {
+          "question": "Where was Kiara Waite listed the season before?",
+          "answer": "The league's 2025-26 off-season tracker put her with the Perth Lynx and listed the Warwick Senators in NBL1 West."
+        },
+        {
+          "question": "Did Kiara Waite play college basketball?",
+          "answer": "No college season was in the league notes checked for this profile. She was born in 2006."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL off-season tracker",
+          "url": "https://www.wnbl.com.au/news/wnbl-off-season-tracker"
+        },
+        {
+          "label": "Adelaide Lightning launch",
+          "url": "https://adelaidelightning.wnbl.com.au/news/adelaide-lightning-officially-launches-wnbl27-season-ahead-of-20-october-home-opener"
+        }
+      ]
+    },
+    "gemma-potter": {
+      "overview": "On the official WNBL player record, Gemma Potter is a guard in jersey 10, born February 27, 2002. The record lists her height at 185 cm and her nationality as Australia.",
+      "bio": "Gemma Potter is an Australian wing who signed with the Adelaide Lightning for 2026-27 after an injury-interrupted season. She was a contributor on the UC Capitals' 2019-20 championship team as a teenager, then signed with UCLA and stayed in Australia when that move fell through. The Capitals later documented an ACL tear in 2021 while she was playing for Victoria, one of the knee injuries that have broken up her seasons.",
+      "highlights": [
+        "Contributor on the UC Capitals' 2019-20 championship team",
+        "Signed with UCLA in 2019 and did not play there",
+        "Adelaide Lightning signing for 2026-27 after an injury-interrupted season"
+      ],
+      "faqs": [
+        {
+          "question": "Did Gemma Potter play at UCLA?",
+          "answer": "She signed a national letter of intent with UCLA in November 2019 for the 2020 class. The UC Capitals said COVID-era travel limits and a U.S. court decision kept her from taking up the scholarship, and she did not play college basketball there."
+        },
+        {
+          "question": "Which WNBL championship team was Gemma Potter on?",
+          "answer": "The UC Capitals' 2019-20 team. The club called her a key contributor and said a leg injury kept her out of the finals."
+        },
+        {
+          "question": "Why has Gemma Potter missed so much WNBL time?",
+          "answer": "The Capitals documented an ACL tear in May 2021 while she was playing for Victoria at the under-20 championships. Adelaide said she was coming off another injury-interrupted season, with the club and the South Australian Sports Institute supporting the comeback."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Adelaide Lightning signing",
+          "url": "https://adelaidelightning.wnbl.com.au/news/potter-back-in-action-adelaide-lightning-sign-gemma-potter"
+        },
+        {
+          "label": "UCLA signing",
+          "url": "https://uclabruins.com/news/2019/11/14/ucla-womens-basketball-signs-three-international-standouts"
+        },
+        {
+          "label": "UC Capitals injury note",
+          "url": "https://uccapitals.wnbl.com.au/news/uc-capitals-retain-rising-star-gemma-potter"
+        }
+      ]
+    },
+    "shyla-heal": {
+      "overview": "Shyla Heal is a guard in the official WNBL player record, wearing 4. The listing shows a birth date of September 19, 2001, a height of 167 cm, and Australian nationality.",
+      "bio": "Shyla Heal is an Australian guard back with the Geelong Venom on a short-term injury-replacement deal after Wanglai Zhang hurt her wrist. She is the daughter of Boomers great Shane Heal, was the eighth pick of the 2021 WNBA draft by the Chicago Sky, was WNBL Youth Player of the Year in 2020, and won a WNBL championship with the Townsville Fire in 2023. Last season in Geelong she played 16 games at 15.8 points, 2.8 rebounds and 3.6 assists, and she has also played in Poland, Israel, France and Turkey.",
+      "highlights": [
+        "Eighth overall pick in the 2021 WNBA draft, Chicago Sky",
+        "2023 WNBL champion with the Townsville Fire",
+        "2026 NBL1 East grand final MVP with the Bankstown Bruins"
+      ],
+      "faqs": [
+        {
+          "question": "Was Shyla Heal drafted into the WNBA?",
+          "answer": "Yes. The Geelong Venom said the Chicago Sky selected her eighth overall in the 2021 WNBA draft. That note does not list a 2026 WNBA roster spot. Her current deal is a short-term WNBL contract with Geelong."
+        },
+        {
+          "question": "Who is Shyla Heal's father?",
+          "answer": "Shane Heal, the Boomers guard. The WNBL signing story called her the daughter of that Boomers great, and said the Geelong move followed his path with the club."
+        },
+        {
+          "question": "Why is Shyla Heal back at Geelong?",
+          "answer": "The club said she is a nominated replacement while Wanglai Zhang is out with a wrist injury. In 2025-26 she played 16 games for the Venom at 15.8 points, 2.8 rebounds and 3.6 assists."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Geelong Venom return",
+          "url": "https://geelongvenom.wnbl.com.au/news/heal-returns-to-venom"
+        },
+        {
+          "label": "WNBL Geelong signing",
+          "url": "https://www.wnbl.com.au/news/heal-legacy-continues-shyla-signs-with-geelong"
+        }
+      ]
+    },
+    "charlise-dunn": {
+      "overview": "Charlise Dunn's official WNBL player record calls her a forward and assigns jersey 21. She is listed as born on November 30, 2003, at 184 cm, with Australian nationality.",
+      "bio": "Charlise Dunn is a Melbourne product who signed a two-year deal with the Sydney Flames and was the 36th pick of the 2026 WNBA draft by the Toronto Tempo. She started college at Virginia Tech, then played three seasons at Davidson. The league traced her junior career through an under-15 Oceania gold as MVP in 2018 and an under-19 silver in 2019, and called the WNBL her first professional season at home.",
+      "highlights": [
+        "36th overall pick in the 2026 WNBA draft, Toronto Tempo",
+        "College at Virginia Tech, then three seasons at Davidson",
+        "Two-year Sydney Flames deal for her first WNBL season"
+      ],
+      "faqs": [
+        {
+          "question": "Was Charlise Dunn drafted into the WNBA?",
+          "answer": "Yes. The Sydney Flames signing says the Toronto Tempo took her 36th overall in the 2026 WNBA draft. She then joined the Flames for the WNBL season."
+        },
+        {
+          "question": "Where did Charlise Dunn play college basketball?",
+          "answer": "Virginia Tech, then three seasons at Davidson. She described it as four years of college in the United States."
+        },
+        {
+          "question": "Has Charlise Dunn played for the Opals?",
+          "answer": "The Flames note covers junior teams, not the senior Opals. It says she was MVP of an under-15 Oceania gold in 2018 and won under-19 silver in 2019."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Flames signing",
+          "url": "https://www.wnbl.com.au/news/wnba-draftee-signs-with-the-sydney-flames"
+        }
+      ]
+    },
+    "kelsey-rees": {
+      "overview": "The official WNBL player record lists Kelsey Rees as a forward-center, jersey 53, born February 14, 2002. Her listed height is 196 cm and her listed nationality is Australia.",
+      "bio": "Kelsey Rees is a 196 cm Australian forward-center with the Bendigo Spirit. She played college basketball at Utah after the Basketball Australia Centre of Excellence, and Utah's bio lists Australian teams at the 2021 under-19 World Cup, the 2019 under-17 Oceania championship and the 2017 under-16 Asian championship. Her hometown on that bio is Glenelg North, South Australia.",
+      "highlights": [
+        "College forward at Utah",
+        "Basketball Australia Centre of Excellence before Utah",
+        "Australian junior teams at under-16, under-17 and under-19 level"
+      ],
+      "faqs": [
+        {
+          "question": "Where did Kelsey Rees play college basketball?",
+          "answer": "The University of Utah. The school lists her as a forward from Glenelg North, South Australia, via the Basketball Australia Centre of Excellence."
+        },
+        {
+          "question": "Which junior teams has Kelsey Rees played for?",
+          "answer": "Utah lists the 2021 under-19 World Cup, the 2019 under-17 FIBA Oceania championship and the 2017 under-16 FIBA Asian championship."
+        },
+        {
+          "question": "Which WNBL team is Kelsey Rees on?",
+          "answer": "The Bendigo Spirit. The official player record lists her as a forward-center in jersey 53 at 196 cm, matching the 6 ft 5 in on her Utah bio."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Utah athletics",
+          "url": "https://utahutes.com/sports/womens-basketball/roster/rees-kelsey/13310"
+        },
+        {
+          "label": "WNBL roster tracker",
+          "url": "https://www.wnbl.com.au/news/wnbl27-roster-tracker-every-off-season-move"
+        }
+      ]
+    },
+    "marianela-fakalata": {
+      "overview": "Marianela Fakalata is carried on the official WNBL player record as a point guard in jersey 20. The record lists November 3, 2009 as her birth date, 168 cm as her height, and Australia as her nationality.",
+      "bio": "Marianela Fakalata is one of the youngest players on a WNBL roster. Born in 2009, she is listed as a point guard for the Southside Melbourne Flyers, and the league's preseason roster tracker already had her in the Flyers group. No college season turned up in the notes checked for this profile.",
+      "highlights": [
+        "Born in 2009",
+        "Point guard on the official player record",
+        "Southside Melbourne Flyers roster"
+      ],
+      "faqs": [
+        {
+          "question": "When was Marianela Fakalata born?",
+          "answer": "November 3, 2009, on the official WNBL player record."
+        },
+        {
+          "question": "What position does Marianela Fakalata play?",
+          "answer": "Point guard, in jersey 20, at 168 cm. The official record lists Australian nationality."
+        },
+        {
+          "question": "Which WNBL team is Marianela Fakalata on?",
+          "answer": "The Southside Melbourne Flyers. The league's WNBL27 roster tracker listed her with the Flyers before the season."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL roster tracker",
+          "url": "https://www.wnbl.com.au/news/wnbl27-roster-tracker-every-off-season-move"
+        }
+      ]
+    },
+    "georgia-booth": {
+      "overview": "Georgia Booth is a guard, jersey 3, on the official WNBL player record. Her listed birth date is January 17, 2003, her listed height is 178 cm, and her listed nationality is Australia.",
+      "bio": "Georgia Booth is an Australian guard in the Bendigo Spirit's 2026-27 squad. The league roster tracker published before the season listed her with Jade Melbourne, Isobel Borlase, Kelly Wilson and the rest of the Spirit group. The club and league notes checked for this profile did not include a college team or a national-team tournament.",
+      "highlights": [
+        "Australian guard born in 2003",
+        "Bendigo Spirit roster for 2026-27",
+        "No college season in the notes checked for this profile"
+      ],
+      "faqs": [
+        {
+          "question": "Which team is Georgia Booth on?",
+          "answer": "The Bendigo Spirit. The WNBL27 roster tracker lists her with the club."
+        },
+        {
+          "question": "What does the official record say about Georgia Booth?",
+          "answer": "Guard, jersey 3, born January 17, 2003, 178 cm, Australian nationality."
+        },
+        {
+          "question": "Where did Georgia Booth play college basketball?",
+          "answer": "A college team was not in the league roster notes checked for this profile."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL roster tracker",
+          "url": "https://www.wnbl.com.au/news/wnbl27-roster-tracker-every-off-season-move"
+        }
+      ]
+    },
+    "isabella-brancatisano": {
+      "overview": "Isabella Brancatisano is listed as a guard in the official WNBL player record. That record gives a birth date of November 9, 1994, a height of 170 cm, Australian nationality, and jersey number 24.",
+      "bio": "Isabella Brancatisano is a defensive guard in her second season with the UC Capitals after helping the Sydney Flames reach the finals in 2024-25. The Capitals' player note traces her state-league path from the Melbourne Tigers through a 2017 title with the Geelong Supercats, the Ballarat Miners and the Mount Gambier Pioneers, where she was NBL1 South Defensive Player of the Year in 2023. She had a 26-point game, with eight threes, against the Capitals while she was still with the Flames.",
+      "highlights": [
+        "Second season with the UC Capitals",
+        "2024-25 Sydney Flames, including a 26-point game with eight threes",
+        "2023 NBL1 South Defensive Player of the Year with the Mount Gambier Pioneers"
+      ],
+      "faqs": [
+        {
+          "question": "Is this Isabella Brancatisano's first WNBL season?",
+          "answer": "No. She played for the Sydney Flames in 2024-25 and re-signed with the UC Capitals for a second season in Canberra."
+        },
+        {
+          "question": "What kind of guard is Isabella Brancatisano?",
+          "answer": "The Capitals call her a 3-and-D guard: full-court pressure on defense and a reliable three-point shot. Her Flames highlight was 26 points with eight threes against Canberra."
+        },
+        {
+          "question": "Does Isabella Brancatisano have a sister in basketball?",
+          "answer": "The re-signing note said she was playing NBL1 South for the Melbourne Tigers alongside her sister Charlotte. It does not put Charlotte on a WNBL roster."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UC Capitals player note",
+          "url": "https://uccapitals.wnbl.com.au/players/isabella-brancatisano-55f8898a-45e3-11f0-b62a-79cf0a59c5e2"
+        },
+        {
+          "label": "WNBL re-signing",
+          "url": "https://www.wnbl.com.au/news/isabella-brancatisano-re-signs-for-second-season-with-uc-capitals"
+        }
+      ]
+    },
+    "teige-morrell": {
+      "overview": "Teige Morrell appears in the official WNBL player record as a forward who wears number 3. Her listed birth date is December 8, 1995, her listed height is 191 cm, and her listed nationality is the United States.",
+      "bio": "Teige Morrell is an American forward on the Perth Lynx roster for 2026-27 after a 2025-26 season with the UC Capitals. She played at Nevada from 2014 to 2018 and made the All-Mountain West team as a senior, then moved to Australia in 2019. The league's account of that move lists an NBL1 Central MVP at Woodville, a short Bendigo Spirit stint, a Southern Tigers championship and MVP, Joondalup, Perth Lynx seasons that included a grand final, and NBL1 West MVP awards with the Lakeside Lightning, including the first cross-conference MVP in NBL1.",
+      "highlights": [
+        "Nevada from 2014 to 2018, All-Mountain West as a senior",
+        "NBL1 Central MVP and NBL1 West MVP",
+        "Perth Lynx, the UC Capitals in 2025-26, and the Lynx again in 2026-27"
+      ],
+      "faqs": [
+        {
+          "question": "Where did Teige Morrell play college basketball?",
+          "answer": "Nevada, from 2014 to 2018. The WNBL said she made the All-Mountain West team in her final season."
+        },
+        {
+          "question": "Is Teige Morrell Australian?",
+          "answer": "The official player record lists United States nationality. The league said she and her husband received Australian permanent residency in 2024."
+        },
+        {
+          "question": "Which WNBL teams has Teige Morrell played for?",
+          "answer": "Bendigo Spirit as an injury replacement in 2019-20, the Perth Lynx, the UC Capitals in 2025-26, and the Perth Lynx again on the 2026-27 roster."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL profile",
+          "url": "https://www.wnbl.com.au/news/i-truly-dreamed-of-australia-teige-morrells-journey-down-under"
+        }
+      ]
+    },
+    "isabelle-morgan": {
+      "overview": "On the official WNBL player record, Isabelle Morgan is a guard in jersey 2, born October 16, 2002. The record lists her height at 185 cm and her nationality as Australia.",
+      "bio": "Isabelle Morgan is a Sydney guard who came home on a two-year Flames deal, first as a development player and then on the full roster. The league called her a consistent starter at Davidson through her senior year and a product of the Norths Bears and the Future Flames program. She also played for Australia at the 2021 under-19 World Cup, on a team that included current Flame Shaneice Swain.",
+      "highlights": [
+        "College starter at Davidson",
+        "Two-year Sydney Flames deal, development player then full roster",
+        "Australia at the 2021 FIBA under-19 World Cup"
+      ],
+      "faqs": [
+        {
+          "question": "Where did Isabelle Morgan play college basketball?",
+          "answer": "Davidson. The WNBL said she was a consistent starter through her senior year."
+        },
+        {
+          "question": "Is Isabelle Morgan a rookie in 2026-27?",
+          "answer": "No. The league profiled her rookie season in November 2025, and the Flames roster tracker lists her again for 2026-27, the second year of a two-year deal."
+        },
+        {
+          "question": "Which junior national team did Isabelle Morgan play for?",
+          "answer": "Australia at the 2021 FIBA under-19 World Cup. The league said teammates included Shaneice Swain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Flames profile",
+          "url": "https://www.wnbl.com.au/news/sydneys-diamond-in-the-rough"
+        }
+      ]
+    },
+    "wanglai-zhang": {
+      "overview": "Wanglai Zhang is a guard in the official WNBL player record, wearing 3. The listing shows a birth date of February 1, 1994, a height of 177 cm, and China as her nationality.",
+      "bio": "Wanglai Zhang is a Chinese guard on the Geelong Venom roster. The club later signed Shyla Heal as a short-term replacement after Zhang sustained a wrist injury, with Heal's return set for late November 2026 if league and international clearance came through. Some league preview notes write her family name first, as Zhang Wanglai. The games she has played are the official line on this page.",
+      "highlights": [
+        "Chinese guard on the official player record",
+        "Geelong Venom roster for 2026-27",
+        "Wrist injury, with Shyla Heal signed as short-term cover"
+      ],
+      "faqs": [
+        {
+          "question": "Which country does the official record list for Wanglai Zhang?",
+          "answer": "China. A senior China national-team tournament was not in the notes checked for this profile."
+        },
+        {
+          "question": "Why did Geelong sign Shyla Heal in November 2026?",
+          "answer": "The Venom said Zhang had a wrist injury and Heal was the nominated replacement, subject to league approval and international clearance."
+        },
+        {
+          "question": "Is her name Zhang Wanglai or Wanglai Zhang?",
+          "answer": "The official feed uses Wanglai Zhang. A WNBL preview of Canberra against Geelong wrote Zhang Wanglai, the family name first."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Geelong Venom injury note",
+          "url": "https://geelongvenom.wnbl.com.au/news/heal-returns-to-venom"
+        },
+        {
+          "label": "WNBL preview",
+          "url": "https://www.wnbl.com.au/news/how-to-watch-the-tip-off-canberra-v-geelong"
+        }
+      ]
+    },
+    "olivia-olechnowicz": {
+      "overview": "Olivia Olechnowicz's official WNBL player record calls her a guard and assigns jersey 6. She is listed as born on February 7, 2009, at 177 cm, with Australian nationality.",
+      "bio": "Olivia Olechnowicz is an Australian guard born in 2009 and listed with the Bendigo Spirit. The league's WNBL27 roster tracker included her in the Spirit group as a development player. A college season was not part of the notes checked for this profile.",
+      "highlights": [
+        "Born in 2009",
+        "Bendigo Spirit development group on the preseason roster tracker",
+        "No college season in the notes checked for this profile"
+      ],
+      "faqs": [
+        {
+          "question": "When was Olivia Olechnowicz born?",
+          "answer": "February 7, 2009, on the official WNBL player record."
+        },
+        {
+          "question": "What is Olivia Olechnowicz's roster label?",
+          "answer": "The WNBL27 roster tracker listed her with the Bendigo Spirit as a development player."
+        },
+        {
+          "question": "Did Olivia Olechnowicz play college basketball?",
+          "answer": "No college season was in the notes checked for this profile."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL roster tracker",
+          "url": "https://www.wnbl.com.au/news/wnbl27-roster-tracker-every-off-season-move"
+        }
+      ]
+    },
+    "chloe-forster": {
+      "overview": "The official WNBL player record lists Chloe Forster as a guard, jersey 11, born May 7, 2003. Her listed height is 178 cm and her listed nationality is Australia.",
+      "bio": "Chloe Forster is an Australian guard on the Townsville Fire roster for 2026-27. The league's preseason roster tracker listed her with the Fire. A 2025 roundup of NBL1 players in the WNBL named the Warwick Senators as her state-league club. A college team was not in the notes checked for this profile.",
+      "highlights": [
+        "Townsville Fire guard for 2026-27",
+        "Warwick Senators listed as her 2025 NBL1 club",
+        "No college season in the notes checked for this profile"
+      ],
+      "faqs": [
+        {
+          "question": "Which WNBL team is Chloe Forster on?",
+          "answer": "The Townsville Fire. The league's WNBL27 roster tracker listed her with the club."
+        },
+        {
+          "question": "Where did Chloe Forster play in NBL1?",
+          "answer": "A 2025 club-by-club list of NBL1 players in the WNBL named the Warwick Senators."
+        },
+        {
+          "question": "Did Chloe Forster play college basketball?",
+          "answer": "A college team was not in the notes checked for this profile."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL roster tracker",
+          "url": "https://www.wnbl.com.au/news/wnbl27-roster-tracker-every-off-season-move"
+        },
+        {
+          "label": "NBL1 to WNBL list",
+          "url": "https://www.basketball.com.au/news/nbl1-women-to-wnbl-2025-26-players-list"
+        }
+      ]
+    },
+    "chloe-broomhall": {
+      "overview": "Chloe Broomhall is carried on the official WNBL player record as a guard in jersey 2. The record lists May 11, 2007 as her birth date, 175 cm as her height, and Australia as her nationality.",
+      "bio": "Chloe Broomhall is an Australian guard born in 2007 and listed with the Tasmania Jewels. The league's preseason roster tracker included her among the Jewels' development players while the roster was still being approved. A college season was not part of the notes checked for this profile.",
+      "highlights": [
+        "Born in 2007",
+        "Tasmania Jewels development group on the preseason roster tracker",
+        "No college season in the notes checked for this profile"
+      ],
+      "faqs": [
+        {
+          "question": "When was Chloe Broomhall born?",
+          "answer": "May 11, 2007, on the official WNBL player record."
+        },
+        {
+          "question": "Which team is Chloe Broomhall on?",
+          "answer": "The Tasmania Jewels. The WNBL27 roster tracker listed her with the club's development group."
+        },
+        {
+          "question": "Did Chloe Broomhall play college basketball?",
+          "answer": "No college season was in the notes checked for this profile."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL roster tracker",
+          "url": "https://www.wnbl.com.au/news/wnbl27-roster-tracker-every-off-season-move"
+        }
+      ]
+    },
+    "isobelle-wightman": {
+      "overview": "Isobelle Wightman is a forward, jersey 6, on the official WNBL player record. Her listed birth date is October 30, 2007, her listed height is 180 cm, and her listed nationality is Australia.",
+      "bio": "Isobelle Wightman is an Australian forward born in 2007 and listed with the Southside Melbourne Flyers. The league's preseason roster tracker included her on the Flyers' list while several roster spots were still pending approval. A college season was not part of the notes checked for this profile.",
+      "highlights": [
+        "Born in 2007",
+        "Southside Melbourne Flyers roster",
+        "No college season in the notes checked for this profile"
+      ],
+      "faqs": [
+        {
+          "question": "How is Isobelle Wightman's first name spelled?",
+          "answer": "Isobelle, with an e before the final two letters, on the official WNBL player record."
+        },
+        {
+          "question": "When was Isobelle Wightman born?",
+          "answer": "October 30, 2007. The record lists her as a forward at 180 cm with Australian nationality."
+        },
+        {
+          "question": "Which team is Isobelle Wightman on?",
+          "answer": "The Southside Melbourne Flyers. The WNBL27 roster tracker listed her with the club."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL roster tracker",
+          "url": "https://www.wnbl.com.au/news/wnbl27-roster-tracker-every-off-season-move"
+        }
+      ]
+    },
+    "bree-stephens": {
+      "overview": "Bree Stephens is listed as a forward in the official WNBL player record. That record gives a birth date of May 3, 2003, a height of 183 cm, Australian nationality, and jersey number 2.",
+      "bio": "Bree Stephens is a Townsville forward back with the Fire after college at Central Arkansas. Her college stats page lists earlier seasons at Dodge City Community College, then three seasons at Central Arkansas, with two A-Sun Defensive Player of the Year awards and an All-A-Sun honor in 2025-26. The league's preseason roster tracker listed her with the Fire, and that page gives her hometown as Townsville.",
+      "highlights": [
+        "Hometown listed as Townsville on her college stats page",
+        "Central Arkansas, with two A-Sun Defensive Player of the Year awards",
+        "Townsville Fire roster for 2026-27"
+      ],
+      "faqs": [
+        {
+          "question": "Where did Bree Stephens play college basketball?",
+          "answer": "Dodge City Community College, then Central Arkansas. Her college stats page lists Townsville as her hometown and 183 cm as her height, matching the official WNBL record."
+        },
+        {
+          "question": "What college awards are listed for Bree Stephens?",
+          "answer": "That stats page lists two A-Sun Defensive Player of the Year awards and an All-A-Sun honor in 2025-26."
+        },
+        {
+          "question": "Which WNBL team is Bree Stephens on?",
+          "answer": "The Townsville Fire. The league's WNBL27 roster tracker listed her with the club."
+        }
+      ],
+      "sources": [
+        {
+          "label": "College stats",
+          "url": "https://www.sports-reference.com/cbb/players/bree-stephens-1.html"
+        },
+        {
+          "label": "WNBL roster tracker",
+          "url": "https://www.wnbl.com.au/news/wnbl27-roster-tracker-every-off-season-move"
+        }
+      ]
     }
   }
 }

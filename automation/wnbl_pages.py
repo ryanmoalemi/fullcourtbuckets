@@ -56,6 +56,7 @@ def player_meta_title(name: str, label: str) -> str:
         f'{name} WNBL stats, {label}',
         f'{name} WNBL stats',
         f'{name} {label} WNBL',
+        f'{name} WNBL stats and player bio',
     )
     last = ''
     for base in candidates:
@@ -257,6 +258,84 @@ def source_note(label: str, updated: str) -> str:
     )
 
 
+def career_section(entry: dict) -> str:
+    """Optional background. Batch 1 and 2 entries have no bio, so their pages stay as they were."""
+    bio = (entry.get('bio') or '').strip()
+    highlights = [str(item).strip() for item in (entry.get('highlights') or []) if str(item).strip()]
+    sources = [
+        item for item in (entry.get('sources') or [])
+        if isinstance(item, dict) and item.get('url') and item.get('label')
+    ]
+    if not bio and not highlights:
+        return ''
+    parts = ['<section class="section" id="career"><h2>Career and background</h2>']
+    if bio:
+        parts.append(f'<p>{esc(bio)}</p>')
+    if highlights:
+        items = ''.join(f'<li>{esc(item)}</li>' for item in highlights)
+        parts.append('<h3 id="highlights">Highlights</h3>')
+        parts.append(f'<ul class="career-notes">{items}</ul>')
+    if sources:
+        links = ', '.join(
+            f'<a href="{esc(item["url"])}" target="_blank" rel="noopener">{esc(item["label"])}</a>'
+            for item in sources
+        )
+        parts.append(f'<p class="wnbl-note">Background sources: {links}.</p>')
+    parts.append('</section>')
+    html_text = ''.join(parts)
+    data.assert_no_em_dash(html_text, 'career')
+    return html_text
+
+
+def season_faq(player: dict, label: str) -> tuple[str, str]:
+    """Built from the live line so a later sync cannot leave an old average in the answer."""
+    question = f"What is the official {label} WNBL line for {player['name']}?"
+    answer = (
+        f"The official {label} WNBL feed lists {player['g']} games and {player['gs']} starts, "
+        f"with {data.num(player.get('mpg'))} minutes, {data.num(player.get('ppg'))} points, "
+        f"{data.num(player.get('rpg'))} rebounds and {data.num(player.get('apg'))} assists per game. "
+        f"Field-goal percentage is {data.pct_text(player.get('fg_pct'))}, "
+        f"three-point percentage is {data.pct_text(player.get('fg3_pct'))}, "
+        f"and the season plus-minus is {data.signed(player.get('plus_minus'))}."
+    )
+    return question, answer
+
+
+def faq_section(entry: dict, player: dict, label: str, page_url: str) -> tuple[str, dict | None]:
+    stored = entry.get('faqs') or []
+    pairs = []
+    if stored:
+        pairs.append(season_faq(player, label))
+    for item in stored:
+        if not isinstance(item, dict):
+            continue
+        question = (item.get('question') or '').strip()
+        answer = (item.get('answer') or '').strip()
+        if question and answer:
+            pairs.append((question, answer))
+    if not pairs:
+        return '', None
+    items = ''.join(
+        f'<div class="faq-item"><h3>{esc(question)}</h3><p>{esc(answer)}</p></div>'
+        for question, answer in pairs
+    )
+    html_text = f'<section class="section" id="faq"><h2>Questions</h2>{items}</section>'
+    data.assert_no_em_dash(html_text, f"faq {player['slug']}")
+    entity = {
+        '@type': 'FAQPage',
+        '@id': page_url + '#faq',
+        'mainEntity': [
+            {
+                '@type': 'Question',
+                'name': question,
+                'acceptedAnswer': {'@type': 'Answer', 'text': answer},
+            }
+            for question, answer in pairs
+        ],
+    }
+    return html_text, entity
+
+
 def photo_html(player: dict, photo: dict | None) -> str:
     if not photo or not photo.get('src'):
         return ''
@@ -313,6 +392,8 @@ def player_page_parts(root: Path, player: dict, profile: dict | None, ranks: dic
             f'<p><a href="/wnba/{esc(wnba_slug)}/">WNBA page for {esc(player["name"])}</a></p>'
         )
     photo = photos.get(player['slug'])
+    career = career_section(entry)
+    faq_html, faq_entity = faq_section(entry, player, label, page_url)
     body = (
         crumbs(trail)
         + '<header class="wnbl-hero"><div>'
@@ -326,12 +407,14 @@ def player_page_parts(root: Path, player: dict, profile: dict | None, ranks: dic
         + rank_block(player, ranks)
         + '<section class="section" id="overview"><h2>Player overview</h2>'
         + f'<p>{esc(overview)}</p></section>'
+        + career
         + f'<section class="section" id="role"><h2>{esc(label)} role</h2>'
         + f'<p>{esc(role_summary(player, ranks, label))}</p></section>'
         + '<section class="section" id="record"><h2>Official player record</h2>'
         + '<p>These fields are copied from the official WNBL player record. Empty fields are left out.</p>'
         + record_list(profile)
         + '</section>'
+        + faq_html
         + teammates_html(player, players, published)
         + wnba
         + '<p><a href="/wnbl/">Back to the WNBL hub</a></p>'
@@ -368,6 +451,8 @@ def player_page_parts(root: Path, player: dict, profile: dict | None, ranks: dic
             breadcrumb_ld(trail, page_url),
         ],
     }
+    if faq_entity:
+        graph['@graph'].append(faq_entity)
     return {'title': title, 'description': description, 'route': route, 'body': body, 'graph': graph}
 
 
@@ -387,7 +472,7 @@ def directory_body(players: list[dict], published: set[str], label: str, updated
         )
     title = page_title(f'{label} WNBL player stats and bios')
     description = page_desc(
-        f'Fifty {label} WNBL player pages outside the 15 WNBA crossovers, '
+        f'Seventy-five {label} WNBL player pages outside the 15 WNBA crossovers, '
         'with games, minutes, shooting, plus-minus and league rank from the official feed.'
     )
     trail = [('Home', '/'), ('WNBL', '/wnbl/'), ('Players', '/wnbl/players/')]
@@ -396,9 +481,10 @@ def directory_body(players: list[dict], published: set[str], label: str, updated
         crumbs(trail)
         + '<header class="wnbl-hero"><div>'
         + f'<h1>{esc(label)} WNBL players</h1>'
-        + '<p class="lede">Fifty player pages outside the 15 WNBA crossovers. '
+        + '<p class="lede">Seventy-five player pages outside the 15 WNBA crossovers. '
         + 'Twenty-five are the highest official efficiency per game with at least five games. '
-        + 'Twenty-five more are the highest total minutes among players who did not already have a page.</p>'
+        + 'Twenty-five more are the highest total minutes among players who did not already have a page. '
+        + 'Twenty-five more are the next highest total points on the season line.</p>'
         + '</div></header>'
         + '<section class="section"><h2>Published pages</h2>'
         + f'<ul class="wnbl-directory">{"".join(items)}</ul></section>'
@@ -535,7 +621,7 @@ def hub_body(players: list[dict], published: set[str], wnba_lines: dict, label: 
         + '<a href="https://www.9now.com.au/" target="_blank" rel="noopener">9Now</a> '
         + 'and on ESPN through Disney+.</p>'
         + '<p>League site: <a href="https://www.wnbl.com.au/" target="_blank" rel="noopener">wnbl.com.au</a>. '
-        + f'<a href="/wnbl/players/">Player pages</a> cover 50 profiles outside those 15 WNBA crossovers.</p>'
+        + f'<a href="/wnbl/players/">Player pages</a> cover 75 profiles outside those 15 WNBA crossovers.</p>'
         + '</section>'
         + source_note(label, data.parse_updated(updated))
     )
