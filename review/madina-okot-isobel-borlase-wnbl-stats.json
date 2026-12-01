@@ -1,0 +1,89 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Madina Okot played 5 Finals minutes for the Dream. In the WNBL she leads in rebounds per 40",
+  "url_path": "/news/madina-okot-isobel-borlase-wnbl-stats/",
+  "files": [
+    "news/madina-okot-isobel-borlase-wnbl-stats/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Every WNBL number rebuilt from the official WNBL game centre box scores (41 games); Okot's Finals Game 1 entry checked in the play-by-play; Dream playoff rows from FCB box scores checked against official box scores; team records rebuilt from fixtures. Quotes verbatim from Tasmania Jewels, WNBL/AAP and Basketball Australia pages."
+      },
+      {
+        "name": "Information gain",
+        "score": 9,
+        "max": 10,
+        "reason": "Not on any ranking page: 5 Finals minutes vs 82 WNBL minutes, Okot 1st of 77 in WNBL rebounds per 40, Tasmania +38 on / -16 off, Borlase tied 3rd in scoring and Bendigo 0-5 to 3-1, every game since the playoffs in one CSV."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Own 41-game WNBL dataset, playoff play-by-play check, custom two-panel chart, CSV and data dictionary. No first-hand interviews or own photos."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "Angle is Dream playing time vs WNBL role, plus the recruiting link between the two players, not a rewrite of the highlight posts."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline linked to Ryan's author page; FCB covered every Dream playoff game. No WNBL beat history."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Answer in the first two lines, comparison table first, sortable tables with headshots, one chart, short sections."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Standard how-made note, methods and data-through dates under each table, Left off section, credited CC BY-SA photo."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Result-led sentence-case headline, no em dashes, no filler, plain voice."
+      },
+      {
+        "name": "Trust and safety",
+        "score": 9,
+        "max": 10,
+        "reason": "No ESPN or stats API credit, CC0 data, fan opinion labeled as opinion and not used as fact."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "Clear 'Our read' position; mostly data-led copy."
+      }
+    ],
+    "info_gain": "5 Finals minutes vs 82 WNBL minutes; Okot WNBL27 rebounds per 40 15.1, 1st of 77 (80+ min); Tasmania +38 with her, -16 without; Borlase 20.0 ppg tied 3rd, Bendigo 0-5 before her, 3-1 since.",
+    "ai_flags": []
+  },
+  "unique": [
+    "Okot: 19 minutes in 12 Dream playoff games, 5 minutes in 7 Finals games, 82 minutes in 4 WNBL games",
+    "Okot WNBL27: 47 pts, 31 reb, 21-32 FG, rebounds per 40 1st of 77, FG% 3rd of 66",
+    "On/off: Tasmania +38 / -16 with and without Okot; Bendigo +49 / -9 with and without Borlase",
+    "Borlase WNBL27: 20.0 ppg tied 3rd of 99, 6.3 apg 5th, Bendigo 0-5 before and 3-1 since her return",
+    "Okot's first WNBL three (Q4 6:20 vs UC Capitals, from Steph Reid) put Tasmania up 73-65; she was 1 of 9 from three in the 2026 WNBA regular season"
+  ],
+  "unverified": [
+    "ESPN+ US streaming not verified; page lists FIBA YouTube per the WNBL broadcast guide",
+    "FCB's Okot player page counts 8 playoff games; this story counts 9 because she entered Finals Game 1 for 0.5 seconds per play-by-play"
+  ]
+}

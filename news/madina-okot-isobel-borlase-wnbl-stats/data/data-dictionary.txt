@@ -1,0 +1,29 @@
+Madina Okot and Isobel Borlase: every game since the 2026 WNBA playoffs, Atlanta Dream and WNBL27
+Data through Nov. 29, 2026 (their latest games). WNBL27 ranks in the article use all 41 games through Dec. 1, 2026.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+File
+- okot-borlase-games-since-2026-playoffs.csv: one row per Atlanta Dream playoff game (12 per player) and per WNBL27 game played (4 per player).
+
+Sources
+- WNBL27 rows: the official WNBL game centre box score for each game (https://www.wnbl.com.au/game?id=<match_id>), linked in source_url.
+- WNBA playoff rows: Full Court Buckets' own game data, verified against the official box score of each game, shown on each player's page (https://fullcourtbuckets.com/wnba/<slug>/).
+
+Columns
+player: player name.
+league: WNBA or WNBL.
+stretch: 2026 WNBA playoffs or WNBL27.
+game: series and game number, or WNBL round.
+date: local game date (US Eastern for WNBA, AEDT for WNBL).
+team, opponent: her team and the opponent.
+home: yes for a home game.
+result: her team's result and score, her team first.
+started: true if she started (WNBL rows).
+minutes: minutes played as shown in the box score (whole minutes for WNBA, minutes:seconds for WNBL).
+min_decimal: minutes as a decimal.
+status: played, did not play, or entered with under 1 minute (box score 0). Okot entered Finals Game 1 for the last 0.5 seconds of the first half, per the play-by-play.
+pts, reb, ast: box score counts.
+fg, fg3, ft: made-attempted field goals, three-pointers and free throws.
+plus_minus: her team's scoring margin while she was on the floor.
+source, source_url: where the row comes from.

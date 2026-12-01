@@ -43,7 +43,7 @@ SCOPE_RE = re.compile(
     r'|database|franchise|regular season|in (?:a|one|this|the) (?:season|postseason|series)'
     r'|\bper\b|according to|\bsays?\b|\bsaid\b|\bcalls?\b|\bcalled\b|\breports?\b'
     r'|["“”]|\b(?:her|his|their|its|the team\'s) (?:career|franchise)'
-    r'|\b(?:have|has|had) ever\b|\bfirst-ever\b|\bscorer\b',
+    r'|\b(?:have|has|had) ever\b|\bever (?:has|have|had)\b|\bfirst-ever\b|\bscorer\b',
     re.I,
 )
 
@@ -107,6 +107,8 @@ def seo_problems(page):
 class StandingArticleRules(unittest.TestCase):
     def test_rule_helpers(self):
         self.assertTrue(unscoped_record_claims('It was the lowest-scoring Finals game ever.'))
+        # "no commissioner ever has" is a present-perfect fact, not a record claim (rail blurb).
+        self.assertFalse(unscoped_record_claims('No commissioner ever has'))
         self.assertFalse(unscoped_record_claims('It was the lowest-scoring Finals game since 2002.'))
         self.assertTrue(credit_requests('Please credit Full Court Buckets.'))
         self.assertTrue(credit_requests('Free to cite with link attribution.'))
