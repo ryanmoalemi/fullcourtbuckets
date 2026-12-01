@@ -25,7 +25,7 @@ PAGE_URL = '/wnba/couples/'
 DATA_PATH = ROOT / 'data' / 'wnba_couples.json'
 PAGE_PATH = ROOT / 'wnba' / 'couples' / 'index.html'
 PHOTO_DIR = ROOT / 'images' / 'couples'
-CHECKED = 'November 11, 2026'
+CHECKED = 'December 1, 2026'
 UA = 'FullCourtBuckets/1.0 (https://fullcourtbuckets.com/wnba/couples/; source and photo check)'
 BROWSER_UA = (
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
@@ -394,6 +394,9 @@ ARTICLE_CONFIRMED = {
     'https://www.theknot.com/content/wnba-relationships',
     'https://www.theknot.com/content/allisha-gray-relationship',
     'https://www.espn.com/wnba/story/_/id/49660963/paige-bueckers-azzi-fudd-dallas-wings-relationship-comments-dynasty-uconn-huskies',
+    # Read on December 1, 2026. A direct request from this network gets a bot wall.
+    'https://people.com/cameron-brink-wedding-marries-college-sweetheart-ben-felter-12263481',
+    'https://www.wthr.com/article/sports/wnba/indiana-fever/indiana-fever-guard-lexie-hull-weds-longtime-boyfriend-will-matthiessen/531-1dd02638-9bc2-4dbc-b37c-235401367037',
 }
 
 
@@ -782,7 +785,7 @@ def render_former(split_cards: list[dict]) -> str:
         return ''
     return (
         '<section class="former" id="former-couples"><h2>Former couples</h2>'
-        '<p>Splits the players confirmed on record, with the report behind each one.</p>'
+        '<p>Splits on record, with the report behind each one.</p>'
         + ''.join(render_split_card(card) for card in split_cards)
         + '</section>'
     )
@@ -818,8 +821,8 @@ def schema(cards: list[dict], items: list[tuple[str, str]]) -> str:
         {
             '@type': 'Article',
             'headline': 'WNBA couples',
-            'description': 'Confirmed WNBA relationships, with a source for each fact. Confirmed splits are marked; rumors are left out.',
-            'dateModified': '2026-11-11',
+            'description': 'Confirmed WNBA relationships, with a source for each fact. Confirmed splits are marked, rumors are left out, and every couple is backed by a cited report.',
+            'dateModified': '2026-12-01',
             'datePublished': '2026-09-29',
             'inLanguage': 'en',
             'author': {'@type': 'Organization', 'name': 'Full Court Buckets'},
@@ -877,18 +880,18 @@ def render_page(cards: list[dict], items: list[tuple[str, str]], split_cards: li
         '<a href="/wnba/">Players</a><span>/</span><span>Couples</span></div>'
         '<section class="couples-intro"><p class="eyebrow">Full Court Buckets</p><h1>WNBA couples</h1>'
         '<p class="lede">Publicly reported relationships involving current and former WNBA players. Each entry links to the report behind it; the date of that report matters when reading a relationship status.</p>'
-        '<p class="correction">Updated November 11, 2026: Paige Bueckers and Azzi Fudd said on November 6 that they are no longer together, so they are listed under <a href="#former-couples">Former couples</a>. Gabby Williams confirmed Marine Johannes is her partner in an ELLE interview published November 10. Cameron Brink is engaged to Ben Felter.</p></section>'
+        '<p class="correction">Updated December 1, 2026: Cameron Brink and Ben Felter married on November 14 at Stanford Memorial Church, with a reception at the Ritz-Carlton, Half Moon Bay. Lexie Hull married Will Matthiessen on November 21 in Cabo San Lucas. Tyasha Harris got engaged to Autumn Jones during a November trip to Paris, and Brittney Sykes got engaged to Morghan Medlock. Angel Reese and Wendell Carter Jr. are listed from his November 2025 confirmation. E! described them as a couple on October 19, 2026. Brittney Griner\'s July divorce filing is under <a href="#former-couples">Former couples</a>.</p></section>'
         + ''.join(render_card(card) for card in cards)
         + render_former(split_cards)
         + render_faq(items)
-        + '<p class="rules">A relationship is included only when the players have confirmed it, or a major outlet reported it and quoted them. A split is listed under Former couples only when the players confirmed it on record. Rumors are left out.</p>'
+        + '<p class="rules">A relationship is included only when the players have confirmed it, or a major outlet reported it and quoted them. A split is listed under Former couples when the players confirmed it, or a court filing puts it on record. Rumors are left out.</p>'
         + '<section class="method" id="method"><h2>About these entries</h2>'
         '<p>This page includes relationships described publicly by the people involved or by the linked reporting. Older reports may not reflect a current status. Photos and credits remain as displayed.</p></section>'
         + f'<p class="checked">Last checked {CHECKED}.</p>'
         + render_credits(cards + split_cards)
     )
-    title = 'WNBA Couples | Full Court Buckets'
-    description = 'Confirmed WNBA relationships, with a source for each fact. Confirmed splits are marked; rumors are left out.'
+    title = 'WNBA couples: confirmed relationships, with sources'
+    description = 'Confirmed WNBA relationships, with a source for each fact. Confirmed splits are marked, rumors are left out, and every couple is backed by a cited report.'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
 {GA4_TAG}
 {ADSENSE_TAG}
@@ -963,7 +966,7 @@ def patch_sitemaps(root: Path = ROOT) -> None:
     block = (
         '  <url>\n'
         f'    <loc>{BASE}{PAGE_URL}</loc>\n'
-        '    <lastmod>2026-11-11</lastmod>\n'
+        '    <lastmod>2026-12-01</lastmod>\n'
         '    <changefreq>weekly</changefreq>\n'
         '    <priority>0.7</priority>\n'
         '  </url>\n'
