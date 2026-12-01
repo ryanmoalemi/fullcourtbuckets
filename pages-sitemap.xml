@@ -242,7 +242,7 @@
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-head-coaches-2027/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-players-famous-relatives/</loc>
@@ -431,6 +431,12 @@
   <url>
     <loc>https://fullcourtbuckets.com/news/kate-martin-wnbl-bendigo-stats/</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/news/wnba-leadership-table/</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
