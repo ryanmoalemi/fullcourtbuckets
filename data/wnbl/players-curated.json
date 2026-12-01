@@ -4,7 +4,7 @@
     "published": "2026-12-01",
     "minimum_games": 1,
     "metric": "minutes",
-    "rule": "Batch 1 is the highest official efficiency per game among 2026-27 WNBL players with at least five games, excluding the 15 WNBA players who already have a WNBL section on their WNBA page. Batch 2 is the next 25 by total official minutes among active players who are not in that crossover group and did not already have a page. Batch 3 is the next 25 unique players by total points on the season-total line (period 0), excluding those groups, players already curated, and extra period rows for a player id that already has a season-total line. Ties break on points per game, then minutes. The set stays fixed when the feed refreshes. Later batches add slugs here without rewriting these overviews. Role sentences and the season question are rebuilt from the live line on each sync and are not stored here.",
+    "rule": "Batch 1 is the highest official efficiency per game among 2026-27 WNBL players with at least five games, excluding the 15 WNBA players who already have a WNBL section on their WNBA page. Batch 2 is the next 25 by total official minutes among active players who are not in that crossover group and did not already have a page. Batch 3 is the next 25 unique players by total points on the season-total line (period 0), excluding those groups, players already curated, and extra period rows for a player id that already has a season-total line. Ties break on points per game, then minutes. Batch 4 is every remaining unique non-WNBA player on the season-total line (period 0), excluding the 15 WNBA crossovers, players already curated, and extra period rows. That completes the non-WNBA league. The set stays fixed when the feed refreshes. Later batches add slugs here without rewriting these overviews. Role sentences and the season question are rebuilt from the live line on each sync and are not stored here.",
     "batches": [
       {
         "id": 1,
@@ -29,6 +29,14 @@
         "minimum_games": 1,
         "metric": "points",
         "rule": "Next 25 unique players by total points on the season-total line (period 0) in the official 2026-27 WNBL leaders feed. Excludes the 15 WNBA crossovers, players already curated in batches 1 and 2, and extra period rows for a player id that already has a season-total line. Ties break on points per game, then minutes. Bree Stephens is the cutoff at 7 points. Aspen Crase is next at 6 points and is not included."
+      },
+      {
+        "id": 4,
+        "published": "2026-12-02",
+        "count": 20,
+        "minimum_games": 1,
+        "metric": "remaining_unique",
+        "rule": "Every remaining unique player on the season-total line (period 0) in the official 2026-27 WNBL leaders feed. Excludes the 15 WNBA crossovers, the 75 players curated in batches 1 to 3, and extra period rows (periods 1, 2 and 4) for a player id that already has a season-total line. Aspen Crase, left out of batch 3 at 6 points, is included. These 20 players complete the non-WNBA league on the season line."
       }
     ]
   },
@@ -953,6 +961,662 @@
         {
           "label": "WNBL roster tracker",
           "url": "https://www.wnbl.com.au/news/wnbl27-roster-tracker-every-off-season-move"
+        }
+      ]
+    },
+    "aspen-crase": {
+      "overview": "Aspen Crase is listed as a forward in the official WNBL player record. That record gives a birth date of October 17, 2008, a height of 183 cm, Australian nationality, and jersey number 27.",
+      "bio": "Aspen Crase is a South Australian forward in her first WNBL season with the Adelaide Lightning. The club said she came through the 2025 Centre of Excellence women's program, helped the Sapphires win the 2025 FIBA U17 Women's Oceania Cup in Samoa, and won gold at the Under 20 Nationals. The Lightning also said her round-one debut, at 18, came days after a gold medal at the U18 Asia Cup. Head coach Aja Parham-Ammar and general manager Tess Madgen are the staff named on the signing release.",
+      "highlights": [
+        "2025 Centre of Excellence and a Sapphires gold medal at the U17 Oceania Cup",
+        "Under 20 Nationals gold, then a first WNBL season in Adelaide",
+        "Round-one debut at 18, days after a U18 Asia Cup gold medal"
+      ],
+      "faqs": [
+        {
+          "question": "Where did Aspen Crase play before the Adelaide Lightning?",
+          "answer": "The Lightning said she was in the 2025 Centre of Excellence women's program and had been making an impact in NBL1 with that program. She is a local South Australian junior."
+        },
+        {
+          "question": "Which junior titles are listed for Aspen Crase?",
+          "answer": "The club said she helped the Sapphires win the 2025 FIBA U17 Women's Oceania Cup in Samoa, won gold at the Under 20 Nationals, and won gold at the U18 Asia Cup just before her WNBL debut."
+        },
+        {
+          "question": "Is 2026-27 Aspen Crase's first WNBL season?",
+          "answer": "Yes. The Lightning signing release called it her first WNBL season, and the club's round-one note said she would make her debut at 18."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Adelaide Lightning signing",
+          "url": "https://adelaidelightning.wnbl.com.au/news/sapphires-star-aspen-crase-set-to-ignite-the-court-with-the-adelaide-lightning-this-2026-27-season"
+        },
+        {
+          "label": "Adelaide Lightning season open",
+          "url": "https://adelaidelightning.wnbl.com.au/news/lightning-ready-to-strike-in-wnbl27-season"
+        }
+      ]
+    },
+    "coco-hodges": {
+      "overview": "Coco Hodges appears in the official WNBL player record as a guard who wears number 20. Her listed birth date is May 17, 2007, her listed height is 175 cm, and her listed nationality is Australia.",
+      "bio": "Coco Hodges is a South Australian guard signed by the Adelaide Lightning as a development player for 2026-27, her first WNBL season. The club traced her through the local junior pathway, a gold medal with the Under 20 Nationals team, and a step into NBL1 Central. General manager Tess Madgen called her a versatile player who can score, defend and pass, and coach Aja Parham-Ammar said development players are part of the club's plan to grow local talent.",
+      "highlights": [
+        "Adelaide Lightning development player for 2026-27",
+        "South Australian junior who won Under 20 Nationals gold",
+        "First WNBL season, in her home city"
+      ],
+      "faqs": [
+        {
+          "question": "What kind of deal did Coco Hodges sign?",
+          "answer": "A development-player deal with the Adelaide Lightning for 2026-27, subject to league review when it was announced on May 21, 2026."
+        },
+        {
+          "question": "Where did Coco Hodges play before the WNBL?",
+          "answer": "The Lightning said she came through the South Australian junior pathway, helped win Under 20 Nationals gold, and carried that form into NBL1 Central."
+        },
+        {
+          "question": "Is Coco Hodges in her first WNBL season?",
+          "answer": "Yes. She told the club that stepping onto the court at this level, in Adelaide, was the first time she had that chance."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Adelaide Lightning signing",
+          "url": "https://adelaidelightning.wnbl.com.au/news/local-star-coco-hodges-joins-adelaide-lightning-as-development-player"
+        }
+      ]
+    },
+    "abbey-jones": {
+      "overview": "On the official WNBL player record, Abbey Jones is a forward in jersey 23, born March 19, 2008. The record lists her nationality as Australia and does not list a height.",
+      "bio": "Abbey Jones is an 18-year-old forward who joined the Adelaide Lightning as a development player just before the 2026-27 season. The WNBL said she arrived from the North Adelaide Rockets in NBL1 Central, where she averaged 9.8 points, 10 rebounds and 1.4 blocks, after a stint as a training player at the TechnologyOne Townsville Tip Off. The club tied the signing to the Lightning Academy pathway and coach Aja Parham-Ammar.",
+      "highlights": [
+        "Development player signed in October 2026",
+        "NBL1 Central season with the North Adelaide Rockets",
+        "Lightning Academy product and a Townsville Tip Off training player"
+      ],
+      "faqs": [
+        {
+          "question": "What did Abbey Jones average in NBL1 Central?",
+          "answer": "The WNBL said 9.8 points, 10 rebounds and 1.4 blocks per game for the North Adelaide Rockets before she joined the Lightning."
+        },
+        {
+          "question": "How did Abbey Jones earn a Lightning roster spot?",
+          "answer": "The club said she came through the Lightning Academy, impressed as a training player at the Townsville Tip Off, and was then signed as a development player."
+        },
+        {
+          "question": "How old was Abbey Jones when she signed?",
+          "answer": "The WNBL called her 18. The official player record lists a birth date of March 19, 2008, and does not list a height."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Lightning signing",
+          "url": "https://www.wnbl.com.au/news/adelaide-add-youngster-to-exciting-lineup"
+        },
+        {
+          "label": "Adelaide Lightning Academy note",
+          "url": "https://adelaidelightning.wnbl.com.au/news/adelaide-lightning-sign-academy-standout-abbey-jones"
+        }
+      ]
+    },
+    "sienna-lehmann": {
+      "overview": "Sienna Lehmann is a forward, jersey 11, on the official WNBL player record. Her listed height is 172 cm and her listed nationality is Australia. The record does not list a birth date.",
+      "bio": "Sienna Lehmann is a 19-year-old development player for the Adelaide Lightning, signed out of the club's academy and the West Adelaide Bearcats. The Lightning said she grew up in the Riverland, came through SA Country, represented Australia at junior level, and won Under 20 Nationals gold with Aspen Crase and Coco Hodges. She is the niece of Lightning and Opals player Rachael Sporn. The club said she would wear Sporn's retired number 14, while the current official player record lists jersey 11. NBL1 reported a 2025 West Adelaide season at 50.4 percent from the field, 5.1 rebounds and 1.4 steals, plus 18 points at the Townsville Tip Off against Tasmania.",
+      "highlights": [
+        "Lightning Academy development player from West Adelaide",
+        "Niece of Rachael Sporn, with Under 20 Nationals gold",
+        "Club announced number 14; the official record lists jersey 11"
+      ],
+      "faqs": [
+        {
+          "question": "How is Sienna Lehmann connected to Adelaide Lightning history?",
+          "answer": "The club and NBL1 both say she is the niece of Lightning and Opals player Rachael Sporn. The signing note said she would wear Sporn's retired number 14."
+        },
+        {
+          "question": "Which jersey does the official record list for Sienna Lehmann?",
+          "answer": "Jersey 11, at 172 cm, with Australian nationality. The record does not list a birth date. The club's September 2026 announcement said she would wear number 14."
+        },
+        {
+          "question": "Where did Sienna Lehmann play in NBL1?",
+          "answer": "West Adelaide Bearcats. NBL1 said her 2025 NBL1 Central season included a 50.4 field-goal percentage, 5.1 rebounds and 1.4 steals, after a first season with the club."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Adelaide Lightning signing",
+          "url": "https://adelaidelightning.wnbl.com.au/news/sienna-lehmann"
+        },
+        {
+          "label": "NBL1 signing note",
+          "url": "https://www.nbl1.com.au/news/bearcat-sienna-lehmann-signs-with-adelaide-lightning-for-wnbl27-season"
+        }
+      ]
+    },
+    "mia-harvey": {
+      "overview": "The official WNBL player record lists Mia Harvey as a guard, jersey 4. Her listed height is 178 cm and her listed nationality is Australia. The record does not list a birth date.",
+      "bio": "Mia Harvey is a Bendigo guard added by the Bendigo Spirit as an amateur development player for 2026-27. The club called her a product of the local pathway and the Bendigo Braves, and said selection in the Australian squad for the 2026 FIBA U18 Women's Asia Cup marked her as one of the country's young prospects. She trains with the Spirit and is available for home games. The Bendigo Advertiser described her as an 18-year-old bound for the University of Las Vegas, and said a game-day withdrawal of Marianna Tolo opened her WNBL debut against Townsville.",
+      "highlights": [
+        "Bendigo local and an amateur development player",
+        "Named in the Australian squad for the 2026 FIBA U18 Women's Asia Cup",
+        "WNBL debut came when Marianna Tolo was withdrawn"
+      ],
+      "faqs": [
+        {
+          "question": "What is Mia Harvey's role with the Bendigo Spirit?",
+          "answer": "An amateur development player for 2026-27. The club said she would train with the full roster and suit up for home games."
+        },
+        {
+          "question": "Which junior national squad included Mia Harvey?",
+          "answer": "The Spirit said she was selected in the Australian squad for the 2026 FIBA U18 Women's Asia Cup."
+        },
+        {
+          "question": "Where did the Bendigo Advertiser say Mia Harvey is headed?",
+          "answer": "The paper called her an 18-year-old bound for the University of Las Vegas next year. The official WNBL record does not list a birth date."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bendigo Spirit signing",
+          "url": "https://bendigospirit.wnbl.com.au/news/bendigo-local-mia-harvey-joins-spirit-as-development-player-for-wnbl27"
+        },
+        {
+          "label": "Bendigo Advertiser",
+          "url": "https://www.bendigoadvertiser.com.au/story/9379785/bendigo-spirit-take-on-townsville-fire-in-wnbl-home-opener/"
+        }
+      ]
+    },
+    "millie-mccarthy": {
+      "overview": "Millie McCarthy is carried on the official WNBL player record as a guard in jersey 20. The record lists her height at 165 cm and her nationality as Australia, and it gives her full name as Millicent McCarthy. It does not list a birth date.",
+      "bio": "Millicent McCarthy, listed as Millie McCarthy in the season feed, is a Geelong Venom development player for 2026-27. The Venom said she came through the Perry Lakes Hawks in Perth and took a larger role with the Waverley Falcons, averaging 6.6 points and 3.5 assists, with a 17-point, 8-assist game against Sandringham and a 6-point, 7-assist, 3-rebound game in the NBL1 National Finals. NBL1 said she moved to Melbourne to study a Juris Doctor at Monash and to play in NBL1 South. Coach Cheryl Chambers called her the point guard in a four-player development group with Aleks Connolly, Poppy Stevens and Jasmine King.",
+      "highlights": [
+        "Geelong Venom development player under Cheryl Chambers",
+        "Perry Lakes Hawks, then the Waverley Falcons in NBL1 South",
+        "Studying a Juris Doctor at Monash"
+      ],
+      "faqs": [
+        {
+          "question": "Why is she listed as both Millie and Millicent McCarthy?",
+          "answer": "The season feed uses Millie McCarthy. The official player record gives her full name as Millicent McCarthy. The Venom use Millie in the signing note and Millicent on the player listing."
+        },
+        {
+          "question": "What did Millie McCarthy average for Waverley?",
+          "answer": "The Venom said 6.6 points and 3.5 assists a game in 2026, including 17 points and 8 assists against Sandringham and 6 points, 7 assists and 3 rebounds in the NBL1 National Finals."
+        },
+        {
+          "question": "Where did Millie McCarthy play before Melbourne?",
+          "answer": "The Perry Lakes Hawks in Perth. NBL1 said she had played 93 games there through the end of the 2024 NBL1 West season before moving to study law at Monash and join Waverley."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Geelong Venom signing",
+          "url": "https://geelongvenom.wnbl.com.au/news/venom-name-four-development-players-ahead-of-the-2026-27-season"
+        },
+        {
+          "label": "NBL1 profile",
+          "url": "https://www.nbl1.com.au/news/chasing-dreams-paying-off-for-millie"
+        }
+      ]
+    },
+    "reece-anticevic": {
+      "overview": "Reece Anticevic is listed as a forward in the official WNBL player record. That record gives a birth date of August 1, 2008, a height of 185 cm, Australian nationality, and jersey number 12.",
+      "bio": "Reece Anticevic is an 18-year-old Western Australian forward who joined the Perth Lynx as an amateur player for 2026-27. The club said she is from Canning Vale and the Cockburn Cougars, spent 15 months at the Centre of Excellence in Canberra from July 2025, and played NBL1 East there. She helped the Sapphires win the FIBA Under-17 Women's Oceania Cup in Samoa in December 2025, was named in the U18 Gems wider squad in 2026, and played for Western Australia at the Under-20 Nationals. NBL1 said she averaged 6.6 points and 2.9 rebounds in 15.5 minutes across more than 20 games, and played 10 games in Cockburn's 2025 NBL1 West title season. Coach Ryan Petrik said the signing completed a 10-player rostered squad, alongside development players Kyana Weir and Brooke Malone.",
+      "highlights": [
+        "Amateur signing who completed the Lynx rostered squad of 10",
+        "Centre of Excellence and a Sapphires gold medal at the 2025 U17 Oceania Cup",
+        "Cockburn Cougars product, including their 2025 NBL1 West title season"
+      ],
+      "faqs": [
+        {
+          "question": "Where is Reece Anticevic from?",
+          "answer": "Canning Vale, and the Cockburn Cougars pathway, according to the Perth Lynx. She returned from the Centre of Excellence in Canberra to play at home."
+        },
+        {
+          "question": "Which Australian junior teams has Reece Anticevic made?",
+          "answer": "The Lynx said she helped the Sapphires win the FIBA Under-17 Women's Oceania Cup in December 2025, was selected in the U18 Gems wider squad in 2026, and represented Western Australia at the 2026 Under-20 Nationals."
+        },
+        {
+          "question": "What did Reece Anticevic average in NBL1 before the Lynx?",
+          "answer": "NBL1 said 6.6 points and 2.9 rebounds in 15.5 minutes over more than 20 games for the Centre of Excellence in NBL1 East."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perth Lynx signing",
+          "url": "https://perthlynx.wnbl.com.au/news/rising-wa-talent-reece-anticevic-joins-perth-lynx"
+        },
+        {
+          "label": "NBL1 signing note",
+          "url": "https://www.nbl1.com.au/news/lynx-sign-promising-wa-forward-anticevic-for-wnbl27"
+        }
+      ]
+    },
+    "brooke-malone": {
+      "overview": "Brooke Malone appears in the official WNBL player record as a forward who wears number 15. Her listed birth date is June 1, 2003, her listed height is 185 cm, and her listed nationality is Australia.",
+      "bio": "Brooke Malone is a 23-year-old Western Australian forward signed by the Perth Lynx as a development player for 2026-27. The club said she averaged 15.4 points, 7.0 rebounds, 2.1 assists and 1.5 steals for the East Perth Eagles in 2026, with 24-point games against Warwick and Rockingham. She played NCAA Division I basketball at the University of Idaho, then NBL1 with the Perth Redbacks, a season in NBL1 North and South in 2025, and a return to East Perth. Coach Ryan Petrik signed her with Kyana Weir.",
+      "highlights": [
+        "Perth Lynx development player alongside Kyana Weir",
+        "2026 NBL1 West season with the East Perth Eagles",
+        "NCAA Division I at the University of Idaho"
+      ],
+      "faqs": [
+        {
+          "question": "What did Brooke Malone average for East Perth?",
+          "answer": "The Lynx said 15.4 points, 7.0 rebounds, 2.1 assists and 1.5 steals per game in 2026, including 24 points against both Warwick and Rockingham."
+        },
+        {
+          "question": "Where did Brooke Malone play college basketball?",
+          "answer": "The University of Idaho, in NCAA Division I, according to the Perth Lynx. She then played NBL1 for the Perth Redbacks, spent 2025 in NBL1 North and South, and returned to East Perth."
+        },
+        {
+          "question": "Is Brooke Malone a Lynx development player?",
+          "answer": "Yes. The club announced her with Kyana Weir on September 16, 2026, subject to league review at the time, for the 2026-27 season."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perth Lynx signing",
+          "url": "https://perthlynx.wnbl.com.au/news/lynx-back-local-talent-with-weir-and-malone-named-development-players"
+        }
+      ]
+    },
+    "kyana-weir": {
+      "overview": "On the official WNBL player record, Kyana Weir is a guard in jersey 6, born October 17, 2005. The record lists her height at 170 cm and her nationality as Australia.",
+      "bio": "Kyana Weir is a 20-year-old guard back with the Perth Lynx as a development player after a 2025-26 season in the program and earlier time as a training player. The club said she averaged 11.2 points, 2.5 rebounds and 1.8 assists for the Warwick Senators in 2026, including 26 points and six three-pointers against the Eastern Suns. She played NCAA Division I basketball at the University of Nebraska Omaha in 2024-25. NBL1 added that it was her fourth straight Senators season, that Warwick beat Cockburn in the NBL1 West grand final, and that she scored 25 points with four threes against Sturt at the national finals.",
+      "highlights": [
+        "Returns to the Perth Lynx after 2025-26",
+        "Warwick Senators guard, and an NBL1 West grand final winner",
+        "NCAA Division I at Nebraska Omaha in 2024-25"
+      ],
+      "faqs": [
+        {
+          "question": "Has Kyana Weir been with the Perth Lynx before?",
+          "answer": "Yes. The club said she was part of the 2025-26 squad after earlier time as a training player, and she is a development player again for 2026-27."
+        },
+        {
+          "question": "Where did Kyana Weir play college basketball?",
+          "answer": "The University of Nebraska Omaha in 2024-25, according to the Lynx, before she returned to Western Australia."
+        },
+        {
+          "question": "What did Kyana Weir average for Warwick in 2026?",
+          "answer": "The Lynx said 11.2 points, 2.5 rebounds and 1.8 assists, with a 26-point, six-from-six three-point game against the Eastern Suns."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perth Lynx signing",
+          "url": "https://perthlynx.wnbl.com.au/news/lynx-back-local-talent-with-weir-and-malone-named-development-players"
+        },
+        {
+          "label": "NBL1 signing note",
+          "url": "https://www.nbl1.com.au/news/nbl1-west-duo-kyana-weir-and-brooke-malone-sign-for-perth-lynx"
+        }
+      ]
+    },
+    "macey-boyle": {
+      "overview": "Macey Boyle is a guard in the official WNBL player record, wearing 5. The listing shows a birth date of June 11, 2004, a height of 175 cm, and Australian nationality.",
+      "bio": "Macey Boyle is a 22-year-old guard who committed to the Southside Melbourne Flyers as a development player for 2026-27. The WNBL said the deal followed a career-best NBL1 South season with Keilor: 7.4 points, 47.6 percent from the field, 66.7 percent from the free-throw line and 0.9 steals. Coach Sam Mackinnon called her a young player with a strong desire to improve. Keilor later said she is a product of the Keilor pathway, made her WNBL debut this season, and re-signed with the Thunder for the next NBL1 campaign.",
+      "highlights": [
+        "Southside Melbourne Flyers development player",
+        "Career-best 2026 NBL1 South numbers with Keilor",
+        "Came through the Keilor basketball pathway"
+      ],
+      "faqs": [
+        {
+          "question": "What were Macey Boyle's career highs at Keilor?",
+          "answer": "The WNBL listed 7.4 points, a 47.6 field-goal percentage, a 66.7 free-throw percentage and 0.9 steals as career highs in her NBL1 South season before she signed."
+        },
+        {
+          "question": "Who coaches Macey Boyle at the Flyers?",
+          "answer": "Sam Mackinnon. The league's signing note placed her on his WNBL27 roster as a development player, pending league approval at the time."
+        },
+        {
+          "question": "Is Macey Boyle still tied to Keilor?",
+          "answer": "Keilor said she re-signed for the next NBL1 South season and that she made her WNBL debut with the Flyers in 2026-27."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Flyers signing",
+          "url": "https://www.wnbl.com.au/news/rising-talent-macey-boyle-commits-to-southside-melbourne-flyers"
+        },
+        {
+          "label": "Keilor re-signing",
+          "url": "https://brimbanknorthwest.starweekly.com.au/sport/boyle-re-signs-bourne-departs/"
+        }
+      ]
+    },
+    "holly-griffiths": {
+      "overview": "Holly Griffiths's official WNBL player record calls her a forward and assigns jersey 8. She is listed as born on June 12, 2004, at 193 cm, with Australian nationality.",
+      "bio": "Holly Griffiths is back with the Southside Melbourne Flyers on a development-player contract after three college seasons in the United States. The WNBL said she spent the WNBL23 season with the Flyers, then played for Pepperdine, Fresno State and most recently Grand Canyon. In 2025-26 she appeared in 18 games, with five starts, and averaged 2.3 points and 1.6 rebounds. The league also listed NBL1 time with Dandenong and called her a Bulleen Boomers talent. Coach Sam Mackinnon announced the return on August 21, 2026.",
+      "highlights": [
+        "WNBL23 with the Flyers, then a development deal to return",
+        "College at Pepperdine, Fresno State and Grand Canyon",
+        "NBL1 seasons with Dandenong"
+      ],
+      "faqs": [
+        {
+          "question": "Has Holly Griffiths played in the WNBL before 2026-27?",
+          "answer": "Yes. The WNBL said she spent the WNBL23 season with the Southside Melbourne Flyers before college, and she is back on a development-player contract."
+        },
+        {
+          "question": "Where did Holly Griffiths play college basketball?",
+          "answer": "Pepperdine, Fresno State and Grand Canyon, according to the WNBL. The league said that in 2025-26 she played 18 games, with five starts, at 2.3 points and 1.6 rebounds."
+        },
+        {
+          "question": "Which NBL1 club is linked to Holly Griffiths?",
+          "answer": "Dandenong. The WNBL called her a Bulleen Boomers talent who has played with Dandenong at NBL1 level."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Flyers signing",
+          "url": "https://www.wnbl.com.au/news/college-talent-holly-griffiths-returns-to-southside-melbourne-flyers"
+        }
+      ]
+    },
+    "zoey-miller": {
+      "overview": "The official WNBL player record lists Zoey Miller as a guard, jersey 8, born September 24, 2003. Her listed height is 177 cm and her listed nationality is Australia.",
+      "bio": "Zoey Miller is a Manly guard in her second WNBL season as a Sydney Flames development player. The league said she came through the Harvey Norman Future Flames pathway and, in her fifth Manly season, averaged 14.5 points, 5 assists, 4.5 rebounds and 1.4 steals while helping the Sea Eagles reach the East final. NBL1's 2025 signing note called her an NBL1 East champion whose grand final finished at 17 points, 8 rebounds, 4 assists and 2 steals against the Centre of Excellence. Coach Renae Garlepp kept her in a four-player development group for 2026-27.",
+      "highlights": [
+        "Second season as a Sydney Flames development player",
+        "Manly Sea Eagles, including an NBL1 East championship",
+        "Harvey Norman Future Flames pathway"
+      ],
+      "faqs": [
+        {
+          "question": "Is Zoey Miller new to the Sydney Flames?",
+          "answer": "No. The WNBL said she returns for a second season in 2026-27. She was first signed as a development player ahead of WNBL26."
+        },
+        {
+          "question": "What did Zoey Miller average for Manly?",
+          "answer": "The WNBL said that in her fifth season she averaged 14.5 points, 5 assists, 4.5 rebounds and 1.4 steals, and that Manly reached the East final."
+        },
+        {
+          "question": "What did Zoey Miller do in the NBL1 East grand final?",
+          "answer": "NBL1 said her 2025 grand final, in a championship win over the Centre of Excellence, finished with 17 points, 8 rebounds, 4 assists and 2 steals."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Flames signing",
+          "url": "https://www.wnbl.com.au/news/sydney-flames-lock-in-four-development-players"
+        },
+        {
+          "label": "NBL1 signing note",
+          "url": "https://www.nbl1.com.au/news/zoey-miller-joins-sydney-flames-as-a-development-player-ahead-of-wnbl26"
+        }
+      ]
+    },
+    "ava-mcdonald": {
+      "overview": "Ava McDonald is carried on the official WNBL player record as a guard in jersey 1. The record lists June 9, 2006 as her birth date, 173 cm as her height, and Australia as her nationality.",
+      "bio": "Ava McDonald is a Penguin point guard and one of the Tasmania Jewels' inaugural development players. The club selected her from open tryouts in Hobart, with Chloe Broomhall, Portia Chopping and Victorian Georgia Taylor, and coach Claudia Brassard cited her pace and competitiveness. The Advocate said the 20-year-old scored 434 points in 18 games for Penguin in the 2026 NWBU, sat out NBL1 to focus on university, and previously played for the Launceston Tornadoes. She told the paper the call from Brassard came during a family dinner.",
+      "highlights": [
+        "Inaugural Tasmania Jewels development player from Penguin",
+        "434 points in 18 games for Penguin in the 2026 NWBU",
+        "Former Launceston Tornadoes player who skipped NBL1 for university"
+      ],
+      "faqs": [
+        {
+          "question": "How did Ava McDonald join the Tasmania Jewels?",
+          "answer": "Open tryouts in Hobart. The club named her with Chloe Broomhall, Portia Chopping and Georgia Taylor on June 25, 2026, pending league review at the time."
+        },
+        {
+          "question": "What did Ava McDonald score for Penguin?",
+          "answer": "The Advocate said 434 points in 18 games in the 2026 NWBU, second on the competition's leading scorers."
+        },
+        {
+          "question": "Did Ava McDonald play NBL1 in 2026?",
+          "answer": "No. She told The Advocate she skipped NBL1 to focus on university, then tried out for the Jewels after being told she should."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tasmania Jewels tryouts",
+          "url": "https://www.tasmaniajewels.com.au/news/local-talent-scoops-jewels-try-outs---three-new-tasmanian-and-a-victorian-dp"
+        },
+        {
+          "label": "The Advocate",
+          "url": "https://www.theadvocate.com.au/story/9298485/ava-mcdonald-penguin-star-joins-tasmania-jewels-wnbl-squad/"
+        }
+      ]
+    },
+    "taylor-mole": {
+      "overview": "Taylor Mole is a guard, jersey 11, on the official WNBL player record. Her listed birth date is June 10, 1999, her listed height is 188 cm, and her listed nationality is Australia.",
+      "bio": "Taylor Mole is the first Tasmanian rostered player signed by the Tasmania Jewels. The club called the 27-year-old a knockdown three-point shooter who left St Mary's College in Hobart at 16, in grade 11, to chase professional basketball. She is a Centre of Excellence alum who played college basketball in the United States and has WNBL seasons with Adelaide and Geelong behind her. NBL1 named the college stops as Colorado State and UC Santa Barbara, and said she averaged 14.1 points, 5.7 rebounds and 2.6 assists for the Ringwood Hawks in 2026 before signing with the Hobart Chargers for 2027. Coach Claudia Brassard recruited her alongside Stephanie Reid, Darcee Garbin and Keely Froling.",
+      "highlights": [
+        "First Tasmanian rostered player for the Jewels",
+        "Centre of Excellence, then college at Colorado State and UC Santa Barbara",
+        "WNBL seasons with Adelaide and Geelong before the homecoming"
+      ],
+      "faqs": [
+        {
+          "question": "Why is Taylor Mole's signing specific for Tasmania?",
+          "answer": "The Jewels called her their first Tasmanian rostered player. Local development players were already signed, and Mole was the first Tasmanian on the rostered list."
+        },
+        {
+          "question": "Where did Taylor Mole play college basketball?",
+          "answer": "NBL1 said Colorado State and UC Santa Barbara. The Jewels' own announcement said she played college basketball in the United States without naming the schools."
+        },
+        {
+          "question": "Where was Taylor Mole playing in NBL1 before this WNBL season?",
+          "answer": "The Ringwood Hawks. NBL1 said she averaged 14.1 points, 5.7 rebounds and 2.6 assists in 2026, then signed with the Hobart Chargers for the 2027 NBL1 South season."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tasmania Jewels signing",
+          "url": "https://www.tasmaniajewels.com.au/news/tasmania-jewels-lock-in-their-first-tasmanian-rostered-player"
+        },
+        {
+          "label": "NBL1 Hobart Chargers",
+          "url": "https://www.nbl1.com.au/news/taylor-mole-returns-home-to-hobart-chargers-for-2027"
+        }
+      ]
+    },
+    "mikaela-ruef": {
+      "overview": "Mikaela Ruef is listed as a forward in the official WNBL player record. That record gives a birth date of October 20, 1990, a height of 191 cm, Australian nationality, and jersey number 33.",
+      "bio": "Mikaela Ruef joined the Tasmania Jewels in October 2026 as an injury replacement for Keely Froling, who hurt a calf in the round-one win over Geelong. The WNBL signing note called her a 36-year-old American-born Australian with 147 games at Sydney, Adelaide, Canberra and Townsville. Its later 150-game story says she debuted with the Sydney Uni Flames in 2014-15, averaged a double-double in the next two seasons at Adelaide and Canberra, and won her first WNBL championship with Townsville in 2022. The Jewels said she gave birth to son Jude on June 9, 2026, returned to the Brisbane Capitals in NBL1 North on July 3, and was the 2019 NBL1 North MVP and a 2021 champion. She has also played in France. The Adelaide game on November 7 was scheduled as her 150th WNBL appearance, at her fifth WNBL club.",
+      "highlights": [
+        "Injury replacement for Keely Froling at the Tasmania Jewels",
+        "WNBL debut in 2014-15, and a 2022 championship with Townsville",
+        "2019 NBL1 North MVP who returned after the birth of her son"
+      ],
+      "faqs": [
+        {
+          "question": "Why is Mikaela Ruef with the Tasmania Jewels?",
+          "answer": "As an injury replacement for Keely Froling. The WNBL said Froling suffered a calf injury in the round-one win over Geelong and was expected to miss several weeks."
+        },
+        {
+          "question": "When did Mikaela Ruef reach 150 WNBL games?",
+          "answer": "The league set the mark for November 7, 2026, against the Adelaide Lightning. The signing note a few weeks earlier had her at 147 games."
+        },
+        {
+          "question": "Where else has Mikaela Ruef played?",
+          "answer": "The WNBL listed Sydney, Adelaide, Canberra and Townsville before Tasmania. The Jewels added France, a 2019 NBL1 North MVP, a 2021 championship, and a 2024 North Gold Coast Seahawks season at 18.5 points, 15.8 rebounds, 6.8 assists and 1.3 steals."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL injury replacement",
+          "url": "https://www.wnbl.com.au/news/tasmania-jewels-add-mikaela-ruef-as-injury-cover"
+        },
+        {
+          "label": "WNBL 150-game story",
+          "url": "https://www.wnbl.com.au/news/150-club-mikaelas-impact-through-the-ruef"
+        },
+        {
+          "label": "Tasmania Jewels",
+          "url": "https://www.tasmaniajewels.com.au/news/inspirational-new-mum-reaches-150-games"
+        }
+      ]
+    },
+    "georgia-taylor": {
+      "overview": "Georgia Taylor appears in the official WNBL player record as a guard who wears number 5. Her listed birth date is January 5, 2005, her listed height is 175 cm, and her listed nationality is Australia.",
+      "bio": "Georgia Taylor is the Victorian development player the Tasmania Jewels took from their June 2026 tryouts, alongside Tasmanians Chloe Broomhall, Portia Chopping and Ava McDonald. Before that, the Geelong Venom signed her as a development player for 2025-26 after she starred for the Dandenong Rangers. The Venom said she was Club MVP and Championship Game MVP with Dandenong in 2024. The Rangers, where she has played since the under-12s, said that Venom deal was her debut WNBL season and welcomed her back for NBL1 in 2026. Coach Claudia Brassard then picked her for the Jewels' inaugural development group.",
+      "highlights": [
+        "Dandenong Rangers product since the under-12s",
+        "2024 Club MVP and Championship Game MVP, then a Geelong development deal",
+        "Victorian development player on the inaugural Jewels list"
+      ],
+      "faqs": [
+        {
+          "question": "Which WNBL clubs have signed Georgia Taylor?",
+          "answer": "The Geelong Venom named her a development player for 2025-26. The Tasmania Jewels then selected her as their Victorian development player for 2026-27."
+        },
+        {
+          "question": "What did Georgia Taylor win with Dandenong?",
+          "answer": "The Venom said she was Club MVP and Championship Game MVP in 2024. The Rangers said she has been with the club since her under-12 days."
+        },
+        {
+          "question": "How did Georgia Taylor make the Tasmania Jewels?",
+          "answer": "Open tryouts in Hobart. The club listed her with Chloe Broomhall, Portia Chopping and Ava McDonald on June 25, 2026."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Geelong Venom signing",
+          "url": "https://geelongvenom.wnbl.com.au/news/pathways-to-the-pros-venom-reward-young-talent-with-development-spots"
+        },
+        {
+          "label": "Dandenong Rangers",
+          "url": "https://dba.net.au/gt-returns-for-nbl1-2026/"
+        },
+        {
+          "label": "Tasmania Jewels tryouts",
+          "url": "https://www.tasmaniajewels.com.au/news/local-talent-scoops-jewels-try-outs---three-new-tasmanian-and-a-victorian-dp"
+        }
+      ]
+    },
+    "cheyenne-bobongie": {
+      "overview": "On the official WNBL player record, Cheyenne Bobongie is a guard in jersey 6, born August 28, 2008. The record lists her height at 172 cm and her nationality as Australia.",
+      "bio": "Cheyenne Bobongie is a Mackay guard who completed the reigning champion Townsville Fire's 2026-27 roster. The WNBL said she has already represented Australia in the Under-17 program and that the signing keeps a North Queensland pathway into the title defence. NBL1 said the 2008-born guard, in her third NBL1 North season with the Mackay Meteorettes, averaged 11.6 points, 4.1 rebounds and 6.1 assists, plus one three-pointer per game. She had nine assists in the grand final against the Townsville Flames and averaged 14 points, 6 rebounds and 9 assists at the national finals. Coach Shannon Seebohm is her WNBL coach, and he also coached that Flames decider.",
+      "highlights": [
+        "Final signing on the Townsville Fire's title-defence roster",
+        "Australian Under-17 representative from Mackay",
+        "Third NBL1 North season with the Mackay Meteorettes"
+      ],
+      "faqs": [
+        {
+          "question": "Which junior national program has Cheyenne Bobongie made?",
+          "answer": "The Australian Under-17 program. Both the WNBL and NBL1 described her as an Australian under-17 representative when Townsville signed her."
+        },
+        {
+          "question": "What did Cheyenne Bobongie average for Mackay?",
+          "answer": "NBL1 said 11.6 points, 4.1 rebounds, 6.1 assists and one three-pointer per game in her third NBL1 North season."
+        },
+        {
+          "question": "Who coaches Cheyenne Bobongie at the Fire?",
+          "answer": "Shannon Seebohm. NBL1 noted she had just played against his Townsville Flames in the NBL1 North decider, where she had nine assists."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Fire signing",
+          "url": "https://www.wnbl.com.au/news/rising-star-cheyenne-bobongie-completes-townsville-fires-wnbl27-roster"
+        },
+        {
+          "label": "NBL1 signing note",
+          "url": "https://www.nbl1.com.au/news/mackays-cheyenne-bobongie-signs-contract-with-townsville-fire-wnbl"
+        }
+      ]
+    },
+    "antoniette-emma-nnopu": {
+      "overview": "Antoniette Emma-Nnopu is a forward in the official WNBL player record, wearing 3. The listing shows a birth date of March 31, 2003, a height of 180 cm, and Australian nationality.",
+      "bio": "Antoniette Emma-Nnopu is a 23-year-old forward and the Townsville Fire's third development player for 2026-27, alongside Catelyn Van Es and Bree Stephens. The WNBL said she was born in Aba, Nigeria, grew up in Geelong playing with her older sister Agnes, now at the Sydney Flames, and went to college in the United States. She started at UNC Greensboro in 2022, spent two seasons there, and transferred to Weber State. As a senior she started all 31 games and averaged 14.3 points, 9.8 rebounds, 2.5 assists, 2.1 steals and 1.4 blocks. Her most recent NBL1 season was with North Gold Coast, at 13.1 points and 9 rebounds. The official record lists Australian nationality.",
+      "highlights": [
+        "Born in Aba, Nigeria, and raised in Geelong with sister Agnes",
+        "UNC Greensboro, then a Weber State senior year at 14.3 points and 9.8 rebounds",
+        "Townsville development player after a North Gold Coast NBL1 season"
+      ],
+      "faqs": [
+        {
+          "question": "Who is Antoniette Emma-Nnopu's sister?",
+          "answer": "Agnes Emma-Nnopu, who is with the Sydney Flames. The WNBL said they grew up playing together in Geelong. The league also quoted Antoniette saying in 2025 that playing in the WNBL with her sister would be a highlight."
+        },
+        {
+          "question": "Where did Antoniette Emma-Nnopu play college basketball?",
+          "answer": "UNC Greensboro from 2022 for two seasons, then Weber State. The WNBL said she started all 31 games as a senior and averaged 14.3 points, 9.8 rebounds, 2.5 assists, 2.1 steals and 1.4 blocks."
+        },
+        {
+          "question": "Where was Antoniette Emma-Nnopu born?",
+          "answer": "Aba, Nigeria, according to the WNBL. The official player record lists her nationality as Australia."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL Fire signing",
+          "url": "https://www.wnbl.com.au/news/college-standout-antoniette-emma-nnopu-joins-townsville-fire-as-development-player"
+        },
+        {
+          "label": "NBL1 signing note",
+          "url": "https://www.nbl1.com.au/news/antoniette-emma-nnopu-signs-with-townsville-fire-for-2027-wnbl-season"
+        }
+      ]
+    },
+    "catelyn-van-es": {
+      "overview": "Catelyn Van Es's official WNBL player record calls her a forward and assigns jersey 25. She is listed as born on August 16, 2005, with Australian nationality. The record does not list a height.",
+      "bio": "Catelyn Van Es is back with the Townsville Fire for a second season as a development player. The WNBL said that in 2025-26 she was named the club's Community Player of the Year after leading the Junior Academy. The Fire's 2025 signing note said she had impressed with the Bulleen Boomers, including a Championship Women's Grand Final, before that first WNBL season. Coach Shannon Seebohm brought her back with local development player Bree Stephens. NBL1 later listed her NBL1 club as the Kilsyth Cobras when Antoniette Emma-Nnopu joined the same development group.",
+      "highlights": [
+        "Second WNBL season as a Townsville development player",
+        "2025-26 Community Player of the Year and Junior Academy leader",
+        "Bulleen Boomers before her first Fire season"
+      ],
+      "faqs": [
+        {
+          "question": "Is 2026-27 Catelyn Van Es's first WNBL season?",
+          "answer": "No. The Fire and the WNBL both said she is returning for a second season as a development player after 2025-26."
+        },
+        {
+          "question": "What did Catelyn Van Es do away from games in Townsville?",
+          "answer": "She led the Junior Academy and was named the Townsville Fire Community Player of the Year. Coach Shannon Seebohm praised that work as well as her on-court improvement."
+        },
+        {
+          "question": "Which NBL1 club has been linked to Catelyn Van Es?",
+          "answer": "The Kilsyth Cobras, in NBL1's note on the Fire development group, and the Bulleen Boomers in the Fire's 2025 signing announcement."
+        }
+      ],
+      "sources": [
+        {
+          "label": "WNBL return",
+          "url": "https://www.wnbl.com.au/news/townsville-fire-lock-in-two-development-players-for-wnbl27"
+        },
+        {
+          "label": "Townsville Fire 2025 signing",
+          "url": "https://townsvillefire.wnbl.com.au/news/townsville-fire-finalise-roster-with-signing-of-catelyn-van-es-wrvu0"
+        }
+      ]
+    },
+    "caitlyn-jones": {
+      "overview": "Caitlyn Jones is a guard, jersey 8, on the official WNBL player record. Her listed birth date is May 29, 2001, her listed height is 175 cm, and her listed nationality is Australia.",
+      "bio": "Caitlyn Jones is a Western Australian guard making her WNBL debut with the UC Capitals, where she is also a community coach. The club said she spent two years at the University of Idaho, then six NBL1 seasons across the West and East, including a 2026 Canberra Nationals season under assistant coach Nat Hurst at 22 points, 7 rebounds and 5 assists. In 2025 with the Albury-Wodonga Bandits she made the All-Star Five, finished third in NBL1 East MVP voting, scored 46 against the Sydney Comets, and had 40 points, 11 assists and six steals against Penrith. She has also played in Egypt, Luxembourg and Germany. Her mother, Julie Parker, was part of the inaugural Western Australian WNBL team, the WAIS Rockets. Coach Paul Goriss called her a scorer at all three levels.",
+      "highlights": [
+        "WNBL debut with the UC Capitals, plus a community-coach role",
+        "Two years at Idaho, then six NBL1 seasons in the West and East",
+        "Mother Julie Parker played for the inaugural WAIS Rockets"
+      ],
+      "faqs": [
+        {
+          "question": "Where did Caitlyn Jones play college basketball?",
+          "answer": "The University of Idaho for two years, according to the UC Capitals and the WNBL. She then built six NBL1 seasons and played professionally in Egypt, Luxembourg and Germany."
+        },
+        {
+          "question": "What did Caitlyn Jones average for the Canberra Nationals?",
+          "answer": "The Capitals said she was the leading scorer in 2026 at 22 points, 7 rebounds and 5 assists under Nat Hurst."
+        },
+        {
+          "question": "Who is Caitlyn Jones's mother in basketball?",
+          "answer": "Julie Parker, who the Capitals said was part of the inaugural Western Australian WNBL team, the WAIS Rockets."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UC Capitals signing",
+          "url": "https://uccapitals.wnbl.com.au/news/caitlyn-jones-to-make-wnbl-debut-with-uc-capitals"
+        },
+        {
+          "label": "WNBL Capitals signing",
+          "url": "https://www.wnbl.com.au/news/uc-capitals-add-nbl1-standout-caitlyn-jones"
         }
       ]
     }

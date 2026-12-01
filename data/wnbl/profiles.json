@@ -673,5 +673,185 @@
     "position": "F",
     "jersey": "2",
     "gender": "FEMALE"
+  },
+  "aspen-crase": {
+    "id": "c22b40c6-51b3-4dd8-bc8b-f6b31c2515c2",
+    "birth_date": "2008-10-17",
+    "height_cm": 183,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "27",
+    "gender": "FEMALE"
+  },
+  "coco-hodges": {
+    "id": "6d7788f0-96ab-4a42-86ec-5853bd9164bc",
+    "birth_date": "2007-05-17",
+    "height_cm": 175,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "20",
+    "gender": "FEMALE"
+  },
+  "abbey-jones": {
+    "id": "22e8fde0-1088-4c39-a1dc-90d0bd2ef7d7",
+    "birth_date": "2008-03-19",
+    "height_cm": null,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "23",
+    "gender": "FEMALE"
+  },
+  "sienna-lehmann": {
+    "id": "397a1d83-0789-420f-868b-efc9d2be861d",
+    "birth_date": null,
+    "height_cm": 172,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "11",
+    "gender": "FEMALE"
+  },
+  "mia-harvey": {
+    "id": "24ac56c2-167c-47d1-970a-9a7c6752e092",
+    "birth_date": null,
+    "height_cm": 178,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "4",
+    "gender": "FEMALE"
+  },
+  "millie-mccarthy": {
+    "id": "edd18196-7f90-49f6-92ce-aadf6b019df0",
+    "birth_date": null,
+    "height_cm": 165,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "20",
+    "gender": "FEMALE"
+  },
+  "reece-anticevic": {
+    "id": "164d0430-42b1-43c2-8e9e-f7bc808db687",
+    "birth_date": "2008-08-01",
+    "height_cm": 185,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "12",
+    "gender": "FEMALE"
+  },
+  "brooke-malone": {
+    "id": "a2a7bea6-46c5-453c-bac8-e1846b1c568d",
+    "birth_date": "2003-06-01",
+    "height_cm": 185,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "15",
+    "gender": "FEMALE"
+  },
+  "kyana-weir": {
+    "id": "15cdcd18-fdb2-485a-bd4b-fa1fb640b8ca",
+    "birth_date": "2005-10-17",
+    "height_cm": 170,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "6",
+    "gender": "FEMALE"
+  },
+  "macey-boyle": {
+    "id": "66300d59-518f-4204-a584-1bf6e18e23c5",
+    "birth_date": "2004-06-11",
+    "height_cm": 175,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "5",
+    "gender": "FEMALE"
+  },
+  "holly-griffiths": {
+    "id": "165b4f8d-f3d0-405e-b606-49d639eb6320",
+    "birth_date": "2004-06-12",
+    "height_cm": 193,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "8",
+    "gender": "FEMALE"
+  },
+  "zoey-miller": {
+    "id": "56eefcef-013e-4325-8b09-f5ef5e97ce48",
+    "birth_date": "2003-09-24",
+    "height_cm": 177,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "8",
+    "gender": "FEMALE"
+  },
+  "ava-mcdonald": {
+    "id": "98603bba-3a97-40df-8f4b-19603e978c87",
+    "birth_date": "2006-06-09",
+    "height_cm": 173,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "1",
+    "gender": "FEMALE"
+  },
+  "taylor-mole": {
+    "id": "936028fc-2181-47c9-9eaa-cee7bc913e7f",
+    "birth_date": "1999-06-10",
+    "height_cm": 188,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "11",
+    "gender": "FEMALE"
+  },
+  "mikaela-ruef": {
+    "id": "fdfbbac7-d939-4569-bc1d-04d893fd9f52",
+    "birth_date": "1990-10-20",
+    "height_cm": 191,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "33",
+    "gender": "FEMALE"
+  },
+  "georgia-taylor": {
+    "id": "99c2259f-26bd-48ff-a834-79bfcde806b5",
+    "birth_date": "2005-01-05",
+    "height_cm": 175,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "5",
+    "gender": "FEMALE"
+  },
+  "cheyenne-bobongie": {
+    "id": "ff288292-3740-42b4-b773-fb84f5fa1afe",
+    "birth_date": "2008-08-28",
+    "height_cm": 172,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "6",
+    "gender": "FEMALE"
+  },
+  "antoniette-emma-nnopu": {
+    "id": "1063e761-783b-4a79-99bc-21c8daebad1b",
+    "birth_date": "2003-03-31",
+    "height_cm": 180,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "3",
+    "gender": "FEMALE"
+  },
+  "catelyn-van-es": {
+    "id": "2783bcbb-8b47-4b1f-b5bf-770c7bd9cba7",
+    "birth_date": "2005-08-16",
+    "height_cm": null,
+    "nationality_code": "AUS",
+    "position": "F",
+    "jersey": "25",
+    "gender": "FEMALE"
+  },
+  "caitlyn-jones": {
+    "id": "730ec86b-9108-4e4b-afae-1a711a462716",
+    "birth_date": "2001-05-29",
+    "height_cm": 175,
+    "nationality_code": "AUS",
+    "position": "G",
+    "jersey": "8",
+    "gender": "FEMALE"
   }
 }
