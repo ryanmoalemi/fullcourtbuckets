@@ -1,0 +1,33 @@
+WNBA 2026-27 offseason tracker and 2027 FIBA exposure
+Data through Dec. 1, 2026
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: hello@fullcourtbuckets.com
+
+Files
+- winter-status.csv: one row per winter status. Players are unique. Shares use 234 as the denominator.
+- offseason-leagues.csv: one row per league. A player in two leagues is counted in both.
+- fiba-2027-calendar.csv: the four 2027 continental championships against the reported WNBA window.
+- team-exposure.csv: one row per 2026 WNBA team. Minute shares use 2026 rosters.
+- fiba-2027-players.csv: one row per 2026 WNBA player tied to a 2027 tournament. 52 rows.
+- offseason-by-team.csv: one row per 2026 team. Minute share is teammates in an offseason league.
+- top-25-scorers-winter.csv: the 2026 top 25 scorers with at least 20 games, and their winter status.
+- wnbl-minutes.csv: six WNBL lines from official match data through Dec. 1. The full WNBA group in the WNBL is 15 players and 2,790 minutes.
+
+Sources
+- 2026 WNBA points, games and minutes: Full Court Buckets season data. Alicia Florez is counted once (player id 245094).
+- Starts and traded-player team order: Basketball-Reference 2026 per-game table.
+- Morrow and Held team minutes inside the exposure shares: Basketball-Reference per-team minutes, because the FCB 2026 line had no single team id. FCB season-teams stints are tagged on those two profiles (Morrow: Sun 20, Tempo 7. Held: Tempo 8, Mercury 34).
+- Offseason leagues: Unrivaled release Nov. 4 and the player pool checked Dec. 1; official WNBL match data through Dec. 1; FIBA EuroLeague Women club list Oct. 9; Front Office Sports Project B list updated Nov. 19; wbasketballblog.com tracker updated Nov. 28, backup rosters page Dec. 1.
+- National-team ties: WNBA World Cup roster release Sept. 3; Canada Basketball March 2026 qualifying roster; FIBA Brazil March 2026 qualifying roster; FIBA November 2026 EuroBasket qualifier box scores.
+- Calendar: FIBA pages for EuroBasket, AmeriCup and Asia Cup. AfroBasket dates from a Nigerian outlet citing FIBA's calendar. Host TBA.
+- WNBA window: reported May 7 start, Oct. 24 latest finish, no international break (Sportsnet, Nov. 12). 50 games are official (league release, June 17).
+
+Columns
+gp_2026, starts, mpg, ppg: 2026 WNBA regular season. mpg is minutes per game. ppg is points per game.
+said_publicly: Yes only for Gabby Williams and Jovana Nogic. No means no public 2027 comment was found.
+days_after_wnba_opener: days from May 7, 2027 to the tournament start.
+share_of_2026_team_minutes: exposed players' 2026 minutes divided by that team's 2026 minutes.
+Regular starter: 22 or more starts.
+
+What this is not
+No player on fiba-2027-players.csv has been named to a 2027 national team. EuroBasket's last qualifying window is Feb. 7-17, 2027. Team rows are 2026 minutes at stake, not a 2027 depth chart. Unannounced does not mean a player is not playing.
