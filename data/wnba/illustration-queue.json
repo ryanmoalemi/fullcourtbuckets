@@ -15,15 +15,6 @@
       "reference_and_likeness_review_required": true
     },
     {
-      "player_id": 67096,
-      "slug": "kara-dunn",
-      "player_name": "Kara Dunn",
-      "listed_active": true,
-      "profile_path": "/wnba/kara-dunn/",
-      "state": "awaiting_illustration",
-      "reference_and_likeness_review_required": true
-    },
-    {
       "player_id": 66991,
       "slug": "madina-okot",
       "player_name": "Madina Okot",
@@ -321,24 +312,6 @@
       "reference_and_likeness_review_required": true
     },
     {
-      "player_id": 266,
-      "slug": "brittainey-raven",
-      "player_name": "Brittainey Raven",
-      "listed_active": false,
-      "profile_path": "/wnba/brittainey-raven/",
-      "state": "awaiting_illustration",
-      "reference_and_likeness_review_required": true
-    },
-    {
-      "player_id": 423,
-      "slug": "brittany-boyd-jones",
-      "player_name": "Brittany Boyd-Jones",
-      "listed_active": false,
-      "profile_path": "/wnba/brittany-boyd-jones/",
-      "state": "awaiting_illustration",
-      "reference_and_likeness_review_required": true
-    },
-    {
       "player_id": 731,
       "slug": "caitlin-bickle",
       "player_name": "Caitlin Bickle",
@@ -416,15 +389,6 @@
       "player_name": "Courtney Clements",
       "listed_active": false,
       "profile_path": "/wnba/courtney-clements/",
-      "state": "awaiting_illustration",
-      "reference_and_likeness_review_required": true
-    },
-    {
-      "player_id": 445,
-      "slug": "crystal-bradford",
-      "player_name": "Crystal Bradford",
-      "listed_active": false,
-      "profile_path": "/wnba/crystal-bradford/",
       "state": "awaiting_illustration",
       "reference_and_likeness_review_required": true
     },
