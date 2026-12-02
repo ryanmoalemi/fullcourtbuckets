@@ -74,6 +74,7 @@ class SeasonTeamTests(unittest.TestCase):
         corrected, counts = teams.correct_rows([row(2026, 17)], TABLE)
         self.assertEqual(corrected[0]["team"]["full_name"], "Los Angeles Sparks and Phoenix Mercury")
         self.assertIsNone(corrected[0]["team"]["id"])
+        self.assertEqual(corrected[0]["team"]["abbreviation"], "LA/PHX")
         self.assertEqual(counts["replaced"], 1)
 
     def test_unknown_player_is_unchanged(self):

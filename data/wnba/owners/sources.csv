@@ -80,3 +80,6 @@ src-078,https://storm.wnba.com/news/sue-bird-to-join-seattle-storm-ownership-gro
 src-079,https://www.nba.com/nuggets/news/ujiri_named_vp_082710.html,nba.com,official announcement,investors.csv (playing experience),accessible when checked,
 src-080,https://sparks.wnba.com/news/los-angeles-sparks-name-ariana-andonian-general-manager,sparks.wnba.com,official announcement,ownership.csv (governor),accessible when checked,
 src-081,https://rockeg.com/2026/08/04/cleveland-sirens-unveiled-as-team-name-and-brand-identity-for-clevelands-wnba-franchise/,rockeg.com,official announcement,ownership.csv; investors.csv,accessible when checked,
+src-082,https://www.sportico.com/business/team-sales/2026/wnba-los-angeles-sparks-sale-feliciano-jones-1234958926/,sportico.com,original journalism,transactions.csv,accessible when checked,
+src-083,https://news.bloomberglaw.com/mergers-and-acquisitions/walter-in-advanced-talks-to-sell-wnbas-sparks-for-750-million,news.bloomberglaw.com,original journalism,transactions.csv,paywalled,
+src-084,https://nypost.com/2026/10/23/sports/dodgers-owner-mark-walter-looking-to-sell-sparks-after-lakers-fire-sale-report/,nypost.com,original journalism,transactions.csv,accessible when checked,

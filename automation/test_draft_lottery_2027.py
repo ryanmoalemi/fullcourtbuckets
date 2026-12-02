@@ -272,7 +272,7 @@ process.stdout.write(out.join('\n'));
             self.html,
         )
         self.assertIn(f'"dateModified": "{lottery.page_modified()}"', self.html)
-        self.assertEqual(lottery.page_modified(), '2026-11-15')
+        self.assertEqual(lottery.page_modified(), '2026-12-02')
         self.assertIn('"datePublished": "2026-11-09"', self.html)
         self.assertNotIn('\u2014', self.html)
         self.assertNotIn('>Unrestricted<', self.html)
@@ -296,13 +296,14 @@ process.stdout.write(out.join('\n'));
             "and who is the No. 1 name on the consensus board this page uses."
         )
         findings = (
-            "Houston and Toronto each have a 61.7% top-two chance. "
-            "Houston can't fall below No. 3, while Toronto drops to No. 4 8.8% of the time. "
-            "Washington (from Chicago) has a 35.0% top-two chance and a 67.3% top-three chance."
+            "Before the Nov. 15 drawing, Houston and Toronto each had a 61.7% top-two chance. "
+            "Toronto Tempo won No. 1 and Houston Comets got No. 2. "
+            "Houston could not fall below No. 3, while Toronto could drop to No. 4 8.8% of the time. "
+            "Washington (from Chicago) had a 35.0% top-two chance and a 67.3% top-three chance."
         )
         lead = (
-            "The 2027 WNBA Draft Lottery is Sunday, Nov. 15, 2026, from 4:30 to 5:00 p.m. PT "
-            "(7:30 to 8:00 p.m. ET) on ESPN, after UConn vs. Louisville, and on TSN in Canada. "
+            "The 2027 WNBA Draft Lottery was drawn Sunday, Nov. 15, 2026. "
+            "Toronto Tempo won the No. 1 pick. Houston Comets got No. 2. "
             "The draft itself is Monday, April 12, 2027."
         )
         self.assertIn(stakes, html)
@@ -373,8 +374,9 @@ process.stdout.write(out.join('\n'));
         self.assertEqual(title, 'Toronto Tempo wins the 2027 WNBA Draft Lottery')
         self.assertIn('Toronto Tempo won the 2027 WNBA Draft Lottery and gets the No. 1 pick.', description)
         self.assertIn('Houston Comets got No. 2.', description)
-        self.assertIn('Washington Mystics (from Chicago)', description)
-        self.assertIn('Los Angeles Sparks (from Phoenix)', description)
+        self.assertIn('Updated Dec. 2, 2026.', description)
+        self.assertLessEqual(len(description), 160, description)
+        self.assertGreaterEqual(len(description), 130, description)
         self.assertNotIn('\u2014', title)
         self.assertNotIn('\u2014', description)
         self.assertIn(f'<title>{title}</title>', self.html)
@@ -385,7 +387,10 @@ process.stdout.write(out.join('\n'));
         self.assertIn(f'<meta property="og:description" content="{description}">', self.html)
         self.assertIn(f'<meta name="twitter:description" content="{description}">', self.html)
         self.assertIn('"headline": "Toronto Tempo wins the 2027 WNBA Draft Lottery"', self.html)
-        self.assertIn('"dateModified": "2026-11-15"', self.html)
+        self.assertIn('"dateModified": "2026-12-02"', self.html)
+        self.assertIn('Updated Dec. 2, 2026', self.html)
+        self.assertNotIn('The 2027 WNBA Draft Lottery is Sunday, Nov. 15', self.html)
+        self.assertNotIn('Houston and Toronto each have a 61.7% top-two chance', self.html)
         self.assertIn('>Official results</h2>', self.html)
         self.assertIn('id="lottery-official-results"', self.html)
         self.assertIn('>No. 1</th><td data-label="Team"><a href="/wnba/teams/toronto-tempo/">Toronto Tempo</a></td>', self.html)

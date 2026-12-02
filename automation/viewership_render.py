@@ -1912,7 +1912,8 @@ def render_page(root: Path, payload: dict) -> str:
     lead = core.link_teams(core.lead_sentence(payload))
     # This page is a hub, not a news story. An on-site link stays in this tab.
     how_made_link = core.links.HOW_MADE_LINK.replace(' target="_blank" rel="noopener"', '')
-    disclosure = f'<p class="how-made">{core.esc(core.links.HOW_MADE_OTHER)} {how_made_link}</p>'
+    # HOW_MADE_OTHER already contains the author link. Escaping it prints the tags as text.
+    disclosure = f'<p class="how-made">{core.links.HOW_MADE_OTHER} {how_made_link}</p>'
     byline = (
         '<div class="byline-row article">'
         f'{core.links.BYLINE_HTML}'

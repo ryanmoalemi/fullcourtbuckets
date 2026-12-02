@@ -41,6 +41,9 @@ SECTION = re.compile(
 SKIP_DIRS = {'.git', 'node_modules', 'automation', 'data', 'assets', 'images'}
 TEAM_NAMES = {'GS': 'Golden State', 'ATL': 'Atlanta'}
 MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
+# Editorial review of the Finals tracker. The byline has to stay at least this late,
+# because the page cites Nov. 4, 2026 viewership and the attendance file ends Oct. 31.
+PAGE_REVIEWED = '2026-12-02'
 
 
 def _day(iso: str) -> str:
@@ -294,6 +297,14 @@ def _long_day(iso: str) -> str:
 def tracker_updated_iso(root: Path, s: dict) -> str:
     days = [s['last_day']] + [str(r.get('date') or '') for r in _att_rows(root)]
     days.append(str(finals_series.schedule(root).get('verified') or ''))
+    days.append(PAGE_REVIEWED)
+    try:
+        payload = json.loads((root / 'data' / 'viewership-attendance.json').read_text(encoding='utf-8'))
+        updated = str(payload.get('updated') or '')
+        if len(updated) >= 10:
+            days.append(updated[:10])
+    except (OSError, json.JSONDecodeError):
+        pass
     return max(d for d in days if d)
 
 
@@ -317,7 +328,7 @@ def _upcoming_short(root: Path, s: dict) -> str:
 def render_tracker_scope(root: Path, s: dict, attrs: dict) -> str:
     nxt = _upcoming_short(root, s)
     after = (f" Next data update after Game {s['upcoming'][0]['game']}." if nxt else '')
-    return ('<b>Data through:</b> Finals archive: through 2025. 2026 playoffs: through semifinals. '
+    return ('<b>Data through:</b> Finals archive: through 2025. 2026 playoffs: complete through the Finals. '
             f'{E(_scope_text(root, s))} <span class="ver">Dataset v1</span> · <a href="#verify">Methods</a>{E(after)}'
             + (f' <span class="fcb-next">{E(nxt)}</span>' if nxt else (f' <span class="fcb-next">{E(_status_line(s))}</span>' if s['champion'] else '')))
 

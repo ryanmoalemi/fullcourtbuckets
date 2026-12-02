@@ -32,6 +32,7 @@ DESCRIPTION = (
 )
 PUBLISHED = '2026-11-09'
 MODIFIED = '2026-11-13'
+COPY_UPDATED = '2026-12-02'
 CSV_PATH = ROOT / 'data' / 'wnba-draft-lottery-2027-odds.csv'
 OUTCOMES_PATH = ROOT / 'data' / 'wnba-draft-lottery-2027-outcomes.csv'
 RESULTS_PATH = ROOT / 'data' / 'wnba-draft-lottery-2027-results.json'
@@ -549,11 +550,10 @@ def page_description(data: dict | None = None) -> str:
         return DESCRIPTION
     first = _brief_team(picks[0])
     second = _brief_team(picks[1])
-    names = [_brief_team(pick) for pick in picks]
-    top_seven = ', '.join(names[:-1]) + ', and ' + names[-1]
+    # Meta descriptions have to stay within 130-160 characters. The full order is in the table.
     return (
         f'{first} won the 2027 WNBA Draft Lottery and gets the No. 1 pick. '
-        f'{second} got No. 2. The top seven are {top_seven}.'
+        f'{second} got No. 2. The drawing was Nov. 15, 2026. Updated Dec. 2, 2026.'
     )
 
 
@@ -562,19 +562,21 @@ def page_modified(data: dict | None = None) -> str:
     if not final_lottery_picks(data):
         return MODIFIED
     text = str(data.get('updated') or '').strip()
+    base = '2026-11-15'
     if len(text) == 10 and text[4] == '-' and text[7] == '-':
-        return text
-    months = {
-        'jan': 1, 'january': 1, 'feb': 2, 'february': 2, 'mar': 3, 'march': 3,
-        'apr': 4, 'april': 4, 'may': 5, 'jun': 6, 'june': 6, 'jul': 7, 'july': 7,
-        'aug': 8, 'august': 8, 'sep': 9, 'sept': 9, 'september': 9,
-        'oct': 10, 'october': 10, 'nov': 11, 'november': 11, 'dec': 12, 'december': 12,
-    }
-    parts = text.replace(',', ' ').replace('.', ' ').split()
-    if len(parts) >= 3 and parts[0].lower() in months and parts[1].isdigit() and parts[2].isdigit():
-        month = months[parts[0].lower()]
-        return f'{int(parts[2]):04d}-{month:02d}-{int(parts[1]):02d}'
-    return '2026-11-15'
+        base = text
+    else:
+        months = {
+            'jan': 1, 'january': 1, 'feb': 2, 'february': 2, 'mar': 3, 'march': 3,
+            'apr': 4, 'april': 4, 'may': 5, 'jun': 6, 'june': 6, 'jul': 7, 'july': 7,
+            'aug': 8, 'august': 8, 'sep': 9, 'sept': 9, 'september': 9,
+            'oct': 10, 'october': 10, 'nov': 11, 'november': 11, 'dec': 12, 'december': 12,
+        }
+        parts = text.replace(',', ' ').replace('.', ' ').split()
+        if len(parts) >= 3 and parts[0].lower() in months and parts[1].isdigit() and parts[2].isdigit():
+            month = months[parts[0].lower()]
+            base = f'{int(parts[2]):04d}-{month:02d}-{int(parts[1]):02d}'
+    return COPY_UPDATED if COPY_UPDATED > base else base
 
 
 def official_results_html(data: dict | None = None) -> str:
@@ -1459,16 +1461,25 @@ def live_html(data: dict | None = None) -> str:
     if final:
         updated = str(data.get('updated') or '').strip()
         status = 'Published result' + (f', updated {updated}' if updated else '') + '.'
+        note = (
+            'The Nov. 15, 2026 drawing set picks 1 through 7, and the simulator is locked to that order. '
+            'Picks 8 through 15 are still to be confirmed: the Oct. 28 release does not publish them, '
+            'Indiana and Washington both finished 28-16, '
+            'and the 2025 Atkins deal was announced as swap rights rather than a finished draft order.'
+        )
     else:
         status = 'Results will appear here after the Nov. 15, 2026 drawing. Picks 8 through 15 stay to be confirmed.'
+        note = (
+            'The lottery is drawn Nov. 15, 2026. Picks 1 through 7 appear here once the league announces the order, '
+            'and the simulator then locks to that order. '
+            'Picks 8 through 15 are to be confirmed: the Oct. 28 release does not publish them, Indiana and Washington both finished 28-16, '
+            'and the 2025 Atkins deal was announced as swap rights rather than a finished draft order.'
+        )
     return (
         '<section id="live-results"><h2 class="section-title">Lottery results</h2>'
         f'<p id="live-status">{e(status)}</p>'
         f'<ol id="live-order">{"".join(items)}</ol>'
-        '<p class="table-note">The lottery is drawn Nov. 15, 2026. Picks 1 through 7 appear here once the league announces the order, '
-        'and the simulator then locks to that order. '
-        'Picks 8 through 15 are to be confirmed: the Oct. 28 release does not publish them, Indiana and Washington both finished 28-16, '
-        'and the 2025 Atkins deal was announced as swap rights rather than a finished draft order.</p></section>'
+        f'<p class="table-note">{note}</p></section>'
     )
 
 
@@ -1492,10 +1503,8 @@ def page(rows: list[dict], cards: list[dict]) -> str:
         f'width="{HERO["width"]}" height="{HERO["height"]}" decoding="async" fetchpriority="high">'
         f'</picture><figcaption>{photo_credit(HERO)}</figcaption></figure>'
     )
-    stakes = (
-        '<p class="lead">The 2027 WNBA Draft Lottery is Sunday, Nov. 15, 2026, from 4:30 to 5:00 p.m. PT '
-        '(7:30 to 8:00 p.m. ET) on ESPN, after UConn vs. Louisville, and on TSN in Canada. '
-        'The draft itself is Monday, April 12, 2027.</p>'
+    drawn = final_lottery_picks(results)
+    context = (
         '<p>The Connecticut Sun played their last season in Connecticut in 2026 '
         'and will enter 2027 as the Houston Comets, after the WNBA and NBA approved the sale '
         'and relocation on May 13, 2026. Toronto just finished an 11-33 expansion debut. '
@@ -1503,11 +1512,33 @@ def page(rows: list[dict], cards: list[dict]) -> str:
         'eligible for the 2027 WNBA Draft because she turns 22 in the 2027 calendar year, '
         'and who is the No. 1 name on the consensus board this page uses.</p>'
     )
-    findings = (
-        f'<p>Houston and Toronto each have a {pct(hou["top2"], 1)}% top-two chance. '
-        f"Houston can't fall below No. 3, while Toronto drops to No. 4 {pct(tor['probs'][3], 1)}% of the time. "
-        f'Washington (from Chicago) has a {pct(was["top2"], 1)}% top-two chance and a {pct(top_n(was["probs"], 3), 1)}% top-three chance.</p>'
-    )
+    if drawn:
+        first = _brief_team(drawn[0])
+        second = _brief_team(drawn[1])
+        stakes = (
+            f'<p class="lead">The 2027 WNBA Draft Lottery was drawn Sunday, Nov. 15, 2026. '
+            f'{e(first)} won the No. 1 pick. {e(second)} got No. 2. '
+            'The draft itself is Monday, April 12, 2027.</p>'
+            + context
+        )
+        findings = (
+            f'<p>Before the Nov. 15 drawing, Houston and Toronto each had a {pct(hou["top2"], 1)}% top-two chance. '
+            f'{e(first)} won No. 1 and {e(second)} got No. 2. '
+            f"Houston could not fall below No. 3, while Toronto could drop to No. 4 {pct(tor['probs'][3], 1)}% of the time. "
+            f'Washington (from Chicago) had a {pct(was["top2"], 1)}% top-two chance and a {pct(top_n(was["probs"], 3), 1)}% top-three chance.</p>'
+        )
+    else:
+        stakes = (
+            '<p class="lead">The 2027 WNBA Draft Lottery is Sunday, Nov. 15, 2026, from 4:30 to 5:00 p.m. PT '
+            '(7:30 to 8:00 p.m. ET) on ESPN, after UConn vs. Louisville, and on TSN in Canada. '
+            'The draft itself is Monday, April 12, 2027.</p>'
+            + context
+        )
+        findings = (
+            f'<p>Houston and Toronto each have a {pct(hou["top2"], 1)}% top-two chance. '
+            f"Houston can't fall below No. 3, while Toronto drops to No. 4 {pct(tor['probs'][3], 1)}% of the time. "
+            f'Washington (from Chicago) has a {pct(was["top2"], 1)}% top-two chance and a {pct(top_n(was["probs"], 3), 1)}% top-three chance.</p>'
+        )
     credit = (
         '<p class="table-note" id="calculations">'
         "Calculations: Full Court Buckets, using the WNBA's published lottery allocations and drawing rules. "
@@ -1547,7 +1578,7 @@ def page(rows: list[dict], cards: list[dict]) -> str:
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/wnba/">WNBA</a><span aria-hidden="true">/</span><span>2027 Draft Lottery</span></nav>
 <article class="article"><div class="meta-row"><span class="cat">WNBA</span><span class="divider"></span><span>Full Court Buckets</span></div>
 <h1>{e(title)}</h1>
-<div class="byline-row"><a class="byline" href="/authors/ryan-moalemi/"><picture><source srcset="/images/authors/ryan-moalemi-photo-byline.webp" type="image/webp"><img src="/images/authors/ryan-moalemi-photo-byline.jpg?v=d51e90ea6c01" alt="Ryan Moalemi" width="80" height="80" decoding="async" loading="lazy"></picture><span>By Ryan Moalemi</span></a><time class="article-date" datetime="{PUBLISHED}">November 9, 2026</time></div>
+<div class="byline-row"><a class="byline" href="/authors/ryan-moalemi/"><picture><source srcset="/images/authors/ryan-moalemi-photo-byline.webp" type="image/webp"><img src="/images/authors/ryan-moalemi-photo-byline.jpg?v=d51e90ea6c01" alt="Ryan Moalemi" width="80" height="80" decoding="async" loading="lazy"></picture><span>By Ryan Moalemi</span></a><time class="article-date" datetime="{PUBLISHED}">November 9, 2026</time>{'<span class="byline-sep" aria-hidden="true">|</span><time class="article-date" datetime="2026-12-02">Updated Dec. 2, 2026</time>' if drawn else ''}</div>
 {hero_figure}
 {stakes}
 {official}

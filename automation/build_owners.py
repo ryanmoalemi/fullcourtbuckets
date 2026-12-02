@@ -21,6 +21,7 @@ import json
 import re
 import sys
 import zipfile
+from urllib.parse import quote
 from collections import Counter, OrderedDict
 from pathlib import Path
 
@@ -668,6 +669,32 @@ def facilities_section(data: dict) -> str:
               'Budgets are announcements, not spending, and the page shows no grand total across budgets, private funding and public support.</p>')
 
 
+def pending_sale_dd(data: dict, team: str) -> str:
+    """Reported Sparks sale. Not closed, so it stays out of the priced summaries."""
+    if team != 'Los Angeles Sparks':
+        return ''
+    row = next((r for r in data['transactions'] if r['transaction_id'] == 'txn-2026-los-angeles-sparks-pending'), None)
+    if not row:
+        return ''
+    sportico = src_link(row['amount_source_url'], row['event_source_type'], 'Sportico')
+    listing = src_link(
+        'https://nypost.com/2026/10/23/sports/dodgers-owner-mark-walter-looking-to-sell-sparks-after-lakers-fire-sale-report/',
+        'original journalism',
+        'New York Post',
+    )
+    bloomberg = src_link(
+        'https://news.bloomberglaw.com/mergers-and-acquisitions/walter-in-advanced-talks-to-sell-wnbas-sparks-for-750-million',
+        'original journalism',
+        'Bloomberg Law',
+    )
+    return (
+        '<dt>Pending sale</dt><dd>Mark Walter put the Sparks up for sale in October 2026'
+        f' ({listing}, citing Bloomberg). José E. Feliciano and Kwanza Jones are near a deal. '
+        f'{sportico} reported {money(row["amount_usd_m"])} on Nov. 19, 2026, corrected from $750 million. '
+        f'{bloomberg} reported $750 million the same day. Not closed, and not a league approval.</dd>'
+    )
+
+
 def profiles(data: dict) -> str:
     inv: dict = {}
     for r in data['investors']:
@@ -701,7 +728,8 @@ def profiles(data: dict) -> str:
             f'<dt>Current practice arrangement</dt><dd>{esc(o["practice_arrangement"])}</dd>'
             f'<dt>Documented entities</dt><dd>{ent_txt}</dd>'
             f'{governor}'
-            f'<dt>Public investors</dt><dd>{named} (<a href="?investors_q={esc(team.lower())}#investors">filter</a>)</dd>'
+            f'<dt>Public investors</dt><dd>{named} (<a href="?investors_q={quote(team.lower(), safe="")}#investors">filter</a>)</dd>'
+            f'{pending_sale_dd(data, team)}'
             f'<dt>NBA relationship</dt><dd>{esc(nba_short(o["nba_relationship_current"]))}</dd>'
             f'<dt>Valuation estimates</dt><dd>{v_txt}</dd>'
             f'<dt>Facility</dt><dd>{f_txt}</dd>'
@@ -1015,9 +1043,13 @@ def update_sitemap() -> None:
     path = ROOT / 'pages-sitemap.xml'
     text = path.read_text(encoding='utf-8')
     if f'<loc>{CANONICAL}</loc>' in text:
+        def keep_newer(match: re.Match) -> str:
+            current = match.group(2)
+            chosen = current if current > DATA_THROUGH else DATA_THROUGH
+            return f'{match.group(1)}{chosen}{match.group(3)}'
         bumped = re.sub(
-            rf'(<loc>{re.escape(CANONICAL)}</loc>\s*<lastmod>)\d{{4}}-\d{{2}}-\d{{2}}(</lastmod>)',
-            rf'\g<1>{DATA_THROUGH}\2',
+            rf'(<loc>{re.escape(CANONICAL)}</loc>\s*<lastmod>)(\d{{4}}-\d{{2}}-\d{{2}})(</lastmod>)',
+            keep_newer,
             text,
             count=1,
         )

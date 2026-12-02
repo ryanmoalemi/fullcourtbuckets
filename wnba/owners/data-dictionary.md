@@ -1,6 +1,7 @@
 # Data dictionary: FCB WNBA ownership dataset (v3)
 
 Data version: v3 · Data through: Nov 4, 2026 (PT) · License: CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Free to use and republish.
+Dec. 2, 2026: added the reported pending Los Angeles Sparks sale (not closed). Other rows were not rechecked that day.
 Nov 4, 2026: Cleveland's announced franchise is the Cleveland Sirens. Rock Entertainment Group's Aug. 4, 2026 release names the team and says it is owned and operated by Rock Entertainment Group and Chairman Dan Gilbert. Other rows were not rechecked that day. CPI target remains the January–September 2026 average.
 Source of truth: the CSVs in `data/wnba/owners/`. `automation/build_owners.py` generates every count, table and finding on the page from them; nothing on the page is typed in by hand.
 Corrections, media and data questions: ryan@fullcourtbuckets.com (general: hello@fullcourtbuckets.com).
@@ -48,7 +49,7 @@ League-level investors (the 2022 capital raise) are not in this file and never e
 ## entities.csv: documented legal entities (24 rows) · 14 fields
 entity_id · team · entity · documented_role (exactly what the record shows: issuer, buyer entity, lease tenant, foreign registration…) · jurisdiction_of_formation · registration_to_do_business (kept separate) · record_type · record_id · record_date · primary_source_url · status (found / not found) · last_verified_at · limitation (a registry entry is not proof of ownership or control) · notes.
 
-## transactions.csv: franchise transaction ledger (22 rows) · 27 fields
+## transactions.csv: franchise transaction ledger (23 rows) · 27 fields
 transaction_id (one per deal; announcement, approval and closing are milestone columns, not separate rows) · year · franchise (relocations shown as A -> B) · seller · buyer · transaction_type (control sale · control sale (with relocation) · expansion admission fee · bundled acquisition (with NBA team) · not a WNBA transaction (context)) · announcement_date · approval_date · closing_date · amount_usd_m (blank for bundles) · bundled_amount_usd_m · currency · amount_status (disclosed in filing · disclosed in seller release · reported · disputed · not disclosed in seller filing · not established from available sources · bundled; no WNBA allocation) · consideration_scope (cash/note/installments/total-commitment) · event_source_url / event_source_type (the document that establishes the deal) · amount_source_url (the document that establishes the number; often journalism) · cpi_series · cpi_source_period · cpi_source_value · cpi_target_period · cpi_target_value · amount_2026_usd_m · eligible_for_summaries · exclusion_reason · last_verified_at · notes.
 
 **Inflation.** Adjusted = nominal × target index ÷ source index. BLS CPI-U, U.S. city average, all items, NSA (CUUR0000SA0), from api.bls.gov on Oct 19, 2026. Source period = the deal year's annual average (matches BLS published averages 2002–2024). 2025 = 11-month average (no October 2025 index was published). Target = January–September 2026 average, 332.243 (latest month September 2026, 336.940). This measures purchasing power, not investor returns. Disputed and bundled amounts are excluded from summaries. Expansion fees and control sales are never combined in one statistic.
@@ -67,5 +68,5 @@ valuation_id · team · publisher · published_date · amount_usd_m · currency 
 ## owner_photos.csv: controlling-owner photos (one row per named controlling owner of an active team)
 photo_id · person · team_id · image_path (self-hosted 96x96 face crop) · display (photo / initials) · source_url (Wikimedia Commons file page) · title · author · license · license_url · identity_basis (Wikidata item whose image property names the file) · crop · retrieved. Photos are not covered by FCB's CC0 dedication; each keeps its own license. Initials are used where no openly licensed, face-visible photo was matched to the person.
 
-## sources.csv: source index (79 rows) · 7 fields
+## sources.csv: source index (84 rows) · 7 fields
 source_id · url · issuer · source_type · used_in · access_status (paywalled sources are flagged) · archive_url (empty: archive.org snapshots not yet captured).
