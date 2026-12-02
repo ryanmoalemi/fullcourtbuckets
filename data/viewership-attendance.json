@@ -55,7 +55,7 @@
       "away": "Indiana Fever",
       "venue": "Capital One Arena",
       "attendance": 20711,
-      "attendance_source": "http://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
+      "attendance_source": "https://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
       "attendance_source_date": "2024-09-27",
       "network": "",
       "viewers": null,
@@ -354,10 +354,10 @@
     {
       "season": 2024,
       "total_attendance": 2353735,
-      "attendance_source": "http://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
+      "attendance_source": "https://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
       "attendance_source_date": "2024-09-27",
       "avg_attendance": 9807,
-      "avg_attendance_source": "http://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
+      "avg_attendance_source": "https://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
       "avg_attendance_source_date": "2024-09-27",
       "finals_matchup": "Liberty def. Lynx",
       "finals_games": 5,
@@ -374,7 +374,7 @@
     {
       "season": 2023,
       "avg_attendance": 6615,
-      "avg_attendance_source": "http://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
+      "avg_attendance_source": "https://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
       "avg_attendance_source_date": "2024-09-27",
       "finals_matchup": "Aces def. Liberty",
       "finals_games": 4,
@@ -407,7 +407,7 @@
       "home_team": "Indiana Fever",
       "home_attendance": 340715,
       "home_note": "2024 record, since passed",
-      "home_attendance_source": "http://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
+      "home_attendance_source": "https://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
       "home_attendance_source_date": "2024-09-27"
     },
     {
@@ -416,7 +416,7 @@
       "home_attendance": 250565,
       "home_games": 16,
       "home_note": "previous record",
-      "home_attendance_source": "http://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
+      "home_attendance_source": "https://www.wnba.com/news/wnba-delivers-record-setting-2024-season",
       "home_attendance_source_date": "2024-09-27"
     },
     {

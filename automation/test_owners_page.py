@@ -99,6 +99,19 @@ class OwnersPageTests(unittest.TestCase):
                 for host in ('cnbc.com', 'forbes.com', 'www.sportico.com'):
                     self.assertNotIn(host, url, row)
 
+    def test_investor_filters_are_encoded_and_the_sparks_sale_is_pending(self):
+        hrefs = re.findall(r'href="(\?investors_q=[^"]+)"', self.html)
+        self.assertEqual(len(hrefs), 15)
+        for href in hrefs:
+            self.assertNotIn(' ', href, href)
+            self.assertIn('%20', href, href)
+        self.assertIn('id="txn-2026-los-angeles-sparks-pending"', self.html)
+        self.assertIn('Pending sale', self.html)
+        self.assertIn('$705M', self.html)
+        self.assertIn('$750 million', self.html)
+        self.assertIn('sportico.com/business/team-sales/2026/wnba-los-angeles-sparks-sale', self.html)
+        self.assertIn('news.bloomberglaw.com/mergers-and-acquisitions/walter-in-advanced-talks', self.html)
+
     def test_counts_come_from_the_data(self):
         active = [r for r in self.data['ownership'] if r['scope'].startswith('active')]
         self.assertIn(f'facility projects for all {len(active)} teams', self.html)

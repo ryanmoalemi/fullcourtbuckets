@@ -676,18 +676,23 @@ def fetch_playoff_teams(years: range | list[int]) -> dict:
 def _joined_team(options: list[dict], table: dict) -> dict | None:
     """One label for a row that adds several stints together."""
     names = []
+    abbrs = []
     for item in options:
         team = team_for_slug(item.get("team_slug"), table)
         name = str((team or {}).get("full_name") or "").strip()
+        abbr = str((team or {}).get("abbreviation") or "").strip()
         if name and name not in names:
             names.append(name)
+        if abbr and abbr not in abbrs:
+            abbrs.append(abbr)
     if len(names) < 2:
         return None
     if len(names) == 2:
         label = f"{names[0]} and {names[1]}"
     else:
         label = ", ".join(names[:-1]) + ", and " + names[-1]
-    return {"id": None, "full_name": label, "abbreviation": None, "city": None, "name": label, "conference": None}
+    tag = "/".join(abbrs) if len(abbrs) >= 2 else None
+    return {"id": None, "full_name": label, "abbreviation": tag, "city": None, "name": label, "conference": None}
 
 
 def select_team(row: dict, stints: list[dict], table: dict):

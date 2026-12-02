@@ -89,6 +89,10 @@ class ViewershipPageTests(unittest.TestCase):
         self.assertIn('https://www.sportsmediawatch.com/sports-ratings-tracker/', page)
         self.assertIn('semifinals Game 2', page)
         self.assertIn(viewership.links.BYLINE_HTML, page)
+        how = page.split('class="how-made"', 1)[1].split('</p>', 1)[0]
+        self.assertIn('<a href="/authors/ryan-moalemi/">Ryan Moalemi</a>', how)
+        self.assertNotIn('&lt;a href=', how)
+        self.assertNotIn('http://www.wnba.com/news/wnba-delivers-record-setting-2024-season', page)
         self.assertIn('id="viewership"', page)
         self.assertIn('How many people watched the WNBA Finals?', page)
         self.assertIn('The 2026 Finals averaged 1.88 million viewers across seven games, the most since 1999.', page)

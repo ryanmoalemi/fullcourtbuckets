@@ -595,6 +595,11 @@ def build(root: Path) -> None:
     html = seo_meta.apply_rel(site_nav.apply_now_bar(site_nav.ensure_icons(render_page(root, payload))), '/wnba/viewership-attendance/', root)
     import breadcrumbs
     html = breadcrumbs.fix(html, '/wnba/viewership-attendance/', root)
+    html = site_nav.ensure_assets(html)
+    import social_meta
+    html = social_meta.social_block(
+        html, social_meta.default_image_url(), social_meta.DEFAULT_ALT, social_meta.W, social_meta.H,
+    )
     page.write_text(html, encoding='utf-8')
     write_csv(page.parent / CSV_NAME, csv_rows(payload))
     write_downloads(page.parent, payload)

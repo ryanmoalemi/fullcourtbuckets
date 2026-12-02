@@ -287,6 +287,31 @@ def tag_text(r: dict) -> str:
     return note[:1].upper() + note[1:] if wants_to_show(r) else 'Shows WNBA games'
 
 
+# Confirmed dead on Dec. 2, 2026. Kept in the CSV as the original source, not as a link.
+OFFLINE_URLS = {
+    'https://dream.wnba.com/playoff-finals-watch-parties',
+    'https://www.minneapolis.org/calendar/minnesota-lynx-watch-party',
+    'http://threesheetscraftbeer.com',
+    'https://threesheetscraftbeer.com',
+}
+# The certificate presented for this host does not match the domain.
+SSL_MISMATCH_URLS = {
+    'http://harmonicbrewing.com',
+    'https://harmonicbrewing.com',
+    'http://www.harmonicbrewing.com',
+    'https://www.harmonicbrewing.com',
+}
+
+
+def url_problem(url: str) -> str:
+    key = (url or '').strip().rstrip('/')
+    if key in OFFLINE_URLS:
+        return 'offline'
+    if key in SSL_MISMATCH_URLS:
+        return 'ssl'
+    return ''
+
+
 def event_only(r: dict) -> bool:
     """A confirmation that names a Finals or single-game party, not the season."""
     note = (r.get('games_note') or '').casefold()
@@ -304,6 +329,9 @@ def verification(r: dict) -> str:
         line = f'Confirmed with staff on {human(r["verification_date"])}'
         text = f'{line}. Shows {esc(note)}.' if note else line
         return text + suffix
+    if url_problem(r.get('source_url') or '') == 'offline':
+        return (f'Source: {esc(r["source_name"])} (that page was offline on Dec. 2, 2026, so it is not linked)'
+                f' (accessed {human(r["verification_date"])})') + suffix
     return (f'Source: <a href="{esc(r["source_url"])}" rel="nofollow noopener" target="_blank">{esc(r["source_name"])}</a>'
             f' (accessed {human(r["verification_date"])})') + suffix
 
@@ -330,8 +358,16 @@ def row_html(r: dict) -> str:
     btns = []
     if r.get('directions'):
         btns.append(f'<a class="btn" href="{esc(r["directions"])}" rel="nofollow noopener" target="_blank">Directions</a>')
-    if r.get('website'):
-        btns.append(f'<a class="btn" href="{esc(r["website"])}" rel="nofollow noopener" target="_blank">Website</a>')
+    site_note = ''
+    website = (r.get('website') or '').strip()
+    problem = url_problem(website)
+    if website and not problem:
+        btns.append(f'<a class="btn" href="{esc(website)}" rel="nofollow noopener" target="_blank">Website</a>')
+    elif problem == 'offline':
+        site_note = '<p class="ww-ver">The venue website was offline on Dec. 2, 2026, so it is not linked.</p>'
+    elif problem == 'ssl':
+        site_note = ('<p class="ww-ver">The venue site harmonicbrewing.com is not linked. '
+                     'Its certificate did not match the domain when checked Dec. 2, 2026.</p>')
     if r.get('phone'):
         btns.append(f'<a class="btn" href="tel:{tel(r["phone"])}">Call</a>')
     area = ', '.join(x for x in (r['street'], r['city'], r['state']) if x)
@@ -344,7 +380,7 @@ def row_html(r: dict) -> str:
             f'data-state="{esc(state_name)}" data-check="{check}" data-q="{esc(hay)}">'
             + logo_html(r, color) +
             f'<div class="ww-body"><p class="ww-name">{esc(r["name"])}</p><p class="ww-loc">{esc(area)}</p>{team}'
-            f'<p class="ww-tag">{esc(tag_text(r))}</p><p class="ww-ver">{verification(r)}</p>{quote_html(r)}'
+            f'<p class="ww-tag">{esc(tag_text(r))}</p><p class="ww-ver">{verification(r)}</p>{site_note}{quote_html(r)}'
             f'<div class="ww-btns">{"".join(btns)}</div></div></li>')
 
 
@@ -557,7 +593,7 @@ def render(rows: list[dict]) -> str:
         '<li><a href="https://valkyries.wnba.com/bar-network" rel="noopener" target="_blank">Golden State Valkyries Bar Network</a>, '
         '<a href="https://storm.wnba.com/bar-league" rel="noopener" target="_blank">Seattle Storm Bar League</a>, '
         '<a href="https://liberty.wnba.com/bar-network" rel="noopener" target="_blank">New York Liberty Bar Network</a>, '
-        '<a href="https://dream.wnba.com/playoff-finals-watch-parties" rel="noopener" target="_blank">Atlanta Dream Finals Watch Parties</a>, '
+        'Atlanta Dream Finals Watch Parties (the team page was offline on Dec. 2, 2026, so it is not linked), '
         '<a href="https://go.feverbasketball.com/barnetwork" rel="noopener" target="_blank">Indiana Fever Bar Network</a> '
         "(all accessed Oct 19, 2026), plus each venue's own website and the local reports named on each listing.</li></ul>"
         f'<h2 id="faq">FAQ</h2>{faq}'
@@ -620,7 +656,13 @@ def main() -> None:
         current = PAGE_PATH.read_text(encoding='utf-8').count('class="ww-row"')
         refuse_venue_drop(current, len(rows))
     write_data(rows)
-    write_if_changed(PAGE_PATH, render(rows))
+    import site_nav
+    import social_meta
+    page_html = site_nav.ensure_assets(render(rows))
+    page_html = social_meta.social_block(
+        page_html, social_meta.default_image_url(), social_meta.DEFAULT_ALT, social_meta.W, social_meta.H,
+    )
+    write_if_changed(PAGE_PATH, page_html)
     write_og_image(stats(rows))
     write_if_changed(PAGE_DIR / CSV_NAME, DATA.read_text(encoding='utf-8'))
     update_sitemaps()
