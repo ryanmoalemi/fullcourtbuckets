@@ -66,7 +66,69 @@
       "stl": 0.89,
       "blk": 0.48,
       "turnover": 1.56,
-      "pts": 10.96
+      "pts": 10.96,
+      "team_stints": [
+        {
+          "team_slug": "connecticut-sun",
+          "team": {
+            "id": 2,
+            "full_name": "Connecticut Sun",
+            "abbreviation": "CON",
+            "city": "Connecticut",
+            "name": "Sun",
+            "conference": "Eastern Conference"
+          },
+          "games_played": 20,
+          "min": 23.2,
+          "fgm": 4.6,
+          "fga": 10.8,
+          "fg_pct": 42.1,
+          "fg3m": 1,
+          "fg3a": 3.4,
+          "fg3_pct": 28.4,
+          "ftm": 1.5,
+          "fta": 2.4,
+          "ft_pct": 62.5,
+          "oreb": 2.7,
+          "dreb": 6.3,
+          "reb": 8.9,
+          "ast": 1.7,
+          "stl": 1,
+          "blk": 0.5,
+          "turnover": 1.7,
+          "pts": 11.6
+        },
+        {
+          "team_slug": "toronto-tempo",
+          "team": {
+            "id": 30,
+            "full_name": "Toronto Tempo",
+            "abbreviation": "TOR",
+            "city": "Toronto",
+            "name": "Tempo",
+            "conference": null
+          },
+          "games_played": 7,
+          "min": 19.4,
+          "fgm": 3.3,
+          "fga": 7.7,
+          "fg_pct": 42.6,
+          "fg3m": 0.6,
+          "fg3a": 2.4,
+          "fg3_pct": 23.5,
+          "ftm": 2.1,
+          "fta": 3.1,
+          "ft_pct": 68.2,
+          "oreb": 2.3,
+          "dreb": 4.3,
+          "reb": 6.6,
+          "ast": 0.9,
+          "stl": 0.7,
+          "blk": 0.6,
+          "turnover": 1.1,
+          "pts": 9.3
+        }
+      ]
     },
     {
       "player_id": 757,
@@ -109,6 +171,7 @@
     "Team stints and aggregate rows must never be summed together.",
     "A season row uses the club from that season when games played matches one stint.",
     "Not listed active does not establish retirement, a trade, or free agency.",
-    "News and confirmed transaction feeds are not included in this API integration."
+    "News and confirmed transaction feeds are not included in this API integration.",
+    "The 2026 regular-season line is a combined total. team_stints lists each club from the season-teams file."
   ]
 }
