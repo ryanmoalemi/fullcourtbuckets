@@ -3,6 +3,7 @@ title: "Wings and Tempo each send 6 players to Unrivaled Season 3 rosters"
 seo_title: "Unrivaled Season 3 rosters: Wings and Tempo send 6"
 slug: unrivaled-season-3-rosters
 date: 2026-11-05
+updated: 2026-12-02
 category: news
 description: "Unrivaled Season 3 rosters: 48 players, eight clubs. The Wings and Tempo each have 6. The champion Valkyries have 5, on five clubs."
 tags:
@@ -162,7 +163,8 @@ Who might be a free agent after 2026 is in [2027 free agents](/news/wnba-free-ag
 
 ## Arenas on the schedule
 
-The [schedule page](https://www.unrivaled.basketball/schedule) on Nov. 5 listed dates and buildings. The club names were blank. The Nov. 4 release says the matchups come out Nov. 6.
+The [schedule page](https://www.unrivaled.basketball/schedule) on Nov. 5 listed dates and buildings. The club names were blank. The Nov. 4 release says the matchups come out Nov. 6. On Dec. 2, 2026 that page named both clubs and an Eastern tip time on 56 games. Four March 5 games are labeled "tip time to be set." The place column is the text on the ticket label above those games. Feb. 18, Feb. 19 and Feb. 20 are still listed on the page as a bracket to be announced, so they are not in this table.
+
 
 | Arena | City | First date listed |
 | --- | --- | --- |
@@ -177,6 +179,70 @@ The [schedule page](https://www.unrivaled.basketball/schedule) on Nov. 5 listed 
 | Xfinity Mobile Arena | Philadelphia | Feb. 15, 2027 |
 
 Source: the Unrivaled schedule page, checked Nov. 5, 2026. The last date on that page is March 5, 2027, at Sephora Arena. Data through Nov. 5, 2026. Methods: one row per arena, the first date the page lists for it.
+
+## Matchups named on Dec. 2
+
+| Date | Place on the schedule page | Game | Tip |
+| --- | --- | --- | --- |
+| Jan. 8, 2027 | Boston | Phantom vs Mist | 7:00 PM ET |
+| Jan. 8, 2027 | Boston | Vinyl vs Breeze | 8:30 PM ET |
+| Jan. 8, 2027 | Los Angeles | Rose vs Lunar Owls | 10:00 PM ET |
+| Jan. 8, 2027 | Los Angeles | Hive vs Laces | 11:30 PM ET |
+| Jan. 11, 2027 | Detroit | Mist vs Breeze | 7:00 PM ET |
+| Jan. 11, 2027 | Detroit | Vinyl vs Phantom | 8:30 PM ET |
+| Jan. 11, 2027 | San Francisco | Hive vs Rose | 10:00 PM ET |
+| Jan. 11, 2027 | San Francisco | Laces vs Lunar Owls | 11:30 PM ET |
+| Jan. 19, 2027 | Sephora Arena | Vinyl vs Mist | 7:30 PM ET |
+| Jan. 19, 2027 | Sephora Arena | Lunar Owls vs Hive | 9:00 PM ET |
+| Jan. 20, 2027 | Sephora Arena | Rose vs Laces | 7:30 PM ET |
+| Jan. 20, 2027 | Sephora Arena | Breeze vs Phantom | 9:00 PM ET |
+| Jan. 22, 2027 | New York | Lunar Owls vs Breeze | 7:30 PM ET |
+| Jan. 22, 2027 | New York | Hive vs Mist | 9:00 PM ET |
+| Jan. 23, 2027 | Sephora Arena | Laces vs Vinyl | 8:00 PM ET |
+| Jan. 23, 2027 | Sephora Arena | Rose vs Phantom | 9:30 PM ET |
+| Jan. 24, 2027 | Minny | Mist vs Lunar Owls | 2:00 PM ET |
+| Jan. 24, 2027 | Minny | Breeze vs Hive | 3:30 PM ET |
+| Jan. 26, 2027 | Sephora Arena | Phantom vs Laces | 7:30 PM ET |
+| Jan. 26, 2027 | Sephora Arena | Rose vs Vinyl | 9:00 PM ET |
+| Jan. 29, 2027 | Sephora Arena | Hive vs Vinyl | 7:30 PM ET |
+| Jan. 29, 2027 | Sephora Arena | Lunar Owls vs Phantom | 9:00 PM ET |
+| Jan. 30, 2027 | Sephora Arena | Laces vs Mist | 8:00 PM ET |
+| Jan. 30, 2027 | Sephora Arena | Breeze vs Rose | 9:30 PM ET |
+| Jan. 31, 2027 | Sephora Arena | Phantom vs Hive | 8:00 PM ET |
+| Jan. 31, 2027 | Sephora Arena | Vinyl vs Lunar Owls | 9:30 PM ET |
+| Feb. 1, 2027 | Sephora Arena | Laces vs Breeze | 7:30 PM ET |
+| Feb. 1, 2027 | Sephora Arena | Rose vs Mist | 9:00 PM ET |
+| Feb. 5, 2027 | Sephora Arena | Laces vs Hive | 7:30 PM ET |
+| Feb. 5, 2027 | Sephora Arena | Breeze vs Lunar Owls | 9:00 PM ET |
+| Feb. 6, 2027 | Sephora Arena | Mist vs Vinyl | 8:00 PM ET |
+| Feb. 6, 2027 | Sephora Arena | Phantom vs Rose | 9:30 PM ET |
+| Feb. 7, 2027 | Sephora Arena | Hive vs Breeze | 8:00 PM ET |
+| Feb. 7, 2027 | Sephora Arena | Lunar Owls vs Laces | 9:30 PM ET |
+| Feb. 8, 2027 | Sephora Arena | Mist vs Phantom | 7:30 PM ET |
+| Feb. 8, 2027 | Sephora Arena | Vinyl vs Rose | 9:00 PM ET |
+| Feb. 12, 2027 | Houston | Phantom vs Breeze | 7:30 PM ET |
+| Feb. 12, 2027 | Houston | Vinyl vs Laces | 9:00 PM ET |
+| Feb. 13, 2027 | Sephora Arena | Rose vs Hive | 8:00 PM ET |
+| Feb. 13, 2027 | Sephora Arena | Lunar Owls vs Mist | 9:30 PM ET |
+| Feb. 15, 2027 | Philly | Phantom vs Vinyl | 7:30 PM ET |
+| Feb. 15, 2027 | Philly | Breeze vs Laces | 9:00 PM ET |
+| Feb. 23, 2027 | Sephora Arena | Lunar Owls vs Rose | 8:00 PM ET |
+| Feb. 23, 2027 | Sephora Arena | Mist vs Hive | 9:30 PM ET |
+| Feb. 26, 2027 | Sephora Arena | Phantom vs Lunar Owls | 7:30 PM ET |
+| Feb. 26, 2027 | Sephora Arena | Vinyl vs Hive | 9:00 PM ET |
+| Feb. 27, 2027 | Sephora Arena | Laces vs Rose | 5:00 PM ET |
+| Feb. 27, 2027 | Sephora Arena | Breeze vs Mist | 6:30 PM ET |
+| Feb. 28, 2027 | Sephora Arena | Lunar Owls vs Vinyl | 8:00 PM ET |
+| Feb. 28, 2027 | Sephora Arena | Hive vs Phantom | 9:30 PM ET |
+| Mar. 1, 2027 | Sephora Arena | Rose vs Breeze | 7:30 PM ET |
+| Mar. 1, 2027 | Sephora Arena | Mist vs Laces | 9:00 PM ET |
+| Mar. 5, 2027 | Session 2 | Breeze vs Vinyl | tip time to be set |
+| Mar. 5, 2027 | Session 2 | Hive vs Lunar Owls | tip time to be set |
+| Mar. 5, 2027 | Session 2 | Laces vs Phantom | tip time to be set |
+| Mar. 5, 2027 | Session 2 | Mist vs Rose | tip time to be set |
+
+Source: aria-labels on the [Unrivaled schedule page](https://www.unrivaled.basketball/schedule), checked Dec. 2, 2026. One row per game label that names both clubs. Tip times are Eastern, as labeled. The download is [unrivaled-season-3-schedule.csv](/news/unrivaled-season-3-rosters/data/unrivaled-season-3-schedule.csv). Data through Dec. 2, 2026.
+
 
 The Sept. 8 [Boston announcement](https://www.unrivaled.basketball/news/unrivaled-to-open-season-three-in-boston-on-january-8-6ic6iuiz7d5k) and the Oct. 1 [Los Angeles announcement](https://www.unrivaled.basketball/news/unrivaled-announces-first-ever-los-angeles-tour-stop-on-season-threes-opening-night-ihtnxr8jg4kc) both put the games on TNT, truTV and HBO Max.
 
