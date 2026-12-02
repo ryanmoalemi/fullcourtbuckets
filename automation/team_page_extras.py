@@ -150,17 +150,30 @@ def lead_html(root, slot: dict, standing: dict | None, count: int) -> str:
 
 
 SUN_SALE_URL = 'https://www.wnba.com/news/wnba-nba-approve-connecticut-sun-sale'
+LOTTERY_URL = 'https://www.wnba.com/news/2027-draft-lottery-results'
+DREAM_ARENA_URL = 'https://www.wnba.com/news/atlanta-dream-announces-multi-year-agreement-to-play-all-home-games-at-state-farm-arena'
 _KEY_FACT_RE = re.compile(r'<p class="team-key-fact">.*?</p>', re.S)
 
 
 def key_fact_html(slot: dict) -> str:
     """One-line franchise fact under the lead. Empty for teams that do not need one."""
-    if (slot or {}).get('slug') != 'connecticut-sun':
-        return ''
-    return (
-        '<p class="team-key-fact">The franchise plays as the Houston Comets starting in 2027, per the '
-        f'<a href="{esc(SUN_SALE_URL)}" target="_blank" rel="noopener">WNBA and NBA sale approval of May 13, 2026</a>.</p>'
-    )
+    slug = (slot or {}).get('slug')
+    if slug == 'connecticut-sun':
+        return (
+            '<p class="team-key-fact">The '
+            f'<a href="{esc(SUN_SALE_URL)}" target="_blank" rel="noopener">May 13, 2026 WNBA and NBA approval</a> '
+            'says the franchise relocates to Houston for the 2027 season. The '
+            f'<a href="{esc(LOTTERY_URL)}" target="_blank" rel="noopener">Nov. 15, 2026 draft lottery release</a> '
+            'calls that club the Houston Comets and gives it the No. 2 pick.</p>'
+        )
+    if slug == 'atlanta-dream':
+        return (
+            '<p class="team-key-fact">The '
+            f'<a href="{esc(DREAM_ARENA_URL)}" target="_blank" rel="noopener">Oct. 6, 2026 Dream release</a> '
+            'says that in 2027 each team plays 50 regular-season games and the Dream plays all 25 home games at State Farm Arena. '
+            'Gateway Center Arena is the 2026 home arena.</p>'
+        )
+    return ''
 
 
 def apply_key_fact(page: str, slot: dict) -> str:
