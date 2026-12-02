@@ -1,0 +1,100 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Audi Crooks outscored and outshot every recent No. 1 pick at the same stage of college, and the 2027 mocks barely list her",
+  "url_path": "/news/2027-wnba-draft-per40-comparison/",
+  "files": [
+    "news/2027-wnba-draft-per40-comparison/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Every rate is from the Dec. 1, 2026 Sports-Reference snapshot in the research package. School cross-checks, the one-minute gaps, and the one-game-ahead official totals are stated. No number was added outside that package."
+      },
+      {
+        "name": "Information gain",
+        "score": 9,
+        "max": 10,
+        "reason": "Puts 16 prospects next to every No. 1 pick since 2012 at the same eligibility year. Crooks' 35.8 and 68.0 in 2025-26, Hidalgo's 6.2 steals per 40, and the career true-shooting ranks are not in the mocks."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Six tables, CSVs, and a data dictionary a reporter can re-run. The underlying recount was done in the research package, not re-fetched on this page."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The comparison is the story. The mocks are only the column that shows where the boards disagree with the rates."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline linked to Ryan's author page. No draft-night reporting and no new interview."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result in the first lines, full-season table first, small-sample table labeled, career shooting, the No. 1 benchmark, then the mocks."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 1 cutoff, the minute mismatches, the games the official sites were ahead, eligibility caveats, CC BY-SA photo credit, CC0 data."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. 2026-27 lines stay labeled as 7 to 10 games."
+      },
+      {
+        "name": "Trust and safety",
+        "score": 9,
+        "max": 10,
+        "reason": "Stats credited to Sports-Reference and the school pages that were checked. No ESPN stats credit. Crooks is identified as a center when she is set next to the No. 1 picks."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "The close says what the tables do not say. Mostly data-led copy."
+      }
+    ],
+    "info_gain": "Crooks 2025-26: 35.8 points per 40 and 68.0% true shooting, the only prospect of 16 above the No. 1 median on both, in 1 of 8 mocks. Hidalgo 6.2 steals per 40. Watkins career true shooting 53.7%, below all 15 No. 1 picks through three seasons, after missing 2025-26 with a torn ACL.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:WBB-IowaState-CentralCollege-2024.jpg",
+      "author": "Jar-Lar",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:WBB-IowaState-CentralCollege-2024.jpg",
+      "note": "Already in the repo as images/articles/wnba-draft-lottery-2027/audi-crooks.webp. Cropped to 16:9 from the top of that file so the head stays in frame. Caption says Iowa State, 2024, not her 2026-27 Oklahoma State season."
+    }
+  ],
+  "unique": [
+    "Crooks, Iowa State 2025-26: 35.8 points per 40, 68.0% true shooting, 894 minutes. Only prospect of 16 above the No. 1 median on both. 1 of 8 mocks, USA Today No. 14, not in Tankathon's top 20",
+    "Clark's 2022-23 year-3 line was 32.3 points per 40. Griner's 2011-12 year-3 true shooting was 65.9%. Across 57 No. 1-pick college seasons, only Clark's 2023-24 (36.3) topped Crooks' scoring rate",
+    "Hidalgo 6.2 steals per 40 (202 steals in 1,307 minutes). Fulwiley 5.0. Cooper 4.1. No No. 1 pick in these 15 drafts topped 3.5. Fudd's 3.5 is the high",
+    "Watkins, who missed 2025-26 with a torn ACL: 32.4 points and 4.5 steals per 40 in 8 games and 232 minutes, 56.5% true shooting, 12th of 16. Career true shooting 53.7%, below all 15 No. 1 picks through three seasons (Plum 55.3% was the low)",
+    "Booker career true shooting 54.9% through four seasons, below all 12 No. 1 picks who played a fourth season (Howard 56.2% was the low). Williams 2026-27: 69.3% true shooting and 66.8% effective field goal rate in 9 games and 277 minutes, above Stewart's 2015-16 full season"
+  ],
+  "unverified": [
+    "2026-27 rows are the Dec. 1 snapshot. Oklahoma State was one game ahead for Crooks (about 29.6 points per 40 on the official totals). Maryland was one game ahead for Okananwa. Re-pull before publish day",
+    "Birth dates for Tessa Johnson, S'Mya Nichols, Kymora Johnson, Khamil Pierre and Taliah Scott were not verified. Eligibility for them rests on class year",
+    "Notre Dame, LSU, South Carolina, Virginia and Kentucky official pages did not render, so those 2026-27 rows are Sports-Reference only",
+    "Per-40 is not pace-adjusted. The benchmark runs from 2008-09 through 2025-26"
+  ]
+}
