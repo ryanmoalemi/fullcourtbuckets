@@ -1,0 +1,108 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Jaz Shelley is scoring like last spring's WNBA camp signees",
+  "url_path": "/news/sandy-brondello-wnbl-wnba-prospects/",
+  "files": [
+    "news/sandy-brondello-wnbl-wnba-prospects/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "WNBL27 and WNBL26 lines rebuilt from official game-centre box scores (40 completed WNBL27 games through Dec. 1). Quotes checked against the WNBL post and Basketball Australia's Dec. 1 transcript. Lehmann's age checked on FIBA and Adelaide's signing note, so the teen total is a tie at 86, not a lead. Wilson's 91 rebounds in 20 games are shown as 4.6 per game."
+      },
+      {
+        "name": "Information gain",
+        "score": 9,
+        "max": 10,
+        "reason": "Not on the quote posts: Shelley's 42.4 to 56.9 true shooting against the four 2026 camp signees' WNBL26 regular-season marks, Bourne's drop, Ryan's 86 points tying the other teenagers, and the Nov. 30 averages that match earlier cuts of the same box scores."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Own box-score totals, season ranks for 65 players, custom chart, CSV and data dictionary. No first-hand interview and no own photos."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the camp-signee comparison and the teen scoring total, not a rewrite of the WNBL clip."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline linked to Ryan's author page. FCB has WNBL player pages and two prior WNBL stories. No WNBL beat history."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Answer in the first two lines, comparison table first, chart under it, headshots, short sections, where to watch."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Standard how-made note, methods and data-through dates, Left off section, CC BY-SA photo credits, CC0 data."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Result-led sentence-case headline, no em dashes, no filler, plain voice."
+      },
+      {
+        "name": "Trust and safety",
+        "score": 9,
+        "max": 10,
+        "reason": "No ESPN or stats API credit. Stats credited to WNBL box scores, totaled by Full Court Buckets. The April camp averages are explained, not called wrong."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "Clear Our read. Mostly data-led copy."
+      }
+    ],
+    "info_gain": "Shelley WNBL26 regular season 42.4 TS% and 14.9 pts/40 to WNBL27 56.9 and 20.1, above three of four 2026 camp signees' WNBL26 marks; Bourne 60.0/20.6 to 50.1/18.8; Ryan 86 points, tied with other teenagers once Lehmann's 3 are included.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Jaz_Shelley_2024.jpg",
+      "author": "John Mac (John McClellan)",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jaz_Shelley_2024.jpg",
+      "note": "Nebraska vs Minnesota, Jan. 14, 2024. Lead crop. Caption says it is from her college days."
+    },
+    {
+      "file": "File:Isabelle_Bourne_34_Australia_20260906_(2).JPG",
+      "author": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Isabelle_Bourne_34_Australia_20260906_(2).JPG",
+      "note": "Australia, Sept. 6, 2026. In-body photo."
+    }
+  ],
+  "unique": [
+    "Shelley: WNBL26 regular season 42.4 TS%, 14.9 pts/40; WNBL27 56.9 TS%, 20.1 pts/40, 27-72 from three",
+    "That WNBL27 mark is above Maley (18.2/49.8), Wilson (18.6/56.2) and Rocci (19.7/54.4). Sowah was 21.9/57.7",
+    "Bourne: WNBL26 regular season 60.0 TS% and 20.6 pts/40, then WNBL27 50.1 and 18.8, 38-68 on twos",
+    "Ryan, born 2009-03-31: 86 points in 7 games. Other teenagers with a feed birth date have 83. Lehmann (FIBA June 11, 2007) has 3, so the other teenagers tie Ryan at 86",
+    "40 completed WNBL27 games through Dec. 1, 2026, not 41. WNBL26 regular season stops before the Feb. 14, 2026 semifinals"
+  ],
+  "unverified": [
+    "Video view count on the Nov. 30 WNBL post was not in the public metrics, so it is not used",
+    "Bourne's 2023 draft status had no league, school or team release, so it is not stated",
+    "Per-game starting lineups are not a field on the box-score rows. Ryan's 3 starts are the season total",
+    "Millicent McCarthy and Mia Harvey have no birth date in the WNBL feed. They scored 0, so their ages are not guessed",
+    "google-quality-scorecard and trusted-source-page-check skills were not available. Scores use the same categories as review/madina-okot-isobel-borlase-wnbl-stats.json"
+  ]
+}

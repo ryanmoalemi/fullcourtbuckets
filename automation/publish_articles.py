@@ -316,6 +316,7 @@ OPEN_RE = re.compile(r'^!open:\s*([a-z][a-z0-9-]*)\s*$')
 CLOSE_RE = re.compile(r'^!close:\s*$')
 ODD_RE = re.compile(r'^!odd:\s*(.+)$')
 _PLAYER_CELL_RE = re.compile(r'<a class="inline-link" href="(/wnba/([a-z0-9-]+)/)"')
+_WNBL_CELL_RE = re.compile(r'<a class="inline-link" href="(/wnbl/players/([a-z0-9-]+)/)"')
 _NON_PLAYER_SLUGS = frozenset({
     'teams', 'assets', 'couples', 'viewership-attendance', 'team-revenue',
     'owners', 'where-to-watch', 'finals', 'data',
@@ -389,12 +390,31 @@ def face_html(slug: str) -> str:
     )
 
 
+def wnbl_face_html(slug: str) -> str:
+    """Circle headshot from the WNBL player page, when that file is in the repo."""
+    if not slug:
+        return ''
+    rel = f'/images/wnbl/players/{slug}.webp'
+    if not (ROOT / rel.lstrip('/')).is_file():
+        return ''
+    return (
+        f'<img class="roster-face" src="{esc(rel)}" alt="" width="32" height="32" '
+        f'loading="lazy" decoding="async">'
+    )
+
+
 def decorate_player_cells(table: str) -> str:
     """Put the licensed headshot immediately before each player-page link in a table."""
     def repl(match: re.Match) -> str:
         face = face_html(match.group(2))
         return (face + match.group(0)) if face else match.group(0)
-    return _PLAYER_CELL_RE.sub(repl, table)
+
+    def repl_wnbl(match: re.Match) -> str:
+        face = wnbl_face_html(match.group(2))
+        return (face + match.group(0)) if face else match.group(0)
+
+    table = _PLAYER_CELL_RE.sub(repl, table)
+    return _WNBL_CELL_RE.sub(repl_wnbl, table)
 
 
 def player_card_html(parts: list) -> str:
