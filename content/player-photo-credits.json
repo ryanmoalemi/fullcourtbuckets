@@ -3517,6 +3517,44 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "cropped, background removed",
       "qa": "pass 2026-11-11: edges checked at 200% on dark and light backgrounds"
+    },
+    "brittany-boyd-jones": {
+      "author": "Danny Karwoski",
+      "file_url": "https://commons.wikimedia.org/wiki/File:Brittany_Boyd_at_2_August_2015_game_cropped.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "cropped, background removed",
+      "qa": "pass 2026-12-02: edges checked at 200% on dark and light backgrounds"
+    },
+    "brittainey-raven": {
+      "author": "Hegor",
+      "file_url": "https://commons.wikimedia.org/wiki/File:444-Raven.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "cropped, background removed",
+      "qa": "pass 2026-12-02: edges checked at 200% on dark and light backgrounds",
+      "shown_year": 2010,
+      "shown_team": "Montpellier"
+    },
+    "crystal-bradford": {
+      "author": "Jamestvance1994",
+      "file_url": "https://commons.wikimedia.org/wiki/File:Overseas.png",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "cropped, background removed",
+      "qa": "pass 2026-12-02: edges checked at 200% on dark and light backgrounds",
+      "shown_year": 2015,
+      "shown_team": "Sampaio Basquete"
+    },
+    "kara-dunn": {
+      "author": "John Mac",
+      "file_url": "https://commons.wikimedia.org/wiki/File:Jazzy_Davidson,_Kennedy_Smith,_Kara_Dunn.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "cropped, background removed",
+      "qa": "pass 2026-12-02: edges checked at 200% on dark and light backgrounds",
+      "shown_year": 2026,
+      "shown_team": "USC"
     }
   }
 }
