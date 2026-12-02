@@ -59,7 +59,7 @@ Okot leads the WNBL in rebounds per 40 minutes, at 15.1, among the 77 players wi
 | Assists per game (3+ games) | 1.8 | tied 38th of 99 | 6.3 | 5th of 99 |
 | Plus-minus per 40 min (80+ min) | +18.5 | 4th of 77 | +15.7 | 6th of 77 |
 
-Source: Full Court Buckets totals of every WNBL27 box score in the official WNBL game centre, 41 games through Dec. 1, 2026. Methods: per-40 rates are totals divided by minutes, times 40. Floors are listed in each row. Okot and Borlase have four games each, so their ranks can move quickly. Free to use and republish (CC0).
+Source: Full Court Buckets totals of every WNBL27 box score in the official WNBL game centre, 40 games through Dec. 1, 2026. Methods: per-40 rates are totals divided by minutes, times 40. Floors are listed in each row. Okot and Borlase have four games each, so their ranks can move quickly. Free to use and republish (CC0).
 
 Tasmania is +38 with Okot on the floor in 82:18 and -16 in the 77:42 she has sat. Bendigo is +49 with Borlase in 124:27 and -9 in the 35:33 she has sat. Both numbers come from the official plus-minus and final scores, and neither adjusts for who else was on the floor.
 
@@ -122,4 +122,4 @@ Okot's WNBA playoff game count here is 9, because the play-by-play shows her ent
 
 ## How the numbers were built
 
-Every WNBL27 number comes from the official WNBL game centre box score for each of the 41 games played through Dec. 1, 2026, totaled by Full Court Buckets. The ranks use the floors listed under the table. On-off splits use each game's 200 team minutes: there was no overtime in any of their games. WNBA playoff and Finals rows come from Full Court Buckets' own box scores for all 12 Dream playoff games, checked against the official box score of each game, and the Finals Game 1 appearance comes from that game's play-by-play. Column definitions are in the [data dictionary](/news/madina-okot-isobel-borlase-wnbl-stats/data/data-dictionary.txt). Free to use and republish (CC0).
+Every WNBL27 number comes from the official WNBL game centre box score for each of the 40 games played through Dec. 1, 2026, totaled by Full Court Buckets. The ranks use the floors listed under the table. On-off splits use each game's 200 team minutes: there was no overtime in any of their games. WNBA playoff and Finals rows come from Full Court Buckets' own box scores for all 12 Dream playoff games, checked against the official box score of each game, and the Finals Game 1 appearance comes from that game's play-by-play. Column definitions are in the [data dictionary](/news/madina-okot-isobel-borlase-wnbl-stats/data/data-dictionary.txt). Free to use and republish (CC0).

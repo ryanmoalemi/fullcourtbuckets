@@ -1,0 +1,25 @@
+Brondello's four WNBL names next to the four 2026 WNBA training-camp signees
+Data through Dec. 1, 2026. WNBL27 ranks in the article use players with at least 100 minutes in the 40 completed WNBL27 games through that date.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+File
+- brondello-picks-vs-2026-camp-signees.csv: two rows per player, WNBL26 regular season and WNBL27 through Dec. 1, 2026.
+
+Sources
+- Counting stats are the sum of official WNBL game centre box scores (https://www.wnbl.com.au/game?id=<match external_id>).
+- WNBL26 regular season keeps games before the semifinals. The WNBL's Feb. 8, 2026 finals notice set the first semifinal for Feb. 14, 2026 (https://www.wnbl.com.au/news/wnbl26-finals-series-confirmed). The season/2025 box-score path also includes those finals, so they are left out of the regular-season rows.
+- The camp-signee group is the four players named in the WNBL's April 13, 2026 camp story (https://www.wnbl.com.au/news/multiple-wnbl-stars-signed-for-wnba-training-camps): Anneli Maley (Liberty), Alex (Ally) Wilson (Mystics), Miela Sowah (Valkyries), Maddison Rocci (Tempo).
+
+Columns
+player: player name. Alex Wilson is the Ally Wilson in the WNBL camp story.
+group: Named by Brondello (Nov 30 2026), or a 2026 WNBA training-camp signee. Wilson's WNBL26 row names the April 13 article in the group field.
+season: WNBL26 regular season, or WNBL27 through Dec. 1, 2026.
+team: her team in that row. Blank when she played no games and was not on a WNBL27 roster line used here. Saffron Shiels is on the Southside Melbourne Flyers roster for WNBL27 and has not played.
+games: games in the box scores.
+minutes: sum of box-score minutes, one decimal.
+mpg, ppg, rpg, apg, spg: the counting total divided by games, rounded half up to one decimal. Alex Wilson's WNBL26 rebounds are 91 in 20 games, 4.55 per game, shown as 4.6.
+fg, three, ft: made-attempted field goals, three-pointers and free throws.
+ts_pct: true shooting, 100 x points / (2 x (FGA + 0.44 x FTA)), rounded half up to one decimal.
+pts_per40: points / minutes x 40, rounded half up to one decimal.
+note: "no games played" when the box-score file for that season is empty.

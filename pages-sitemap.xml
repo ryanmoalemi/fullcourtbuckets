@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-expansion-teams/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-10-28</lastmod>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-finals-2026-audience-growth-dream-valkyries/</loc>
@@ -827,5 +827,11 @@
   <url>
     <loc>https://fullcourtbuckets.com/wnbl/players/zoey-miller/</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/news/sandy-brondello-wnbl-wnba-prospects/</loc>
+    <lastmod>2026-12-02T09:20:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
