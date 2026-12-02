@@ -1,0 +1,42 @@
+2027 WNBA Draft prospects vs. every No. 1 pick since 2012, per 40 minutes and shooting
+Data through Dec. 1, 2026. One Sports-Reference snapshot: "Last Updated: Tuesday, December 1, 5:32AM."
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- last-full-season-vs-no1.csv: each prospect's most recent full college season, plus the No. 1-pick median at eligibility years 2 and 3.
+- season-to-date-vs-no1.csv: 2026-27 through the Dec. 1 snapshot. Small samples (7 to 10 games, 163 to 296 minutes).
+- career-true-shooting.csv: career true shooting and points per 40 through the same eligibility year. Year-4 careers include the partial 2026-27 season.
+- no1-picks-final-season.csv: final college season for every WNBA No. 1 overall pick, 2012 to 2026.
+- mocks-vs-benchmark.csv: first-round mock appearances and how many of eight per-40 categories sat at or above the No. 1-pick median.
+- eligibility.csv: why each prospect is treated as draft-eligible, and whether NCAA eligibility remains after 2026-27.
+
+Sources
+- Counting stats are season totals from Sports-Reference College Basketball women's player pages (https://www.sports-reference.com/cbb/). Rates on this page were recomputed. They were not copied from a per-40 table.
+- 2026-27 totals for USC, Texas, Kansas, Ole Miss, Baylor, NC State, Maryland and Oklahoma State were checked against those schools' official cumulative pages. Notre Dame, LSU, South Carolina, Virginia and Kentucky pages did not render, so those rows are Sports-Reference only.
+- Each No. 1 pick's draft line was checked on her Sports-Reference page ("1st round (1st pick, 1st overall)"). Azzi Fudd's 2026 selection was also checked on UConn's April 13, 2026 release and WNBA.com.
+- Mock counts are Across the Timeline's eight-mock grid and Tankathon's big board, both as of Dec. 1, 2026.
+- Birth dates are Wikipedia infoboxes checked Dec. 1, 2026. Tessa Johnson, S'Mya Nichols, Kymora Johnson, Khamil Pierre and Taliah Scott do not have a verified birth date here. Their eligibility rests on class year.
+- No ESPN or balldontlie stats were used.
+
+Columns
+prospect / Prospect: player. The school in parentheses on the last-full-season file is her 2026-27 school, which is not always the school of the season in that row. Audi Crooks' 2025-26 season was at Iowa State. She is at Oklahoma State in 2026-27.
+Season (eligibility yr) / Elig. yr / Through: Y1 is the first season of eligibility used. Seasons that did not use eligibility are left out: Fudd's 2-game 2023-24 medical redshirt, Paige Bueckers' missed 2022-23, Taliah Scott's 3-game 2024-25 at Auburn, Talaysia Cooper's 2023-24 transfer year, and the 2025-26 seasons missed by JuJu Watkins, Chloe Kitts and Ashlyn Watkins. Sports-Reference class labels follow years in school, so JuJu Watkins shows as a senior there and is in eligibility year 3 here. The 2020-21 season counts as a played season.
+Min / G: minutes and games from the snapshot.
+Pts/40, Reb/40, Ast/40, Stl/40, Blk/40, TO/40: counting stat divided by minutes, times 40, already rounded in the research package to one decimal.
+TS%: true shooting, points divided by 2 times (field-goal attempts plus 0.44 times free-throw attempts).
+eFG%: (field goals plus 0.5 times made threes) divided by field-goal attempts.
+pctile: share of No. 1 picks from 2012 to 2026 at the same eligibility year that the prospect beat. Ties count as half. 100 means she beat all of them. For turnovers, lower is better. Shown in parentheses next to the rate in the season files.
+No. 1 pick median: median of the No. 1 picks through that eligibility year. Year 4 has 12, because Jewell Loyd, Jackie Young and Charli Collier turned pro after three seasons. Years 1 to 3 have 15.
+Rank among No. 1 picks + prospect: 1 plus the number of benchmark careers that are strictly better. Ties share a rank.
+First-round appearances, Avg. mock slot, Tankathon big board: from the Dec. 1, 2026 boards. Average slot uses only the mocks that listed her. "not in top 20" and "not listed" are gaps on those boards.
+categories at/above No. 1 median (of 8): points, true shooting, effective field goal rate, rebounds, assists, steals, blocks and turnovers. The 2026-27 count is a small sample.
+Eligibility basis / NCAA eligibility after 2026-27?: the reading used on this page. None of the 16 is ruled ineligible under either public reading of the rule.
+
+Caveats kept with the files
+- JuJu Watkins: 232 minutes on Sports-Reference, 233 on USC. Khamil Pierre: 281 on Sports-Reference, 280 on NC State. A one-minute change does not move a rank.
+- Official sites were one game ahead for two players. Oluchi Okananwa: Maryland shows 8 games, 182 minutes, 107 points, against 7 games, 163 minutes, 101 points here. Audi Crooks: Oklahoma State shows 11 games, 262 minutes, 194 points, against 10 games, 244 minutes, 173 points here. Using Crooks' official totals would put her 2026-27 line at about 29.6 points per 40 instead of 28.4. The snapshot is shared so every row has one cutoff.
+- JuJu Watkins missed 2025-26 with a torn ACL. She has eligibility left and must declare. All 8 mocks list her No. 1.
+- Ashlyn Watkins' 2024-25 row is 265 minutes over 14 games.
+- Per-40 numbers do not adjust for pace or the 3-point era. The benchmark covers 2008-09 through 2025-26.
+- Audi Crooks is a 6-3 center. Eight of the 15 No. 1 picks are guards and seven are frontcourt players.
