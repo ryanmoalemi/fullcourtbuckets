@@ -15,7 +15,7 @@
         "name": "Accuracy",
         "score": 9,
         "max": 10,
-        "reason": "Every WNBL number rebuilt from the official WNBL game centre box scores (41 games); Okot's Finals Game 1 entry checked in the play-by-play; Dream playoff rows from FCB box scores checked against official box scores; team records rebuilt from fixtures. Quotes verbatim from Tasmania Jewels, WNBL/AAP and Basketball Australia pages."
+        "reason": "Every WNBL number rebuilt from the official WNBL game centre box scores (40 games); Okot's Finals Game 1 entry checked in the play-by-play; Dream playoff rows from FCB box scores checked against official box scores; team records rebuilt from fixtures. Quotes verbatim from Tasmania Jewels, WNBL/AAP and Basketball Australia pages."
       },
       {
         "name": "Information gain",
@@ -27,7 +27,7 @@
         "name": "Effort and replication cost",
         "score": 8,
         "max": 10,
-        "reason": "Own 41-game WNBL dataset, playoff play-by-play check, custom two-panel chart, CSV and data dictionary. No first-hand interviews or own photos."
+        "reason": "Own 40-game WNBL dataset, playoff play-by-play check, custom two-panel chart, CSV and data dictionary. No first-hand interviews or own photos."
       },
       {
         "name": "Originality",

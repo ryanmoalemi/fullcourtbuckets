@@ -50,3 +50,11 @@ Sources
   https://www.unrivaled.basketball/schedule
   https://www.unrivaled.basketball/news/unrivaled-to-open-season-three-in-boston-on-january-8-6ic6iuiz7d5k
   https://www.unrivaled.basketball/news/unrivaled-announces-first-ever-los-angeles-tour-stop-on-season-threes-opening-night-ihtnxr8jg4kc
+
+unrivaled-season-3-schedule.csv
+  One row per game aria-label on https://www.unrivaled.basketball/schedule that names both clubs.
+  Checked Dec. 2, 2026. The Nov. 5 arena table above is unchanged.
+  place_on_schedule_page: the ticket label above that game, with "is Unrivaled" removed.
+  club_named_first and club_named_second: the two names in the page's "A vs B" label, in that order. The label does not say which club is home.
+  tip_et: the Eastern time on that label. "tip time to be set" is the page's own wording.
+  Games the page still lists as a bracket to be announced (Feb. 18, Feb. 19, Feb. 20) are not rows.
