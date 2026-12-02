@@ -832,4 +832,10 @@
     <loc>https://fullcourtbuckets.com/wnbl/players/zoey-miller/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/news/wnba-2027-free-agency-big-board/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

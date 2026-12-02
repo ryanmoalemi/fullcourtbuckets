@@ -1,0 +1,44 @@
+Full Court Buckets, 2027 WNBA free agency big board and team exposure
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Checked: 2026-12-01. Nothing here is a league announcement. Statuses can change before Feb. 3, 2027.
+
+free_agents_2027.csv
+  29 players. Every unrestricted or restricted player on the public list who played at least 10 games at 15 or more minutes a game in 2026, or who made a 2026 All-Star or All-WNBA team. Sorted by 2026 points per game.
+  fa_type is UFA (unrestricted) or RFA (restricted). Restricted players can draw offer sheets. The 2026 team can match.
+  age_on_2027_01_01 is age on Jan. 1, 2027.
+  games_started_2026 is from Basketball-Reference. Per-game stats are from Full Court Buckets' 2026 regular-season file. Totals are per-game numbers times games.
+  Players traded during the season are combined on this board. Team shares in the other file use only the games for that team.
+  awards_2026 is blank when the player had no 2026 All-Star or All-WNBA honor.
+  core_eligible is Full Court Buckets' reading of the agreement, not a league ruling. No means 7 or more Basketball-Reference seasons, or a team whose core slot is already locked. Likely means 6 or fewer seasons and an open slot. Yes means a restricted player with 4 years of service and an open slot. The team can still match. n/a means no team holds her rights.
+  Chennedy Carter (team_2026 LV*) finished 2026 unsigned. No team holds her rights.
+  Kennedy Burke: Basketball-Reference shows 7 seasons and Spotrac lists 6. She is not marked core-eligible.
+  Awak Kuier: restricted on Her Hoop Stats (Sept. 25, 2026). Full Court Buckets' Nov. 18 Spotrac-based table listed her as unrestricted. This file follows Her Hoop Stats. Spotrac lists 3 years.
+  Temi Fagbenle: listed as unrestricted. Spotrac lists 4 years, below the five-year line for unrestricted status.
+  Mai Yamamoto: unrestricted with 1 Basketball-Reference season. That fits a waiver that was not claimed. It is not confirmed separately.
+  Kelsey Plum: Phoenix holds her rights. She scored 287 points for Los Angeles and 79 for Phoenix.
+  Betnijah Laney-Hamilton: 4.5 points per game is her full 2026 line. Washington's team share uses only her Washington games (4.2 points per game in the team file).
+  Every row was cross-checked against Basketball-Reference's 2026 per-game page. None of the 29 differs by more than 0.15 points per game.
+  Seven listed unrestricted players have no 2026 games in the Full Court Buckets file and are left off: Sha Carter, Dulcy Fankam Mendjiadeu, Alex Fowler, Shey Peddy, Tima Pouye, Kamiah Smalls, Laura Ziegler.
+
+team_cap_and_fa_exposure.csv
+  15 teams, sorted by open-market share.
+  open_market_points_share_pct is 2026 regular-season points scored for that team by its own unrestricted free agents, plus players who retired.
+  ufa, rfa, reserved and retired shares are separate. total_points_leaving_contract_share_pct adds them.
+  A player counts for the team that holds her rights on the public list.
+  rotation_players: 10 or more games and 15 or more minutes a game for that team.
+  starters: started at least half her games for that team, with at least 10 games.
+  projected_room_at_7_91m_ceiling and projected_room_at_7_00m are projections. The league has not announced the 2027 cap. The agreement allows $6.09 million to $7.91 million (the 2026 cap of $7.0 million, plus or minus 13%). Room uses the Her Hoop Stats 2027 contract columns checked Nov. 23, 2026.
+  core_designation_available is No when Her Hoop Stats (Sept. 25, 2026) shows that team's core slot already locked.
+  Open jobs are from Full Court Buckets' leadership table, checked Dec. 1, 2026. Indiana's top basketball job had been open 39 days. The Los Angeles head coaching job had been open 67 days. The New York head coaching job had been open 28 days.
+  Nneka Ogwumike and Rebecca Allen were removed from the free agent list because they retired. Their 2026 points count as retired. Ogwumike's announcement: https://www.wnba.com/news/nneka-ogwumike-announces-wnba-retirement
+  Allen's report: https://www.basketball.com.au/news/rebecca-bec-allen-retirement-wnba-opals-new-york-liberty
+
+Sources
+  Free agent status: Her Hoop Stats, Richard Cohen, Sept. 25, 2026. https://herhoopstats.substack.com/p/2027-wnba-free-agents-list
+  The list assumes qualifying offers go out. The league confirms statuses only after Jan. 30 to Feb. 3, 2027.
+  2026 stats: Full Court Buckets regular-season file. https://fullcourtbuckets.com/data/wnba/seasons/2026.json
+  Games started and the per-game cross-check: Basketball-Reference 2026 team pages and the per-game page.
+  Awards: CBS Sports, Oct. 24, 2026. All-Star rosters: WNBA.com, July 15, 2026. Plum's injury replacement (Kahleah Copper): WNBA.com, July 22, 2026.
+  Cap room: Full Court Buckets' 2027 cap table, Nov. 23, 2026. https://fullcourtbuckets.com/news/wnba-2027-free-agents-max-salary/
+  Calendar: collective bargaining agreement. Qualifying offers and core designations Jan. 30 to Feb. 3, 2027. Negotiations open Feb. 4. Signings from Feb. 16.
+  https://www.wnbpa.com/_files/ugd/8121a3_675911316ca142178932adc1e56519ac.pdf
