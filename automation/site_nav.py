@@ -203,6 +203,10 @@ def build_menu(root: Path, planned: set[str] | None = None) -> list[dict]:
     if exists('/wnbl/'):
         items.append({'label': 'WNBL', 'href': '/wnbl/'})
 
+    # One link. Schedule and status pages are reached from the /unrivaled/ hub.
+    if exists('/unrivaled/'):
+        items.append({'label': 'Unrivaled', 'href': '/unrivaled/'})
+
     if exists('/wnba/data/'):
         items.append({'label': 'Data & research', 'href': '/wnba/data/'})
 

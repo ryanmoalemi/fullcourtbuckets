@@ -1,0 +1,717 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Full Court Buckets//Unrivaled 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Unrivaled 2027 (Full Court Buckets)
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-08-phantom-mist@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270109T000000Z
+DTEND:20270109T013000Z
+SUMMARY:Unrivaled: Phantom vs. Mist
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:TV: TNT and truTV (simulcast). Streaming: HBO Max. Schedule: ht
+ tps://www.unrivaled.basketball/schedule. More: https://fullcourtbuckets.co
+ m/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-08-vinyl-breeze@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T030000Z
+SUMMARY:Unrivaled: Vinyl vs. Breeze
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:TV: TNT and truTV (simulcast). Streaming: HBO Max. Schedule: ht
+ tps://www.unrivaled.basketball/schedule. More: https://fullcourtbuckets.co
+ m/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-08-rose-lunar-owls@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270109T030000Z
+DTEND:20270109T043000Z
+SUMMARY:Unrivaled: Rose vs. Lunar Owls
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:TV: TNT and truTV (simulcast). Streaming: HBO Max. Schedule: ht
+ tps://www.unrivaled.basketball/schedule. More: https://fullcourtbuckets.co
+ m/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-08-hive-laces@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270109T043000Z
+DTEND:20270109T060000Z
+SUMMARY:Unrivaled: Hive vs. Laces
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:TV: TNT and truTV (simulcast). Streaming: HBO Max. Schedule: ht
+ tps://www.unrivaled.basketball/schedule. More: https://fullcourtbuckets.co
+ m/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-11-mist-breeze@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270112T000000Z
+DTEND:20270112T013000Z
+SUMMARY:Unrivaled: Mist vs. Breeze
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:TV: TNT and truTV (simulcast). Streaming: HBO Max. Schedule: ht
+ tps://www.unrivaled.basketball/schedule. More: https://fullcourtbuckets.co
+ m/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-11-vinyl-phantom@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270112T013000Z
+DTEND:20270112T030000Z
+SUMMARY:Unrivaled: Vinyl vs. Phantom
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:TV: TNT and truTV (simulcast). Streaming: HBO Max. Schedule: ht
+ tps://www.unrivaled.basketball/schedule. More: https://fullcourtbuckets.co
+ m/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-11-hive-rose@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270112T030000Z
+DTEND:20270112T043000Z
+SUMMARY:Unrivaled: Hive vs. Rose
+LOCATION:Chase Center\, San Francisco\, CA
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-11-laces-lunar-owls@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270112T043000Z
+DTEND:20270112T060000Z
+SUMMARY:Unrivaled: Laces vs. Lunar Owls
+LOCATION:Chase Center\, San Francisco\, CA
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-19-vinyl-mist@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270120T003000Z
+DTEND:20270120T020000Z
+SUMMARY:Unrivaled: Vinyl vs. Mist
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Mist Banner Presentation. TV: not yet announced. Streaming: HBO
+  Max. Schedule: https://www.unrivaled.basketball/schedule. More: https://f
+ ullcourtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-19-lunar-owls-hive@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270120T020000Z
+DTEND:20270120T033000Z
+SUMMARY:Unrivaled: Lunar Owls vs. Hive
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Mist Banner Presentation. TV: not yet announced. Streaming: HBO
+  Max. Schedule: https://www.unrivaled.basketball/schedule. More: https://f
+ ullcourtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-20-rose-laces@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270121T003000Z
+DTEND:20270121T020000Z
+SUMMARY:Unrivaled: Rose vs. Laces
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Mist Club Night. TV: not yet announced. Streaming: HBO Max. Sch
+ edule: https://www.unrivaled.basketball/schedule. More: https://fullcourtb
+ uckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-20-breeze-phantom@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270121T020000Z
+DTEND:20270121T033000Z
+SUMMARY:Unrivaled: Breeze vs. Phantom
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Mist Club Night. TV: not yet announced. Streaming: HBO Max. Sch
+ edule: https://www.unrivaled.basketball/schedule. More: https://fullcourtb
+ uckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-22-lunar-owls-breeze@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270123T003000Z
+DTEND:20270123T020000Z
+SUMMARY:Unrivaled: Lunar Owls vs. Breeze
+LOCATION:Barclays Center\, Brooklyn\, NY
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-22-hive-mist@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270123T020000Z
+DTEND:20270123T033000Z
+SUMMARY:Unrivaled: Hive vs. Mist
+LOCATION:Barclays Center\, Brooklyn\, NY
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-23-laces-vinyl@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270124T010000Z
+DTEND:20270124T023000Z
+SUMMARY:Unrivaled: Laces vs. Vinyl
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-23-rose-phantom@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270124T023000Z
+DTEND:20270124T040000Z
+SUMMARY:Unrivaled: Rose vs. Phantom
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-24-mist-lunar-owls@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270124T190000Z
+DTEND:20270124T203000Z
+SUMMARY:Unrivaled: Mist vs. Lunar Owls
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-24-breeze-hive@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270124T203000Z
+DTEND:20270124T220000Z
+SUMMARY:Unrivaled: Breeze vs. Hive
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-26-phantom-laces@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270127T003000Z
+DTEND:20270127T020000Z
+SUMMARY:Unrivaled: Phantom vs. Laces
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-26-rose-vinyl@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270127T020000Z
+DTEND:20270127T033000Z
+SUMMARY:Unrivaled: Rose vs. Vinyl
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-29-hive-vinyl@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270130T003000Z
+DTEND:20270130T020000Z
+SUMMARY:Unrivaled: Hive vs. Vinyl
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-29-lunar-owls-phantom@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270130T020000Z
+DTEND:20270130T033000Z
+SUMMARY:Unrivaled: Lunar Owls vs. Phantom
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-30-laces-mist@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T023000Z
+SUMMARY:Unrivaled: Laces vs. Mist
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Hive Club Night. TV: not yet announced. Streaming: HBO Max. Sch
+ edule: https://www.unrivaled.basketball/schedule. More: https://fullcourtb
+ uckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-30-breeze-rose@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270131T023000Z
+DTEND:20270131T040000Z
+SUMMARY:Unrivaled: Breeze vs. Rose
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Hive Club Night. TV: not yet announced. Streaming: HBO Max. Sch
+ edule: https://www.unrivaled.basketball/schedule. More: https://fullcourtb
+ uckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-31-phantom-hive@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270201T010000Z
+DTEND:20270201T023000Z
+SUMMARY:Unrivaled: Phantom vs. Hive
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Rose Club Night. TV: not yet announced. Streaming: HBO Max. Sch
+ edule: https://www.unrivaled.basketball/schedule. More: https://fullcourtb
+ uckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-01-31-vinyl-lunar-owls@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270201T023000Z
+DTEND:20270201T040000Z
+SUMMARY:Unrivaled: Vinyl vs. Lunar Owls
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Rose Club Night. TV: not yet announced. Streaming: HBO Max. Sch
+ edule: https://www.unrivaled.basketball/schedule. More: https://fullcourtb
+ uckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-01-laces-breeze@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270202T003000Z
+DTEND:20270202T020000Z
+SUMMARY:Unrivaled: Laces vs. Breeze
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Phantom Club Night. TV: not yet announced. Streaming: HBO Max. 
+ Schedule: https://www.unrivaled.basketball/schedule. More: https://fullcou
+ rtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-01-rose-mist@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270202T020000Z
+DTEND:20270202T033000Z
+SUMMARY:Unrivaled: Rose vs. Mist
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Phantom Club Night. TV: not yet announced. Streaming: HBO Max. 
+ Schedule: https://www.unrivaled.basketball/schedule. More: https://fullcou
+ rtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-05-laces-hive@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270206T003000Z
+DTEND:20270206T020000Z
+SUMMARY:Unrivaled: Laces vs. Hive
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-05-breeze-lunar-owls@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270206T020000Z
+DTEND:20270206T033000Z
+SUMMARY:Unrivaled: Breeze vs. Lunar Owls
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-06-mist-vinyl@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270207T010000Z
+DTEND:20270207T023000Z
+SUMMARY:Unrivaled: Mist vs. Vinyl
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-06-phantom-rose@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270207T023000Z
+DTEND:20270207T040000Z
+SUMMARY:Unrivaled: Phantom vs. Rose
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-07-hive-breeze@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270208T010000Z
+DTEND:20270208T023000Z
+SUMMARY:Unrivaled: Hive vs. Breeze
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Vinyl Club Night. TV: not yet announced. Streaming: HBO Max. Sc
+ hedule: https://www.unrivaled.basketball/schedule. More: https://fullcourt
+ buckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-07-lunar-owls-laces@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270208T023000Z
+DTEND:20270208T040000Z
+SUMMARY:Unrivaled: Lunar Owls vs. Laces
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Vinyl Club Night. TV: not yet announced. Streaming: HBO Max. Sc
+ hedule: https://www.unrivaled.basketball/schedule. More: https://fullcourt
+ buckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-08-mist-phantom@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270209T003000Z
+DTEND:20270209T020000Z
+SUMMARY:Unrivaled: Mist vs. Phantom
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Breeze Club Night. TV: not yet announced. Streaming: HBO Max. S
+ chedule: https://www.unrivaled.basketball/schedule. More: https://fullcour
+ tbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-08-vinyl-rose@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270209T020000Z
+DTEND:20270209T033000Z
+SUMMARY:Unrivaled: Vinyl vs. Rose
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Breeze Club Night. TV: not yet announced. Streaming: HBO Max. S
+ chedule: https://www.unrivaled.basketball/schedule. More: https://fullcour
+ tbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-12-phantom-breeze@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270213T003000Z
+DTEND:20270213T020000Z
+SUMMARY:Unrivaled: Phantom vs. Breeze
+LOCATION:Toyota Center\, Houston\, TX
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-12-vinyl-laces@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270213T020000Z
+DTEND:20270213T033000Z
+SUMMARY:Unrivaled: Vinyl vs. Laces
+LOCATION:Toyota Center\, Houston\, TX
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-13-rose-hive@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270214T010000Z
+DTEND:20270214T023000Z
+SUMMARY:Unrivaled: Rose vs. Hive
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-13-lunar-owls-mist@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270214T023000Z
+DTEND:20270214T040000Z
+SUMMARY:Unrivaled: Lunar Owls vs. Mist
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-15-phantom-vinyl@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270216T003000Z
+DTEND:20270216T020000Z
+SUMMARY:Unrivaled: Phantom vs. Vinyl
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-15-breeze-laces@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270216T020000Z
+DTEND:20270216T033000Z
+SUMMARY:Unrivaled: Breeze vs. Laces
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Schedule: https://ww
+ w.unrivaled.basketball/schedule. More: https://fullcourtbuckets.com/unriva
+ led/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-23-lunar-owls-rose@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270224T010000Z
+DTEND:20270224T023000Z
+SUMMARY:Unrivaled: Lunar Owls vs. Rose
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Ally Fan Appreciation Night. TV: not yet announced. Streaming: 
+ HBO Max. Schedule: https://www.unrivaled.basketball/schedule. More: https:
+ //fullcourtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-23-mist-hive@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270224T023000Z
+DTEND:20270224T040000Z
+SUMMARY:Unrivaled: Mist vs. Hive
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Ally Fan Appreciation Night. TV: not yet announced. Streaming: 
+ HBO Max. Schedule: https://www.unrivaled.basketball/schedule. More: https:
+ //fullcourtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-26-phantom-lunar-owls@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270227T003000Z
+DTEND:20270227T020000Z
+SUMMARY:Unrivaled: Phantom vs. Lunar Owls
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Allyship Weekend. TV: not yet announced. Streaming: HBO Max. Sc
+ hedule: https://www.unrivaled.basketball/schedule. More: https://fullcourt
+ buckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-26-vinyl-hive@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270227T020000Z
+DTEND:20270227T033000Z
+SUMMARY:Unrivaled: Vinyl vs. Hive
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Allyship Weekend. TV: not yet announced. Streaming: HBO Max. Sc
+ hedule: https://www.unrivaled.basketball/schedule. More: https://fullcourt
+ buckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-27-laces-rose@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270227T220000Z
+DTEND:20270227T233000Z
+SUMMARY:Unrivaled: Laces vs. Rose
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Allyship Weekend. TV: not yet announced. Streaming: HBO Max. Sc
+ hedule: https://www.unrivaled.basketball/schedule. More: https://fullcourt
+ buckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-27-breeze-mist@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270227T233000Z
+DTEND:20270228T010000Z
+SUMMARY:Unrivaled: Breeze vs. Mist
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Allyship Weekend. TV: not yet announced. Streaming: HBO Max. Sc
+ hedule: https://www.unrivaled.basketball/schedule. More: https://fullcourt
+ buckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-28-lunar-owls-vinyl@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270301T010000Z
+DTEND:20270301T023000Z
+SUMMARY:Unrivaled: Lunar Owls vs. Vinyl
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Laces Club Night. TV: not yet announced. Streaming: HBO Max. Sc
+ hedule: https://www.unrivaled.basketball/schedule. More: https://fullcourt
+ buckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-02-28-hive-phantom@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270301T023000Z
+DTEND:20270301T040000Z
+SUMMARY:Unrivaled: Hive vs. Phantom
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Laces Club Night. TV: not yet announced. Streaming: HBO Max. Sc
+ hedule: https://www.unrivaled.basketball/schedule. More: https://fullcourt
+ buckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-03-01-rose-breeze@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270302T003000Z
+DTEND:20270302T020000Z
+SUMMARY:Unrivaled: Rose vs. Breeze
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Lunar Owls Club Night. TV: not yet announced. Streaming: HBO Ma
+ x. Schedule: https://www.unrivaled.basketball/schedule. More: https://full
+ courtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-03-01-mist-laces@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270302T020000Z
+DTEND:20270302T033000Z
+SUMMARY:Unrivaled: Mist vs. Laces
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Lunar Owls Club Night. TV: not yet announced. Streaming: HBO Ma
+ x. Schedule: https://www.unrivaled.basketball/schedule. More: https://full
+ courtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-03-05-breeze-vinyl@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Unrivaled: Breeze vs. Vinyl
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Time set closer to the night (sessions at 1:00 PM\, 2:30 PM\, 7
+ :30 PM and 9:00 PM ET). 305 Day (flex schedule). TV: not yet announced. St
+ reaming: HBO Max. Schedule: https://www.unrivaled.basketball/schedule. Mor
+ e: https://fullcourtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-03-05-hive-lunar-owls@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Unrivaled: Hive vs. Lunar Owls
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Time set closer to the night (sessions at 1:00 PM\, 2:30 PM\, 7
+ :30 PM and 9:00 PM ET). 305 Day (flex schedule). TV: not yet announced. St
+ reaming: HBO Max. Schedule: https://www.unrivaled.basketball/schedule. Mor
+ e: https://fullcourtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-03-05-laces-phantom@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Unrivaled: Laces vs. Phantom
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Time set closer to the night (sessions at 1:00 PM\, 2:30 PM\, 7
+ :30 PM and 9:00 PM ET). 305 Day (flex schedule). TV: not yet announced. St
+ reaming: HBO Max. Schedule: https://www.unrivaled.basketball/schedule. Mor
+ e: https://fullcourtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-2027-03-05-mist-rose@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Unrivaled: Mist vs. Rose
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:Time set closer to the night (sessions at 1:00 PM\, 2:30 PM\, 7
+ :30 PM and 9:00 PM ET). 305 Day (flex schedule). TV: not yet announced. St
+ reaming: HBO Max. Schedule: https://www.unrivaled.basketball/schedule. Mor
+ e: https://fullcourtbuckets.com/unrivaled/schedule/
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-1-on-1-2027-02-18@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270219T000000Z
+DTEND:20270219T023000Z
+SUMMARY:Unrivaled 1-on-1 tournament: Round 1
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Bracket not announce
+ d. Schedule: https://www.unrivaled.basketball/schedule
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-1-on-1-2027-02-19@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270220T003000Z
+DTEND:20270220T030000Z
+SUMMARY:Unrivaled 1-on-1 tournament: Round 2 and quarterfinals
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Bracket not announce
+ d. Schedule: https://www.unrivaled.basketball/schedule
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:unrivaled-2027-1-on-1-2027-02-20@fullcourtbuckets.com
+DTSTAMP:20261203T120000Z
+DTSTART:20270220T230000Z
+DTEND:20270221T013000Z
+SUMMARY:Unrivaled 1-on-1 tournament: Semifinals and final
+LOCATION:Sephora Arena\, Miami\, FL
+DESCRIPTION:TV: not yet announced. Streaming: HBO Max. Bracket not announce
+ d. Schedule: https://www.unrivaled.basketball/schedule
+URL:https://fullcourtbuckets.com/unrivaled/schedule/
+END:VEVENT
+END:VCALENDAR

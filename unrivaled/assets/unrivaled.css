@@ -1,0 +1,45 @@
+/* Unrivaled pages sit on the shared light theme. Layout only. */
+.unr-hero h1{margin:0 0 8px;font:800 clamp(32px,5vw,50px)/1.05 Barlow,Inter,sans-serif;letter-spacing:-.4px;color:#2a1458}
+.unr-hero .lede{margin:14px 0 0;max-width:46rem;font-size:17px;line-height:1.5;color:#151413}
+.unr .byline-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0 0}
+.unr .byline-row .byline{display:flex;align-items:center;gap:10px;margin:0;color:#151413;font:600 15px/1.3 Inter,system-ui,sans-serif;text-decoration:none}
+.unr .byline-row .byline img{width:40px;height:40px;max-width:40px;border-radius:50%;object-fit:cover;border:1px solid #e2ddd6;flex:0 0 40px}
+.unr .byline-row .byline:hover{color:#5b2bb5}
+.unr .byline-sep{color:#8a847c}
+.unr .article-date{color:#5a554e;font:600 14px/1.3 Inter,system-ui,sans-serif}
+.unr-answer{margin:18px 0 0;padding:14px 16px;border:2px solid #2a1458;border-radius:10px;background:#f6f2fc}
+.unr-answer h2{margin:0 0 6px;font-size:22px}
+.unr-answer p{margin:0 0 6px;font-size:16px;line-height:1.5}
+.unr-answer .unr-verdict{font:800 26px/1.1 Barlow,Inter,sans-serif;color:#2a1458;margin:0 0 6px}
+.unr-cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.unr-cards li{background:#fff;border:1px solid #e2ddd6;border-radius:8px;padding:12px 14px}
+.unr-cards a{font-weight:700;font-size:17px}
+.unr-cards p{margin:6px 0 0;font-size:14px;line-height:1.45;color:#3d3933}
+.unr-clubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.unr-club{background:#fff;border:1px solid #e2ddd6;border-radius:8px;padding:10px 12px 4px}
+.unr-club h3{margin:0 0 6px}
+.unr-club ul{list-style:none;padding:0;margin:0}
+.unr-club li{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #e2ddd6;padding:7px 0;font-size:14px}
+.unr-club li span{color:#5a554e;font-size:13px;text-align:right}
+.unr-opening{margin:16px 0 0;padding:12px 14px;border:1px solid #e2ddd6;border-radius:10px;background:#fff}
+.unr-opening h2{margin:0 0 4px}
+.unr-countdown{margin:0 0 8px;font-weight:700;color:#5b2bb5}
+.unr-watch{font-size:13px;color:#3d3933}
+.unr-note{color:#5a554e;font-size:13px;line-height:1.5}
+.unr-filters{display:flex;flex-wrap:wrap;gap:10px 16px;margin:0 0 10px}
+.unr-filters label{display:flex;flex-direction:column;font-size:13px;font-weight:600;color:#3d3933}
+.unr-filters select{min-height:44px;min-width:200px;font-size:15px;padding:6px 8px;border:1px solid #cfc8bf;border-radius:6px;background:#fff}
+.unr-downloads{list-style:none;padding:0;margin:0}
+.unr-downloads li{padding:8px 0;border-top:1px solid #e2ddd6}
+.unr-downloads a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.unr-table td,.unr-table th{vertical-align:top}
+.unr-table .tag{display:inline-block;margin:2px 0 0;padding:1px 6px;border-radius:4px;background:#efe9fa;color:#2a1458;font-size:12px;font-weight:700}
+.unr-sources{font-size:14px;line-height:1.5}
+.unr-sources li{margin:0 0 6px;overflow-wrap:anywhere}
+@media(max-width:700px){
+  .unr-hero h1{font-size:32px}
+  .unr-filters select{min-width:0;width:100%}
+  .unr-filters label{flex:1 1 100%}
+}
+.unr-table th,.unr-table td{text-align:left}
+.unr-table caption{text-align:left}

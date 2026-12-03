@@ -1,0 +1,160 @@
+{
+ "checked": "2026-12-03",
+ "roster_source": "https://www.unrivaled.basketball/news/unrivaled-announces-2027-club-rosters-j51bz0hxvcux",
+ "players_page": "https://www.unrivaled.basketball/players",
+ "pool_source": "https://www.unrivaled.basketball/news/unrivaled-announces-its-six-player-pool-athletes-ahead-of-season-three-nk01ndis31ga",
+ "pool": [
+  "Kaila Charles",
+  "Brittney Griner",
+  "Gabriela Jaquez",
+  "Raven Johnson",
+  "Ta'Niya Latson",
+  "Olivia Nelson-Ododa"
+ ],
+ "rows": [
+  {
+   "player": "Caitlin Clark",
+   "slug": "caitlin-clark",
+   "wnba_team_2026": "Indiana Fever",
+   "unrivaled_2027": "Not on a club roster or in the player pool",
+   "status": "Not playing. No offseason league announced.",
+   "detail": "Fever On SI, republished by Yahoo Sports on Oct. 20, 2026, reported that she will not compete anywhere this offseason, \"as far as we know.\" Unrivaled has not announced anything about her.",
+   "source_label": "Yahoo Sports (Fever On SI), report",
+   "source_url": "https://sports.yahoo.com/articles/where-indiana-fever-players-competing-213247329.html",
+   "source_date": "2026-10-20",
+   "source_type": "report"
+  },
+  {
+   "player": "A'ja Wilson",
+   "slug": "aja-wilson",
+   "wnba_team_2026": "Las Vegas Aces",
+   "unrivaled_2027": "Not on a club roster or in the player pool",
+   "status": "Not playing. No offseason league announced.",
+   "detail": "Not on the Unrivaled 2027 rosters or pool, the Project B list, WNBL match data or EuroLeague Women club lists as of Dec. 3, 2026 (FCB check). No public reason has been given.",
+   "source_label": "Unrivaled players page, FCB check",
+   "source_url": "https://www.unrivaled.basketball/players",
+   "source_date": "2026-12-03",
+   "source_type": "absence check"
+  },
+  {
+   "player": "Angel Reese",
+   "slug": "angel-reese",
+   "wnba_team_2026": "Atlanta Dream",
+   "unrivaled_2027": "Not on a club roster or in the player pool",
+   "status": "Not playing. No offseason league announced.",
+   "detail": "Not on the Unrivaled 2027 rosters or pool, the Project B list, WNBL match data or EuroLeague Women club lists as of Dec. 3, 2026 (FCB check). FCB does not state a reason.",
+   "source_label": "Unrivaled players page, FCB check",
+   "source_url": "https://www.unrivaled.basketball/players",
+   "source_date": "2026-12-03",
+   "source_type": "absence check"
+  },
+  {
+   "player": "Sabrina Ionescu",
+   "slug": "sabrina-ionescu",
+   "wnba_team_2026": "New York Liberty",
+   "unrivaled_2027": "Not on a club roster or in the player pool",
+   "status": "Not playing. No offseason league announced.",
+   "detail": "Not on the Unrivaled 2027 rosters or pool, the Project B list, WNBL match data or EuroLeague Women club lists as of Dec. 3, 2026 (FCB check). No public reason has been given.",
+   "source_label": "Unrivaled players page, FCB check",
+   "source_url": "https://www.unrivaled.basketball/players",
+   "source_date": "2026-12-03",
+   "source_type": "absence check"
+  },
+  {
+   "player": "Aliyah Boston",
+   "slug": "aliyah-boston",
+   "wnba_team_2026": "Indiana Fever",
+   "unrivaled_2027": "Out for the 2027 season",
+   "status": "Out. Injury recovery.",
+   "detail": "Unrivaled says she will miss the 2027 season due to ongoing recovery from a procedure previously announced by the Fever, and is expected back in 2028 under her multi-year deal.",
+   "source_label": "Unrivaled release",
+   "source_url": "https://www.unrivaled.basketball/news/unrivaled-announces-roster-updates-ahead-of-season-three-ttpckjvtuox2",
+   "source_date": "2026-10-28",
+   "source_type": "league"
+  },
+  {
+   "player": "Rickea Jackson",
+   "slug": "rickea-jackson",
+   "wnba_team_2026": "Chicago Sky",
+   "unrivaled_2027": "Out for the 2027 season (injury)",
+   "status": "Out. Injury.",
+   "detail": "Unrivaled says she will be out for the 2027 season due to injury and is not on the club rosters.",
+   "source_label": "Unrivaled release",
+   "source_url": "https://www.unrivaled.basketball/news/bleacher-report-hosts-unrivaled-club-roster-reveal-live-on-br-app-and-youtube-with-watch-parties-in-every-tour-city-y41g0l974v3w",
+   "source_date": "2026-10-28",
+   "source_type": "league"
+  },
+  {
+   "player": "Ezi Magbegor",
+   "slug": "ezi-magbegor",
+   "wnba_team_2026": "Seattle Storm",
+   "unrivaled_2027": "Out for the 2027 season (injury)",
+   "status": "Out. Injury.",
+   "detail": "Unrivaled says she will be out for the 2027 season due to injury and is not on the club rosters.",
+   "source_label": "Unrivaled release",
+   "source_url": "https://www.unrivaled.basketball/news/bleacher-report-hosts-unrivaled-club-roster-reveal-live-on-br-app-and-youtube-with-watch-parties-in-every-tour-city-y41g0l974v3w",
+   "source_date": "2026-10-28",
+   "source_type": "league"
+  },
+  {
+   "player": "Kate Martin",
+   "slug": "kate-martin",
+   "wnba_team_2026": "Los Angeles Sparks / Chicago Sky",
+   "unrivaled_2027": "Contract ended (mutual termination)",
+   "status": "Playing in the WNBL instead.",
+   "detail": "Unrivaled and Martin reached a mutual contract termination agreement on Oct. 28, 2026. She plays for the Bendigo Spirit in the 2026-27 WNBL.",
+   "source_label": "Unrivaled release",
+   "source_url": "https://www.unrivaled.basketball/news/unrivaled-announces-roster-updates-ahead-of-season-three-ttpckjvtuox2",
+   "source_date": "2026-10-28",
+   "source_type": "league"
+  },
+  {
+   "player": "Kelsey Mitchell",
+   "slug": "kelsey-mitchell",
+   "wnba_team_2026": "Indiana Fever",
+   "unrivaled_2027": "Not on a club roster or in the player pool",
+   "status": "Signed with Project B 2027.",
+   "detail": "On Front Office Sports' list of WNBA players signed by Project B (Nov. 19, 2026). Project B's camp opens in Seoul on Jan. 6.",
+   "source_label": "Front Office Sports, report",
+   "source_url": "https://frontofficesports.com/article/every-womens-basketball-wnba-player-project-b-has-signed/",
+   "source_date": "2026-11-19",
+   "source_type": "report"
+  },
+  {
+   "player": "Jewell Loyd",
+   "slug": "jewell-loyd",
+   "wnba_team_2026": "Las Vegas Aces",
+   "unrivaled_2027": "Not on a club roster or in the player pool",
+   "status": "Signed with Project B 2027.",
+   "detail": "On Front Office Sports' list of WNBA players signed by Project B (Nov. 19, 2026).",
+   "source_label": "Front Office Sports, report",
+   "source_url": "https://frontofficesports.com/article/every-womens-basketball-wnba-player-project-b-has-signed/",
+   "source_date": "2026-11-19",
+   "source_type": "report"
+  },
+  {
+   "player": "Nneka Ogwumike",
+   "slug": "nneka-ogwumike",
+   "wnba_team_2026": "Los Angeles Sparks",
+   "unrivaled_2027": "Not on a club roster or in the player pool",
+   "status": "Signed with Project B 2027.",
+   "detail": "On Front Office Sports' list of WNBA players signed by Project B (Nov. 19, 2026).",
+   "source_label": "Front Office Sports, report",
+   "source_url": "https://frontofficesports.com/article/every-womens-basketball-wnba-player-project-b-has-signed/",
+   "source_date": "2026-11-19",
+   "source_type": "report"
+  },
+  {
+   "player": "Brittney Griner",
+   "slug": "brittney-griner",
+   "wnba_team_2026": "Connecticut Sun",
+   "unrivaled_2027": "Player pool, not on a club roster",
+   "status": "In the player pool. Plays only if assigned to a club.",
+   "detail": "Unrivaled named her to the six-player pool, where she will pilot a new Player Coach Development Program. Pool players are assigned to clubs as needed, for example after an injury.",
+   "source_label": "Unrivaled release",
+   "source_url": "https://www.unrivaled.basketball/news/unrivaled-announces-its-six-player-pool-athletes-ahead-of-season-three-nk01ndis31ga",
+   "source_date": "2026-11-04",
+   "source_type": "league"
+  }
+ ]
+}
