@@ -1,0 +1,22 @@
+UPSHOT League 2027 teams and the Tampa Bay Treasure schedule, checked Dec. 2, 2026. Free to use (CC0).
+
+treasure-schedule-2027.csv
+date: Game date, ISO format, 2027.
+weekday: Day of the week.
+opponent: Opponent as listed on the Tampa Bay Treasure schedule page (tampabaytreasure.com/schedule/), checked Dec. 2, 2026. July 3 and Aug. 14 and 15 were blank on one fetch of the page. The live page lists Nashville Vibe for all three, and the Treasure's Nov. 19 schedule release says Nashville visits Tampa on Aug. 14 and 15.
+home_away: Home is a game at USF Yuengling Center. Away is a road game.
+local_time: Tip time local to the venue, as listed by the team.
+location: USF Yuengling Center for home games. Enmarket Arena for Savannah, the 2027 home arena named in the league release. For other road games, the opponent market only, because the team schedule page does not name the arena.
+source_url / checked: Page used and the date we checked it. Dates, times and opponents are subject to change.
+
+upshot-teams-2027.csv
+team: Team name. UPSHOT Providence has no announced name.
+market: City named in the team or league release.
+arena_2027: 2027 home arena, from the league's Nov. 19, 2026 schedule release.
+first_season: 2026 for the four founding teams. 2027 for the four expansion teams.
+home_opener_2027 / home_opener_opponent: The team's first 2027 home game and its opponent, from the home-openers table in the league's Nov. 19, 2026 release. Jacksonville's is also the league opener.
+name_or_franchise_announced: Date of the release that named the team or awarded the franchise. Blank for the founding teams, whose names were announced in 2025.
+arena_and_opener_source / announcement_source: Pages used.
+checked: Date we checked the pages.
+
+Not in the files: the Treasure's 2027 roster (none announced), the league's 2027 postseason plan (none announced), and TV or streaming plans for 2027 (none announced).

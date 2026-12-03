@@ -1,0 +1,99 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "UPSHOT's Tampa Bay team is the Treasure, with ex-WNBA No. 5 pick Shenise Johnson as coach and GM",
+  "url_path": "/news/upshot-tampa-bay-treasure-name-coach-schedule/",
+  "files": [
+    "news/upshot-tampa-bay-treasure-name-coach-schedule/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Name, logo, colors, Johnson's bio, Cooper quote and the Oct. 6 campaign are from the Dec. 1 league release. Schedule opponents, 28 games, 14 home and 14 away, May 8 opener at Savannah and May 15 home opener are from the live team schedule page and league release. July 3, Aug. 14 and Aug. 15 are Nashville on the live page, and the Nov. 19 team release confirms Aug. 14 and 15. Arenas and home openers come from the league's Nov. 19 release. The 2026 title game is on the league's own game page. Johnson's ACC award and No. 5 pick were re-checked against the ACC and Miami releases. Held back from a 10: the WNBA May 7 start is reported, not official, and Unrivaled's 3-on-3 format rests on a local news line."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The Treasure schedule counted by opponent with the blank dates resolved, the first-12 versus last-16 split by opponent type, the eight-team arena and home-opener table from the league release, and a four-league window table. No result in the first pages lists all of these."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 7,
+        "max": 10,
+        "reason": "Two CSVs and a data dictionary, built from the live schedule page and nine primary pages. A reporter could rebuild it in an afternoon, but not in minutes."
+      },
+      {
+        "name": "Originality",
+        "score": 7,
+        "max": 10,
+        "reason": "The angle is the schedule shape and the league map, not the press release. The coach and name sections still summarize the release."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 6,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi with the site's standard AI disclosure. No interview, no event attendance, no roster knowledge. Needs Ryan's own read to score higher."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "News and the key dates are in the first two paragraphs. Tables follow in order of reader need, and the lead photo is capped to a short strip. The photo is a context image, not the team."
+      },
+      {
+        "name": "Transparency",
+        "score": 8,
+        "max": 10,
+        "reason": "Source line under each table, a how-we-got-this note with the blank-date fix, photo credit with license links, CC0 CSVs, a corrections address. The AI disclosure is the site's standard one."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result-led headline, no em dashes, no filler list. Links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "Someone who wants to know who the Treasure are and when they play gets both in the first paragraph and the tables. No promise of content that does not exist."
+      },
+      {
+        "name": "Human voice (written-by-AI check)",
+        "score": 8,
+        "max": 10,
+        "reason": "Flagged and rewritten: 'A few things the schedule shows', 'The Nashville games are bookends', 'This is how the 2027 windows line up', 'The tables below list...', and 'easy early and hard late', which overclaimed. No public AI detector was run."
+      }
+    ],
+    "info_gain": "Schedule by opponent with the blank dates resolved; early versus late opponent split; eight-team arena and home-opener table from the league release; league window comparison.",
+    "ai_flags": [
+      "A few things the schedule shows",
+      "The Nashville games are bookends",
+      "This is how the 2027 windows line up",
+      "The tables below list the Treasure's full schedule...",
+      "It is easy early and hard late (overclaim)"
+    ]
+  },
+  "unique": [
+    "Treasure schedule counted by opponent from the live team page, with the three blank opponents resolved to Nashville.",
+    "12 of the last 16 games are against founding teams, and 8 of the first 12 are against first-year teams Providence and Baltimore.",
+    "Eight-team UPSHOT table with every 2027 arena and home opener, from the league release.",
+    "CC0 CSVs and a data dictionary."
+  ],
+  "unverified": [
+    "The WNBA's May 7, 2027 opener is reported by CBS Sports from sources and was not on a WNBA release when checked.",
+    "Unrivaled's 3-on-3 format is cited to tbbwmag.com, not to an Unrivaled page.",
+    "The WNBA's 15 teams is from FCB's own teams hub, not a 2027 league release.",
+    "Submission count conflict: the team says more than 2,500, FOX 13 says more than 3,000. The article states both.",
+    "Away arena names other than Savannah are not on the team schedule page, so the CSV gives only the market.",
+    "WFLA returned a 403 and was not re-read. The Tampa city event listing and the X reaction posts in the source package were not re-checked and are not used.",
+    "The lead photo is a 2017 Gasparilla photo, not the team or arena. No licensed photo of Johnson, the logo or the reveal exists."
+  ]
+}
