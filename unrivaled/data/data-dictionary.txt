@@ -1,0 +1,34 @@
+Full Court Buckets, Unrivaled Season 3 (2027)
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Pages: https://fullcourtbuckets.com/unrivaled/ , https://fullcourtbuckets.com/unrivaled/schedule/ , https://fullcourtbuckets.com/unrivaled/who-is-not-playing/
+Schedule data through Dec. 3, 2026. Status data through Dec. 3, 2026.
+Corrections: hello@fullcourtbuckets.com
+
+unrivaled-2027-schedule.csv
+  One row per regular-season game on https://www.unrivaled.basketball/schedule (56 games, 14 per club).
+  date: YYYY-MM-DD. weekday: three-letter day.
+  tip_et: Eastern tip time. For the four March 5 games the page says who plays when "is set closer to the night", so this reads "set closer to the night".
+  tip_pt: Pacific tip time as printed on the official page. tip_local: local Central time for Minneapolis and Houston, blank elsewhere.
+  club_named_first, club_named_second: the order the official page names the clubs. The page does not label a home club.
+  stop: the tour-stop city, or Miami for Sephora Arena. arena, city: venue and city, state.
+  tour_stop: yes for the eight tour-stop nights.
+  night: promo label on the official page (club night, banner presentation, Ally nights, 305 Day). Blank if none.
+  tv: the TV channel named by an official Unrivaled release, or "not yet announced". The official schedule page lists "TV TBD" for every date as of the checked date.
+  streaming: the streaming service marked for that date on the official schedule page.
+  watch_line: the same, written "TV: X. Streaming: Y."
+  tv_source: the release that names the channel. Blank when tv is "not yet announced".
+  streaming_source, schedule_source: the official schedule page. checked: the date we read it.
+
+unrivaled-2027-schedule.ics
+  The same 56 games as calendar events (UTC times, 90-minute blocks), plus the three 1-on-1 tournament nights.
+  The four March 5 games are all-day events until the league sets their times.
+
+unrivaled-2027-who-is-not-playing.csv
+  One row per notable WNBA player who is not on an Unrivaled 2027 club roster (Brittney Griner is in the player pool).
+  unrivaled_2027: roster status. status: short status. stated_reason_or_detail: what the source says, no added motivation.
+  source, source_url, source_date: the cited source. source_type: league (Unrivaled or WNBA release), report (named outlet), or absence check (FCB check of rosters and league lists on that date).
+
+Not in these files
+  Results, standings and statistics. Season 3 starts Jan. 8, 2027.
+  Playoff dates and venue (not announced as of the checked date).
+  Ticket prices. Use the official links on the Unrivaled schedule page.

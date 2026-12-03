@@ -243,6 +243,8 @@ Source: the Unrivaled schedule page, checked Nov. 5, 2026. The last date on that
 
 Source: aria-labels on the [Unrivaled schedule page](https://www.unrivaled.basketball/schedule), checked Dec. 2, 2026. One row per game label that names both clubs. Tip times are Eastern, as labeled. The download is [unrivaled-season-3-schedule.csv](/news/unrivaled-season-3-rosters/data/unrivaled-season-3-schedule.csv). Data through Dec. 2, 2026.
 
+The schedule page says who plays when on March 5 "is set closer to the night, based on playoff implications," so those four matchups may change. TV and streaming for every game, a calendar file and the 1-on-1 tournament nights are on our [Unrivaled 2027 schedule](/unrivaled/schedule/). Who is out, with a source for each player, is on [who is not playing in Unrivaled 2027](/unrivaled/who-is-not-playing/), and every Season 3 page is on the [Unrivaled hub](/unrivaled/).
+
 
 The Sept. 8 [Boston announcement](https://www.unrivaled.basketball/news/unrivaled-to-open-season-three-in-boston-on-january-8-6ic6iuiz7d5k) and the Oct. 1 [Los Angeles announcement](https://www.unrivaled.basketball/news/unrivaled-announces-first-ever-los-angeles-tour-stop-on-season-threes-opening-night-ihtnxr8jg4kc) both put the games on TNT, truTV and HBO Max.
 
