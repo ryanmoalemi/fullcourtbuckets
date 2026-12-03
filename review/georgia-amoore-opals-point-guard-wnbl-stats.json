@@ -1,0 +1,97 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Georgia Amoore leads every Australian with four or more WNBL games in scoring and assists",
+  "url_path": "/news/georgia-amoore-opals-point-guard-wnbl-stats/",
+  "files": [
+    "news/georgia-amoore-opals-point-guard-wnbl-stats/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Every figure is from official WNBL box scores re-pulled Dec. 3, 2026 (41 completed games, through Adelaide 91-84 Southside), plus the WNBL MVP note, Basketball Australia's Final 12, the FIBA quarterfinal page, the Perth Lynx release, the WNBL video and The West Australian. Rates are rounded half up, so Amoore's turnovers per game are 3.3 (26/8), Borlase's assists per game are 6.3 (25/4) and Woods' assist-to-turnover ratio is 2.13 (68/32). Saffron Shiels scored 21 points and 4 assists for Southside in the 91-84 loss at Adelaide, so the scoring lead is scoped to Australians with at least four games."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The only side-by-side of every Australian guard running a WNBL offense, with true shooting, assist-to-turnover ratio, per-40 rates and share of team assists, plus Amoore's game log and the Nov. 10 head-to-head. None of the top Google results for this question has that table."
+      },
+      {
+        "name": "Effort",
+        "score": 8,
+        "max": 10,
+        "reason": "Own dataset from 111 players' official box scores, a chart, and two downloadable CSVs. No first-hand interview and no own photos."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "Answers the WNBL's Opals question with numbers instead of opinion."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline and author page, data methods shown. No first-hand reporting."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Answer, key finding and chart high on the page, fine print at the bottom. The publisher places the chart under the marked table, the same way the Brondello story does."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "AI note, methods, sources, photo credit and license. Data is free to use."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain voice, no em dashes, real subheads. Sentence-case headline."
+      },
+      {
+        "name": "People-first",
+        "score": 8,
+        "max": 10,
+        "reason": "Answers the Opals question and says how to watch, with US times."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "Specific numbers and a clear position. No 'not just X but Y' line, and no tidy summary ending."
+      }
+    ],
+    "info_gain": "Side-by-side of the eight Australian guards at 4-plus assists, with TS%, AST/TO, per-40 and team assist share, Amoore's full WNBL27 game log, and the Nov. 10 line against Melbourne ahead of Dec. 8.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Georgia_Amoore_Mystics.jpg",
+      "author": "John Mac (John McClellan)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Georgia_Amoore_Mystics.jpg",
+      "note": "Washington Mystics at Minnesota, Target Center, June 21, 2026. 16:9 crop, full width, y 150 to 2681 of the 4500x3000 original. Focal center 30%."
+    }
+  ],
+  "unique": [
+    "Side-by-side WNBL27 table of all eight Australian guards averaging 4+ assists, with TS%, AST/TO, per-40 and share of team assists, built from official WNBL box scores",
+    "Amoore's full WNBL27 game log with game-centre links",
+    "Amoore vs Melbourne head-to-head line from Nov. 10 ahead of their Dec. 8 rematch",
+    "Downloadable CSVs, free to use with credit"
+  ],
+  "unverified": [
+    "Why Amoore was not on the 2026 World Cup team (no official reason found)",
+    "Reddit discussion volume (Reddit blocked our fetches)"
+  ]
+}

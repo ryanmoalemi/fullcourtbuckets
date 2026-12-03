@@ -1,0 +1,36 @@
+Australian guards running a WNBL27 offense, and Georgia Amoore's game log
+Data through Dec. 3, 2026. 41 completed WNBL27 games, last of them Adelaide 91, Southside 84.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- australian-guards-wnbl27.csv: one row per Australian guard (feed nationality AUS, position G) with at least 4 games and at least 4.0 assists per game.
+- georgia-amoore-wnbl27-games.csv: one row per Georgia Amoore WNBL27 game. Perth's score is first in the result.
+
+Sources
+- Counting stats are the sum of official WNBL game centre box scores. Game pages are https://www.wnbl.com.au/game?id=<match external_id>. The season statistics page is https://www.wnbl.com.au/stats.
+- Nationality and position are the player feed (nationality_code and latest playing position).
+- Team games and scores are the match feed for those same game ids. Team assist share uses every assist by that team's players in the 41 games, not only the guards in this file.
+- World Cup 2026 is yes when she was on Basketball Australia's July 26, 2026 Final 12 (https://www.australia.basketball/news/4544352/opals-final-12-confirmed-for-fiba-womens-world-cup) or played for Australia at the tournament. Amoore was not on the Final 12.
+
+Columns, guards file
+player, team: name and WNBL team.
+world_cup_2026: yes or no, as defined above.
+g: games in the box scores. team_g: her team's completed games.
+mpg, ppg, apg, tov_pg: the counting total divided by games, rounded half up to one decimal. 26 turnovers in 8 games is 3.25, shown as 3.3. 25 assists in 4 games is 6.25, shown as 6.3.
+ast_to: assists divided by turnovers, rounded half up to two decimals. 68 assists and 32 turnovers is 2.125, shown as 2.13.
+ts_pct: true shooting, 100 x points / (2 x (FGA + 0.44 x FTA)), rounded half up to one decimal.
+pts_per40, ast_per40: the counting total divided by minutes, times 40, rounded half up to one decimal.
+team_ast_share_pct: player assists divided by all assists recorded by her team's players, times 100, rounded half up to one decimal.
+pts, ast, tov, minutes: season totals. Minutes are the sum of box-score minutes, rounded half up to one decimal.
+fg, fg3, ft: made-attempted field goals, three-pointers and free throws.
+source_url: https://www.wnbl.com.au/stats
+
+Columns, game log
+date_aedt: tip date in Australian Eastern Daylight Time. The feed clock is UTC. 08:00 UTC is 7 p.m. AEDT. 10:00 UTC is 9 p.m. AEDT. 02:00 UTC is 1 p.m. AEDT.
+opponent, home: the other team, and yes when Perth was at home.
+result: Perth's score first.
+min: minutes as m:ss.
+pts, reb, ast, stl, tov: the box score.
+fg, fg3, ft: made-attempted.
+game_url: the WNBL game centre page.
