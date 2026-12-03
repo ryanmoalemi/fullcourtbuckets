@@ -15,7 +15,7 @@
         "name": "Accuracy",
         "score": 9,
         "max": 10,
-        "reason": "Every figure is from official WNBL box scores re-pulled Dec. 3, 2026 (41 completed games, through Adelaide 91-84 Southside), plus the WNBL MVP note, Basketball Australia's Final 12, the FIBA quarterfinal page, the Perth Lynx release, the WNBL video and The West Australian. Rates are rounded half up, so Amoore's turnovers per game are 3.3 (26/8), Borlase's assists per game are 6.3 (25/4) and Woods' assist-to-turnover ratio is 2.13 (68/32). Saffron Shiels scored 21 points in her one game, so the scoring lead is scoped to Australians with at least four games."
+        "reason": "Every figure is from official WNBL box scores re-pulled Dec. 3, 2026 (41 completed games, through Adelaide 91-84 Southside), plus the WNBL MVP note, Basketball Australia's Final 12, the FIBA quarterfinal page, the Perth Lynx release, the WNBL video and The West Australian. Rates are rounded half up, so Amoore's turnovers per game are 3.3 (26/8), Borlase's assists per game are 6.3 (25/4) and Woods' assist-to-turnover ratio is 2.13 (68/32). Saffron Shiels scored 21 points and 4 assists for Southside in the 91-84 loss at Adelaide, so the scoring lead is scoped to Australians with at least four games."
       },
       {
         "name": "Information gain",

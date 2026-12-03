@@ -48,7 +48,7 @@ Sources: official [WNBL game centre](https://www.wnbl.com.au/stats) box scores, 
 - Melbourne has one more assist in total (69 to 68) in one more game. Reid takes care of the ball best, at 3.92 assists per turnover.
 - Borlase has played 4 of Bendigo's 9 games.
 - Amoore makes 35.6% of Perth's assists. Melbourne's share at Bendigo is 39.0%.
-- Saffron Shiels scored 21 points and 4 assists in her one game, in Adelaide's [91-84 win](https://www.wnbl.com.au/game?id=69f7952f-7351-11f1-bb8f-53a2ccab0b2a) over Southside on Dec. 3. The scoring lead above is among Australians with at least four games.
+- Saffron Shiels scored 21 points and 4 assists in her one game, Southside's [91-84 loss](https://www.wnbl.com.au/game?id=69f7952f-7351-11f1-bb8f-53a2ccab0b2a) at Adelaide on Dec. 3. The scoring lead above is among Australians with at least four games.
 
 Amoore is the only Australian in the WNBL averaging 20 points and 8 assists, and her 64.6% true shooting is the best of the eight guards here.
 
@@ -103,7 +103,7 @@ Perth plays Sydney on Friday, Dec. 4, at 9 p.m. AEDT at the Perth High Performan
 
 Bendigo plays Perth on Tuesday, Dec. 8, at 7 p.m. AEDT at Red Energy Arena, with Amoore, Melbourne and Borlase. In the US that is 12 a.m. PT and 3 a.m. ET on Tuesday, Dec. 8 ([game page](https://www.wnbl.com.au/game?id=69ec9c69-7351-11f1-8359-4560d9157454)).
 
-TV: 9Now. Streaming: 9Now and ESPN on Disney+ in Australia, and outside Australia, including the US, every game streams live on the FIBA YouTube channel ([WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season)). Both game pages list 9Now and ESPN on Disney+. The WNBL's [Round 8 preview](https://www.wnbl.com.au/news/crunch-time-the-key-storylines-leading-into-round-8) lists Friday's game on 9Now and ESPN via Disney+.
+TV: none listed on the game centre for these two games. Sunday games air on 9GO!. Streaming: 9Now and ESPN on Disney+ in Australia, and outside Australia, including the US, every game streams live on the FIBA YouTube channel ([WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season)). Both game pages list 9Now and ESPN on Disney+. The WNBL's [Round 8 preview](https://www.wnbl.com.au/news/crunch-time-the-key-storylines-leading-into-round-8) lists Friday's game on 9Now and ESPN via Disney+.
 
 ## How we got these numbers
 
