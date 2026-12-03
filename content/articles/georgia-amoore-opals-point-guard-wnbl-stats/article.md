@@ -103,7 +103,7 @@ Perth plays Sydney on Friday, Dec. 4, at 9 p.m. AEDT at the Perth High Performan
 
 Bendigo plays Perth on Tuesday, Dec. 8, at 7 p.m. AEDT at Red Energy Arena, with Amoore, Melbourne and Borlase. In the US that is 12 a.m. PT and 3 a.m. ET on Tuesday, Dec. 8 ([game page](https://www.wnbl.com.au/game?id=69ec9c69-7351-11f1-8359-4560d9157454)).
 
-TV: none listed on the game centre for these two games. Sunday games air on 9GO!. Streaming: 9Now and ESPN on Disney+ in Australia, and outside Australia, including the US, every game streams live on the FIBA YouTube channel ([WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season)). Both game pages list 9Now and ESPN on Disney+. The WNBL's [Round 8 preview](https://www.wnbl.com.au/news/crunch-time-the-key-storylines-leading-into-round-8) lists Friday's game on 9Now and ESPN via Disney+.
+TV: none listed on the game centre for these two games. Sunday games air on 9GO!. Stream: 9Now and ESPN on Disney+ in Australia, and outside Australia, including the US, every game streams live on the FIBA YouTube channel ([WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season)). Both game pages list 9Now and ESPN on Disney+. The WNBL's [Round 8 preview](https://www.wnbl.com.au/news/crunch-time-the-key-storylines-leading-into-round-8) lists Friday's game on 9Now and ESPN via Disney+.
 
 ## How we got these numbers
 

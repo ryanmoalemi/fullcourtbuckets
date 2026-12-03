@@ -1,0 +1,101 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Atlanta Dream buy a 116,000-square-foot facility, more than 2.5 times their current gym",
+  "url_path": "/news/atlanta-dream-buy-116000-square-foot-training-facility/",
+  "files": [
+    "news/atlanta-dream-buy-116000-square-foot-training-facility/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Every Dream fact (116,000 sq ft, Atlantic Station in Midtown, three courts, 2027 training camp move-in, OTE leaseback including the show court, renderings later, 'dedicated solely to women' wording) was re-read on the Dream's Dec. 3 release. The 44,000-square-foot CORE4 gym and the 'more than 2.5 times' line are WSB-TV's, and 116/44 is 2.64. The Fever 108,000, Liberty 75,000, Mercury 58,000, Storm 50,000, Sparks about 64,000 (grew from 55,000) and Aces 64,000 figures were each opened on the team, city or government page linked in the table. The 7.4%, 1.8x and share-of-116,000 percentages are our arithmetic. Held back from a 10: 'tens of millions' and the Robbins MVP courts are WSB-TV only (The Athletic is paywalled), the Liberty delay is NetsDaily quoting a statement to the New York Post, and the Aces opening month is from the Review-Journal."
+      },
+      {
+        "name": "Information gain",
+        "score": 7,
+        "max": 10,
+        "reason": "A sourced, scope-labeled square-foot comparison with CSV that no Dec. 3 story has; the point that 116,000 is the whole complex including space leased to Overtime Elite; the Sparks facility growing from 55,000 to about 64,000; the 103,000 vs 116,000 size mismatch for the same building."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 7,
+        "max": 10,
+        "reason": "Seven teams' figures opened and checked one by one on primary pages, with scope and status columns and a CSV with a data dictionary. No first-hand photos or reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 7,
+        "max": 10,
+        "reason": "The angle is scope and status of the numbers, not a rewrite of the release. 'Our read' states a position: treat 116,000 as the building, and the Dream's own share is the number that matters."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real Ryan Moalemi byline linked to his author page. No invented first-hand claims."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "The answer and the headline number are in the first paragraph. The comparison table comes straight after, then the analysis, the announcement details and the gaps. The lead photo is capped to a short strip with the standard page.css. No placeholders."
+      },
+      {
+        "name": "Transparency",
+        "score": 7,
+        "max": 10,
+        "reason": "Sources linked per table row, a how-we-got-this note, the paywalled and unmatched items named, CC0 CSV and dictionary, a corrections address, the standard AI disclosure. Held back: the lead photo has no stated license (credited to Atlantic Station / Overtime Elite Games via 11Alive), and the Dream's cover graphic is used as a credited press image."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case, result-led headline. No em dashes, no filler, no invented reactions. External links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader wanting to know how big the Dream's new facility is and how it compares gets both in the first screen. It says what is not known (price, address, Dream share of the space, renovation dates)."
+      },
+      {
+        "name": "Human voice (written-by-AI check)",
+        "score": 8,
+        "max": 10,
+        "reason": "Flagged and rewritten: 'The quote that explains the size', a background sentence about the Game 7 run and State Farm Arena (cut), 'still being built' for the Liberty (changed to 'not open yet'), and a promise to update the owners page (cut). No public AI detector was run."
+      }
+    ],
+    "info_gain": "Sourced and scope-labeled square-foot table for the Dream's new building, their old gym and six other WNBA team facilities, with a CC0 CSV; whole-complex versus Dream-use caveat; Sparks facility size corrected from 55,000 to about 64,000; 103,000 versus 116,000 mismatch for the same arena.",
+    "ai_flags": [
+      "The quote that explains the size",
+      "The team's Game 7 run and State Farm Arena sentence (cut as background)",
+      "still being built (Liberty; changed to not open yet)",
+      "It will be updated (owners page promise, cut)"
+    ]
+  },
+  "unique": [
+    "Square footage of the Dream's new facility next to the Fever, Liberty, Sparks, Aces, Mercury, Storm and the Dream's current CORE4 gym, each row sourced, with what each figure covers and where the building stands.",
+    "The 116,000 is the whole complex, part of which the Dream are leasing back to Overtime Elite, and the release does not give the Dream's own share.",
+    "The Sparks' El Segundo facility grew from 55,000 to about 64,000 square feet, per the city's Aug. 31 release.",
+    "The same arena was described as 103,000 square feet in 2021 and 'over 100,000' by Overtime Elite, versus 116,000 in the Dream's release.",
+    "CC0 CSV and data dictionary."
+  ],
+  "unverified": [
+    "'Tens of millions' of renovation spending and the two Robbins MVP courts are from WSB-TV, citing the team's announcement. They are not in the Dream's release text. The Athletic (Annie Costabile) reported 'tens of millions' too, but its story is paywalled and was not opened.",
+    "The Liberty's Greenpoint facility not being ready for the start of 2027 is NetsDaily quoting a Brooklyn Sports & Entertainment statement to the New York Post. The Post story was not opened.",
+    "Aces 64,000 is on the Nevada/Henderson project list and the Review-Journal (April 2023 opening). The team's own release was not located.",
+    "The Fever's 108,000 is the team's April 9, 2026 release. Its 'before the 2027 season' opening is the team's wording. No later official date was used.",
+    "The 116,000 versus 103,000 / 'over 100,000' discrepancy for the Overtime Elite arena is not explained by the Dream. We use the Dream's figure.",
+    "Not in the table: Chicago Sky (team release says 'over 40 thousand' of exclusive space in 2024, no current team figure), Dallas Wings (figure only in a paywalled report), Golden State Valkyries (no square footage), Portland Fire (shared facility), Toronto Tempo (city report of about 60,000, proposed and not built).",
+    "The lead photo is the 11Alive file credited to Atlantic Station / Overtime Elite Games. No license was found. The source image has real detail only to about 1,000 pixels wide and white bars on the sides, so we trimmed the bars and shipped it at 1280 pixels, not upscaled.",
+    "No street address, price, architect or renovation schedule is public, so none is given.",
+    "The owners and facilities page still lists the Dream with no facility (Oct. 19 data) and was not edited in this draft."
+  ]
+}

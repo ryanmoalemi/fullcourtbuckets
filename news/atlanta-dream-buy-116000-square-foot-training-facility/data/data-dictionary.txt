@@ -1,0 +1,21 @@
+WNBA team facility square footage, as of Dec. 3, 2026
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: hello@fullcourtbuckets.com
+
+Files
+- atlanta-dream-facility-comparison.csv: the Atlanta Dream's new Atlantic Station facility, their current CORE4 gym, and six other WNBA teams' facilities with a square-footage figure from a team release, a government document or a first-hand news report.
+
+Columns
+team, facility: the club and the facility name used in its source.
+square_feet: the figure as published, in square feet. The Sparks' 64,000 is the city's "approximately 64,000".
+share_of_dream_new_facility_pct: square_feet divided by 116,000, times 100, rounded to a whole number.
+status_as_of_2026_12_03: open, under construction or purchased, as of Dec. 3, 2026, using the date or season the source gives. Not a prediction.
+what_the_figure_covers: what the source says the square footage includes. Figures are not the same measure. Most include front offices or headquarters, and the Dream's 116,000 is the whole complex, part of which the Dream are leasing back to Overtime Elite.
+source, source_url: the document the square footage comes from.
+
+Left out
+Chicago Sky: the team's 2024 release says "over 40 thousand square feet" of exclusive practice space, and we could not match a current team figure.
+Dallas Wings, Golden State Valkyries, Portland Fire: no team or government square footage that we could open and check.
+Toronto Tempo: a City of Toronto report (July 7, 2026) describes an approximately 60,000-square-foot facility that is proposed and not built.
+
+The Dream's release gives 116,000 square feet. Earlier descriptions of the same Overtime Elite arena from Atlantic Station and Transwestern (2021) say 103,000 square feet, and Overtime Elite's arena site says "over 100,000". The Dream's release does not explain the difference, so the file uses the Dream's figure.
