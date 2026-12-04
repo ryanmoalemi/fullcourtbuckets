@@ -1,5 +1,5 @@
-files rewritten: 35
-html files rewritten: 780
+files rewritten: 44
+html files rewritten: 781
 images missing alt: 0
 
 resized apple-touch-icon.png to (180, 180) (14305 bytes) + apple-touch-icon.webp
@@ -32,6 +32,15 @@ resized images/articles/valkyries-dream-finals-game-5-recap/photo.jpg to (1688, 
 resized images/articles/valkyries-dream-finals-game-6-recap/photo.jpg to (1688, 950) (76800 bytes) + photo.webp
 resized images/articles/wnba-2027-free-agents-max-salary/photo.jpg to (1688, 950) (69936 bytes) + photo.webp
 resized images/articles/wnba-2027-offseason-fiba-exposure/photo.jpg to (1688, 950) (64813 bytes) + photo.webp
+fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/dunks-by-player.png; serving dunks-by-player.webp (39022 bytes)
+fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/dunks-by-season.png; serving dunks-by-season.webp (42676 bytes)
+fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/fowles-griner.jpg; serving fowles-griner.webp (137052 bytes)
+fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/griner-mercury.jpg; serving griner-mercury.webp (81548 bytes)
+fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/jones-liberty.jpg; serving jones-liberty.webp (79100 bytes)
+fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/kuier-wings.jpg; serving kuier-wings.webp (86966 bytes)
+fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/malonga-storm.jpg; serving malonga-storm.webp (60832 bytes)
+fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/parker-sparks.jpg; serving parker-sparks.webp (69890 bytes)
+fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/photo.jpg; serving photo.webp (64478 bytes)
 resized images/articles/wnba-finals-bonus-2026-champions-60000/photo.jpg to (1688, 950) (69580 bytes) + photo.webp
 resized images/articles/wnba-free-agents-2027/photo.jpg to (1688, 950) (57290 bytes) + photo.webp
 fallback dropped images/articles/wnba-leadership-table/engelbert.jpg; serving engelbert.webp (93328 bytes)
