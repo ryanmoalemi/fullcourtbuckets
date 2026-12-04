@@ -1,14 +1,16 @@
-Kate Martin in the WNBL, and the 15 players from the 2026 WNBA season in WNBL27
-Data through Nov. 29, 2026 (Australian dates)
+Kate Martin in the WNBL, the 15 players from the 2026 WNBA season in WNBL27, and WNBL27 plus-minus per 40
+Data through Dec. 4, 2026 (Australian dates)
 Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
-Corrections: hello@fullcourtbuckets.com
+Corrections: ryan@fullcourtbuckets.com
 
 Files
 - kate-martin-wnbl27-games.csv: one row per Kate Martin game for the Bendigo Spirit in WNBL27.
 - wnba-players-in-wnbl27.csv: one row per player who played at least one 2026 WNBA regular-season game and has WNBL27 minutes.
+- wnbl27-plus-minus-per40.csv: one row per WNBL27 player with at least 80 minutes, ranked by plus-minus per 40.
+- bendigo-wnbl27-games.csv: one row per Bendigo Spirit game in WNBL27.
 
 Sources
-- WNBL27 game rows: the official WNBL game centre box score for each game (https://www.wnbl.com.au/game?id=<match_id>), linked in the source column.
+- WNBL27 game rows: the official WNBL game centre box score for each game (https://www.wnbl.com.au/game?id=<match_id>), linked in the source column. Plus-minus is the official per-game plus-minus, summed for the ranking file.
 - WNBL27 season totals: the official WNBL stats feed behind https://www.wnbl.com.au/stats.
 - 2026 WNBA regular season: Full Court Buckets' own game data, verified against official box scores, shown on each player's page (https://fullcourtbuckets.com/wnba/<fcb_slug>/).
 
@@ -36,11 +38,28 @@ wnba_2026_min, wnba_2026_pts: season totals rebuilt from per-game averages times
 wnba_2026_ppg, wnba_2026_mpg, wnba_2026_pts_per40: combined averages and rate.
 wnbl_source, wnba_source: where each half of the row comes from.
 
+wnbl27-plus-minus-per40.csv columns
+rank: 1 is the highest plus-minus per 40 minutes.
+player, team: name and WNBL27 club. The feed lists Madeline Westbeld. This file uses that feed name.
+g, minutes: games and total minutes.
+plus_minus: the sum of official per-game plus-minus.
+plus_minus_per40: plus_minus / minutes * 40.
+pts, pts_per40: points, and points divided by minutes, times 40.
+
+bendigo-wnbl27-games.csv columns
+date_utc: tip time in UTC as listed by the WNBL. Add 11 hours for AEDT.
+opponent: "at" marks a road game.
+result: Bendigo result and score, Bendigo first.
+bendigo_pts, opp_pts, margin: final points and Bendigo's margin.
+bendigo_3pm, bendigo_3pa, opp_3pm, opp_3pa: three-pointers made and attempted.
+martin_played, borlase_played: true if that player appeared in the game.
+match_id, source: WNBL game centre id and URL.
+
 How the list was built
-Every WNBL27 player with minutes (115 players in the feed on Nov. 30, 2026, Pacific time) was matched by name against the Full Court Buckets WNBA database. Each match was checked by hand. Alex Wilson (Sydney Flames) is the same player as the Washington Mystics' Alex Wilson: both list a March 21, 1994 birth date. Former WNBA players who did not play a 2026 regular-season game (for example Kelsey Griffin, Marianna Tolo and Haley Peters) are not included.
+Every WNBL27 player with minutes in the official stats feed on Dec. 4, 2026 (118 players) was matched by name against the Full Court Buckets WNBA database. Each match was checked by hand. Alex Wilson (Sydney Flames) is the same player as the Washington Mystics' Alex Wilson: both list a March 21, 1994 birth date. Former WNBA players who did not play a 2026 regular-season game (for example Kelsey Griffin, Marianna Tolo and Haley Peters) are not included. The feed lists Maddy Westbeld as Madeline Westbeld. The 15-player file keeps the display name Maddy Westbeld and the slug maddy-westbeld.
 
 On-off split (article)
-Every one of Martin's four games ran 200 team minutes. On court: 91:15, +50. Off court: 160:00 minus 91:15 = 68:45. Bendigo's combined final margin was +40, so the off-court margin is 40 - 50 = -10.
+Every one of Martin's five games ran 200 team minutes. On court: 118:38, +82. Off court: 200:00 minus 118:38 = 81:22. Bendigo's combined final margin was +85, so the off-court margin is 85 - 82 = +3.
 
 Plus-minus ranking (article)
-Per-40 plus-minus = plus_minus / minutes * 40 for the 74 WNBL27 players with at least 80 minutes. Teonni Key +22.6, Kate Martin +21.9.
+77 WNBL27 players with at least 80 minutes. Kate Martin +27.6, Miela Sowah +24.0, Isobel Borlase +22.8.

@@ -95,7 +95,7 @@ She has 163 points, 68 assists and 11 steals in these 8 games: 20.4 points, 8.5 
 
 Sources: the same official WNBL box scores. Data through Dec. 3, 2026. The result lists Perth's score first. Free to use and republish (CC0). Download (CC0): [Amoore game log (CSV)](/news/georgia-amoore-opals-point-guard-wnbl-stats/data/georgia-amoore-wnbl27-games.csv).
 
-For the other WNBL stories, see [Kate Martin's four games with Bendigo](/news/kate-martin-wnbl-bendigo-stats/), [Madina Okot and Isobel Borlase](/news/madina-okot-isobel-borlase-wnbl-stats/) and [Jaz Shelley next to last spring's camp signees](/news/sandy-brondello-wnbl-wnba-prospects/). The [WNBL hub](/wnbl/) has every player. [Team USA at the 2026 Women's World Cup](/news/fiba-womens-basketball-world-cup-2026/) is a separate story.
+For the other WNBL stories, see [Kate Martin's five games with Bendigo](/news/kate-martin-wnbl-bendigo-stats/), [Madina Okot and Isobel Borlase](/news/madina-okot-isobel-borlase-wnbl-stats/) and [Jaz Shelley next to last spring's camp signees](/news/sandy-brondello-wnbl-wnba-prospects/). The [WNBL hub](/wnbl/) has every player. [Team USA at the 2026 Women's World Cup](/news/fiba-womens-basketball-world-cup-2026/) is a separate story.
 
 ## Next games and how to watch
 

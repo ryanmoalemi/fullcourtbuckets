@@ -104,7 +104,7 @@ Jewels coach Claudia Brassard said Okot had "two and a half trainings really" be
 
 The WNBL numbers measure opportunity more than level. Okot is getting 20 minutes a night, and her rebounding rate says her size works against WNBL frontcourts. Borlase is doing what an MVP does with 31 minutes. What the Dream make of either in 2027 is a fair question, and four games is not enough to answer it.
 
-For more players making the same move, see [Kate Martin's 47 points in four Bendigo games](/news/kate-martin-wnbl-bendigo-stats/) and the [WNBL hub](/wnbl/), which lists every WNBA player in the league. Atlanta's season ended in [Game 7 of the Finals](/news/dream-valkyries-finals-game-7-recap/).
+For more players making the same move, see [Kate Martin's 68 points in five Bendigo games](/news/kate-martin-wnbl-bendigo-stats/) and the [WNBL hub](/wnbl/), which lists every WNBA player in the league. Atlanta's season ended in [Game 7 of the Finals](/news/dream-valkyries-finals-game-7-recap/).
 
 ## Next games and how to watch
 

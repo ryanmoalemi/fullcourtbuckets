@@ -1,6 +1,6 @@
 {
   "site": "fullcourtbuckets.com",
-  "title": "Kate Martin has 47 WNBL points in four games, two short of her 2026 WNBA total",
+  "title": "Kate Martin hits five threes in Bendigo's record 45-point win and passes her 2026 WNBA points total",
   "url_path": "/news/kate-martin-wnbl-bendigo-stats/",
   "files": [
     "news/kate-martin-wnbl-bendigo-stats/index.html"
@@ -15,80 +15,84 @@
         "name": "Accuracy",
         "score": 9,
         "max": 10,
-        "reason": "Every WNBL number was rebuilt from the official WNBL game centre box scores and stats feed. WNBA 2026 numbers come from FCB player data and all 15 rows matched Basketball-Reference; Martin's career line matches Basketball Australia (95 G, 4.2 ppg). Quotes are verbatim from basketball.com.au and wnbl.com.au. Title, meta, alt text and photo descriptions checked against the Commons files."
+        "reason": "Every WNBL figure rebuilt from official per-game box scores and play-by-play. The WNBA line is from FCB's player data, consistent with WNBA.com's 2.6 points per game in 19 games. Record claims are attributed to the WNBL. Quotes are from the WNBL-published match report."
       },
       {
         "name": "Information gain",
         "score": 9,
         "max": 10,
-        "reason": "No other outlet has: 47 WNBL points vs 49 WNBA points in 2026, per-40 20.6 vs 13.4, Bendigo +50 on / -10 off, her +21.9 per 40 ranking 2nd of 74, and the 15-player WNBA-to-WNBL list with 14 of 15 scoring more per 40."
+        "reason": "The only page with Martin's on/off split, a league-wide plus-minus-per-40 ranking, Bendigo's before/after split, her WNBA vs WNBL comparison and the matched buzzer play. None of the top 10 Google results for \"kate martin wnbl stats\" or \"kate martin bendigo\" has any of these."
       },
       {
-        "name": "Effort and replication cost",
+        "name": "Effort",
         "score": 8,
         "max": 10,
-        "reason": "Own dataset of 15 players and four game rows with source links, custom chart, two CSVs and a data dictionary. No first-hand reporting or own photos."
+        "reason": "Four CSVs from 43 games of official box scores and play-by-play, and two charts. No first-hand reporting and no own photos."
       },
       {
         "name": "Originality",
         "score": 8,
         "max": 10,
-        "reason": "Angle is the on-off split and role-vs-level read, not a rewrite of the CC1 or Unrivaled stories."
+        "reason": "Answers \"is she actually helping?\" with numbers."
       },
       {
         "name": "Experience and expertise",
         "score": 7,
         "max": 10,
-        "reason": "Real byline linked to Ryan's author page; FCB covers the WNBA daily. No WNBL-specific beat history."
+        "reason": "Real byline and author page, methods shown, no first-hand reporting."
       },
       {
         "name": "Main content and layout",
         "score": 8,
         "max": 10,
-        "reason": "Answer in the first two lines, table first, sortable tables with headshots, one chart, short sections."
+        "reason": "Answer, key finding and chart high on the page, fine print at the bottom. The publisher places the chart under the marked comparison table, the same way the Amoore story does."
       },
       {
         "name": "Transparency",
         "score": 9,
         "max": 10,
-        "reason": "Standard how-made note, methods and data-through date under each table, Left off section, credited CC BY-SA photos."
+        "reason": "Dated update note with a correction, AI note, methods, sources, photo credit and license."
       },
       {
         "name": "Writing craft",
         "score": 8,
         "max": 10,
-        "reason": "No em dashes, plain voice, real subheads, external links open in a new tab."
+        "reason": "Plain, no em dashes, real subheads."
       },
       {
-        "name": "People-first purpose",
+        "name": "People-first",
         "score": 8,
         "max": 10,
-        "reason": "Answers how Martin is doing in Australia, why she went, and how to watch from the US."
+        "reason": "Game story, data and US watch times in one place."
       },
       {
         "name": "Human voice",
-        "score": 8,
+        "score": 7,
         "max": 10,
-        "reason": "Short declaratives, one stated opinion, small-sample caveats in plain words, no AI cliches found."
+        "reason": "Specific numbers and a clear read. The phrase \"a testament to\" appears only inside Martin's quote."
       }
     ],
-    "info_gain": [
-      "47 WNBL points in 4 games vs 49 in 19 WNBA games in 2026",
-      "20.6 points per 40 in the WNBL vs 13.4 in 2026 WNBA and 13.0 career",
-      "Bendigo +50 in her 91:15, -10 in the 68:45 she sat",
-      "+21.9 per 40 is 2nd of 74 WNBL27 players with 80+ minutes, behind Teonni Key",
-      "15 players from the 2026 WNBA season are in WNBL27; 14 score more per 40 in Australia"
-    ],
+    "info_gain": "Martin's on/off split and the WNBL27 plus-minus-per-40 ranking, Bendigo's before/after split, 68 WNBL points in 5 games against 49 in 19 WNBA games, and the Nov. 29 buzzer play matched to the official play-by-play.",
     "ai_flags": []
   },
+  "photos": [
+    {
+      "file": "File:Cecilia_Zandalasini,_Kate_Martin.jpg",
+      "author": "John Mac (John McClellan)",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cecilia_Zandalasini,_Kate_Martin.jpg",
+      "note": "Kept the existing hero. Martin, No. 20 for Las Vegas, contests a Zandalasini three in 2024. Her face is the clear face in frame. Focal center 30%."
+    }
+  ],
   "unique": [
-    "Martin on/off split built from official plus-minus and final margins",
-    "15-player WNBA-to-WNBL dataset with per-40 comparison (CSV, CC0)"
+    "Martin's on/off split and the WNBL27 plus-minus-per-40 ranking (77 players, CSV) built from official box scores",
+    "Bendigo before/after Martin and Borlase split (record, scoring, opponent three-point %)",
+    "Martin's WNBL vs 2026 WNBA comparison: 68 points in 5 games vs 49 in 19; 10 threes each",
+    "WNBL buzzer clip from the Nov. 29 (AEDT) game matched to the official play-by-play"
   ],
   "unverified": [
-    "Caitlin Clark's reply ('that makes my whole world') is Martin's account; no public Clark post found.",
-    "A Nov. 28 X post's buzzer-beater claim could not be matched to a play and is not used.",
-    "Brondello's named Australian prospects were only found on aggregator sites and are not used.",
-    "Reddit could not be checked (blocked from the box)."
+    "Bendigo franchise records (margin and points) are the WNBL's claims; FCB checked only WNBL27",
+    "Athlon's report of a WNBL '2026 Wrapped' most-posted-about ranking: post not found, not used",
+    "Reddit could not be checked (blocked from our network)"
   ]
 }
