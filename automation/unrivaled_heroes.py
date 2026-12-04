@@ -176,17 +176,17 @@ def schedule(size):
     for i, c in enumerate(SKY):
         grad[..., i] = (SKY[i] * (1 - t) + (92, 40, 150)[i] * t).astype(np.uint8)
     grad[..., 3] = 255
-    mask = Image.new('L', size, 0)
+    mask = Image.new('L', (size[0] * SS, size[1] * SS), 0)
     md = ImageDraw.Draw(mask)
     for i in range(cols * rows):
         r, c = divmod(i, cols)
         tx, ty = x0 + c * (tile + gap), y0 + r * (tile + gap)
         if i < len(lit) and lit[i]:
-            md.rounded_rectangle([tx, ty, tx + tile, ty + tile], radius=tile * 0.2, fill=255)
+            md.rounded_rectangle([tx * SS, ty * SS, (tx + tile) * SS, (ty + tile) * SS], radius=tile * 0.2 * SS, fill=255)
         else:
             art.box(tx, ty, tx + tile, ty + tile, h * 0.0034, (*LINE, 120), tile * 0.2)
     fills = Image.fromarray(grad, 'RGBA')
-    fills.putalpha(mask.filter(ImageFilter.GaussianBlur(0.6)))
+    fills.putalpha(mask.resize(size, Image.Resampling.LANCZOS))
     canvas.alpha_composite(fills)
     canvas.alpha_composite(art.done())
     paste_shield(canvas, int(w * 0.245), int(h * 0.5), int(h * 0.80))
