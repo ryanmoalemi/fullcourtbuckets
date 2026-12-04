@@ -280,8 +280,8 @@
   {
     "slug": "kate-martin-wnbl-bendigo-stats",
     "url": "/news/kate-martin-wnbl-bendigo-stats/",
-    "title": "Kate Martin has 47 WNBL points in four games, two short of her 2026 WNBA total",
-    "description": "Kate Martin has 47 points in four WNBL games for Bendigo, two shy of her 49 in 19 WNBA games in 2026. Bendigo is +50 with her on court, -10 without her.",
+    "title": "Kate Martin hits five threes in Bendigo's record 45-point win and passes her 2026 WNBA points total",
+    "description": "Kate Martin hit five threes in Bendigo's record 45-point win and has 68 WNBL points in five games, more than her 49 in 19 WNBA games this year.",
     "category": "news",
     "date": "2026-11-30",
     "image": "/images/articles/kate-martin-wnbl-bendigo-stats/hero-1200.webp",
@@ -297,13 +297,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/kate-martin-wnbl-bendigo-stats/hero-2x.webp",
-    "imageHero2xWidth": 1680,
-    "imageHero2xHeight": 945,
+    "imageHero2xWidth": 2400,
+    "imageHero2xHeight": 1350,
     "imageOg": "/images/articles/kate-martin-wnbl-bendigo-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "wnba-2027-free-agents-max-salary",

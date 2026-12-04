@@ -128,7 +128,7 @@ The April 13 camp story says Wilson averaged 14.1 points and Rocci a league-high
 
 The number that changed is Shelley's. A 42.4% true-shooting season is now a 56.9% season, in the band of the players who got camp invites last spring, with nine games on the card. Bourne was already in that band and has come off it. Ryan is 17, with as many points as the other teenagers who have played, and a draft year that is still three seasons away if the 2026 age rule holds and she does not go to college. Shiels has a draft slot and, as of Dec. 1, zero WNBL games. Who Toronto brings to camp is Brondello's call. This page is the comparison, not the invitation list.
 
-For the other WNBL stories on players already in the WNBA, see [Kate Martin's four games with Bendigo](/news/kate-martin-wnbl-bendigo-stats/) and [Madina Okot and Isobel Borlase](/news/madina-okot-isobel-borlase-wnbl-stats/). The [WNBL hub](/wnbl/) has every player. The 2027 free-agent pool is in [this season's points by team](/news/wnba-free-agents-2027/).
+For the other WNBL stories on players already in the WNBA, see [Kate Martin's five games with Bendigo](/news/kate-martin-wnbl-bendigo-stats/) and [Madina Okot and Isobel Borlase](/news/madina-okot-isobel-borlase-wnbl-stats/). The [WNBL hub](/wnbl/) has every player. The 2027 free-agent pool is in [this season's points by team](/news/wnba-free-agents-2027/).
 
 ## Next games and how to watch
 
