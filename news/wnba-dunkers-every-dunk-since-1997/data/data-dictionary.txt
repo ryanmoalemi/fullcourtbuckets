@@ -1,0 +1,36 @@
+WNBA dunk ledger, 1997 to Dec. 3, 2026
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: hello@fullcourtbuckets.com
+
+Files
+- wnba-dunk-ledger-1997-2026.csv: one row per dunk in a WNBA regular-season, playoff or All-Star Game that we could verify, 38 rows in date order.
+- wnba-dunks-by-player-1997-2026.csv: the same 38 dunks totaled by player and game type, nine rows.
+
+Columns, ledger file
+dunk_number: 1 to 38, in date order. Dunks on the same date are ordered by player name.
+date, season: the date of the game and its WNBA season.
+player, player_page: the player, and her Full Court Buckets player page. Lisa Leslie has no page, so the cell is blank.
+game_type: Regular season, Playoffs or All-Star Game.
+team_or_side: the player's team, or the All-Star Game team or conference she played for.
+game: the opponent, or the All-Star Game and its venue or city.
+listed_height: listed height from the player's Basketball-Reference page. WNBA.com lists Liz Cambage at 6-9, and Basketball-Reference lists her at 6-8, so the file uses 6-8.
+age_years, age_days: the player's age on the date of the dunk, in whole years and the days since her last birthday. Birth dates are from Basketball-Reference.
+note: what is notable about the dunk, as reported in the source.
+source, source_url: the report, league video or game page that supports the dunk. "AP tally, July 9, 2023" rows are Griner dunks whose dates come from a dunk log published in September 2021. AP's count after her July 9, 2023 dunk (18 regular-season, 5 All-Star and 2 playoff dunks) matches our totals to that date, but we have not matched each of these 17 dates to game video.
+
+Columns, by-player file
+regular_season, playoffs, all_star_game, total: counts of dunks by game type.
+share_of_38_pct: total divided by 38, times 100, rounded to one decimal.
+first_dunk, latest_dunk: dates of the player's first and latest dunk in the ledger.
+
+What counts
+A dunk counts if it came in a WNBA regular-season, playoff or All-Star Game. Practice, Unrivaled, college and international dunks are not in these files.
+
+Disagreements with other counts
+Liz Cambage: BetMGM's Sept. 22, 2026 count of 39 gives her two WNBA dunks. We could verify one, in the 2018 All-Star Game. Her other well-known dunk was at the 2012 Olympics, not in a WNBA game.
+Sylvia Fowles: DunkMeter lists only her 2022 dunk. Her 2009 All-Star Game dunk is on the Minnesota Lynx site, so the file has both.
+Kadi Sissoko, Aug. 3, 2023: the league's play-by-play logs a "driving dunk," but no game report confirms it, so it is not in the files.
+Claimed regular-season dunks by Michelle Snow (2004) and Sylvia Fowles (2009) are on one site with no game report and are not in the files.
+
+Drought
+As of Dec. 3, 2026 it has been 1,243 days since Brittney Griner's July 9, 2023 dunk, the latest regular-season or playoff dunk in the ledger. FCB's play-by-play for all 23 games of the 2026 playoffs (9,133 plays) has no dunk plays.

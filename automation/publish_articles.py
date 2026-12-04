@@ -311,6 +311,15 @@ CHART_RE = re.compile(r'!chart:\s*(.+)')
 # !note: one methods line, rendered as .section-note and not moved by place_notes
 # !open: class-name  and  !close:  wrap the next blocks in a div (for a card grid).
 CARD_RE = re.compile(r'!card:\s*(.+)')
+# !video: <11-character YouTube id> | accessible title | caption (markdown links allowed)
+# Renders a responsive 16:9 youtube-nocookie.com iframe that loads lazily.
+VIDEO_RE = re.compile(r'!video:\s*(.+)')
+YOUTUBE_ID_RE = re.compile(r'[A-Za-z0-9_-]{11}')
+VIDEO_CSS = ('<style class="video-css">.article figure.video-embed{margin:22px 0}'
+             '.article figure.video-embed .video-frame{position:relative;width:100%;aspect-ratio:16/9;'
+             'background:#000;border-radius:8px;overflow:hidden}'
+             '.article figure.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}'
+             '.article figure.video-embed figcaption{margin-top:8px}</style>')
 SNOTE_RE = re.compile(r'!note:\s*(.+)')
 OPEN_RE = re.compile(r'^!open:\s*([a-z][a-z0-9-]*)\s*$')
 CLOSE_RE = re.compile(r'^!close:\s*$')
@@ -493,6 +502,28 @@ def chart_html(parts: list) -> str:
     )
 
 
+def video_html(parts: list) -> str:
+    """A responsive, privacy-friendly YouTube embed: 16:9, lazy, youtube-nocookie.com."""
+    video_id = parts[0] if parts else ''
+    title = parts[1] if len(parts) > 1 else ''
+    caption = parts[2] if len(parts) > 2 else ''
+    if not YOUTUBE_ID_RE.fullmatch(video_id):
+        raise SystemExit(f'!video needs an 11-character YouTube id, got {video_id!r}')
+    if not title:
+        raise SystemExit(f'!video {video_id} needs an accessible title')
+    watch = f'https://www.youtube.com/watch?v={video_id}'
+    cap = (f'<figcaption>{inline(caption)} '
+           f'<a class="inline-link" href="{esc(watch)}" target="_blank" rel="noopener">Watch on YouTube</a>.</figcaption>')
+    return (
+        '<figure class="video-embed"><div class="video-frame">'
+        f'<iframe src="https://www.youtube-nocookie.com/embed/{video_id}?rel=0" title="{esc(title)}" '
+        'loading="lazy" referrerpolicy="strict-origin-when-cross-origin" '
+        'allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" '
+        'allowfullscreen></iframe></div>'
+        f'{cap}</figure>'
+    )
+
+
 def sort_script() -> str:
     """Click a header to sort that article table. Numbers sort as numbers."""
     return (
@@ -629,6 +660,12 @@ def body_html(markdown: str, table_headshots: bool = False, sortable: bool = Fal
             flush_bullets()
             blocks.append(('chart', [x.strip() for x in chart.group(1).split('|')]))
             continue
+        video = VIDEO_RE.fullmatch(line.strip())
+        if video:
+            flush_paragraph()
+            flush_bullets()
+            blocks.append(('video', [x.strip() for x in video.group(1).split('|')]))
+            continue
         card = CARD_RE.fullmatch(line.strip())
         if card:
             flush_paragraph()
@@ -693,6 +730,11 @@ def body_html(markdown: str, table_headshots: bool = False, sortable: bool = Fal
             continue
         if kind == 'chart':
             html_blocks.append(chart_html(value))
+            continue
+        if kind == 'video':
+            if not any('video-css' in b for b in html_blocks):
+                html_blocks.append(VIDEO_CSS)
+            html_blocks.append(video_html(value))
             continue
         if kind == 'card':
             html_blocks.append(player_card_html(value))
