@@ -4,8 +4,8 @@
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "files": {
   "data-dictionary.md": {
-   "sha256": "d7854046a2ea16c5124775e53d11f02a1b9b14ff760ff378a7f3ce7a3dd525a4",
-   "bytes": 10378
+   "sha256": "cca46a2cc0345484aa47f5af4ce26cb1f36bf8f482f776810c16b99d0f892aaf",
+   "bytes": 10506
   },
   "entities.csv": {
    "sha256": "66fc6d2ab1bbb24825d0e38e4d12a380e6d4286bf01de9167feea562ab740cb5",
@@ -16,11 +16,11 @@
    "bytes": 8219
   },
   "facility_projects.csv": {
-   "sha256": "f5e640a46c0b76934c607ecc943cde946228538ff3509fb3cf0f0b4e89ce3238",
-   "bytes": 5571
+   "sha256": "068e4e23a5b927f78d9f598320d6fe31720802e457d2fa49544626d0064332c6",
+   "bytes": 6432
   },
   "findings.json": {
-   "sha256": "03460b844ccc8e0c52d4c51364da823cbc76bbde64fabc65d4fcc11c2f15bd64",
+   "sha256": "82bc224580c03e60e8f2c29ebcd72bd2a7083b2f67ba0f0b419c9eec7ea92156",
    "bytes": 712
   },
   "investors.csv": {
@@ -36,12 +36,12 @@
    "bytes": 1487
   },
   "ownership.csv": {
-   "sha256": "610fe74a8133d9abb763b71cefc8b80ca19521487ff46e09b8bfa660e6dee2ea",
-   "bytes": 8407
+   "sha256": "75896078f678cbd449718aca3e349ff7c9ec12edb9b2742e20aee9206fd15bdd",
+   "bytes": 8694
   },
   "sources.csv": {
-   "sha256": "f561c4aa30e069adfafea65459e1575b2bd1698bbe2484f16e74391e64077420",
-   "bytes": 15230
+   "sha256": "3180ad1681e7e93a64319c8b75975e2dce62c4a4b51cd86cca995209f8e96c7c",
+   "bytes": 15434
   },
   "transactions.csv": {
    "sha256": "be9dc6cd9e6f9c290a5f00f88f7a09a875d8654a3520b68bdcb5329e00e94ef6",
@@ -52,8 +52,8 @@
    "bytes": 13044
   },
   "wnba-owners.json": {
-   "sha256": "ec962bd194a0d92d4b577a51b0dc8a900aa3b0c8cf732101b7b27d39fa444a66",
-   "bytes": 237044
+   "sha256": "d68f7c0698dbe9b917278ca0c0b96b3419071e720741fc56bd6deb8796270de9",
+   "bytes": 238959
   }
  },
  "records": {
@@ -61,10 +61,10 @@
   "investors": 62,
   "entities": 24,
   "transactions": 23,
-  "facility_projects": 11,
+  "facility_projects": 12,
   "facility_financials": 18,
   "valuations": 53,
-  "sources": 84,
+  "sources": 85,
   "owner_photos": 22
  }
 }

@@ -264,13 +264,13 @@
     "governor": "not yet sourced",
     "nba_relationship_current": "no qualifying shared-control relationship identified",
     "nba_relationship_at_2026_05_04": "no qualifying shared-control relationship identified",
-    "facility_project_ids": "",
-    "last_verified_at": "2026-10-19",
+    "facility_project_ids": "fac-dream-atlantic-station",
+    "last_verified_at": "2026-12-03",
     "owner_claim_as_described": "as described in linked source",
     "owner_claim_note": "",
     "governor_source_url": "",
-    "practice_arrangement": "unresolved",
-    "practice_arrangement_source_url": ""
+    "practice_arrangement": "purchased Atlantic Station Midtown facility Dec. 3, 2026 (project fac-dream-atlantic-station); current gym is CORE4 Athletic Complex until planned 2027 training camp move-in",
+    "practice_arrangement_source_url": "https://dream.wnba.com/news/atlanta-dream-makes-landmark-investment-in-midtown-training-facility"
    },
    {
     "team_id": "team-toronto-tempo",
@@ -3537,6 +3537,25 @@
     "floor_area_scope": "facility (city delegated approval form)",
     "primary_source_url": "https://www.toronto.ca/legdocs/mmis/2026/ex/bgrd/backgroundfile-289518.pdf",
     "notes": "Lease approved by council Jul 29-31, 2026. Approval form: https://www.toronto.ca/wp-content/uploads/2026/08/9562-2026-258701-Fleet-St.pdf"
+   },
+   {
+    "project_id": "fac-dream-atlantic-station",
+    "project_name": "Atlanta Dream Midtown training facility",
+    "linked_teams": "Atlanta Dream",
+    "use_classification": "WNBA practice facility with leaseback of portions to Overtime Elite",
+    "project_type": "practice facility (purchase of existing athletic facility)",
+    "asset_owner_operator": "Atlanta Dream (as announced)",
+    "location": "Atlantic Station, Midtown Atlanta",
+    "delivery_status": "announced",
+    "status_as_of": "2026-12-03",
+    "announced": "2026-12-03",
+    "original_target": "2027 training camp (team)",
+    "revised_target": "",
+    "operational_date": "",
+    "floor_area_sqft": "116000",
+    "floor_area_scope": "whole complex, including portions leased back to Overtime Elite",
+    "primary_source_url": "https://dream.wnba.com/news/atlanta-dream-makes-landmark-investment-in-midtown-training-facility",
+    "notes": "Team release: move-in for 2027 training camp; multi-year leaseback of portions, including the show court, to Overtime Elite. The 116,000 figure is the whole complex; the Dream have not given their own share. Current CORE4 gym is 44,000 sq ft per WSB-TV. FCB report: https://fullcourtbuckets.com/news/atlanta-dream-buy-116000-square-foot-training-facility/"
    }
   ],
   "facility_financials": [
@@ -5222,6 +5241,15 @@
     "issuer": "nypost.com",
     "source_type": "original journalism",
     "used_in": "transactions.csv",
+    "access_status": "accessible when checked",
+    "archive_url": ""
+   },
+   {
+    "source_id": "src-085",
+    "url": "https://dream.wnba.com/news/atlanta-dream-makes-landmark-investment-in-midtown-training-facility",
+    "issuer": "dream.wnba.com",
+    "source_type": "official announcement",
+    "used_in": "ownership.csv; facility_projects.csv",
     "access_status": "accessible when checked",
     "archive_url": ""
    }

@@ -54,9 +54,9 @@ transaction_id (one per deal; announcement, approval and closing are milestone c
 
 **Inflation.** Adjusted = nominal × target index ÷ source index. BLS CPI-U, U.S. city average, all items, NSA (CUUR0000SA0), from api.bls.gov on Oct 19, 2026. Source period = the deal year's annual average (matches BLS published averages 2002–2024). 2025 = 11-month average (no October 2025 index was published). Target = January–September 2026 average, 332.243 (latest month September 2026, 336.940). This measures purchasing power, not investor returns. Disputed and bundled amounts are excluded from summaries. Expansion fees and control sales are never combined in one statistic.
 
-## facility_projects.csv: one row per project (11 rows) · 17 fields
+## facility_projects.csv: one row per project (12 rows) · 17 fields
 project_id · project_name · linked_teams (a shared campus is one project with several teams) · use_classification (WNBA-exclusive · WNBA practice facility within a mixed-use campus · shared sports facility · unknown) · project_type · asset_owner_operator (only if documented) · location · delivery_status (announced · approved · under construction · under construction (delayed) · under construction (status disputed) · operational · canceled · unknown) · status_as_of · announced · original_target · revised_target · operational_date · floor_area_sqft · floor_area_scope (WNBA portion or whole campus) · primary_source_url · notes.
-Teams with no project (Lynx and Mystics share facilities; Dream uses a partner facility; Sun has none announced) appear in ownership.csv with an empty facility_project_ids.
+Teams with no project in this file (Lynx and Mystics share facilities; Sun has none announced) appear in ownership.csv with an empty facility_project_ids. The Dream row was updated Dec. 3, 2026, after the team purchased the Overtime Elite facility at Atlantic Station; see fac-dream-atlantic-station.
 
 ## facility_financials.csv: money observations (18 rows) · 14 fields
 observation_id · project_id · amount_usd_m · precision · observation_type (announced/reported project cost · original budget · revised budget · documented private funding commitment · reported private funding · public funding · public support (in kind)) · funding_type · funder · status (stated · reported · authorized…) · observation_date · source_url · source_type · total_bucket · supersedes_or_note · notes.
@@ -68,5 +68,5 @@ valuation_id · team · publisher · published_date · amount_usd_m · currency 
 ## owner_photos.csv: controlling-owner photos (one row per named controlling owner of an active team)
 photo_id · person · team_id · image_path (self-hosted 96x96 face crop) · display (photo / initials) · source_url (Wikimedia Commons file page) · title · author · license · license_url · identity_basis (Wikidata item whose image property names the file) · crop · retrieved. Photos are not covered by FCB's CC0 dedication; each keeps its own license. Initials are used where no openly licensed, face-visible photo was matched to the person.
 
-## sources.csv: source index (84 rows) · 7 fields
+## sources.csv: source index (85 rows) · 7 fields
 source_id · url · issuer · source_type · used_in · access_status (paywalled sources are flagged) · archive_url (empty: archive.org snapshots not yet captured).
