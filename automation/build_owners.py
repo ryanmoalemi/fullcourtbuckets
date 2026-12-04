@@ -606,7 +606,9 @@ def findings(data: dict, s: dict) -> str:
         f'{len(s["not_operational"])} of {tracked} tracked facility projects are not operational yet</h3>'
         f'<p id="finding-facilities-text">Among the {tracked} facility projects FCB tracks, {len(s["operational_own"])} provide operational team-specific practice space, '
         f'{len(s["operational_shared"])} is an operational shared complex and {len(s["not_operational"])} are not yet operational. '
-        f'This project inventory is separate from where all {s["teams"]} teams currently practice. Data through {human_date(DATA_THROUGH)}.</p>'
+        f'This project inventory is separate from where all {s["teams"]} teams currently practice. '
+        f'Ownership, investor and transaction registers are data through {human_date(DATA_THROUGH)}. '
+        "The facility inventory was updated Dec. 3, 2026, to include the Dream's Atlantic Station purchase.</p>"
         '<p class="ow-small">Budget and funding totals are held back until currency, scope and sources are reviewed. Each project\'s amounts are listed in the table with their status and currency. '
         'Budgets are announcements, not spending, and the Storm\'s financing is part of the same $64M budget, not an extra investment.</p>'
         '<p><button type="button" class="ow-copy" data-copy="finding-facilities">Copy finding</button> '
@@ -665,7 +667,10 @@ def facilities_section(data: dict) -> str:
         ]))
     t = table(['Project / team', 'WNBA use', 'Status', 'Announced budget', 'Documented funding', 'Opening (actual or target)', 'Evidence'], rows)
     return (filter_box('facilities', 'facilities', [('operational', 'Operational'), ('pending', 'Not yet operational')], t, 'facility_projects.csv')
-            + '<p class="ow-small">No project of their own: Lynx (share with the Timberwolves), Mystics (CareFirst Arena), Dream (partner facility), Sun (none announced). '
+            + '<p class="ow-small">No project of their own: Lynx (share with the Timberwolves), Mystics (CareFirst Arena), Sun (none announced). '
+              'The Dream purchased the Overtime Elite facility at Atlantic Station on Dec. 3, 2026, '
+              'with a planned move-in for 2027 training camp and a multi-year leaseback of portions, including the show court, to Overtime Elite. '
+              'See <a href="/news/atlanta-dream-buy-116000-square-foot-training-facility/">FCB\'s report</a>. '
               'Budgets are announcements, not spending, and the page shows no grand total across budgets, private funding and public support.</p>')
 
 
@@ -811,7 +816,7 @@ def acquisition_section(rows: list[dict]) -> str:
         '<p class="ow-small">For how these franchises make money, see <a href="/wnba/team-revenue/">WNBA team revenue</a>. '
         'Owner timelines for <a href="/wnba/owners/mark-davis/">Mark Davis</a> and '
         '<a href="/wnba/owners/mark-walter/">Mark Walter</a>.</p>'
-        '<p class="ow-small">Data through November 4, 2026, checked November 23, 2026. Methods: one row per active team, '
+        '<p class="ow-small">Data through November 4, 2026, checked November 23, 2026. Facility inventory updated Dec. 3, 2026. Methods: one row per active team, '
         "using the current controlling owner from Full Court Buckets' owners register (dataset v3). Year is when that owner "
         'acquired the team or, for expansion clubs, when the franchise was awarded. Price is the consideration for that deal '
         'only, not a current franchise value. "Not disclosed" means no WNBA-only price was established from available sources, '
