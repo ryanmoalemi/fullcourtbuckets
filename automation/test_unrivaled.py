@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
 import re
 import sys
@@ -171,3 +172,67 @@ class UnrivaledPageTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class UnrivaledHeroTests(unittest.TestCase):
+    """Each page leads with its own 16:9 hero and shares its own 1200x630 card."""
+
+    def setUp(self):
+        from PIL import Image
+        self.Image = Image
+
+    def test_hero_files_exist_with_the_right_sizes_and_differ(self):
+        seen = {}
+        for route in (up.HUB, up.SCHEDULE, up.ABSENCES):
+            one, two, og = up.hero_files(route)
+            for rel, size in ((one, (1200, 675)), (two, (2400, 1350)), (og, (1200, 630))):
+                path = ROOT / rel.lstrip('/')
+                self.assertTrue(path.is_file(), rel)
+                with self.Image.open(path) as im:
+                    self.assertEqual(im.size, size, rel)
+                seen[rel] = hashlib.sha256(path.read_bytes()).hexdigest()
+        self.assertEqual(len(set(seen.values())), 9, 'every hero and card must be its own image')
+
+    def test_hero_is_sharp_with_the_real_logo_on_it(self):
+        import numpy as np
+        for route in (up.HUB, up.SCHEDULE, up.ABSENCES):
+            with self.Image.open(ROOT / up.hero_files(route)[1].lstrip('/')) as im:
+                gray = np.asarray(im.convert('L'), dtype=np.float32)
+            lap = (gray[1:-1, 1:-1] * 4 - gray[:-2, 1:-1] - gray[2:, 1:-1] - gray[1:-1, :-2] - gray[1:-1, 2:])
+            self.assertGreater(lap.var(), 60, f'{route} hero looks soft')
+            # The shield's white outline and U are pure white; a hero without the logo has far fewer.
+            white = float((gray > 245).mean())
+            self.assertGreater(white, 0.012, f'{route} hero is missing the Unrivaled shield')
+
+    def test_page_markup_and_share_tags(self):
+        for route, page in ((up.HUB, PAGES[0]), (up.SCHEDULE, PAGES[1]), (up.ABSENCES, PAGES[2])):
+            text = (ROOT / page).read_text(encoding='utf-8')
+            one, two, og = up.hero_files(route)
+            alt = up.HEROES[route][1]
+            self.assertIn('<figure class="unr-lead-photo"><img src="%s"' % one, text, page)
+            self.assertIn('width="1200" height="675"', text)
+            self.assertIn('fetchpriority="high"', text)
+            self.assertIn(f'alt="{alt}"', text)
+            self.assertIn('Unrivaled', alt)
+            self.assertNotIn('\u2014', alt)
+            at = text.index('unr-lead-photo')
+            if route == up.ABSENCES:
+                self.assertLess(text.index('id="caitlin-clark"'), at, 'the Clark answer stays above the hero')
+                self.assertLess(at, text.index('id="tracker"'))
+            else:
+                self.assertLess(at, text.index('<section'), 'hero sits above the first section')
+            for key in ('og:image', 'twitter:image'):
+                m = re.search(r'<meta (?:property|name)="%s" content="([^"]+)"' % key, text)
+                self.assertIsNotNone(m, (page, key))
+                self.assertTrue(m.group(1).startswith('https://fullcourtbuckets.com' + og + '?v='), (page, m.group(1)))
+            for key in ('og:image:alt', 'twitter:image:alt'):
+                self.assertIn(f'content="{alt}"', text)
+            self.assertIn('"@type": "ImageObject"', text.replace('"@type":"ImageObject"', '"@type": "ImageObject"'))
+
+    def test_schedule_hero_alt_matches_the_tv_count(self):
+        games = up.load_schedule()['games']
+        n = sum(1 for g in games if g.get('tv'))
+        word = up.NUMBER_WORDS[n].lower()
+        self.assertIn(f'the {word} games that have a confirmed TV channel', up.HEROES[up.SCHEDULE][1])
+        self.assertEqual(len(games), 56)
+        self.assertIn('56 squares', up.HEROES[up.SCHEDULE][1])
