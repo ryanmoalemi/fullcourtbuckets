@@ -57,6 +57,15 @@ MATCHUPS_RELEASE = 'https://www.unrivaled.basketball/news/unrivaled-reveals-seas
 OFFICIAL_SITE = 'https://www.unrivaled.basketball/'
 TICKETS_OFFICIAL = 'https://www.unrivaled.basketball/schedule'
 
+# Hero images are drawn by automation/unrivaled_heroes.py from the league's own SVG shield.
+HERO_DIR = 'images/unrivaled'
+HEROES = {
+    HUB: ('hub', 'The Unrivaled Basketball shield logo, a crown above a shield with a U and basketball seams, beside a line drawing of a half court'),
+    SCHEDULE: ('schedule', 'The Unrivaled Basketball shield logo beside a grid of 56 squares, one for each Season 3 game, with the six games that have a confirmed TV channel filled in'),
+    ABSENCES: ('who-is-not-playing', 'The Unrivaled Basketball shield logo lit by a spotlight above a row of 12 empty circles, one for each notable WNBA player who is not playing in Season 3'),
+}
+HERO_CREDIT = 'Graphic by Full Court Buckets. The Unrivaled name and shield are trademarks of Unrivaled Basketball.'
+
 
 def esc(value) -> str:
     return html.escape('' if value is None else str(value), quote=True)
@@ -349,6 +358,7 @@ def hub_part(root: Path, schedule: dict, absences: dict, roster: list[dict]) -> 
         + 'Eight clubs of six players each play 14 games, 56 in all, and the regular season ends March 5 in Miami. '
         + 'The league has not posted playoff dates yet.</p>'
         + '</div>'
+        + hero_figure(HUB)
         + '<section class="unr-opening" id="opening-night"><h2>Opening night: Fri., Jan. 8, 2027</h2>'
         + countdown
         + f'<ul>{opening_rows}</ul>'
@@ -492,6 +502,7 @@ def schedule_part(root: Path, schedule: dict, roster: list[dict]) -> dict:
         + f'{NUMBER_WORDS.get(len(tv_games), str(len(tv_games)))} games, in Boston, Los Angeles and Detroit, have a confirmed TV channel so far: TNT and truTV, streaming on HBO Max. '
         + 'The official schedule lists HBO Max for every date and has not named a TV channel for the rest.</p>'
         + '</div>'
+        + hero_figure(SCHEDULE)
         + '<section class="section" id="games"><h2>All 56 games</h2>' + table + '</section>'
         + '<section class="section" id="watch"><h2>How to watch Unrivaled</h2>'
         + '<p><b>Boston (Jan. 8), Los Angeles (Jan. 8) and Detroit (Jan. 11):</b> TV: TNT and truTV (simulcast). Streaming: HBO Max. '
@@ -583,6 +594,7 @@ def absences_part(root: Path, absences: dict, roster: list[dict]) -> dict:
         + f'<p>{esc(clark["detail"])} {ext(clark["source_url"], "Read the report")}.</p>'
         + '<p>Neither Clark nor the Fever has given a reason, so we do not state one.</p>'
         + '</section>'
+        + hero_figure(ABSENCES)
         + '<section class="section" id="tracker"><h2>All 12 players, with sources</h2>'
         + '<div class="table-scroll" role="region" aria-label="Notable players not in Unrivaled Season 3" tabindex="0"><table class="unr-table">'
         + f'<caption>Status as of {esc(day_label(updated, weekday=False))}. Reasons are the source\'s words; we do not add motivation.</caption>'
@@ -754,19 +766,54 @@ Not in these files
 '''
 
 
+def hero_files(route: str) -> tuple[str, str, str]:
+    slug = HEROES[route][0]
+    base = f'/{HERO_DIR}/{slug}'
+    return f'{base}/hero-1200.webp', f'{base}/hero-2x.webp', f'{base}/og-1200.jpg'
+
+
+def hero_figure(route: str) -> str:
+    one, two, _ = hero_files(route)
+    alt = HEROES[route][1]
+    return (
+        '<figure class="unr-lead-photo">'
+        f'<img src="{one}" srcset="{one} 1200w, {two} 2400w" sizes="(max-width: 900px) calc(94vw - 40px), 842px" '
+        f'alt="{esc(alt)}" width="1200" height="675" decoding="async" fetchpriority="high">'
+        f'<figcaption>{esc(HERO_CREDIT)}</figcaption></figure>'
+    )
+
+
+def og_image_url(route: str, root: Path = ROOT) -> str:
+    import social_meta
+    path = root / hero_files(route)[2].lstrip('/')
+    url = BASE + hero_files(route)[2]
+    return f'{url}?v={social_meta._vers(path)}' if path.is_file() else url
+
+
+def with_image(graph: dict, route: str) -> dict:
+    import copy
+    graph = copy.deepcopy(graph)
+    node = graph['@graph'][0]
+    node['image'] = {
+        '@type': 'ImageObject', 'url': BASE + hero_files(route)[0], 'width': 1200, 'height': 675,
+        'caption': HEROES[route][1],
+    }
+    return graph
+
+
 # ----------------------------------------------------------------- render and publish
 
-def render_document(part: dict, menu) -> str:
+def render_document(part: dict, menu, root: Path = ROOT) -> str:
     import build_players
     import site_nav
     import social_meta
     body = part['body']
-    page = build_players.document(part['title'], part['description'], part['route'], body, part['graph'], True, menu)
+    page = build_players.document(part['title'], part['description'], part['route'], body, with_image(part['graph'], part['route']), True, menu)
     page = site_nav.install(page, part['route'], menu)
     page = page.replace('<main id="content" class="wrap">', '<main id="content" class="wrap unr">', 1)
     if CSS_HREF not in page:
         page = page.replace('</head>', f'<link rel="stylesheet" href="{CSS_HREF}"></head>', 1)
-    page = social_meta.social_block(page, social_meta.default_image_url(), social_meta.DEFAULT_ALT, social_meta.W, social_meta.H)
+    page = social_meta.social_block(page, og_image_url(part['route'], root), HEROES[part['route']][1], social_meta.W, social_meta.H)
     assert_no_em_dash(page, part['route'])
     return page
 
@@ -879,7 +926,7 @@ def build(root: Path = ROOT, *, nav: bool = True, search: bool = True) -> list[s
         rel = part['route'].strip('/') + '/index.html'
         out = root / rel
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(render_document(part, menu), encoding='utf-8')
+        out.write_text(render_document(part, menu, root), encoding='utf-8')
         written.append(rel)
     data_dir = root / DOWNLOADS.strip('/')
     data_dir.mkdir(parents=True, exist_ok=True)

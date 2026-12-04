@@ -36,6 +36,10 @@
 .unr-table .tag{display:inline-block;margin:2px 0 0;padding:1px 6px;border-radius:4px;background:#efe9fa;color:#2a1458;font-size:12px;font-weight:700}
 .unr-sources{font-size:14px;line-height:1.5}
 .unr-sources li{margin:0 0 6px;overflow-wrap:anywhere}
+/* Hero image: 16:9 graphic under the intro */
+.unr-lead-photo{margin:18px 0 0}
+.unr-lead-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid #e2ddd6;background:#0c091e}
+.unr-lead-photo figcaption{margin:6px 0 0;font-size:12px;line-height:1.4;color:#5a554e}
 @media(max-width:700px){
   .unr-hero h1{font-size:32px}
   .unr-filters select{min-width:0;width:100%}
