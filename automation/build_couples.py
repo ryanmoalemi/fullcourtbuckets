@@ -513,9 +513,38 @@ def crop_photo(dest: Path, crop: list) -> tuple[int, int]:
     return image.size
 
 
+def prepare_local_photo(person: str, page: str, author: str, license_name: str,
+                        local_path: str, crop: list | None) -> dict:
+    """Save a credited non-Commons photo from a committed local source."""
+    from PIL import Image, ImageOps
+
+    src = ROOT / local_path
+    dest = PHOTO_DIR / f'{slugify(person)}.jpg'
+    with Image.open(src) as raw:
+        image = ImageOps.exif_transpose(raw).convert('RGB')
+    if crop:
+        width, height = image.size
+        left, top, right, bottom = (float(v) for v in crop)
+        image = image.crop((round(left * width), round(top * height), round(right * width), round(bottom * height)))
+    image.thumbnail((640, 640), Image.LANCZOS)
+    PHOTO_DIR.mkdir(parents=True, exist_ok=True)
+    image.save(dest, 'JPEG', quality=88)
+    image.save(dest.with_suffix('.webp'), 'WEBP', quality=80, method=6)
+    return {
+        'src': '/' + dest.relative_to(ROOT).as_posix(),
+        'author': author,
+        'license': license_name,
+        'license_url': '',
+        'page': page,
+        'width': image.size[0],
+        'height': image.size[1],
+    }
+
+
 def prepare_photos(couples: list[dict]) -> tuple[dict[str, dict], list[str]]:
-    """Confirm each Commons license, then save a 640px version. Returns path-keyed photos."""
+    """Confirm each Commons license, then save a 640px version. Local official-source photos skip Commons."""
     wanted = []
+    local_jobs = []
     crops: dict[str, list | None] = {}
     for couple in couples:
         for key in ('photo_a', 'photo_b'):
@@ -523,13 +552,17 @@ def prepare_photos(couples: list[dict]) -> tuple[dict[str, dict], list[str]]:
             if not raw:
                 continue
             page, author, license_name = raw.split('|', 2)
-            title = urllib.parse.unquote(page.split('/wiki/')[-1])
-            if not title.startswith('File:'):
-                title = 'File:' + title
             person = couple['a'] if key == 'photo_a' else couple['b']
             # Optional "<key>_crop": [left, top, right, bottom] fractions of the original
             # file, for group photos where a plain center crop would show someone else.
             crops[person] = couple.get(key + '_crop')
+            local_path = couple.get(key + '_local')
+            if local_path or not page.startswith('https://commons.wikimedia.org/'):
+                local_jobs.append((person, page, author, license_name, local_path))
+                continue
+            title = urllib.parse.unquote(page.split('/wiki/')[-1])
+            if not title.startswith('File:'):
+                title = 'File:' + title
             wanted.append((person, title, page, author, license_name))
     meta = commons_metadata([item[1] for item in wanted])
     photos = {}
@@ -581,6 +614,14 @@ def prepare_photos(couples: list[dict]) -> tuple[dict[str, dict], list[str]]:
                 'width': info['width'],
                 'height': info['height'],
             }
+    for person, page, author, license_name, local_path in local_jobs:
+        if not local_path or not (ROOT / local_path).is_file():
+            dropped.append(f'{person}: missing local photo ({local_path})')
+            continue
+        try:
+            photos[person] = prepare_local_photo(person, page, author, license_name, local_path, crops.get(person))
+        except Exception as exc:  # noqa: BLE001
+            dropped.append(f'{person}: local photo failed ({exc})')
     return photos, dropped
 
 
@@ -829,9 +870,14 @@ def render_credits(cards: list[dict]) -> str:
             license_bit = esc(photo['license'])
             if photo.get('license_url'):
                 license_bit = f'<a href="{esc(photo["license_url"])}" target="_blank" rel="noopener">{license_bit}</a>'
-            rows.append(
-                f'<li>{esc(person)}: <a href="{esc(photo["page"])}" target="_blank" rel="noopener">{esc(photo["author"])}</a>, {license_bit}.</li>'
-            )
+            if photo.get('license_url') or photo['license'].startswith('CC') or photo['license'] in ('Public domain', 'CC0', 'Attribution'):
+                rows.append(
+                    f'<li>{esc(person)}: <a href="{esc(photo["page"])}" target="_blank" rel="noopener">{esc(photo["author"])}</a>, {license_bit}.</li>'
+                )
+            else:
+                rows.append(
+                    f'<li>{esc(person)}: Photo: <a href="{esc(photo["page"])}" target="_blank" rel="noopener">{esc(photo["author"])}</a>.</li>'
+                )
     return '<section class="credits" id="photo-credits"><h2>Photo credits</h2><ul>' + ''.join(rows) + '</ul></section>'
 
 

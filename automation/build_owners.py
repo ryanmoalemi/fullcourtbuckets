@@ -465,7 +465,7 @@ def initials(name: str) -> str:
 
 
 def owner_cell(data: dict, r: dict) -> str:
-    """Controlling owner text with a small circle photo (openly licensed) or initials before each person."""
+    """Controlling owner text with a small circle photo (credited) or initials before each person."""
     text = esc(r['controlling_owner'])
     for ph in (x for x in data['owner_photos'] if x['team_id'] == r['team_id']):
         name = esc(ph['person'])
@@ -480,16 +480,45 @@ def owner_cell(data: dict, r: dict) -> str:
     return f'<span class="ow-owners">{text}</span>'
 
 
+def photo_title_text(row: dict) -> str:
+    title = row.get('title') or ''
+    if title.startswith('File:'):
+        return title[5:]
+    return title or row.get('author') or row['source_url']
+
+
+def photo_credit_item(x: dict) -> str:
+    title = photo_title_text(x)
+    link = f'<a href="{esc(x["source_url"])}" target="_blank" rel="noopener">{esc(title)}</a>'
+    lic = (f'<a href="{esc(x["license_url"])}" target="_blank" rel="noopener">{esc(x["license"])}</a>'
+           if x.get('license_url') else esc(x['license']))
+    if 'commons.wikimedia.org' in x['source_url']:
+        return f'{esc(x["person"])}: {link} by {esc(x["author"])}, {lic}'
+    return f'{esc(x["person"])}: Photo: {link}'
+
+
 def photo_credits(data: dict) -> str:
     rows = [x for x in data['owner_photos'] if x['display'] == 'photo']
     n_init = sum(1 for x in data['owner_photos'] if x['display'] != 'photo')
-    items = '; '.join(
-        f'{esc(x["person"])}: <a href="{esc(x["source_url"])}" target="_blank" rel="noopener">{esc(x["title"][5:])}</a> by {esc(x["author"])}, '
-        + (f'<a href="{esc(x["license_url"])}" target="_blank" rel="noopener">{esc(x["license"])}</a>' if x['license_url'] else esc(x['license']))
-        for x in rows)
-    return (f'<p><strong>Owner photos:</strong> {len(rows)} owners shown with openly licensed photos from Wikimedia Commons, '
-            'matched to the person through Wikidata or the Commons file description, cropped to the face and resized by FCB (changes made). '
-            f'{n_init} owners without a licensable photo are shown with initials. Credits: {items}. '
+    n_commons = sum(1 for x in rows if 'commons.wikimedia.org' in x['source_url'])
+    n_other = len(rows) - n_commons
+    items = '; '.join(photo_credit_item(x) for x in rows)
+    bits = []
+    if n_commons:
+        bits.append(
+            f'{n_commons} owners shown with openly licensed photos from Wikimedia Commons, '
+            'matched to the person through Wikidata or the Commons file description, cropped to the face and resized by FCB (changes made)'
+        )
+    if n_other:
+        bits.append(
+            f'{n_other} owners shown with a credited official-source photo (not openly licensed; cropped to the face and resized by FCB)'
+        )
+    if n_init == 1:
+        init_bit = '1 owner without a matched photo is shown with initials'
+    else:
+        init_bit = f'{n_init} owners without a matched photo are shown with initials'
+    return (f'<p><strong>Owner photos:</strong> {"; ".join(bits)}. '
+            f'{init_bit}. Credits: {items}. '
             'Details per photo are in owner_photos.csv.</p>')
 
 

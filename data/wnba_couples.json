@@ -109,7 +109,8 @@
       "kids": "",
       "kids_src": "",
       "photo_a": "https://commons.wikimedia.org/wiki/File:Caitlin_Clark_Fever_2026_(cropped).jpg|John Mac|CC BY-SA 4.0",
-      "photo_b": null
+      "photo_b": "https://hawkeyesports.com/sports/mbball/roster/player/connor-mccaffery-2|University of Iowa Athletics|All rights reserved",
+      "photo_b_local": "data/wnba/couple-photos/connor-mccaffery.jpg"
     },
     {
       "a": "Sabrina Ionescu",
