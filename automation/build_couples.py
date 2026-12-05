@@ -486,6 +486,7 @@ def commons_metadata(titles: list[str]) -> dict[str, dict]:
             'artist': val('Artist'),
             'license_url': val('LicenseUrl'),
             'thumb': info.get('thumburl') or '',
+            'original': info.get('url') or '',
             'width': info.get('thumbwidth') or 640,
             'height': info.get('thumbheight') or 640,
         }
@@ -498,9 +499,24 @@ def download(url: str, dest: Path) -> None:
         dest.write_bytes(response.read())
 
 
+def crop_photo(dest: Path, crop: list) -> tuple[int, int]:
+    """Crop a downloaded original to the given fractions and save it at most 640px wide."""
+    from PIL import Image, ImageOps
+
+    with Image.open(dest) as raw:
+        image = ImageOps.exif_transpose(raw).convert('RGB')
+    width, height = image.size
+    left, top, right, bottom = (float(v) for v in crop)
+    image = image.crop((round(left * width), round(top * height), round(right * width), round(bottom * height)))
+    image.thumbnail((640, 640), Image.LANCZOS)
+    image.save(dest, 'JPEG', quality=88)
+    return image.size
+
+
 def prepare_photos(couples: list[dict]) -> tuple[dict[str, dict], list[str]]:
     """Confirm each Commons license, then save a 640px version. Returns path-keyed photos."""
     wanted = []
+    crops: dict[str, list | None] = {}
     for couple in couples:
         for key in ('photo_a', 'photo_b'):
             raw = couple.get(key)
@@ -511,6 +527,9 @@ def prepare_photos(couples: list[dict]) -> tuple[dict[str, dict], list[str]]:
             if not title.startswith('File:'):
                 title = 'File:' + title
             person = couple['a'] if key == 'photo_a' else couple['b']
+            # Optional "<key>_crop": [left, top, right, bottom] fractions of the original
+            # file, for group photos where a plain center crop would show someone else.
+            crops[person] = couple.get(key + '_crop')
             wanted.append((person, title, page, author, license_name))
     meta = commons_metadata([item[1] for item in wanted])
     photos = {}
@@ -535,8 +554,16 @@ def prepare_photos(couples: list[dict]) -> tuple[dict[str, dict], list[str]]:
         dest = PHOTO_DIR / f'{slugify(person)}{ext}'
         jobs.append((person, dest, info, page, author, license_name))
     PHOTO_DIR.mkdir(parents=True, exist_ok=True)
+    def fetch(person: str, dest: Path, info: dict) -> None:
+        crop = crops.get(person)
+        if not crop:
+            download(info['thumb'], dest)
+            return
+        download(info['original'] or info['thumb'], dest)
+        info['width'], info['height'] = crop_photo(dest, crop)
+
     with ThreadPoolExecutor(max_workers=6) as pool:
-        futures = {pool.submit(download, info['thumb'], dest): (person, dest, info, page, author, license_name)
+        futures = {pool.submit(fetch, person, dest, info): (person, dest, info, page, author, license_name)
                    for person, dest, info, page, author, license_name in jobs}
         for future in as_completed(futures):
             person, dest, info, page, author, license_name = futures[future]

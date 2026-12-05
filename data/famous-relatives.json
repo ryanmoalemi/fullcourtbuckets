@@ -3032,7 +3032,13 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Emma_Meesseman_20261010.JPG"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "Zafer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sonja_Tankrey_20261103_(cropped).JPG"
+   }
   },
   {
    "rank": 83,
@@ -3476,10 +3482,10 @@
    },
    "photo_relative": {
     "file": null,
-    "author": "Антон Зайцев",
+    "author": "Анна Нэсси",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_captain_of_Slovenia.jpg"
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_2019.jpg"
    }
   }
  ]
