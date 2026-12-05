@@ -1,0 +1,99 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Miela Sowah hits five threes as Townsville goes top of the WNBL with an eighth straight win",
+  "url_path": "/news/miela-sowah-townsville-fire-wnbl-stats/",
+  "files": [
+    "news/miela-sowah-townsville-fire-wnbl-stats/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Every WNBL figure was re-pulled Dec. 5, 2026 from the official match feed (44 completed games, last Townsville 94-74 Adelaide). Sowah's line, the Fire's 11 games, the ladder, the quarter scores, the 44-29 mark in the second quarter, and the 12-0 start to the third all match that feed. The 2026 WNBA row is the line already on her Full Court Buckets page (7 games, 3.4 minutes, 0.3 points, 7.1% FG, 0.0% 3P). Alicia Froling's minutes are 331.3 (331:15) on this pull. Rates for her still round to 10.0 points per 40 and +11.6 per 40."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "Townsville is 5-0 with Sowah and 4-2 without her, and the Fire are +79 in her 129.1 minutes and 0 in the 70.9 she sat. The page also ranks plus-minus per 40 and points per 40 for 79 players and three-point percentage for 41, and puts her 2026 WNBA line next to the WNBL numbers. Google's results for her name do not do that."
+      },
+      {
+        "name": "Effort",
+        "score": 8,
+        "max": 10,
+        "reason": "Own dataset from the official per-game feed, a game-by-game margin chart, and four downloadable CSVs. No first-hand interview and no own photos."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The on/off split and the league rankings are built here. The game story uses the league report and the box, and says so."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline and author page, data methods shown. No first-hand reporting."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Headline, byline, 16:9 photo, then the on/off table and the margin chart. Fine print at the bottom. The with/without table sits above the game narrative so the data stays high, the same way the Amoore and Martin pages do."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "AI note, methods, sources, photo credit and license. Data is free to use. The May 6 release timestamp, the rounded 71 minutes, and the WNBA rounding are spelled out."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain voice, no em dashes, real subheads. Sentence-case headline."
+      },
+      {
+        "name": "People-first",
+        "score": 8,
+        "max": 10,
+        "reason": "Answers what she did on Saturday, what Townsville looks like with her, and how to watch the next game, with US times."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "Specific numbers and a clear position. No tidy summary ending."
+      }
+    ],
+    "info_gain": "Townsville 5-0 with Sowah and 4-2 without, +79 on and 0 off, plus WNBL27 plus-minus and points-per-40 rankings and her 2026 WNBA line beside the WNBL numbers.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Miela_Sowah_1_Australia_20260906_(3).JPG",
+      "author": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Miela_Sowah_1_Australia_20260906_(3).JPG",
+      "note": "Australia vs Turkiye, 2026 FIBA Women's Basketball World Cup, Sept. 6, 2026. Commons categories name that game. 16:9 crop, full width, y 1150 to 3778 of the 4672x7008 original after EXIF transpose. Focal center 22%. The Sarah Stierch file was not used."
+    }
+  ],
+  "unique": [
+    "Townsville 5-0 with Sowah / 4-2 without; +79 on, 0 off, from official box scores",
+    "WNBL27 plus-minus and points per 40 rankings (79 players) and 3P% table (41 players), CSV downloads",
+    "Sowah's 2026 WNBA line next to her WNBL numbers"
+  ],
+  "unverified": [
+    "Whether Sowah was eligible for the Valkyries' playoff roster (no primary source used here says she was ineligible, so the page does not say it)",
+    "A May 5 signing date. The team release is timestamped May 6, 2026, and does not give a separate signing day, so the page uses May 6",
+    "Clarke's 3x3 Commonwealth Games gold, which the AAP report states and this page does not repeat",
+    "Reddit discussion volume (Reddit blocked our fetches)"
+  ],
+  "standards": "google-quality-scorecard and trusted-source-page-check skills were not in this environment. Scores use the same categories as review/georgia-amoore-opals-point-guard-wnbl-stats.json"
+}

@@ -1,0 +1,12 @@
+date_utc,opponent,result,margin,sowah_played,sowah_minutes,sowah_pts,sowah_plus_minus,tsv_3pm,tsv_3pa,match_id,source
+2026-10-17T08:00:00,at Perth Lynx,L 83-86,-3,False,,,,4,20,69badede-7351-11f1-9409-ab9bb49b7906,https://www.wnbl.com.au/game?id=69badede-7351-11f1-9409-ab9bb49b7906
+2026-10-20T08:00:00,at Adelaide Lightning,W 86-68,18,False,,,,8,28,69ce1464-7351-11f1-8fd3-837d8bbd023a,https://www.wnbl.com.au/game?id=69ce1464-7351-11f1-8fd3-837d8bbd023a
+2026-10-25T04:00:00,Sydney Flames,L 77-90,-13,False,,,,6,17,69d907b5-7351-11f1-aae8-35eafe1ad2e9,https://www.wnbl.com.au/game?id=69d907b5-7351-11f1-aae8-35eafe1ad2e9
+2026-10-27T08:00:00,at Bendigo Spirit,W 91-68,23,False,,,,17,42,69e18c87-7351-11f1-b6f0-8d74e8c1d09b,https://www.wnbl.com.au/game?id=69e18c87-7351-11f1-b6f0-8d74e8c1d09b
+2026-11-03T08:00:00,Perth Lynx,W 99-86,13,False,,,,10,31,6a0349e0-7351-11f1-b3a4-11a5cc8928e3,https://www.wnbl.com.au/game?id=6a0349e0-7351-11f1-b3a4-11a5cc8928e3
+2026-11-05T08:00:00,at Geelong Venom,W 80-67,13,False,,,,7,26,69eb20e4-7351-11f1-b7fa-e3861d03ba50,https://www.wnbl.com.au/game?id=69eb20e4-7351-11f1-b7fa-e3861d03ba50
+2026-11-15T04:00:00,at UC Capitals,W 85-78,7,True,24:25,27,22,9,31,69e98cd7-7351-11f1-beaa-efdb90f529db,https://www.wnbl.com.au/game?id=69e98cd7-7351-11f1-beaa-efdb90f529db
+2026-11-22T04:00:00,Bendigo Spirit,W 92-72,20,True,29:02,17,14,13,27,69eb392f-7351-11f1-8742-1d5775919810,https://www.wnbl.com.au/game?id=69eb392f-7351-11f1-8742-1d5775919810
+2026-11-28T04:00:00,at Sydney Flames,W 76-66,10,True,21:13,16,12,9,22,69ea4daa-7351-11f1-9b4d-5f73359fa50c,https://www.wnbl.com.au/game?id=69ea4daa-7351-11f1-9b4d-5f73359fa50c
+2026-12-01T08:00:00,at Geelong Venom,W 98-76,22,True,21:53,11,10,13,35,69f6a692-7351-11f1-ac10-e93d858dba63,https://www.wnbl.com.au/game?id=69f6a692-7351-11f1-ac10-e93d858dba63
+2026-12-05T08:00:00,Adelaide Lightning,W 94-74,20,True,32:33,26,21,11,28,6a16a6d4-7351-11f1-9bfd-db501b5fe18f,https://www.wnbl.com.au/game?id=6a16a6d4-7351-11f1-9bfd-db501b5fe18f
