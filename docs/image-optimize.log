@@ -1,4 +1,4 @@
-files rewritten: 6
+files rewritten: 10
 html files rewritten: 781
 images missing alt: 0
 
@@ -7,6 +7,10 @@ resized favicon-16.png to (16, 16) (925 bytes) + favicon-16.webp
 resized favicon-32.png to (32, 32) (2363 bytes) + favicon-32.webp
 resized icon-192.png to (192, 192) (23660 bytes) + icon-192.webp
 resized icon-512.png to (512, 512) (84970 bytes) + icon-512.webp
+fallback dropped images/articles/kate-martin-wnbl-bendigo-stats/kate-martin-iowa-2024.jpg; serving kate-martin-iowa-2024.webp (72502 bytes)
+resized images/articles/kate-martin-wnbl-bendigo-stats/photo.jpg to (1688, 950) (94482 bytes) + photo.webp
+fallback dropped images/articles/kate-martin-wnbl-bendigo-stats/plus-minus-per40.png; serving plus-minus-per40.webp (41746 bytes)
+fallback dropped images/articles/kate-martin-wnbl-bendigo-stats/wnba-players-wnbl-per40.png; serving wnba-players-wnbl-per40.webp (63688 bytes)
 KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
 KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
 KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
