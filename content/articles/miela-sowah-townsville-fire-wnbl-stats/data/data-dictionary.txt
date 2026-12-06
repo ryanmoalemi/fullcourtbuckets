@@ -1,0 +1,59 @@
+Miela Sowah in the WNBL, Townsville with and without her, and WNBL27 shooting and scoring rates
+Data through Dec. 5, 2026 (Australian dates)
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- miela-sowah-wnbl27-games.csv: one row per Miela Sowah game for the Townsville Fire in WNBL27.
+- townsville-fire-wnbl27-games.csv: one row per Townsville Fire game in WNBL27.
+- wnbl27-three-point-pct-min25.csv: one row per WNBL27 player with at least 25 three-point attempts, ranked by three-point percentage.
+- wnbl27-points-per40-min80.csv: one row per WNBL27 player with at least 80.0 minutes after rounding, ranked by points per 40.
+
+Sources
+- WNBL27 game rows: the official WNBL game centre box score for each game (https://www.wnbl.com.au/game?id=<match_id>), from the public feed https://prod.rosetta.nbl.com.au/get/match/<match_id> with the header Origin: https://www.wnbl.com.au. Plus-minus, minutes and starter are the player_match_statistics for period 0. Team threes are team_match_statistics for period 0.
+- 2026 WNBA regular season: the line already on https://fullcourtbuckets.com/wnba/miela-sowah/, from Full Court Buckets' own game data. Not a third-party stats API.
+
+miela-sowah-wnbl27-games.csv columns
+date_utc: tip time in UTC as listed by the WNBL. Add 11 hours for AEDT.
+opponent: "at" marks a road game.
+result: Townsville result and score, Townsville first.
+started: true if she started.
+minutes: minutes:seconds played.
+pts, fgm, fga, tpm, tpa, ftm, fta, reb, ast: box score counts. tpm/tpa are three-pointers.
+plus_minus: Townsville's scoring margin while she was on the floor.
+team_margin: Townsville's final margin in the game.
+match_id, source: WNBL game centre id and URL.
+
+townsville-fire-wnbl27-games.csv columns
+date_utc, opponent, result, margin: same conventions as the Sowah file. margin is Townsville's final margin.
+sowah_played: true if she appeared.
+sowah_minutes, sowah_pts, sowah_plus_minus: her line when she played, blank when she did not.
+tsv_3pm, tsv_3pa: Townsville's three-pointers made and attempted.
+match_id, source: WNBL game centre id and URL.
+
+wnbl27-three-point-pct-min25.csv columns
+rank: 1 is the highest three-point percentage. Ties are broken by player name.
+player, team: name and WNBL27 club. The feed lists Madeline Westbeld. This file uses Maddy Westbeld.
+g: games played.
+tpm, tpa: three-pointers made and attempted.
+three_pct: tpm / tpa * 100, rounded half up to one decimal.
+pts_per40: points / minutes * 40, rounded half up to one decimal.
+
+wnbl27-points-per40-min80.csv columns
+rank: 1 is the highest points per 40.
+player, team: same name rule as the three-point file.
+g, minutes: games, and total minutes rounded half up to one decimal.
+pts: total points.
+pts_per40: points / raw minutes * 40, rounded half up to one decimal.
+plus_minus: the sum of official per-game plus-minus.
+plus_minus_per40: plus_minus / raw minutes * 40, rounded half up to one decimal.
+tpm, tpa: three-pointers made and attempted.
+
+How the list was built
+The feed had 44 completed WNBL27 regular-season games on Dec. 5, 2026. The last was Townsville 94, Adelaide 74 (match 6a16a6d4-7351-11f1-9bfd-db501b5fe18f). A player is in the 80-minute file when the sum of her box-score minutes, rounded half up to one decimal, is at least 80.0. Rebecca Cole played 79:58, which rounds to 80.0, so she is included. That is 79 players. Alicia Froling's raw total is 331 minutes and 15 seconds, which rounds to 331.3.
+
+On-off split (article)
+Every one of Sowah's five games ran 200 team minutes, with no overtime. On court: 129.1 minutes, +79. Off court: 200.0 minus 129.1 = 70.9. Townsville's combined final margin in those five games was +79, so the off-court margin is 79 - 79 = 0. The sentence on the page rounds 70.9 minutes to 71.
+
+WNBA line (article)
+7 games, 3.4 minutes per game and 0.3 points per game are the 2026 regular-season averages on her Full Court Buckets page. Field-goal percentage on that comparison is 7.1 and three-point percentage is 0.0, rebuilt from the per-game makes and attempts on the same page (0.1 makes and 1.4 attempts per game over 7 games). The page's "2 points in 24 minutes" is 0.3 times 7, rounded to 2, and 3.4 times 7, rounded to 24.
