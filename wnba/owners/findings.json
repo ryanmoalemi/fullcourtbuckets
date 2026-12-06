@@ -1,17 +1,17 @@
 {
  "finding-athletes": {
   "inputs_hash": "323a6911b4c7db7c8b465e26c36276960cc57e3d9f0dc6b0dec5227e3e5dee79",
-  "method_hash": "c022a1a5a0184db93a3ff34711870b7bbbdc304753494bf70045c4408af0ef84",
+  "method_hash": "8f194875d87f95f531d965ef2370b958bb99bc19c6b851d3f20daba061af5cbc",
   "review_state": "pending Ryan review"
  },
  "finding-fees": {
   "inputs_hash": "2af24a4e7f94230beb4d67d41b04e445b4aa326fa1ff782dd9a83108ee2ff0bc",
-  "method_hash": "c022a1a5a0184db93a3ff34711870b7bbbdc304753494bf70045c4408af0ef84",
+  "method_hash": "8f194875d87f95f531d965ef2370b958bb99bc19c6b851d3f20daba061af5cbc",
   "review_state": "pending Ryan review"
  },
  "finding-facilities": {
   "inputs_hash": "7f860eae6736f7bd977f2d765a98962c34ebd5b8ecd8be0156fe47e0805e4ceb",
-  "method_hash": "c022a1a5a0184db93a3ff34711870b7bbbdc304753494bf70045c4408af0ef84",
+  "method_hash": "8f194875d87f95f531d965ef2370b958bb99bc19c6b851d3f20daba061af5cbc",
   "review_state": "pending Ryan review"
  }
 }

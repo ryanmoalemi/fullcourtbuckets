@@ -109,7 +109,8 @@
       "kids": "",
       "kids_src": "",
       "photo_a": "https://commons.wikimedia.org/wiki/File:Caitlin_Clark_Fever_2026_(cropped).jpg|John Mac|CC BY-SA 4.0",
-      "photo_b": null
+      "photo_b": "https://hawkeyesports.com/sports/mbball/roster/player/connor-mccaffery-2|University of Iowa Athletics|All rights reserved",
+      "photo_b_local": "data/wnba/couple-photos/connor-mccaffery.jpg"
     },
     {
       "a": "Sabrina Ionescu",
@@ -245,7 +246,13 @@
       "kids": "",
       "kids_src": "",
       "photo_a": "https://commons.wikimedia.org/wiki/File:260615_Lynx_Fire_JohnMc061_(55338371670)_(cropped).jpg|John Mac|CC BY-SA 4.0",
-      "photo_b": null
+      "photo_b": "https://commons.wikimedia.org/wiki/File:David_DiLeo_51_Bah%C3%A7e%C5%9Fehir_Koleji_SK_Eurocup_20261027_(2)_(cropped).JPG|Zafer|CC BY-SA 4.0",
+      "photo_b_crop": [
+        0.246,
+        0.0,
+        0.8537,
+        0.4826
+      ]
     },
     {
       "a": "Gabby Williams",
@@ -365,7 +372,13 @@
       "extra": "E! described them as a couple on October 19, 2026, and quoted Carter on supporting her during the season.",
       "extra_src": "https://www.eonline.com/news/1437125/wnba-finals-who-are-paige-bueckers-angel-reese-more-dating",
       "photo_a": "https://commons.wikimedia.org/wiki/File:Angel_Reese_Dream_(cropped).jpg|John Mac|CC BY-SA 4.0",
-      "photo_b": null
+      "photo_b": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Wendell_Carter_Jr._walking.jpg|TonyTheTiger|CC BY-SA 4.0",
+      "photo_b_crop": [
+        0.37,
+        0.0,
+        0.79,
+        0.28
+      ]
     }
   ],
   "former_couples": [
@@ -395,7 +408,13 @@
       "split_src": "https://www.usatoday.com/story/sports/wnba/2026/07/31/brittney-griner-divorce-wife-cherelle-griner-georgia-wnba-russia/91126733007/",
       "split_source": "USA Today",
       "photo_a": "https://commons.wikimedia.org/wiki/File:Brittney_Griner_3.jpg|Lorie Shaull|CC BY-SA 4.0",
-      "photo_b": null
+      "photo_b": "https://commons.wikimedia.org/wiki/File:P20221208AS-1034_(52650921791).jpg|White House|Public domain",
+      "photo_b_crop": [
+        0.5167,
+        0.18,
+        0.7433,
+        0.52
+      ]
     }
   ],
   "excluded": {

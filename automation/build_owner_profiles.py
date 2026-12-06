@@ -193,8 +193,15 @@ def render_page(data: dict, person: str, rec: dict) -> str:
     urls = sorted({u for _, _, _, u in ev} | ({src_} if src_ else set()))
     srcs = ''.join(f'<li><a href="{B.esc(u)}" target="_blank" rel="noopener">{B.esc(u)}</a> · <a href="https://web.archive.org/web/*/{B.esc(u)}" target="_blank" rel="noopener">archive.org lookup</a></li>' for u in urls)
     lic = (f'<a href="{B.esc(ph["license_url"])}">{B.esc(ph["license"])}</a>' if ph['license_url'] else B.esc(ph['license']))
-    credit = (f'<p class="ow-small">Photo: <a href="{B.esc(ph["source_url"])}" target="_blank" rel="noopener">{B.esc(ph["title"][5:])}</a> '
-              f'by {B.esc(ph["author"])}, {lic}; cropped by FCB.</p>') if ph['display'] == 'photo' else ''
+    title = B.photo_title_text(ph)
+    if ph['display'] == 'photo' and 'commons.wikimedia.org' in ph['source_url']:
+        credit = (f'<p class="ow-small">Photo: <a href="{B.esc(ph["source_url"])}" target="_blank" rel="noopener">{B.esc(title)}</a> '
+                  f'by {B.esc(ph["author"])}, {lic}; cropped by FCB.</p>')
+    elif ph['display'] == 'photo':
+        credit = (f'<p class="ow-small">Photo: <a href="{B.esc(ph["source_url"])}" target="_blank" rel="noopener">{B.esc(title)}</a>; '
+                  'cropped by FCB.</p>')
+    else:
+        credit = ''
     main = (
         '<main class="page"><div class="standings-shell"><div class="page-header">'
         f'<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/wnba/owners/">WNBA owners</a> › <span>{B.esc(person)}</span></nav>'

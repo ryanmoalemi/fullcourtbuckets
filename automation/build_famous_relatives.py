@@ -347,9 +347,13 @@ def head_html(e: dict) -> str:
 
 
 def credit(photo: dict) -> str:
+    source_page = photo.get('source_page') or ''
+    if photo.get('source_name') or 'commons.wikimedia.org' not in source_page:
+        name = photo.get('source_name') or photo['author']
+        return f'Photo: {ext(name, source_page)}'
     lic = re.sub(r' (at|de|fr|nl|es|it|us)$', lambda m: ' ' + m.group(1).upper(), photo['license'])
     lic_html = ext(lic, photo['license_url']) if photo.get('license_url') else esc(lic)
-    return f'{esc(photo["author"])}, {lic_html}, via {ext("Wikimedia Commons", photo["source_page"])}'
+    return f'{esc(photo["author"])}, {lic_html}, via {ext("Wikimedia Commons", source_page)}'
 
 
 def table_html(entries: list[dict]) -> str:
@@ -564,9 +568,9 @@ def head_credits(entries: list[dict]) -> str:
             items.append(f'<li>{esc(e["player"])}: {credit(e["photo_player"])}</li>')
         else:
             missing.append(esc(e['player']))
-    out = f'<p id="table-photo-credits">Table headshots, cropped from licensed photos ({len(items)}):</p><ul>{"".join(items)}</ul>'
+    out = f'<p id="table-photo-credits">Table headshots, cropped from credited photos ({len(items)}):</p><ul>{"".join(items)}</ul>'
     if missing:
-        out += f'<p>Initials are shown for players with no licensed photo we could find: {", ".join(missing)}.</p>'
+        out += f'<p>Initials are shown for players with no credited photo we could find: {", ".join(missing)}.</p>'
     rseen, ritems, rmissing = set(), [], []
     for e in entries:
         if e['relative_slug'] in rseen:
@@ -578,7 +582,7 @@ def head_credits(entries: list[dict]) -> str:
             rmissing.append(esc(e['relative']))
     out += f'<p>Relatives ({len(ritems)}):</p><ul>{"".join(ritems)}</ul>'
     if rmissing:
-        out += f'<p>Initials are shown for relatives with no licensed photo we could find: {", ".join(rmissing)}.</p>'
+        out += f'<p>Initials are shown for relatives with no credited photo we could find: {", ".join(rmissing)}.</p>'
     return out
 
 

@@ -392,7 +392,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
     "source_page": "https://commons.wikimedia.org/wiki/File:20260904_WBWC_AUSPUR_9069.jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "Women's Basketball Hall of Fame",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.wbhof.com/member/pamela-mcgee",
+    "source_name": "Women's Basketball Hall of Fame"
+   }
   },
   {
    "rank": 10,
@@ -809,7 +816,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:260604_Lynx_Valkries_JohnMc196_(55314206532)_(cropped).jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "NBA",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.nba.com/player/1642275/tidjane-salaun",
+    "source_name": "NBA"
+   }
   },
   {
    "rank": 21,
@@ -1239,7 +1253,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Kaila_Charles_2025_(cropped).jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "Olympedia",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.olympedia.org/athletes/64329",
+    "source_name": "Olympedia"
+   }
   },
   {
    "rank": 32,
@@ -1273,7 +1294,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Kaila_Charles_2025_(cropped).jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "Olympedia",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.olympedia.org/athletes/120123",
+    "source_name": "Olympedia"
+   }
   },
   {
    "rank": 33,
@@ -1337,7 +1365,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:DeWanna_Bonner_2024.jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "WNBA",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.wnba.com/player/1628286/erica-mccall/bio",
+    "source_name": "WNBA"
+   }
   },
   {
    "rank": 35,
@@ -1371,7 +1406,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Brionna_Jones_2024a_(cropped).jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "WNBA",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.wnba.com/player/1630120/stephanie-jones",
+    "source_name": "WNBA"
+   }
   },
   {
    "rank": 36,
@@ -1458,7 +1500,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Candice_Wiggins_at_2_August_2015_game_cropped.jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "Wikipedia",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://en.wikipedia.org/wiki/File:Alan_Wiggins_with_San_Diego_Padres_in_1983.jpg",
+    "source_name": "Wikipedia"
+   }
   },
   {
    "rank": 39,
@@ -1490,7 +1539,14 @@
    ],
    "date_added": "2026-10-20",
    "origin": "added",
-   "photo_player": null,
+   "photo_player": {
+    "file": null,
+    "author": "WNBA",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.wnba.com/player/1630093/bella-alarie/bio",
+    "source_name": "WNBA"
+   },
    "photo_relative": null
   },
   {
@@ -1668,7 +1724,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Megan_McConnell,_Duquesne_Dukes_1_(cropped).jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "Pitt Athletics",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://pittsburghpanthers.com/sports/womens-basketball/roster/coaches/suzie-mcconnell-serio/1574",
+    "source_name": "Pitt Athletics"
+   }
   },
   {
    "rank": 45,
@@ -1705,7 +1768,14 @@
    ],
    "date_added": "2026-10-20",
    "origin": "added",
-   "photo_player": null,
+   "photo_player": {
+    "file": null,
+    "author": "Stanford Athletics",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://gostanford.com/sports/womens-basketball/roster/player/joslyn-tinkle",
+    "source_name": "Stanford Athletics"
+   },
    "photo_relative": null
   },
   {
@@ -1780,7 +1850,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Alissa_Pili_Lynx_2024.jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "USC Athletics",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://usctrojans.com/sports/football/roster/brandon-pili/13009",
+    "source_name": "USC Athletics"
+   }
   },
   {
    "rank": 48,
@@ -1934,7 +2011,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Aubrey_Griffin.jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "Milwaukee Bucks",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.nba.com/bucks/news/milwaukee-bucks-hire-adrian-griffin-as-head-coach",
+    "source_name": "Milwaukee Bucks"
+   }
   },
   {
    "rank": 52,
@@ -1968,7 +2052,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Aubrey_Griffin.jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "NBA",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.nba.com/stats/player/1631100",
+    "source_name": "NBA"
+   }
   },
   {
    "rank": 53,
@@ -2419,7 +2510,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Erin_Phillips_2019_(cropped).jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "AFL",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.afl.com.au/news/440607/the-hunch-that-turned-greg-phillips-into-a-hall-of-famer",
+    "source_name": "AFL"
+   }
   },
   {
    "rank": 66,
@@ -2771,7 +2869,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Roneeka_Hodges_2026.jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "LSU Athletics",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://lsusports.net/sports/wbball/roster/player/doneeka-hodges",
+    "source_name": "LSU Athletics"
+   }
   },
   {
    "rank": 75,
@@ -2855,7 +2960,14 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Sabrina_Ionescu_2024.jpg"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "Oregon Athletics",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://goducks.com/sports/football/roster/hroniss-grasu/4891",
+    "source_name": "Oregon Athletics"
+   }
   },
   {
    "rank": 77,
@@ -2979,8 +3091,22 @@
    ],
    "date_added": "2026-11-10",
    "origin": "added",
-   "photo_player": null,
-   "photo_relative": null
+   "photo_player": {
+    "file": null,
+    "author": "Olympedia",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.olympedia.org/athletes/131705",
+    "source_name": "Olympedia"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Veslački klub Partizan",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://vkpartizan.rs/node/84",
+    "source_name": "Veslački klub Partizan"
+   }
   },
   {
    "rank": 81,
@@ -3002,7 +3128,14 @@
    ],
    "date_added": "2026-11-10",
    "origin": "added",
-   "photo_player": null,
+   "photo_player": {
+    "file": null,
+    "author": "Olympedia",
+    "license": "All rights reserved",
+    "license_url": null,
+    "source_page": "https://www.olympedia.org/athletes/131705",
+    "source_name": "Olympedia"
+   },
    "photo_relative": null
   },
   {
@@ -3032,7 +3165,13 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Emma_Meesseman_20261010.JPG"
    },
-   "photo_relative": null
+   "photo_relative": {
+    "file": null,
+    "author": "Zafer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sonja_Tankrey_20261103_(cropped).JPG"
+   }
   },
   {
    "rank": 83,
@@ -3476,10 +3615,10 @@
    },
    "photo_relative": {
     "file": null,
-    "author": "Антон Зайцев",
+    "author": "Анна Нэсси",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_captain_of_Slovenia.jpg"
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_2019.jpg"
    }
   }
  ]
