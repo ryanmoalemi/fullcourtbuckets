@@ -518,7 +518,7 @@
     "team": {
       "id": null,
       "full_name": "Washington Mystics and Seattle Storm",
-      "abbreviation": null,
+      "abbreviation": "WSH/SEA",
       "city": null,
       "name": "Washington Mystics and Seattle Storm",
       "conference": null
@@ -614,7 +614,7 @@
     "team": {
       "id": null,
       "full_name": "Golden State Valkyries and Los Angeles Sparks",
-      "abbreviation": null,
+      "abbreviation": "GS/LA",
       "city": null,
       "name": "Golden State Valkyries and Los Angeles Sparks",
       "conference": null
@@ -2250,7 +2250,7 @@
     "team": {
       "id": null,
       "full_name": "Golden State Valkyries and New York Liberty",
-      "abbreviation": null,
+      "abbreviation": "GS/NY",
       "city": null,
       "name": "Golden State Valkyries and New York Liberty",
       "conference": null
@@ -2474,7 +2474,7 @@
     "team": {
       "id": null,
       "full_name": "Dallas Wings and Minnesota Lynx",
-      "abbreviation": null,
+      "abbreviation": "DAL/MIN",
       "city": null,
       "name": "Dallas Wings and Minnesota Lynx",
       "conference": null
@@ -2858,7 +2858,7 @@
     "team": {
       "id": null,
       "full_name": "Indiana Fever and Phoenix Mercury",
-      "abbreviation": null,
+      "abbreviation": "IND/PHX",
       "city": null,
       "name": "Indiana Fever and Phoenix Mercury",
       "conference": null
@@ -2986,7 +2986,7 @@
     "team": {
       "id": null,
       "full_name": "Seattle Storm and Washington Mystics",
-      "abbreviation": null,
+      "abbreviation": "SEA/WSH",
       "city": null,
       "name": "Seattle Storm and Washington Mystics",
       "conference": null
@@ -3434,7 +3434,7 @@
     "team": {
       "id": null,
       "full_name": "Minnesota Lynx and Dallas Wings",
-      "abbreviation": null,
+      "abbreviation": "MIN/DAL",
       "city": null,
       "name": "Minnesota Lynx and Dallas Wings",
       "conference": null
@@ -3499,7 +3499,7 @@
     "team": {
       "id": null,
       "full_name": "Dallas Wings and Golden State Valkyries",
-      "abbreviation": null,
+      "abbreviation": "DAL/GS",
       "city": null,
       "name": "Dallas Wings and Golden State Valkyries",
       "conference": null
@@ -3563,7 +3563,7 @@
     "team": {
       "id": null,
       "full_name": "Seattle Storm and Dallas Wings",
-      "abbreviation": null,
+      "abbreviation": "SEA/DAL",
       "city": null,
       "name": "Seattle Storm and Dallas Wings",
       "conference": null
@@ -4043,7 +4043,7 @@
     "team": {
       "id": null,
       "full_name": "Dallas Wings and Las Vegas Aces",
-      "abbreviation": null,
+      "abbreviation": "DAL/LV",
       "city": null,
       "name": "Dallas Wings and Las Vegas Aces",
       "conference": null
@@ -4203,7 +4203,7 @@
     "team": {
       "id": null,
       "full_name": "Washington Mystics and Connecticut Sun",
-      "abbreviation": null,
+      "abbreviation": "WSH/CON",
       "city": null,
       "name": "Washington Mystics and Connecticut Sun",
       "conference": null
@@ -4907,7 +4907,7 @@
     "team": {
       "id": null,
       "full_name": "Las Vegas Aces and Seattle Storm",
-      "abbreviation": null,
+      "abbreviation": "LV/SEA",
       "city": null,
       "name": "Las Vegas Aces and Seattle Storm",
       "conference": null

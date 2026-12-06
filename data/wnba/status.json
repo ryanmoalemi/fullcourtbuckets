@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "last_success": "2026-11-29T12:33:33+00:00",
+  "last_success": "2026-12-06T12:34:19+00:00",
   "provider": "Full Court Buckets",
   "coverage_start": 2008,
   "seasons": [
@@ -25,8 +25,8 @@
     2026
   ],
   "player_count": 570,
-  "cadence": "daily",
-  "in_season": true,
+  "cadence": "weekly",
+  "in_season": false,
   "source_data_through": null,
   "news_connected": false,
   "transactions_connected": false
