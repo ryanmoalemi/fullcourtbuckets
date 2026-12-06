@@ -1,0 +1,76 @@
+Han Xu in the WNBL, her share of Geelong's points, and WNBL27 scoring rates
+Data through Dec. 6, 2026 (Australian dates)
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- han-xu-wnbl27-games.csv: one row per Han Xu game for the Geelong Venom in WNBL27. The Oct. 15 game she missed is in the Geelong file, not this one.
+- geelong-venom-wnbl27-games.csv: one row per Geelong Venom game in WNBL27, including the game she missed.
+- venom-jewels-2026-12-06-box.csv: one row per player who played in Geelong 89, Tasmania 81 on Dec. 6, 2026.
+- han-okot-kneepkens-wnbl27-lines.csv: season lines for Han Xu, Madina Okot and Gianna Kneepkens.
+- wnbl27-top-scorers-vs-team-record.csv: the 12 highest points-per-game rates among players with at least 5 games, with each team's season record.
+- wnbl27-share-of-team-points-min5g.csv: one row per WNBL27 player with at least 5 games. Share is her points divided by her team's points in the games she played.
+- wnbl27-points-per40-min80.csv: one row per WNBL27 player with at least 80.0 minutes after rounding, ranked by points per 40.
+
+Sources
+- WNBL27 rows: the official WNBL game centre box score for each game (https://www.wnbl.com.au/game?id=<match_id>), from the public feed https://prod.rosetta.nbl.com.au/get/match/<match_id> with the header Origin: https://www.wnbl.com.au. Whole-game rows are player_match_statistics where period is 0. Team points by quarter are team_match_statistics. The season list is get/matches filtered to season 3145d6e5-36b0-4646-8bd1-0e422681ead0.
+- 2026 WNBA regular season: the per-game rates already stored on each player's Full Court Buckets page (data/wnba/players/<slug>.json, season 2026, season_type 2). Those files store averages, not season totals. Points per 40 multiplies the stored rate by games, then divides points by minutes and multiplies by 40.
+
+han-xu-wnbl27-games.csv columns
+date_utc: tip time in UTC as listed by the WNBL. Add 11 hours for AEDT.
+opponent: "at" marks a road game.
+result: Geelong result and score, Geelong first.
+started: true if she started.
+minutes: minutes:seconds played.
+pts, fgm, fga, tpm, tpa, ftm, fta, reb, ast, stl, blk, tov: box score counts. tpm/tpa are three-pointers.
+plus_minus: Geelong's scoring margin while she was on the floor.
+team_margin: Geelong's final margin in the game.
+match_id, source: WNBL game centre id and URL.
+
+geelong-venom-wnbl27-games.csv columns
+date_utc, opponent, result, margin: same conventions as the Han file. margin is Geelong's final margin.
+han_played: true if she appeared.
+han_minutes, han_pts, han_plus_minus: her line when she played, blank when she did not.
+match_id, source: WNBL game centre id and URL.
+
+venom-jewels-2026-12-06-box.csv columns
+team, player, started, minutes, and the same box score counts as the Han file, including plus_minus.
+
+han-okot-kneepkens-wnbl27-lines.csv columns
+player, team, g: name, club, and games.
+min, mpg: total minutes rounded half up to one decimal, and minutes per game.
+pts, ppg, reb, rpg, ast, apg, blk: season totals and per-game rates. Rates are rounded half up to one decimal.
+fgm, fga, tpm, tpa, ftm, fta: shooting totals.
+plus_minus: the sum of official per-game plus-minus.
+
+wnbl27-top-scorers-vs-team-record.csv columns
+rank: 1 is the highest points per game. Ties go to the higher points-per-40 rate, then the name.
+player, team, g, pts, ppg: the player's line. ppg is points divided by games, rounded half up to one decimal.
+team_w, team_l, team_games, team_margin_total: that club's WNBL27 record and combined final margin through Dec. 6, not only the games she played.
+
+wnbl27-share-of-team-points-min5g.csv columns
+rank: 1 is the highest share. Ties go to the higher points-per-40 rate, then the name.
+player, team, g, pts: her line in the games she played.
+team_pts_in_her_games: her team's total points in those games.
+share_pct: pts / team_pts_in_her_games * 100, rounded half up to one decimal.
+
+wnbl27-points-per40-min80.csv columns
+rank: 1 is the highest points per 40.
+player, team, g, minutes: games, and total minutes rounded half up to one decimal.
+pts: total points.
+pts_per40: points / raw minutes * 40, rounded half up to one decimal.
+plus_minus: the sum of official per-game plus-minus.
+plus_minus_per40: plus_minus / raw minutes * 40, rounded half up to one decimal.
+tpm, tpa: three-pointers made and attempted.
+
+How the list was built
+The feed had 46 completed WNBL27 regular-season games on Dec. 6, 2026. The last two were Southside Melbourne Flyers 99, UC Capitals 78 and Geelong Venom 89, Tasmania Jewels 81 (match 69eee7b5-7351-11f1-afe6-c3a42ee0317e). No game went to overtime. A player is in the 80-minute file when the sum of her box-score minutes, rounded half up to one decimal, is at least 80.0. That is 80 players. A player is in the share file when she has at least 5 games. That is 88 players.
+
+On-off split (article)
+Every one of Han's 10 games ran 200 team minutes. On court: 334.7 minutes, plus-minus -17. Off court: 2,000 minus 334.7 = 1,665.3 minutes. Geelong's combined final margin in those 10 games was -39, so the off-court margin is -39 minus -17 = -22. Per 40 minutes that is -2.0 on the floor and -0.5 on the bench. She missed only Oct. 15, a 13-point loss, so the Venom are 5-5 with her and 0-1 without. The season margin, -52, is -39 in her games and -13 in the game she missed.
+
+WNBA line (article)
+Han Xu: 44 games, 13.7 minutes, 6.3 points. Points per 40 is 6.3 / 13.7 * 40 = 18.4.
+Madina Okot: 42 games, 9.1 minutes. The file stores 5.38 points a game, which her page rounds to 5.4. Points per 40 from 5.38 and 9.1 is 23.6. From the rounded 5.4 it would be 23.7.
+Gianna Kneepkens: 36 games, 3.5 points. The file stores 10.19 minutes, which her page rounds to 10.2. Points per 40 is 13.7 either way.
+The 15.2 in the article is 6.3 + 5.4 + 3.5, the three figures printed on the player pages.
