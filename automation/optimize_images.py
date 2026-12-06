@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Resize site images to their real display size (2x) and serve WebP.
 
+Roster faces (32 to 38 px on the page) load 128 px thumbnails from images/face-thumbs/
+instead of the full portrait.
+
 Original pixels are only resampled and re-encoded. Nothing is generated,
 cropped, or retouched. A per-file failure keeps that file and is logged.
 The command always exits 0 so a later image cannot block publication.
@@ -43,6 +46,13 @@ FALLBACK_KEEP_BELOW = 100_000
 REESE_BOX = (1960, 2800)  # 2x the card dialog
 PORTRAIT_COVER = (732, 1140)  # 2x the desktop portrait column
 PORTRAIT_MIN_SIDE = 1024  # keep the publisher from rejecting a later sync
+
+# Small round faces (the roster-face class paints at 32 to 38 px) must not download the
+# full 800 px portrait. The face thumbnail is a 128 px WebP, 3x the largest paint size.
+FACE_THUMB_DIR = 'images/face-thumbs'
+FACE_THUMB_SIZE = 128
+FACE_THUMB_QUALITY = 82
+FACE_SOURCE_PREFIXES = ('images/players/', 'images/wnbl/players/')
 
 IMG_TAG = re.compile(r'<img\b[^>]*>', re.I)
 ATTR = re.compile(r'([^\s=/>]+)(?:\s*=\s*(".*?"|\'.*?\'|[^\s>]+))?', re.S)
@@ -456,6 +466,81 @@ def _lcp_positions(html: str) -> set[int]:
     return set()
 
 
+def face_thumb_for(root: Path, file: Path) -> str | None:
+    """Return the web path of a 128 px face thumbnail for a portrait file, making it if needed.
+
+    The crop copies the CSS the page uses (square, object-fit: cover, 18% from the top),
+    so nothing visible changes. The file name carries a hash of the source, so a new
+    portrait gets a new thumbnail and the browser never shows a stale one.
+    """
+    try:
+        rel = file.resolve().relative_to(root.resolve()).as_posix()
+    except ValueError:
+        return None
+    if not rel.startswith(FACE_SOURCE_PREFIXES) or file.suffix.lower() not in RASTER:
+        return None
+    digest = hashlib.sha256(file.read_bytes()).hexdigest()[:16]
+    dest = root / FACE_THUMB_DIR / f'{digest}.webp'
+    if not dest.is_file():
+        try:
+            image = load_image(file)
+            width, height = image.size
+            side = min(width, height)
+            left = (width - side) // 2
+            top = int(round((height - side) * 0.18))
+            image = image.crop((left, top, left + side, top + side))
+            if side > FACE_THUMB_SIZE:
+                image = image.resize((FACE_THUMB_SIZE, FACE_THUMB_SIZE), Image.Resampling.LANCZOS)
+            save_webp(image, dest, FACE_THUMB_QUALITY)
+        except Exception:
+            return None
+    return f'/{FACE_THUMB_DIR}/{digest}.webp'
+
+
+def use_face_thumb(root: Path, tag: str, file: Path | None) -> str:
+    """Swap a roster-face image to its thumbnail and describe the thumbnail's real size."""
+    if file is None:
+        return tag
+    classes = _unquote(_attr_map(tag).get('class')).split()
+    if 'roster-face' not in classes:
+        return tag
+    thumb = face_thumb_for(root, file)
+    if not thumb:
+        return tag
+    size = FACE_THUMB_SIZE
+    try:
+        size = load_image(root / thumb.lstrip('/')).size[0]
+    except Exception:
+        pass
+    attrs = []
+    for name, raw in _attrs(tag):
+        key = name.lower()
+        if key == 'src':
+            attrs.append((name, _quote(thumb)))
+        elif key in ('width', 'height'):
+            attrs.append((name, f'"{size}"'))
+        else:
+            attrs.append((name, raw))
+    return '<img ' + ' '.join(n if r is None else f'{n}={r}' for n, r in attrs) + '>'
+
+
+def prune_face_thumbs(root: Path, log: list[str]) -> None:
+    """Remove thumbnails no page uses any more (a portrait changed or a page was removed)."""
+    folder = root / FACE_THUMB_DIR
+    if not folder.is_dir():
+        return
+    blob = []
+    for path in root.rglob('*.html'):
+        if '.git' in path.parts:
+            continue
+        blob.append(path.read_text(encoding='utf-8', errors='ignore'))
+    text = '\n'.join(blob)
+    for thumb in folder.glob('*.webp'):
+        if thumb.name not in text:
+            thumb.unlink()
+            log.append(f'removed unused face thumbnail {thumb.name}')
+
+
 def rewrite_html(root: Path, html: str, moves: dict[str, Path] | None = None,
                  approved: set[str] | None = None) -> tuple[str, list[str]]:
     """Return updated HTML and src values for <img> tags that have no alt attribute."""
@@ -504,6 +589,10 @@ def rewrite_html(root: Path, html: str, moves: dict[str, Path] | None = None,
         rebuilt = _rebuild_img(
             tag, width=width, height=height, src=new_src, lcp=match.start() in lcp_at,
         )
+        thumbed = use_face_thumb(root, rebuilt, file)
+        if thumbed != rebuilt:
+            rebuilt = thumbed
+            webp = None
         if webp:
             rebuilt = f'<picture><source srcset="{webp}" type="image/webp">{rebuilt}</picture>'
         pieces.append(html[cursor:match.start()])
@@ -751,6 +840,7 @@ def optimize_tree(root: Path | None = None) -> dict:
         if updated != original:
             path.write_text(updated, encoding='utf-8')
             html_changed += 1
+    prune_face_thumbs(root, log)
     stamp_articles(root)
     write_missing_alt(root, missing_pages)
     refresh_search_index(root)

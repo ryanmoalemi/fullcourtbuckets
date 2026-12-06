@@ -651,7 +651,13 @@ def franchise_html(root, slot: dict) -> str:
 
 PRIDE_IMAGE = '/images/illustrations/lgbtq-pickup-basketball-rainbow-court'
 PRIDE_IMAGE_WEBP = PRIDE_IMAGE + '.webp'
-PRIDE_IMAGE_JPG = PRIDE_IMAGE + '.jpg'
+# 640, 1024, and 1688 px wide WebP files. The page paints the image at up to 1200 px.
+PRIDE_IMAGE_SRCSET = ', '.join([
+    f'{PRIDE_IMAGE}-640.webp 640w',
+    f'{PRIDE_IMAGE}-1024.webp 1024w',
+    f'{PRIDE_IMAGE}.webp 1688w',
+])
+PRIDE_IMAGE_SIZES = '(min-width: 1264px) 1200px, calc(100vw - 32px)'
 PRIDE_ALT = (
     'Two players go up for a shot on an outdoor basketball court painted with '
     'rainbow stripes, seen from above near the hoop.'
@@ -671,9 +677,9 @@ def pride_community_html(root, slot: dict) -> str:
     caption = 'Image: Full Court Buckets (AI-generated illustration)'
     figure = (
         f'<figure class="community-photo"><picture>'
-        f'<source srcset="{esc(PRIDE_IMAGE_WEBP)}" type="image/webp">'
-        f'<img src="{esc(PRIDE_IMAGE_JPG)}" alt="{esc(PRIDE_ALT)}" '
-        f'width="2560" height="1440" decoding="async" loading="lazy">'
+        f'<source type="image/webp" srcset="{esc(PRIDE_IMAGE_SRCSET)}" sizes="{esc(PRIDE_IMAGE_SIZES)}">'
+        f'<img src="{esc(PRIDE_IMAGE_WEBP)}" alt="{esc(PRIDE_ALT)}" '
+        f'width="1688" height="950" decoding="async" loading="lazy">'
         f'</picture><figcaption>{esc(caption)}</figcaption></figure>'
     )
     p1 = (

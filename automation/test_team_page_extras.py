@@ -197,6 +197,9 @@ class TeamPagePhaseTwoTests(unittest.TestCase):
         self.assertIn('Image: Full Court Buckets (AI-generated illustration)', sky)
         self.assertIn('sky.wnba.com/diversity-and-inclusion', sky)
         self.assertIn('lgbtq-pickup-basketball-rainbow-court', sky)
+        self.assertIn('lgbtq-pickup-basketball-rainbow-court-640.webp 640w', sky)
+        self.assertIn('sizes=', sky)
+        self.assertIn('loading="lazy"', sky)
         self.assertIn('AI-generated', sky)
         self.assertNotIn('Photo:', sky)
         self.assertEqual(
