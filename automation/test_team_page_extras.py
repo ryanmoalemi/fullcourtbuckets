@@ -190,6 +190,20 @@ class TeamPagePhaseTwoTests(unittest.TestCase):
         self.assertEqual(gs.count('1042600307') if '1042600307' in gs else gs.count('WNBA Finals Game 7'), 1)
         self.assertNotIn('GSV leads 3-2', gs.split('WNBA Finals Game 6')[1])
 
+    def test_pride_community_section_is_sky_only(self):
+        sky = tx.pride_community_html(ROOT, {'full_name': 'Chicago Sky', 'slug': 'chicago-sky'})
+        self.assertIn('id="pride-night"', sky)
+        self.assertIn('Pride Night', sky)
+        self.assertIn('Image: Full Court Buckets (AI-generated illustration)', sky)
+        self.assertIn('sky.wnba.com/diversity-and-inclusion', sky)
+        self.assertIn('lgbtq-pickup-basketball-rainbow-court', sky)
+        self.assertIn('AI-generated', sky)
+        self.assertNotIn('Photo:', sky)
+        self.assertEqual(
+            tx.pride_community_html(ROOT, {'full_name': 'Seattle Storm', 'slug': 'seattle-storm'}),
+            '',
+        )
+
 
 if __name__ == '__main__':
     unittest.main()

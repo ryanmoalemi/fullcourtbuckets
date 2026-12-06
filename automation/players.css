@@ -90,3 +90,8 @@ tr.rookie-year th,tr.rookie-year td{background:rgba(255,152,0,.14)}
 .franchise-facts dt{font-size:.8rem;opacity:.75}
 .franchise-facts dd{margin:0;font-weight:600}
 #schedule tr.upcoming td{font-style:italic}
+
+/* Community illustration on the Chicago Sky page */
+.community-photo{margin:0 0 16px}
+.community-photo img{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;background:#111}
+.community-photo figcaption{margin-top:8px;color:var(--muted);font-size:12px;line-height:1.4}

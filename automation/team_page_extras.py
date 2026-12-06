@@ -649,6 +649,51 @@ def franchise_html(root, slot: dict) -> str:
             f'<h2>About the {esc(slot["full_name"])}</h2>{"".join(parts)}{credit}</section>')
 
 
+PRIDE_IMAGE = '/images/illustrations/lgbtq-pickup-basketball-rainbow-court'
+PRIDE_IMAGE_WEBP = PRIDE_IMAGE + '.webp'
+PRIDE_IMAGE_JPG = PRIDE_IMAGE + '.jpg'
+PRIDE_ALT = (
+    'Two players go up for a shot on an outdoor basketball court painted with '
+    'rainbow stripes, seen from above near the hoop.'
+)
+SKY_DI_URL = 'https://sky.wnba.com/diversity-and-inclusion'
+
+
+def pride_community_html(root, slot: dict) -> str:
+    """Chicago Sky Pride Night note plus FCB's LGBTQ+ pickup illustration.
+
+    Only the Sky page gets this block. The Pride Night wording is from the
+    team's official Diversity and Inclusion page, checked Dec. 5, 2026. The
+    illustration is not a photograph of a real game, court, or player.
+    """
+    if not slot or slot.get('slug') != 'chicago-sky':
+        return ''
+    caption = 'Image: Full Court Buckets (AI-generated illustration)'
+    figure = (
+        f'<figure class="community-photo"><picture>'
+        f'<source srcset="{esc(PRIDE_IMAGE_WEBP)}" type="image/webp">'
+        f'<img src="{esc(PRIDE_IMAGE_JPG)}" alt="{esc(PRIDE_ALT)}" '
+        f'width="2560" height="1440" decoding="async" loading="lazy">'
+        f'</picture><figcaption>{esc(caption)}</figcaption></figure>'
+    )
+    p1 = (
+        f'<p>The official Chicago Sky <a class="inline-link" href="{esc(SKY_DI_URL)}" '
+        f'target="_blank" rel="noopener">Diversity and Inclusion page</a> says the team '
+        f'celebrates LGBTQ Pride Month in June, and invites players, fans, and employees '
+        f'to Pride Night. That page does not list a 2026 date. Use the official team '
+        f'site for the next date, tickets, and any community events around the game.</p>'
+    )
+    p2 = (
+        '<p>The illustration above is an AI-generated image of an LGBTQ+ pickup game '
+        'on a rainbow-painted outdoor court. It is not a photograph of a real game, '
+        'a real court, or any Sky or WNBA player.</p>'
+    )
+    return (
+        '<section class="section" id="pride-night"><p class="eyebrow">Community</p>'
+        f'<h2>Pride Night</h2>{figure}{p1}{p2}</section>'
+    )
+
+
 # ------------------------------------------------- draft, history, schedule --
 
 _JSON: dict = {}
