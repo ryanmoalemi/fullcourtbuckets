@@ -1,0 +1,103 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Han Xu scores 24 with 14 rebounds as Geelong beats Tasmania, and she has 30% of the Venom's points",
+  "url_path": "/news/han-xu-geelong-venom-wnbl-stats/",
+  "files": [
+    "news/han-xu-geelong-venom-wnbl-stats/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Every WNBL figure was re-pulled Dec. 6, 2026 from the official match feed (46 completed games, last Geelong 89-81 Tasmania and Southside 99-78 UC Capitals). Han's 10-game line, the box, the quarters, the 54-64 lead at 3:55 of the third, the 79-77 and 82-77 makes, the ladder, and the share, points-per-game, and points-per-40 tables match that feed. The 2026 WNBA rows are the rates on the Full Court Buckets player files. Okot's file stores 5.38 points a game, which her page rounds to 5.4, so her per-40 rate is 23.6 rather than 23.7."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "Han has scored 29.9% of Geelong's points in her 10 games, the highest share among 88 players with 5 or more games. The Venom are 5-5 with her and 0-1 without. The page also puts her WNBA per-40 rate next to Okot and Kneepkens, and ranks points per 40 for 80 players. Google's results for her name do not do that."
+      },
+      {
+        "name": "Effort",
+        "score": 8,
+        "max": 10,
+        "reason": "Own dataset from the official per-game feed, a game-by-game margin chart, and seven downloadable CSVs. No first-hand interview and no own photos."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The share-of-team-points table, the with-and-without record, and the WNBA versus WNBL per-40 comparison are built here. The game story uses the league report and the box, and says so."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline and author page, data methods shown. No first-hand reporting."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Headline, byline, 16:9 photo, then the share table and the margin chart. Fine print at the bottom. The share table sits above the game narrative so the data stays high, the same way the Amoore, Martin, and Sowah pages do."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "AI note, methods, sources, photo credit and license. Data is free to use. Okot's 5.38 versus the page's rounded 5.4 is spelled out, and the dropped claims are listed."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain voice, no em dashes, real subheads. Sentence-case headline."
+      },
+      {
+        "name": "People-first",
+        "score": 8,
+        "max": 10,
+        "reason": "Answers what she did on Sunday, what share of Geelong's points she has scored, and how to watch the next game, with US times."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "Specific numbers and a clear position. No tidy summary ending."
+      }
+    ],
+    "info_gain": "Han has scored 29.9% of Geelong's points in her games, the highest share in the WNBL, and the Venom are 5-5 with her and 0-1 without. WNBA versus WNBL per-40 rates for Han, Okot, and Kneepkens, plus the points-per-40 ranking.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Han_Xu_(basketball)_15_China_20260906_(1).JPG",
+      "author": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Han_Xu_(basketball)_15_China_20260906_(1).JPG",
+      "note": "China vs Czechia, 2026 FIBA Women's Basketball World Cup, Group D, Berlin Arena, Sept. 6, 2026. Stored 7008x4672 with EXIF orientation 8. Rotated upright, then cropped (0, 780, 4672, 3408) to 16:9. Face is in frame, China's No. 15 is readable, and a second player is partly visible on the left. Focal center 32%. The other three files in that series were not used."
+    }
+  ],
+  "unique": [
+    "Han has scored 29.9% of Geelong's points in her games, the highest share of any WNBL27 player (88-player table, CSV download)",
+    "Venom 5-5 with her and 0-1 without; 20+ and 25+ game counts, from official box scores",
+    "WNBA vs WNBL per-40 rates for Han, Okot and Kneepkens, showing Okot's rate is flat and the jump is minutes",
+    "WNBL27 points per 40 (80 players) and top scorers vs team record, CSV downloads"
+  ],
+  "unverified": [
+    "Why Rebecca Cole has missed 7 of Geelong's 11 games. No official Geelong or WNBL note gives a reason, so the page does not",
+    "A Sina Sports line that Han scored 20 or more in 6 of 10 games. The box scores show 7, so the page uses 7",
+    "A fan-account claim of 500 career WNBL points. The official game feed used here does not carry a career total",
+    "The AAP line that Han, Heal and Cole scored 20 of Geelong's 25 fourth-quarter points. The feed has team points by quarter and not player points by quarter, so that figure is left off the page",
+    "AAP's description of Sunday as Heal's fourth game back. The box scores show three games",
+    "MVP voting mechanics. The Dec. 3 ranking is quoted. A round 8 ranking was not published on Dec. 6",
+    "Reddit discussion volume. A direct request to Reddit was blocked. The r/WNBL listing was read through a web fetch and had no Dec. 5-6 thread on this game. An r/wnba search timed out"
+  ],
+  "standards": "google-quality-scorecard and trusted-source-page-check skills were not in this environment. Scores use the same categories as review/miela-sowah-townsville-fire-wnbl-stats.json"
+}
