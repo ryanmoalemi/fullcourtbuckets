@@ -45,7 +45,7 @@ class WnblDataTests(unittest.TestCase):
         self.assertEqual(data.jersey_text(4.0), '4')
         self.assertEqual(data.jersey_text('4.0'), '4')
         self.assertEqual(data.jersey_text('12'), '12')
-        self.assertEqual(len(stats['players']), 115)
+        self.assertEqual(len(stats['players']), 118)
         self.assertNotIn('\u2014', json.dumps(curated))
         self.assertNotIn('&mdash;', json.dumps(curated).lower())
         batch_two = (
