@@ -27,7 +27,7 @@ sortable_tables: true
 
 [Gianna Kneepkens](/wnba/gianna-kneepkens/) made 22.0% of her threes as a [Connecticut Sun](/wnba/teams/connecticut-sun/) rookie. For the Tasmania Jewels she is 16 of 36, 44.4%, fourth of 45 WNBL players with at least 25 attempts.
 
-Tasmania is 4-0 when she makes two or more and 1-4 when she makes one or none. The WNBL put her on [The Loop](https://www.wnbl.com.au/news/the-loop-gianna-kneepkens-backyard-battles-jewels-breakfast-club-creating-hoops-history) today. At her July signing she said, "My strengths are shooting."
+Tasmania is 4-0 when she makes two or more and 1-4 when she makes one or none. The WNBL put her on [The Loop](https://www.wnbl.com.au/news/the-loop-gianna-kneepkens-backyard-battles-jewels-breakfast-club-creating-hoops-history) on Dec. 7, 2026. At her July signing she said, "My strengths are shooting."
 
 Tasmania is 4-0 when Gianna Kneepkens makes two or more threes and 1-4 when she doesn't, and her 44.4% from deep ranks fourth in the WNBL.
 
