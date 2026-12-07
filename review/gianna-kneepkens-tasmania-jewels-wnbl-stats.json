@@ -1,0 +1,103 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Gianna Kneepkens is shooting 44% from three in the WNBL, and Tasmania is 4-0 when she makes two",
+  "url_path": "/news/gianna-kneepkens-tasmania-jewels-wnbl-stats/",
+  "files": [
+    "news/gianna-kneepkens-tasmania-jewels-wnbl-stats/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "WNBL figures were re-pulled Dec. 7, 2026 from the official per-game feed (46 completed games, last Geelong 89-81 Tasmania). Kneepkens' line, Tasmania's nine games, the ladder, the three-point rankings and the home/road splits match that feed. Nothing in the supplied CSVs changed. The 2026 WNBA shooting rates are the line on her Full Court Buckets page (36 games, 10.2 minutes, 3.5 points, 37.9% FG, 22.0% from three). Free-throw percentage is left off because that page prints 96.2% in the season table and 95.8% in the WNBL comparison. UCLA averages, 87 threes and the 15-point, 3-of-7 title line are from uclabruins.com."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "Tasmania is 4-0 when Kneepkens makes two or more threes and 1-4 otherwise, from the official boxes. The page ranks all 45 players with 25 or more attempts and puts her UCLA, WNBA and WNBL shooting side by side, including points per 40. It also splits home 4-0 and road 1-4, and team threes in wins versus losses."
+      },
+      {
+        "name": "Effort",
+        "score": 8,
+        "max": 10,
+        "reason": "Own dataset from the official per-game feed, a game-by-game margin chart, and four downloadable CSVs. No first-hand interview. The photo is a licensed Commons crop, not an original."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The 4-0 / 1-4 split, the home and road lines, and the league three-point table are built here. The signing quotes and the Loop summary are the league's words, and the page says so."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline and author page, data methods shown. No first-hand reporting."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Headline, byline, 16:9 photo, then the record split and the margin chart. Fine print at the bottom. The first table sits above the chart so the data-table rule holds, the same way the Sowah, Amoore and Martin pages do."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "AI note, methods, sources, photo credit and license. Data is free to use. The free-throw mismatch, the missing UCLA minutes, the Comets name and the stale eight-game player-page block are spelled out."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain voice, no em dashes, real subheads. Sentence-case headline."
+      },
+      {
+        "name": "People-first",
+        "score": 8,
+        "max": 10,
+        "reason": "Answers how she is shooting, what Tasmania's record does when she makes threes, and how to watch the next game, with US times."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "Specific numbers and a clear limit on what nine games can show. No tidy summary ending."
+      }
+    ],
+    "info_gain": "Tasmania 4-0 when Kneepkens makes 2+ threes and 1-4 otherwise, WNBL27 three-point percentage for 45 players, and her UCLA, WNBA and WNBL shooting side by side.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Gianna_Kneepkens_2026.jpg",
+      "author": "John Mac (John McClellan)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gianna_Kneepkens_2026.jpg",
+      "note": "Connecticut Sun at Minnesota, July 6, 2026. Crop (0, 850, 2400, 2200) of the 3000x4500 original, 2400x1350. Face in frame, white Sun jersey. The Lynx player on the right edge of the original is outside the crop."
+    }
+  ],
+  "unique": [
+    "Tasmania 4-0 when Kneepkens makes 2+ threes, 1-4 otherwise, from official box scores (CSV)",
+    "WNBL27 three-point percentage table for all 45 players with 25+ attempts (CSV)",
+    "Her UCLA, 2026 WNBA and WNBL27 shooting side by side, per 40",
+    "Tasmania home 4-0 vs road 1-4 with her home/road splits and team threes in wins vs losses"
+  ],
+  "unverified": [
+    "Quotes from The Loop video. The WNBL page has no transcript, so none are used.",
+    "What 'historical WNBA Draft class' means. The Loop page uses the phrase. wnba.com and uclabruins.com confirm the 15th pick and do not define the phrase.",
+    "2026 WNBA free-throw percentage. Her player page prints 96.2% in the season table and 95.8% in the WNBL comparison, rebuilt from rounded per-game rates. Season make and attempt totals are not stored, so the percentage is left off.",
+    "The name Houston Comets. The May 13, 2026 wnba.com release says the Sun relocate to Houston for 2027 and does not rename the team. The wnba.com menu includes a 2027 Houston Comets label. This page follows the release.",
+    "UCLA minutes and UCLA points per 40. The UCLA bio does not list minutes.",
+    "The eight-game WNBL block still on /wnba/gianna-kneepkens/. automation/wnbl_sync.py was run on Dec. 7 and refused to write: the season-leaders feed returned five players and did not include Kneepkens. The page was not hand-edited.",
+    "Reddit was not re-fetched from this environment. The brief's read was through a web fetch tool (curl from the build box is blocked; r/AussieHoops timed out)."
+  ],
+  "standards": "google-quality-scorecard and trusted-source-page-check skills were not in this environment. Scores use the same categories as review/miela-sowah-townsville-fire-wnbl-stats.json. Re-pull of the official match feed on Dec. 7 matched the supplied CSVs. No number in those files changed."
+}
