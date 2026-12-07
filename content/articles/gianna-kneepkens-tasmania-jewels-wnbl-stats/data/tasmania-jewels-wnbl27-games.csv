@@ -1,0 +1,10 @@
+date_utc,home_away,opponent,result,tasmania_score,opponent_score,margin,team_3pm,team_3pa,kneepkens_pts,kneepkens_3pm,kneepkens_3pa,kneepkens_plus_minus,attendance,match_id,source
+2026-10-15T08:00,home,Geelong Venom,W,103,90,13,8,25,20,2,5,0,4200,69ae8846-7351-11f1-a3ab-45abfc40cea9,https://www.wnbl.com.au/game?id=69ae8846-7351-11f1-a3ab-45abfc40cea9
+2026-10-22T08:00,away,Southside Melbourne Flyers,L,77,91,-14,6,32,10,0,4,-17,1382,69f4f853-7351-11f1-949c-bbe6f2ed7c06,https://www.wnbl.com.au/game?id=69f4f853-7351-11f1-949c-bbe6f2ed7c06
+2026-10-31T04:00,home,Sydney Flames,W,93,85,8,12,28,15,2,4,13,2281,69f4e88e-7351-11f1-943d-edfe2fdc2e03,https://www.wnbl.com.au/game?id=69f4e88e-7351-11f1-943d-edfe2fdc2e03
+2026-11-07T04:00,away,Adelaide Lightning,L,68,100,-32,10,29,2,0,2,-17,1342,69da9853-7351-11f1-946c-555936f39863,https://www.wnbl.com.au/game?id=69da9853-7351-11f1-946c-555936f39863
+2026-11-12T08:00,home,Southside Melbourne Flyers,W,99,79,20,13,29,15,4,6,24,1903,69df72bf-7351-11f1-b0db-d95b97ad0898,https://www.wnbl.com.au/game?id=69df72bf-7351-11f1-b0db-d95b97ad0898
+2026-11-22T02:00,away,UC Capitals,W,92,83,9,13,34,25,5,7,5,1643,69eda19c-7351-11f1-8381-19a1f94a00e5,https://www.wnbl.com.au/game?id=69eda19c-7351-11f1-8381-19a1f94a00e5
+2026-11-26T08:00,away,Bendigo Spirit,L,69,90,-21,5,21,6,1,2,-26,1766,69ec20ba-7351-11f1-a1ca-6b900aeef199,https://www.wnbl.com.au/game?id=69ec20ba-7351-11f1-a1ca-6b900aeef199
+2026-11-29T04:00,home,UC Capitals,W,90,76,14,13,29,9,1,2,4,,69ee13b7-7351-11f1-b2c4-b5d70af55abd,https://www.wnbl.com.au/game?id=69ee13b7-7351-11f1-b2c4-b5d70af55abd
+2026-12-06T04:00,away,Geelong Venom,L,81,89,-8,8,25,9,1,4,7,1926,69eee7b5-7351-11f1-afe6-c3a42ee0317e,https://www.wnbl.com.au/game?id=69eee7b5-7351-11f1-afe6-c3a42ee0317e
