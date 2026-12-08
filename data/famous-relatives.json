@@ -1,7 +1,7 @@
 {
  "title": "Famous relatives of WNBA players",
  "page": "/news/wnba-players-famous-relatives/",
- "updated": "2026-12-01",
+ "updated": "2026-12-08",
  "corrections": "hello@fullcourtbuckets.com",
  "notes": "One row per WNBA player and relative pair. Team comes from FCB player data at build time. Every row links its sources; kind=report marks a news report used where no primary record exists.",
  "entries": [
@@ -834,7 +834,7 @@
    "relation": "Older brother",
    "relation_type": "sibling",
    "sport": "NFL",
-   "known_for": "NFL running back from Wisconsin. The Houston Texans signed him off the Las Vegas Raiders practice squad on Sept. 29, 2026. They waived him on Nov. 13, signed him back to their practice squad the next day and released him on Nov. 25.",
+   "known_for": "NFL running back from Wisconsin. The Houston Texans signed him off the Las Vegas Raiders practice squad on Sept. 29, 2026. They waived him on Nov. 13, signed him back to their practice squad the next day, released him on Nov. 25 and re-signed him to the practice squad on Dec. 2.",
    "extra": null,
    "sources": [
     {
@@ -860,6 +860,11 @@
     {
      "label": "Houston Texans transactions, Nov. 25, 2026",
      "url": "https://www.houstontexans.com/news/houston-texans-transactions-11-25-2026",
+     "kind": "primary"
+    },
+    {
+     "label": "Houston Texans transactions, Dec. 2, 2026",
+     "url": "https://www.houstontexans.com/news/houston-texans-transactions-12-02-2026",
      "kind": "primary"
     }
    ],
@@ -3620,6 +3625,169 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_2019.jpg"
    }
+  },
+  {
+   "rank": 94,
+   "player": "Shyanne Sellers",
+   "player_slug": "shyanne-sellers",
+   "relative": "Brad Sellers",
+   "relative_slug": "brad-sellers",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "NBA",
+   "known_for": "The Chicago Bulls took him ninth overall in the 1986 NBA draft after he played at Wisconsin and Ohio State, and he was a Bulls teammate of Michael Jordan. He later became a Cleveland Cavaliers TV analyst and then mayor of Warrensville Heights, Ohio.",
+   "extra": "Shyanne is the youngest of four sisters, and all four played basketball, per Maryland.",
+   "sources": [
+    {
+     "label": "Maryland Athletics bio: Shyanne Sellers",
+     "url": "https://umterps.com/sports/womens-basketball/roster/sellers-shyanne/12702",
+     "kind": "primary"
+    },
+    {
+     "label": "Maryland Athletics feature: Not So Shy, Dec. 10, 2021",
+     "url": "https://umterps.com/news/2021/12/10/womens-basketball-not-so-shy",
+     "kind": "primary"
+    },
+    {
+     "label": "Terp magazine (University of Maryland): Shooting for Success, Fueled by Family, Winter 2025",
+     "url": "https://terp.umd.edu/shooting-for-success-fueled-by-family",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-08",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/shyanne-sellers.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Shyanne_Sellers.jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "GCSC",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Presenters_Brad_Sellers,_NBA_and_Carlos_Baerga,_Cleveland_Indians_with_Professional_Athlete_of_the_Year,_Asdrubal_Cabrera,_Cleveland_Indians_(6842241839)_(cropped).jpg"
+   }
+  },
+  {
+   "rank": 95,
+   "player": "Elizabeth Williams",
+   "player_slug": "elizabeth-williams",
+   "relative": "Mark Williams",
+   "relative_slug": "mark-williams",
+   "relation": "Younger brother",
+   "relation_type": "sibling",
+   "sport": "NBA",
+   "known_for": "NBA center who was the 2022 ACC Defensive Player of the Year at Duke. The Charlotte Hornets took him 15th overall in the 2022 NBA draft and traded him to the Phoenix Suns in June 2025.",
+   "extra": "Both played at Duke, where Elizabeth played from 2011 to 2015, per Duke. She was the WNBA's 2016 Most Improved Player.",
+   "sources": [
+    {
+     "label": "Duke Athletics bio: Mark Williams (2021-22)",
+     "url": "https://goduke.com/sports/mens-basketball/roster/williams-mark/17228",
+     "kind": "primary"
+    },
+    {
+     "label": "Duke Athletics: Meet the Blue Devils: Mark Williams, June 18, 2020",
+     "url": "https://goduke.com/news/2020/6/18/mens-basketball-meet-the-blue-devils-mark-williams",
+     "kind": "primary"
+    },
+    {
+     "label": "WNBA.com bio: Elizabeth Williams",
+     "url": "https://www.wnba.com/player/204322/elizabeth-williams/bio",
+     "kind": "primary"
+    },
+    {
+     "label": "NBA.com: Suns trade for Hornets center Mark Williams, July 1, 2025",
+     "url": "https://www.nba.com/news/suns-hornets-trade-mark-williams",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-08",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/elizabeth-williams.webp",
+    "author": "Sakhalinio",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Olatayo_Williams_1_Fenerbah%C3%A7e_Women%27s_Basketball_20191031_(4).jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 96,
+   "player": "Te'a Cooper",
+   "player_slug": "tea-cooper",
+   "relative": "Sharife Cooper",
+   "relative_slug": "sharife-cooper",
+   "relation": "Brother",
+   "relation_type": "sibling",
+   "sport": "NBA",
+   "known_for": "Point guard who averaged 20.2 points and 8.1 assists in 12 games as an Auburn freshman. The Atlanta Hawks took him 48th overall in the 2021 NBA draft.",
+   "extra": "The Hawks' draft release noted that his sister, Te'a, played for the Los Angeles Sparks.",
+   "sources": [
+    {
+     "label": "Atlanta Hawks release: Hawks select Jalen Johnson and Sharife Cooper in 2021 NBA Draft, July 30, 2021",
+     "url": "https://www.nba.com/hawks/features/hawks-select-jalen-johnson-and-sharife-cooper-2021-nba-draft",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-08",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/tea-cooper.webp",
+    "author": "Gamecock Central",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Te%27a_Cooper.jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "City of Palms Classic",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sharife_Cooper_(cropped).jpg"
+   }
+  },
+  {
+   "rank": 97,
+   "player": "Veronica Burton",
+   "player_slug": "veronica-burton",
+   "relative": "Steve Burton",
+   "relative_slug": "steve-burton",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "Sports broadcasting",
+   "known_for": "Boston sports anchor and reporter who joined WBZ-TV in August 1994 after working at NESN from 1988, where he hosted Boston Red Sox pregame and postgame shows. He played quarterback at Northwestern.",
+   "extra": "CBS Boston called him WBZ-TV's sports director when the Dallas Wings drafted Veronica seventh overall in 2022. He is the son of Ron Burton, her grandfather on this list.",
+   "sources": [
+    {
+     "label": "CBS News Boston bio: Steve Burton",
+     "url": "https://www.cbsnews.com/team/steve-burton/",
+     "kind": "primary"
+    },
+    {
+     "label": "CBS Boston report, April 11, 2022",
+     "url": "https://www.cbsnews.com/boston/news/veronica-burton-wnba-draft-newton-northwestern-dallas-wings/",
+     "kind": "report"
+    },
+    {
+     "label": "Northwestern Athletics feature, April 1, 2019",
+     "url": "https://nusports.com/news/2019/04/01/first-year-veronica-burton-forges-her-own-path-as-wildcat",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-08",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/veronica-burton.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Veronica_Burton_Valkyries.jpg"
+   },
+   "photo_relative": null
   }
  ]
 }
