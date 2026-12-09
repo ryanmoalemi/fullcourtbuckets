@@ -1,11 +1,11 @@
 ---
-title: "Only 5 of the 25 people running WNBA teams' basketball sides played in the league, and no commissioner ever has"
-seo_title: "Only 5 of 25 WNBA basketball leaders played in the league"
+title: "Only 5 of the 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has"
+seo_title: "Only 5 of 26 WNBA basketball leaders played in the league"
 slug: wnba-leadership-table
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-09
 category: news
-description: "Only 5 of 25 people running WNBA teams' basketball sides played in the league, and no commissioner ever has. Free tables, checked Dec. 1, 2026."
+description: "Only 5 of 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has. The Fever named Becky Bonner general manager on Dec. 8, 2026."
 tags:
   - leadership
   - data
@@ -17,21 +17,21 @@ focal_y: "center 30%"
 sortable_tables: true
 ---
 
-Only 5 of the 25 people running WNBA teams' basketball sides ever played in the league, and none of the 7 people who have led the WNBA as president or commissioner since 1996 did either. All 5 presidents of the players' union have. The tables below cover every team basketball job, every league leader, and every WNBPA president, checked Dec. 1, 2026.
+Only 5 of the 26 people running WNBA teams' basketball sides ever played in the league, and none of the 7 people who have led the WNBA as president or commissioner since 1996 did either. All 5 presidents of the players' union have. The tables below cover every team basketball job, every league leader, and every WNBPA president. The count is as of Dec. 9, 2026. The change since the Dec. 1 check is one hire: Becky Bonner as Fever general manager.
 
-Reporters and writers can use these tables, numbers, and CSVs freely, with no permission needed. Every row lists a source and the date we checked it. We will update the tables when the Fever, the Liberty, the Sparks, or the league office make a hire.
+Reporters and writers can use these tables, numbers, and CSVs freely, with no permission needed. Every row lists a source and the date we checked it. We will update the tables when the Liberty, the Sparks, or the league office make a hire.
 
-## The count, as of Dec. 1, 2026
+## The count, as of Dec. 9, 2026
 
-- **5 of 25 people (20%)** in filled team basketball jobs are former WNBA players. Those 25 people fill 27 of 30 seats, because Cheryl Reeve (Minnesota Lynx) and Sydney Johnson (Washington Mystics) each hold both of their team's jobs. Neither of them played in the WNBA, so no former player is counted twice.
-- **2 of 14 filled top executive seats (14.3%):** [Morgan Tuck](/wnba/morgan-tuck/) of the Connecticut Sun and [Monica Wright Rogers](/wnba/monica-wright/) of the Toronto Tempo. The Indiana Fever seat is vacant.
+- **5 of 26 people (19.2%)** in filled team basketball jobs are former WNBA players. Those 26 people fill 28 of 30 seats, because Cheryl Reeve (Minnesota Lynx) and Sydney Johnson (Washington Mystics) each hold both of their team's jobs. Neither of them played in the WNBA, so no former player is counted twice.
+- **2 of 15 filled top executive seats (13.3%):** [Morgan Tuck](/wnba/morgan-tuck/) of the Connecticut Sun and [Monica Wright Rogers](/wnba/monica-wright/) of the Toronto Tempo. Becky Bonner, named Fever general manager on Dec. 8, did not play in the WNBA.
 - **3 of 13 filled head coach seats (23.1%):** [Becky Hammon](/wnba/becky-hammon/) of the Las Vegas Aces, Stephanie White of the Indiana Fever, and Sandy Brondello of the Toronto Tempo. The Liberty and Sparks seats are vacant.
 - **By team:** Toronto is the only franchise with former players in both jobs. Connecticut, Indiana, and Las Vegas have one. The other 11 teams have neither.
-- **3 jobs are open:** Sparks head coach, 67 days, since Sept. 25. Fever top basketball executive, 39 days, since Oct. 23. Liberty head coach, 28 days, since Nov. 3. Day counts for the two coaching jobs are also in the [2027 WNBA coaching tracker](/wnba/coaching-tracker/).
+- **2 jobs are open:** Sparks head coach, 75 days, since Sept. 25. Liberty head coach, 36 days, since Nov. 3. The Fever general manager seat closed on Dec. 8, after 46 days. Day counts for the two coaching jobs are also in the [2027 WNBA coaching tracker](/wnba/coaching-tracker/).
 - **League office:** 0 of 7 people who have led the WNBA as president, commissioner, or interim, going back to Val Ackerman's start on Aug. 7, 1996. That is 8 stints, because Mark Tatum served twice.
 - **Players' union:** All 5 WNBPA presidents, from Coquese Washington through [Elizabeth Williams](/wnba/elizabeth-williams/), who was elected Nov. 24, 2026.
 
-!chart: /images/articles/wnba-leadership-table/leadership-chart.png | Bar chart. WNBPA presidents are 5 of 5 former WNBA players, people in filled team basketball jobs are 5 of 25, and WNBA presidents and commissioners are 0 of 7. Of 15 teams, Toronto Tempo has former players in both jobs, the Connecticut Sun, Indiana Fever and Las Vegas Aces have one, and 11 teams have neither. | WNBPA presidents are 5 of 5, people in filled team basketball jobs are 5 of 25, and WNBA presidents and commissioners are 0 of 7. One team has former players in both jobs, three have one, and 11 have neither. Free to use and republish (CC0).
+!chart: /images/articles/wnba-leadership-table/leadership-chart.png | Bar chart. WNBPA presidents are 5 of 5 former WNBA players, people in filled team basketball jobs are 5 of 26, and WNBA presidents and commissioners are 0 of 7. Of 15 teams, Toronto Tempo has former players in both jobs, the Connecticut Sun, Indiana Fever and Las Vegas Aces have one, and 11 teams have neither. | WNBPA presidents are 5 of 5, people in filled team basketball jobs are 5 of 26, and WNBA presidents and commissioners are 0 of 7. One team has former players in both jobs, three have one, and 11 have neither. Free to use and republish (CC0).
 
 ### Former players in the two jobs, by team
 
@@ -41,7 +41,7 @@ Reporters and writers can use these tables, numbers, and CSVs freely, with no pe
 | One job | Connecticut Sun, Indiana Fever, Las Vegas Aces | 3 |
 | Neither | Atlanta Dream, Chicago Sky, Dallas Wings, Golden State Valkyries, Los Angeles Sparks, Minnesota Lynx, New York Liberty, Phoenix Mercury, Portland Fire, Seattle Storm, Washington Mystics | 11 |
 
-## Table 1: Top basketball executive and head coach, all 15 teams (as of Dec. 1, 2026)
+## Table 1: Top basketball executive and head coach, all 15 teams (as of Dec. 9, 2026)
 
 | Team | Seat | Name | Exact title | Status | Played in WNBA? | Background (job right before) | Hired | Predecessor out | Vacancy days | Lead source |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -55,16 +55,16 @@ Reporters and writers can use these tables, numbers, and CSVs freely, with no pe
 | Dallas Wings | Head Coach | Jose Fernandez | Head Coach | Filled | No | College Coaching/Admin | 2025-10-27 | 2025-09-30 | 27 | [SB Nation](https://www.sbnation.com/womens-sports/1087314/dallas-wings-jose-fernandez-paige-bueckers-coach) |
 | Golden State Valkyries | Top Basketball Exec | Ohemaa Nyanin | General Manager | Filled | No | WNBA Front Office/Coaching (non-player) | 2024-05-06 | n/a | inaugural | [Valkyries](https://valkyries.wnba.com/news/ohemaa-nyanin-named-wnba-golden-state-general-manager-20240506) |
 | Golden State Valkyries | Head Coach | Natalie Nakase | Head Coach | Filled | No | WNBA Front Office/Coaching (non-player) | 2024-10-10 | n/a | inaugural | [Valkyries](https://valkyries.wnba.com/news/golden-state-valkyries-announce-natalie-nakase-as-head-coach-20241010) |
-| Indiana Fever | Top Basketball Exec | VACANT | General Manager / head of basketball operations (one combined role planned) | Vacant | N/A | N/A | open | 2026-10-23 | 39 (open) | [Washington Post](https://www.washingtonpost.com/sports/wnba/2026/10/23/fever-cox-fired-gm/43fc97e0-cf2a-11f1-ac04-9f58578a68b4_story.html) |
+| Indiana Fever | Top Basketball Exec | Becky Bonner | General Manager | Filled | No | NBA Front Office/Coaching | 2026-12-08 | 2026-10-23 | 46 | [Fever](https://fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever) |
 | Indiana Fever | Head Coach | Stephanie White | Head Coach | Filled | Yes | Former WNBA Player | 2024-11-01 | 2024-10-27 | 5 | [WNBA.com](https://www.wnba.com/news/indiana-fever-hire-stephanie-white-as-head-coach) |
 | Las Vegas Aces | Top Basketball Exec | Nikki Fargas | President & General Manager | Filled | No | WNBA Front Office/Coaching (non-player) | 2026-02-24 | 2024-10-26 | 486 | [Review-Journal](https://www.reviewjournal.com/sports/aces/aces-officially-name-a-general-manager-and-its-a-familiar-one-3762130/) |
 | Las Vegas Aces | Head Coach | Becky Hammon | Head Coach | Filled | Yes | Former WNBA Player | 2021-12-31 | 2021-12-31 | 0 | [WNBA.com](https://www.wnba.com/news/las-vegas-announces-franchise-legend-becky-hammon-as-teams-head-coach) |
 | Los Angeles Sparks | Top Basketball Exec | Ariana Andonian | General Manager | Filled | No | NBA Front Office/Coaching | 2026-09-04 | 2026-07-12 | 54 | [TSN](https://www.tsn.ca/wnba/article/sparks-hiring-sixers-executive-andonian-as-new-general-manager-n1-49829744/) |
-| Los Angeles Sparks | Head Coach | VACANT | Head Coach | Vacant | N/A | N/A | open | 2026-09-25 | 67 (open) | [Sparks](https://sparks.wnba.com/news/los-angeles-sparks-part-ways-with-head-coach-lynne-roberts) |
+| Los Angeles Sparks | Head Coach | VACANT | Head Coach | Vacant | N/A | N/A | open | 2026-09-25 | 75 (open) | [Sparks](https://sparks.wnba.com/news/los-angeles-sparks-part-ways-with-head-coach-lynne-roberts) |
 | Minnesota Lynx | Top Basketball Exec | Cheryl Reeve | Head Coach & President of Basketball Operations | Filled | No | WNBA Front Office/Coaching (non-player) | 2022-11-03 | n/a | n/a | [Lynx](https://lynx.wnba.com/basketball-operations/cheryl-reeve) |
 | Minnesota Lynx | Head Coach | Cheryl Reeve | Head Coach & President of Basketball Operations | Filled | No | WNBA Front Office/Coaching (non-player) | 2009-12-08 | n/a | n/a | [Lynx](https://lynx.wnba.com/basketball-operations/cheryl-reeve) |
 | New York Liberty | Top Basketball Exec | Jonathan Kolb | General Manager | Filled | No | WNBA Front Office/Coaching (non-player) | 2019-03-14 | n/a | n/a | [WNBA.com](https://www.wnba.com/news/liberty-announce-front-office-hire) |
-| New York Liberty | Head Coach | VACANT | Head Coach | Vacant | N/A | N/A | open | 2026-11-03 | 28 (open) | [Washington Post](https://www.washingtonpost.com/sports/wnba/2026/11/03/liberty-demarco-fired/1cc7cea4-d797-11f1-930a-e08f8086f5ac_story.html) |
+| New York Liberty | Head Coach | VACANT | Head Coach | Vacant | N/A | N/A | open | 2026-11-03 | 36 (open) | [Washington Post](https://www.washingtonpost.com/sports/wnba/2026/11/03/liberty-demarco-fired/1cc7cea4-d797-11f1-930a-e08f8086f5ac_story.html) |
 | Phoenix Mercury | Top Basketball Exec | Nick U'Ren | General Manager | Filled | No | NBA Front Office/Coaching | 2023-07-10 | n/a | n/a | [Mercury](https://mercury.wnba.com/news/mercury-names-nick-uren-general-manager-jim-pitman-to-retire-from-role-at-conclusion-of-2023-season) |
 | Phoenix Mercury | Head Coach | Nate Tibbetts | Head Coach | Filled | No | NBA Front Office/Coaching | 2023-10-18 | 2023-06-25 | 115 | [Just Women's Sports](https://justwomenssports.com/reads/phoenix-mercury-coach-nate-tibbetts-wnba-nba-orlando-magic-2023/) |
 | Portland Fire | Top Basketball Exec | Vanja Černivec | General Manager | Filled | No | WNBA Front Office/Coaching (non-player) | 2025-08-25 | n/a | inaugural | [OPB](https://www.opb.org/article/2025/08/25/vanja-cernivec-portland-fire/) |
@@ -76,7 +76,7 @@ Reporters and writers can use these tables, numbers, and CSVs freely, with no pe
 | Washington Mystics | Top Basketball Exec | Sydney Johnson | Head coach; took over basketball operations (no GM named) | Filled | No | WNBA Front Office/Coaching (non-player) | 2026-04-06 | 2026-04-06 | 0 | [WJLA](https://wjla.com/sports/content/washington-mystics-jamila-wideman-basketball-sydney-johnson-team-dc-monumental-statement-split) |
 | Washington Mystics | Head Coach | Sydney Johnson | Head Coach | Filled | No | WNBA Front Office/Coaching (non-player) | 2024-12-23 | 2024-10-23 | 61 | [WNBA.com](https://www.wnba.com/news/washington-mystics-announce-new-leadership) |
 
-Source: the lead source linked in each row. Data through Dec. 1, 2026. Download (CC0): [team leadership (CSV)](/news/wnba-leadership-table/data/team_leadership.csv).
+Source: the lead source linked in each row. The Fever general manager row and the two open coaching jobs were checked Dec. 9, 2026. The other rows were checked Dec. 1, 2026. Download (CC0): [team leadership (CSV)](/news/wnba-leadership-table/data/team_leadership.csv).
 
 ## Table 2: Every WNBA president and commissioner, including interims
 
@@ -93,7 +93,7 @@ Source: the lead source linked in each row. Data through Dec. 1, 2026. Download 
 
 Source: the lead source linked in each row. Data through Dec. 1, 2026. Download (CC0): [WNBA presidents and commissioners (CSV)](/news/wnba-leadership-table/data/wnba_commissioners.csv).
 
-Donna Orender's start is listed as April 2005 because the announcement did not give a day. Counted from April 1, 2005, her tenure is 5.75 years. Cathy Engelbert's end date is her announced retirement date, Dec. 31, 2026, which is 30 days from this check.
+Donna Orender's start is listed as April 2005 because the announcement did not give a day. Counted from April 1, 2005, her tenure is 5.75 years. Cathy Engelbert's end date is her announced retirement date, Dec. 31, 2026, which is 22 days from the Dec. 9 check.
 
 ## Table 3: Every WNBPA president
 
@@ -121,15 +121,15 @@ Brondello played for Detroit from 1998 to 1999, Miami from 2001 to 2002, and Sea
 
 Playing careers were checked against Basketball-Reference. A "former WNBA player" in this count is someone with at least one regular-season WNBA appearance.
 
-## Three jobs are still open
+## Two coaching jobs are still open
 
-Completed searches for the 13 sitting head coaches had a median gap of 38 days (9 searches, including one same-day handoff). The longest was Phoenix, at 115 days, after Vanessa Nygaard was fired on June 25, 2023, and Nate Tibbetts was hired on Oct. 18, 2023, with an interim coach in between. At 67 days, the Sparks opening is already longer than every completed coaching search in this set except Phoenix's. The Athletic reported on Nov. 30 that Los Angeles has interviewed Rio Grande Valley Vipers coach Joseph Blair and Minnesota Lynx assistant [Lindsay Whalen](/wnba/lindsay-whalen/), both early in the process, and that sources believe uncertainty over the team's ownership has slowed the search. No hire has been announced.
+Completed searches for the 13 sitting head coaches had a median gap of 38 days (9 searches, including one same-day handoff). The longest was Phoenix, at 115 days, after Vanessa Nygaard was fired on June 25, 2023, and Nate Tibbetts was hired on Oct. 18, 2023, with an interim coach in between. At 75 days, the Sparks opening is already longer than every completed coaching search in this set except Phoenix's. The Athletic reported on Nov. 30 that Los Angeles has interviewed Rio Grande Valley Vipers coach Joseph Blair and Minnesota Lynx assistant [Lindsay Whalen](/wnba/lindsay-whalen/), both early in the process, and that sources believe uncertainty over the team's ownership has slowed the search. The [Sparks news list](https://sparks.wnba.com/news) on Dec. 9 still has no head-coach announcement after the Sept. 25 parting.
 
 Completed executive searches with a real gap were Atlanta (187 days), Chicago (122), and Los Angeles (54), a median of 122 days. Three other teams handed the job over the same day (the Sun, the Storm, and the Mystics). The Aces went 486 days without anyone holding the GM title after Natalie Williams left on Oct. 26, 2024, and before Nikki Fargas was first identified as president and general manager on Feb. 24, 2026. That gap is listed separately, because Fargas has said she was doing the job in that period.
 
-The Fever fired general manager and chief operating officer Amber Cox on Oct. 23, 2026, the same day team president Kelly Krauskopf stepped down. The Athletic reported on Nov. 30 that Indiana is interviewing finalists in person and is expected to make one combined basketball-operations hire by early the following week. The reported finalists are Boston Celtics executive Allison Feaster, who played in the WNBA from 1998 to 2008, Orlando Magic executive Becky Bonner, and Sacramento Kings executive Phil Jabour. If the Fever hire Feaster, former players would hold 3 of 15 top executive seats.
+The Fever fired general manager and chief operating officer Amber Cox on Oct. 23, 2026, the same day team president Kelly Krauskopf stepped down. On Dec. 8, Pacers Sports & Entertainment named Becky Bonner general manager. The [hiring release](https://fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever) says she will lead roster construction, player personnel, coaching decisions, and long-term basketball strategy, and that she starts Dec. 9. She reports to PS&E president and CEO Mel Raines. The job she leaves is director of pro personnel for the Orlando Magic, which the release says she held for two seasons. Before that she was the Magic's director of player development and basketball operations from 2017 to 2024, worked in NBA international basketball operations from 2011 to 2017, and was director of basketball operations at Louisville from 2007 to 2011. The release says she played at Stanford and Boston University and professionally in Sweden. It does not list a WNBA season, so she is not counted as a former WNBA player. The gap from Cox's exit on Oct. 23 to the Dec. 8 announcement is 46 days. Former players still hold 2 of 15 top executive seats.
 
-White interviewed for the Liberty job with Indiana's permission, The Athletic reported on Nov. 30. If she takes that job, Indiana's coach seat opens and the former-player coach count stays at 3. If she leaves and New York hires someone who did not play in the WNBA, that count drops to 2. As of Dec. 1, she is still the Fever coach and the Liberty job is still open. New York let Chris DeMarco go on Nov. 3 after one season. The next hire will be the Liberty's third head coach in three seasons.
+White interviewed for the Liberty job with Indiana's permission, The Athletic reported on Nov. 30. If she takes that job, Indiana's coach seat opens and the former-player coach count stays at 3. If she leaves and New York hires someone who did not play in the WNBA, that count drops to 2. As of Dec. 9, she is still the Fever coach in the table above, and the Liberty job is still open. The [Liberty news list](https://liberty.wnba.com/news) on Dec. 9 has no head-coach announcement. The newest item is the Dec. 2 Libs Abroad recap. New York let Chris DeMarco go on Nov. 3 after one season. The next hire will be the Liberty's third head coach in three seasons.
 
 ## No former player has led the league
 
@@ -140,19 +140,19 @@ Ackerman, a former NBA league-office executive who played one professional seaso
 
 Ackerman's 8.49 years is the longest permanent tenure. Engelbert, the first person to hold the commissioner title, will reach 7.46 years on her announced exit date. The league grew from 8 teams in its first season, 1997, to 15 teams in 2026.
 
-Engelbert's retirement, effective Dec. 31, 2026, was announced on Sept. 4. As of Dec. 1, no successor has been named. Sports Business Journal reported on Nov. 28 that the league is leaning toward a corporate hire and is not in the final stages of a choice, and on Nov. 19 that Tatum would likely serve a third interim stint if no one is in place by Dec. 31. If a former player got the job, that person would be the first in league history.
+Engelbert's retirement, effective Dec. 31, 2026, was announced on Sept. 4. As of Dec. 9, no successor has been named. The [WNBA.com news list](https://www.wnba.com/news) on Dec. 8 had no commissioner announcement. Sports Business Journal reported on Nov. 28 that the league is leaning toward a corporate hire and is not in the final stages of a choice, and on Nov. 19 that Tatum would likely serve a third interim stint if no one is in place by Dec. 31. If a former player got the job, that person would be the first in league history.
 
 ## The union has had a former player at the top from the start
 
 The WNBPA was founded on Nov. 6, 1998. Washington was the founding president, from 1999 to 2001, and led talks for the first collective bargaining agreement in women's professional sports, signed April 29, 1999. Sonja Henning held the job during the 2002 strike threat and the 2003 CBA, which brought the first free agency in women's professional sports. [Tamika Catchings](/wnba/tamika-catchings/) was president from 2004 to 2016, the longest term, about 12 years. [Nneka Ogwumike](/wnba/nneka-ogwumike/) took over on Oct. 18, 2016, and led players through the 2020 CBA and the 2026 seven-year CBA. Williams, elected Nov. 24, 2026, over [Breanna Stewart](/wnba/breanna-stewart/) and [Gabby Williams](/wnba/gabby-williams/), is finishing the last two years of Ogwumike's term. She is the first new union president since 2016.
 
-Former players have held the union presidency for its entire history. They are 5 of the 25 people in filled team basketball jobs, and none has run the league.
+Former players have held the union presidency for its entire history. They are 5 of the 26 people in filled team basketball jobs, and none has run the league.
 
-## Where the 25 people came from
+## Where the 26 people came from
 
-The background assigned here is the sector of the job each person held right before the current seat, except that former WNBA players are always counted in that group. Of the 25 people, 13 came from non-playing WNBA front-office or coaching jobs, 5 are former WNBA players, 4 came from NBA front offices or benches, 2 came from college coaching, and 1, Connecticut's Rachid Meziane, came from European club and national-team coaching.
+The background assigned here is the sector of the job each person held right before the current seat, except that former WNBA players are always counted in that group. Of the 26 people, 13 came from non-playing WNBA front-office or coaching jobs, 5 are former WNBA players, 5 came from NBA front offices or benches, 2 came from college coaching, and 1, Connecticut's Rachid Meziane, came from European club and national-team coaching. Bonner is the fifth NBA front-office hire. Her previous job was director of pro personnel for the Orlando Magic.
 
-Ten of the 13 sitting head coaches and 8 of the 14 sitting top executives were hired on or after Jan. 1, 2024. The median time in the current seat is 2.05 years for coaches and 2.3 years for executives. Reeve has been the Lynx coach for 17.0 years, the longest stint in either job. Jonathan Kolb has been the Liberty's general manager for 7.7 years, the longest among the executives. Coach tenure on its own was the subject of an [earlier Full Court Buckets table](/news/wnba-head-coaches-2027/), checked Nov. 4, 2026.
+Ten of the 13 sitting head coaches and 9 of the 15 sitting top executives were hired on or after Jan. 1, 2024. The median time in the current seat, through Dec. 9, 2026, is 2.07 years for coaches and 2.08 years for executives. Reeve has been the Lynx coach for 17.0 years, the longest stint in either job. Jonathan Kolb has been the Liberty's general manager for 7.7 years, the longest among the executives. Coach tenure on its own was the subject of an [earlier Full Court Buckets table](/news/wnba-head-coaches-2027/), checked Nov. 4, 2026, and again on Dec. 9.
 
 ## Outside the 15-team count
 
@@ -162,13 +162,13 @@ Cleveland, set to begin play in 2028, named Allison Howard team president on Aug
 
 ## How we counted
 
-The scope is the 15 teams that played the 2026 season. Each team has two seats: the top basketball executive (the general manager, or the president of basketball operations if that person sits above the GM) and the head coach. Seats were checked on Dec. 1, 2026, against team front-office pages, team and league releases, and contemporaneous reporting.
+The scope is the 15 teams that played the 2026 season. Each team has two seats: the top basketball executive (the general manager, or the president of basketball operations if that person sits above the GM) and the head coach. Seats were checked on Dec. 1, 2026, against team front-office pages, team and league releases, and contemporaneous reporting. On Dec. 9 the Fever general manager seat and the two open coaching jobs were checked again. The other seats are carried forward from Dec. 1.
 
 Results are reported both by seat (out of 30, or out of filled seats) and by unique person (out of 25), so dual-role people are not double-counted without saying so. The Mystics have not said whether Johnson running basketball operations is a permanent arrangement. The team statement said he will "assume control of basketball operations" after Jamila Wideman was let go on April 6, 2026.
 
-Every "Yes" in the player column was checked against a Basketball-Reference player page. People in women's basketball jobs who are not listed as former players were checked too, including Reeve, Natalie Nakase, Fargas, Talisa Rhea, Vanja Černivec, Sonia Raman, Ohemaa Nyanin, and Ariana Andonian, none of whom have a Basketball-Reference player page. The league leaders do not either.
+Every "Yes" in the player column was checked against a Basketball-Reference player page. People in women's basketball jobs who are not listed as former players were checked too, including Reeve, Natalie Nakase, Fargas, Talisa Rhea, Vanja Černivec, Sonia Raman, Ohemaa Nyanin, and Ariana Andonian, none of whom have a Basketball-Reference player page. The league leaders do not either. Bonner's Dec. 8 hiring release lists college seasons at Stanford and Boston University and a professional season in Sweden, and no WNBA season.
 
-Hire dates are official announcement dates. Raman was officially hired on Oct. 29, 2025, per the Seattle Times, after earlier reports of an agreement. Jose Fernandez was reported on Oct. 23, 2025, and announced by Dallas on Oct. 27. Vacancy days equal the hire date minus the predecessor's exit date, or Dec. 1, 2026, minus the exit date if the seat is still open. Interim periods count as vacancy time. A same-day handoff is 0. Vacancy days are marked n/a for inaugural expansion hires (Valkyries, Fire, Tempo), for new titles or planned successions with no gap, and in a few cases where a predecessor's exit date could not be verified (including the Wings GM job, the Liberty GM job, and Reeve's 2009 coaching hire).
+Hire dates are official announcement dates. Raman was officially hired on Oct. 29, 2025, per the Seattle Times, after earlier reports of an agreement. Jose Fernandez was reported on Oct. 23, 2025, and announced by Dallas on Oct. 27. Vacancy days equal the hire date minus the predecessor's exit date, or Dec. 9, 2026, minus the exit date if the seat is still open. Interim periods count as vacancy time. A same-day handoff is 0. Vacancy days are marked n/a for inaugural expansion hires (Valkyries, Fire, Tempo), for new titles or planned successions with no gap, and in a few cases where a predecessor's exit date could not be verified (including the Wings GM job, the Liberty GM job, and Reeve's 2009 coaching hire).
 
 League-leader team counts come from Basketball-Reference season pages and refer to the first and last WNBA season played under that person. Interim terms that covered no games are marked n/a. Washington's term as WNBPA founding president is given as 1999 to 2001 in her Rutgers biography. Henning's 2001-to-2003 term comes from a 2002 Deseret News report that calls her president and from Catchings's own account that Henning handed her the job in 2004.
 
