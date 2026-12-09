@@ -83,9 +83,13 @@ class AuthorPageTests(unittest.TestCase):
         self.assertIn('thoughtfully and fairly', page)
         self.assertIn('class="author-links"', page)
         self.assertIn('href="https://www.linkedin.com/in/ryan-moalemi-552654446/" target="_blank" rel="noopener me">LinkedIn</a>', page)
-        self.assertIn('href="https://lnk.bio/ryanmoalemi" target="_blank" rel="noopener me">Lnk.Bio</a>', page)
+        self.assertIn(
+            '<p class="author-links"><a href="https://www.linkedin.com/in/ryan-moalemi-552654446/" target="_blank" rel="noopener me">LinkedIn</a></p>',
+            page,
+        )
+        self.assertNotIn('lnk.bio', page.casefold())
+        self.assertNotIn('sourcebottle', page.casefold())
         self.assertNotIn('qwoted', page.casefold())
-        self.assertIn('href="https://www.sourcebottle.com/profile/19170/Ryan-Moalemi" target="_blank" rel="noopener me">SourceBottle</a>', page)
         self.assertNotIn('TODO: add a LinkedIn sameAs link', page)
         bio_end = page.find('inspires more people to become fans.')
         tiktok_at = page.find('href="https://www.tiktok.com/@fullcourtbuckets" target="_blank" rel="noopener me"')
@@ -253,5 +257,11 @@ class AuthorPageTests(unittest.TestCase):
             self.assertIn(links.AUTHOR_TIKTOK_HTML, page)
             self.assertEqual(links.author_person()['sameAs'], list(links.AUTHOR_SAME_AS))
             self.assertEqual(links.article_author()['sameAs'], list(links.AUTHOR_SAME_AS))
+            self.assertEqual(links.AUTHOR_SAME_AS, (links.AUTHOR_LINKEDIN,))
+            self.assertEqual(links.AUTHOR_PROFILE_LINKS, (('LinkedIn', links.AUTHOR_LINKEDIN),))
+            self.assertIn(links.author_links_html(), page)
+            self.assertNotIn('lnk.bio', page.casefold())
+            self.assertNotIn('sourcebottle', page.casefold())
+            self.assertNotIn('|', links.author_links_html())
             self.assertIn('class="author-links"', page)
             self.assertNotIn('\u2014', page)

@@ -50,13 +50,9 @@ AUTHOR_TIKTOK_HTML = (
 AUTHOR_LINKEDIN = 'https://www.linkedin.com/in/ryan-moalemi-552654446/'
 AUTHOR_SAME_AS = (
     AUTHOR_LINKEDIN,
-    'https://lnk.bio/ryanmoalemi',
-    'https://www.sourcebottle.com/profile/19170/Ryan-Moalemi',
 )
 AUTHOR_PROFILE_LINKS = (
     ('LinkedIn', AUTHOR_SAME_AS[0]),
-    ('Lnk.Bio', AUTHOR_SAME_AS[1]),
-    ('SourceBottle', AUTHOR_SAME_AS[2]),
 )
 
 MAX_PLAYER_LINKS = 8
