@@ -1,0 +1,101 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Anneli Maley ties Lauren Jackson at 17 straight WNBL double-doubles, with both runs rebuilt game by game",
+  "url_path": "/news/anneli-maley-lauren-jackson-double-double-record/",
+  "files": [
+    "news/anneli-maley-lauren-jackson-double-double-record/index.html"
+  ],
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Both 17-game runs rebuilt from all 34 official WNBL box scores (Jackson's 2000/01 season included). Run bookends checked: Jackson's Nov. 24, 2000 game (37 and 5), missed Dec. 1 game, 2001 grand final (22 and 20), and eight missed 2001/02 games. Maley's 10th rebound time (1:53) from the official play-by-play. Quotes only from the WNBL site, the WNBL match report and the Lynx report. Sunday start time converted to PT and ET."
+      },
+      {
+        "name": "Information gain",
+        "score": 9,
+        "max": 10,
+        "reason": "No other story has the two runs side by side: Jackson 21.0/15.2 with 69 blocks vs Maley 18.6/13.6 with 65 assists, both full game logs, how close each came to ending, that Jackson's run ended only because the season did, the 26-years-to-the-day start date, and Maley's 9 of the league's 36 WNBL27 double-doubles."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "34 historical and current box scores pulled and totaled, play-by-play timing, custom chart, three CSVs and a data dictionary. No interview and no own photos."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the game-by-game comparison of both runs, not a rewrite of the record-chase previews."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline linked to Ryan's author page. FCB has prior WNBL stories and player pages. No WNBL beat history."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result in the headline and first lines, comparison table first, chart right under it, headshots, short sections, where to watch, notes at the bottom."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "How-made note, methods, data-through dates, Left off section, CC BY-SA photo credit, CC0 data downloads."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result-first headline, no em dashes, short plain sentences."
+      },
+      {
+        "name": "Trust and safety",
+        "score": 9,
+        "max": 10,
+        "reason": "No ESPN or stats API credit. Stats credited to official WNBL box scores, totaled by Full Court Buckets. Absences stated as facts from the feed, with no guessed reasons."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "Clear Our read on which run was stronger and a hook built on the date. Still mostly data-led copy."
+      }
+    ],
+    "info_gain": "Jackson 21.0 pts, 15.2 reb, 69 blocks, team 14-3 vs Maley 18.6 pts, 13.6 reb, 65 assists, team 12-5; Jackson's run started Dec. 8, 2000 and ended only with the 2001 grand final; Maley tied it Dec. 8, 2026; Maley has 9 of 36 WNBL27 double-doubles.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:260927_Lynx_Liberty_JohnMc41_(55555214708).jpg",
+      "author": "John Mac (John McClellan)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:260927_Lynx_Liberty_JohnMc41_(55555214708).jpg",
+      "note": "Maley with the Liberty in the 2026 WNBA playoffs vs Minnesota. 16:9 lead crop, quality 82, about 195 KB, checked sharp."
+    }
+  ],
+  "unique": [
+    "Jackson's 17 (Dec. 8, 2000 to Mar. 30, 2001, Canberra): 21.0 pts, 15.2 reb, 4.1 blk (69), 48.9% FG, team 14-3, 2 finals games",
+    "Maley's 17 (Jan. 25 to Dec. 8, 2026, Perth): 18.6 pts, 13.6 reb, 3.8 ast (65), 43.0% FG, team 12-5, 4 finals games",
+    "Jackson's run began 26 years to the day before Maley tied it",
+    "Jackson's run ended only with the 2001 grand final (22 and 20 in a 65-69 loss); her next game, Dec. 14, 2001, was 20 and 6",
+    "Closest calls: Jackson 10 points twice; Maley 10 rebounds twice (Feb. 7 triple-double, Nov. 15). 20-point games 12 vs 7, 15-rebound games 10 vs 4",
+    "Maley's 10th rebound on Tuesday came with 1:53 left; she has 9 of the league's 36 WNBL27 double-doubles, next best Aokuso 6"
+  ],
+  "unverified": [
+    "Why Maley missed Perth's Oct. 17 opener and why Jackson missed Canberra's Dec. 1, 2000 game and first eight 2001/02 games: the feed only shows they did not play, so no reason is given",
+    "Reddit fetches returned 403, so Reddit discussion was not checked",
+    "Where to watch outside Australia is from the WNBL broadcast guide checked Dec. 9; FIBA YouTube availability can change per game",
+    "Tests: test_image_focal errors on the box (cv2 missing) and one existing kate-martin where-to-watch test fails; neither is from this page"
+  ]
+}
