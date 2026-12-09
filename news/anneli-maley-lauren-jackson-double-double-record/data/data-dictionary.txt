@@ -1,0 +1,35 @@
+Anneli Maley and Lauren Jackson: the two 17-game WNBL double-double runs
+Data through Dec. 8, 2026 (Australian dates)
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- maley-17-straight-double-doubles.csv: one row per game in Anneli Maley's run for the Perth Lynx, Jan. 25, 2026 to Dec. 8, 2026 (WNBL26 and WNBL27).
+- jackson-17-straight-double-doubles-2000-01.csv: one row per game in Lauren Jackson's run for Canberra, Dec. 8, 2000 to March 30, 2001 (WNBL 2000/01).
+- wnbl27-double-doubles-through-2026-12-08.csv: every WNBL27 player with at least one double-double through Dec. 8, 2026.
+
+Sources
+- Every row is the official WNBL game centre box score (https://www.wnbl.com.au/game?id=<match_id>), from the public feed https://prod.rosetta.nbl.com.au/get/match/<match_id> requested with the header Origin: https://www.wnbl.com.au. Whole-game rows are player_match_statistics where period is 0.
+- Game lists: https://prod.rosetta.nbl.com.au/get/wnbl/matches/in/season/<year>/all for 2000 (the 2000/01 season), 2001 (2001/02) and 2025 (WNBL26, which includes the finals). WNBL27 games: https://prod.rosetta.nbl.com.au/get/matches with fields listed and the current season.
+- Dec. 8, 2026 clock times: the play_by_play array in the same match feed.
+
+Streak columns (both streak files)
+n: game number in the run, 1 to 17.
+date_local: game date in Australian Eastern time. WNBL26 and WNBL27 tip times are stored in UTC and were converted. 2000/01 tip times are stored on Sydney time.
+season, stage: season label, and regular season, semifinal or grand final.
+team, opponent: "at" marks a road game. Team names are as the feed lists them.
+result: the player's team result and score, her team first.
+minutes: minutes:seconds played.
+pts, reb, oreb, dreb, ast, stl, blk, fgm, fga, tpm, tpa, ftm, fta, tov: box score counts. tpm/tpa are three-pointers.
+match_id, source: WNBL match id and game centre URL.
+
+wnbl27-double-doubles-through-2026-12-08.csv columns
+player, team, games: her games played in WNBL27.
+double_doubles: games with 10 or more points and 10 or more rebounds.
+longest_streak_wnbl27: longest run of consecutive games played with a double-double, this season only.
+current_streak: run still going after her last game through Dec. 8, 2026, this season only.
+
+Notes
+- A double-double is 10 or more points and 10 or more rebounds in one game.
+- Runs count the player's games played. Maley did not play Perth's Oct. 17, 2026 game. Jackson did not play Canberra's Dec. 1, 2000 game, or Canberra's first eight games of 2001/02. Her first 2001/02 game, Dec. 14, 2001, was 20 points and 6 rebounds.
+- The feed has no Canberra game between the March 16, 2001 semifinal and the March 30, 2001 grand final.

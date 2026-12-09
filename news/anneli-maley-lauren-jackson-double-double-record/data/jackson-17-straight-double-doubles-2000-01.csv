@@ -1,0 +1,18 @@
+n,date_local,season,stage,team,opponent,result,minutes,pts,reb,oreb,dreb,ast,stl,blk,fgm,fga,tpm,tpa,ftm,fta,tov,match_id,source
+1,2000-12-08,WNBL 2000/01,regular season,Canberra,West Coast,W 85-72,34:15,23,16,2,14,0,1,6,8,15,0,1,7,8,3,4c6aeff6-45e5-11f0-863c-271d89ec129b,https://www.wnbl.com.au/game?id=4c6aeff6-45e5-11f0-863c-271d89ec129b
+2,2000-12-15,WNBL 2000/01,regular season,Canberra,at Bulleen,W 79-61,27:06,28,19,5,14,0,0,3,12,15,0,1,4,6,4,4cded772-45e5-11f0-a0ac-271d89ec129b,https://www.wnbl.com.au/game?id=4cded772-45e5-11f0-a0ac-271d89ec129b
+3,2000-12-16,WNBL 2000/01,regular season,Canberra,at Dandenong,L 58-77,37:06,20,11,0,11,3,0,2,8,21,1,4,3,3,2,4d046f77-45e5-11f0-87c9-271d89ec129b,https://www.wnbl.com.au/game?id=4d046f77-45e5-11f0-87c9-271d89ec129b
+4,2001-01-05,WNBL 2000/01,regular season,Canberra,at Melbourne,W 78-70,34:28,20,11,1,10,0,1,1,8,15,1,2,3,5,3,4d7a7cb1-45e5-11f0-b8bf-271d89ec129b,https://www.wnbl.com.au/game?id=4d7a7cb1-45e5-11f0-b8bf-271d89ec129b
+5,2001-01-06,WNBL 2000/01,regular season,Canberra,at AIS,W 86-71,35:13,30,18,3,15,0,0,4,12,23,0,1,6,8,3,4da3e4fc-45e5-11f0-b944-271d89ec129b,https://www.wnbl.com.au/game?id=4da3e4fc-45e5-11f0-b944-271d89ec129b
+6,2001-01-19,WNBL 2000/01,regular season,Canberra,Sydney,W 70-68,38:20,10,15,1,14,0,1,6,3,10,2,3,2,3,2,4e2ab015-45e5-11f0-af7c-271d89ec129b,https://www.wnbl.com.au/game?id=4e2ab015-45e5-11f0-af7c-271d89ec129b
+7,2001-01-26,WNBL 2000/01,regular season,Canberra,Adelaide,W 79-68,39:28,16,11,3,8,1,2,3,6,14,1,1,3,3,1,4e81f0cb-45e5-11f0-9434-271d89ec129b,https://www.wnbl.com.au/game?id=4e81f0cb-45e5-11f0-9434-271d89ec129b
+8,2001-02-03,WNBL 2000/01,regular season,Canberra,AIS,W 76-64,29:37,20,18,7,11,1,0,6,7,15,0,1,6,8,1,4f0b6d59-45e5-11f0-a64f-271d89ec129b,https://www.wnbl.com.au/game?id=4f0b6d59-45e5-11f0-a64f-271d89ec129b
+9,2001-02-08,WNBL 2000/01,regular season,Canberra,at West Coast,W 89-70,33:56,33,16,5,11,1,1,5,11,20,3,3,8,10,5,4f354a42-45e5-11f0-9cc5-271d89ec129b,https://www.wnbl.com.au/game?id=4f354a42-45e5-11f0-9cc5-271d89ec129b
+10,2001-02-10,WNBL 2000/01,regular season,Canberra,at Dandenong,W 77-65,26:49,10,13,6,7,2,1,3,4,9,0,1,2,5,1,4f879e0e-45e5-11f0-ad25-271d89ec129b,https://www.wnbl.com.au/game?id=4f879e0e-45e5-11f0-ad25-271d89ec129b
+11,2001-02-15,WNBL 2000/01,regular season,Canberra,at AIS,W 68-60,28:19,16,13,4,9,0,1,2,5,13,1,3,5,6,3,4f9dd16c-45e5-11f0-95e3-271d89ec129b,https://www.wnbl.com.au/game?id=4f9dd16c-45e5-11f0-95e3-271d89ec129b
+12,2001-02-16,WNBL 2000/01,regular season,Canberra,at Sydney,W 82-79,38:36,24,16,4,12,1,1,3,10,16,2,2,2,3,3,4fc7783d-45e5-11f0-8713-271d89ec129b,https://www.wnbl.com.au/game?id=4fc7783d-45e5-11f0-8713-271d89ec129b
+13,2001-02-22,WNBL 2000/01,regular season,Canberra,Melbourne,W 93-53,30:29,23,17,6,11,0,1,3,8,16,1,2,6,7,2,500d017f-45e5-11f0-9466-271d89ec129b,https://www.wnbl.com.au/game?id=500d017f-45e5-11f0-9466-271d89ec129b
+14,2001-03-03,WNBL 2000/01,regular season,Canberra,Adelaide,L 62-72,38:44,19,14,2,12,1,0,5,6,14,0,2,7,9,5,50a6c80b-45e5-11f0-9cb5-271d89ec129b,https://www.wnbl.com.au/game?id=50a6c80b-45e5-11f0-9cb5-271d89ec129b
+15,2001-03-08,WNBL 2000/01,regular season,Canberra,Bulleen,W 77-59,31:06,20,19,4,15,0,0,5,6,15,0,3,8,9,3,50cf2c00-45e5-11f0-85a6-271d89ec129b,https://www.wnbl.com.au/game?id=50cf2c00-45e5-11f0-85a6-271d89ec129b
+16,2001-03-16,WNBL 2000/01,semifinal,Canberra,Sydney,W 73-56,35:13,23,11,1,10,1,1,4,8,13,1,2,6,7,1,514021dc-45e5-11f0-846b-271d89ec129b,https://www.wnbl.com.au/game?id=514021dc-45e5-11f0-846b-271d89ec129b
+17,2001-03-30,WNBL 2000/01,grand final,Canberra,Sydney,L 65-69,38:39,22,20,11,9,2,0,8,8,22,2,4,4,8,2,51663f78-45e5-11f0-8865-271d89ec129b,https://www.wnbl.com.au/game?id=51663f78-45e5-11f0-8865-271d89ec129b
