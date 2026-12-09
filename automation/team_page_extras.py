@@ -235,7 +235,7 @@ COACHING_TRACKER = '/wnba/coaching-tracker/'
 GM_OVERRIDE = {
     'Indiana Fever': (
         'Amber Cox',
-        'Vacant. <a href="https://fever.wnba.com/news/pacers-sports-entertainment-announces-departure-of-amber-cox-indiana-fever-coo-and-gm" target="_blank" rel="noopener">Fever release, Oct. 23, 2026</a>',
+        '<a href="https://fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever" target="_blank" rel="noopener">Becky Bonner</a>, named Dec. 8, 2026',
     ),
     'Los Angeles Sparks': (
         'Reagan Pebley',

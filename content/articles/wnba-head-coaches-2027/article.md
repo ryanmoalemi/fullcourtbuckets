@@ -3,7 +3,7 @@ title: "Liberty fire Chris DeMarco: only 3 WNBA coaches have lasted more than tw
 seo_title: "Only 3 of 15 WNBA coaches have lasted past two seasons"
 slug: wnba-head-coaches-2027
 date: 2026-11-04
-updated: 2026-12-01
+updated: 2026-12-09
 category: news
 description: "Only 3 of 15 WNBA head coaches have lasted more than two seasons. Reeve has 17 with the Lynx. Six coaches at two seasons and four at one have 16 combined."
 tags:
@@ -52,6 +52,10 @@ Cheryl Reeve, [Becky Hammon](/wnba/becky-hammon/) and Nate Tibbetts are the thre
 Source: hire dates are the dateline or publish date on the linked team or WNBA.com release. For New York and Los Angeles, the date is the day the job opened. Regular-season wins and losses are that team's line on the [WNBA.com standings](https://www.wnba.com/standings) for each season in the stint. The 2026 playoffs column is that postseason only. White's row is her current stint. The [Fever hiring release](https://www.wnba.com/news/indiana-fever-hire-stephanie-white-as-head-coach) says she also coached Indiana in 2015 and 2016, a 37-31 overall record and a 6-6 playoff record. Data through Nov. 4, 2026. Methods: one season is one WNBA regular season the coach was that team's head coach, in the current uninterrupted stint. The coach is the name on the WNBA.com team page on Nov. 4, 2026. Missed means no 2026 playoff game. No current row is an interim. Download (CC0): [head coaches (CSV)](/news/wnba-head-coaches-2027/data/wnba-head-coaches.csv).
 
 !chart: /images/articles/wnba-head-coaches-2027/seasons-chart.png | Bar chart of WNBA seasons with the current team. Cheryl Reeve has 17, Becky Hammon 5, Nate Tibbetts 3. Six coaches have 2 and four have 1, 16 seasons combined. New York and Los Angeles are vacant. | Seasons with the current team. Orange bars are more than two seasons. Free to use and republish (CC0).
+
+## Checked again on Dec. 9, 2026
+
+New York and Los Angeles still have no head coach. The [2027 WNBA coaching tracker](/wnba/coaching-tracker/) counts the Sparks job at 75 days, from the Sept. 25 announcement, and the Liberty job at 36 days, from Nov. 3. On Dec. 8, Pacers Sports & Entertainment named Becky Bonner general manager of the [Indiana Fever](/wnba/teams/indiana-fever/). The [hiring release](https://fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever) says she will lead coaching decisions and that she starts Dec. 9. Stephanie White is still the head coach in the table above. The [Sparks news list](https://sparks.wnba.com/news) and the [Liberty news list](https://liberty.wnba.com/news) on Dec. 9 have no head-coach announcement.
 
 The median stint among the 13 coaches still in a job is 2 seasons.
 

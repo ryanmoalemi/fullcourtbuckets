@@ -121,7 +121,8 @@ class TeamPagePhaseTwoTests(unittest.TestCase):
 
     def test_fever_general_manager_follows_the_october_release(self):
         html = tx.franchise_html(ROOT, {'full_name': 'Indiana Fever', 'slug': 'indiana-fever'})
-        self.assertIn('fever.wnba.com/news/pacers-sports-entertainment-announces-departure-of-amber-cox', html)
+        self.assertIn('fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever', html)
+        self.assertIn('Becky Bonner', html)
         self.assertNotIn('>Amber Cox<', html)
         self.assertIn('Stephanie White', html)
 
