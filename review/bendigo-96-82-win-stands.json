@@ -1,0 +1,116 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Bendigo's 96-82 win stands after the league says the score should have been 95-82",
+  "url_path": "/news/bendigo-96-82-win-stands/",
+  "files": [
+    "news/bendigo-96-82-win-stands/index.html",
+    "news/bendigo-96-82-win-stands/data/bendigo-perth-dec-8-2026-score-check.csv",
+    "images/articles/bendigo-96-82-win-stands/official-quarter-scores.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Isobel Borlase scored 33, her WNBL high this season, and Bendigo won its fourth in a row",
+      "Bendigo's quarters, player points and made shots all add to 96, so the extra point is inside the book",
+      "Bendigo's last points in the log are a three with 2:07 left, and the score was already 96"
+    ],
+    "chosen": "Isobel Borlase's 33 in Bendigo's fourth straight win"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Player lines, quarters and made shots are from the official WNBL game centre box score and play-by-play for Dec. 8, re-read Dec. 10. They match: Bendigo 96 (22 twos, 12 threes, 16 free throws) and Perth 82. Borlase 33 is 9 twos, 2 threes and 9 free throws, 11-of-19. Maley is 11 and 12, 4-of-21. Melbourne's only three at 2:07 is the play that puts Bendigo on 96. Nelson's quotes and the 95-82 wording are from the Dec. 9 WNBL statement. Article 44.3.2 is from the FIBA Official Basketball Rules 2024 PDF. The 47-game addition matches Townsville's standings-feed row (9-2, 961-831, 1.1564). Not 10 because the film of the wrong basket is not public, so the page does not name it."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The statement and the EssentiallySports rewrite say the score should be 95-82 and that the result stands. Neither shows that the player lines, the quarters and the made shots all already equal 96, that Bendigo was on 96 with 2:07 left, or that a one-point change does not move Bendigo past Tasmania or Perth past Sydney on scoring percentage. The Article 44 numbering, including the exception the statement does not quote, is not in those pieces."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The whole box score and 909-play log were totaled, the 47 finals were added for the percentage check, and the page has a quarter chart, a CSV and a data dictionary. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is whether the official book contains a separable extra point. The judgment is to leave Borlase's 33 and Maley's 11 and 12 on the existing pages, because the official result was not corrected."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes the WNBL hub, the weekly roundup and the Maley record story. No WNBL beat reporting from the arena."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo, one-line opening, then the quarter table with the key finding and the source line. Chart and the five player lines follow. Rules, where to watch, left-off and methods sit at the bottom."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 10 read date, the Dec. 8 play-by-play timestamp, CC0 downloads, the Zafer CC BY 4.0 credit, and a left-off list for the unnamed shot, the mid-game claim and the betting line. The how-made note is on the page."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The arithmetic is spelled out once. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader who wants the result gets it in the headline and the first three sentences: the win and the 33 stand, the book still says 96, and the point does not change the places around Bendigo or Perth. Next games and where to watch are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The position is specific: leave the 33 and the 11-and-12 alone because the book was not corrected and the log cannot name the shot. Clocks and shot types are from the play-by-play, not a recap voice."
+      }
+    ],
+    "info_gain": "Player points, quarter scores and made shots all equal the official 96-82. Bendigo reached 96 on Jade Melbourne's only three with 2:07 left and did not score again. A 95-point Bendigo total would move scoring percentage from 1.0475 to 1.0464, still clear of Tasmania at 0.9860. The statement cites Rule 45.3.2; the 2024 FIBA book puts that sentence in Article 44.3.2 and adds an exception the statement does not quote.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Isobel_Borlase_20_Australia_20260315_(4).jpg",
+      "author": "Zafer",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Isobel_Borlase_20_Australia_20260315_(4).jpg",
+      "note": "Borlase in a green Australia No. 20 jersey, March 15, 2026. 16:9 lead crop, quality 82, about 108 KB."
+    }
+  ],
+  "unique": [
+    "Bendigo's official quarters (23, 32, 19, 22), its 11 player point totals and its made shots (22 twos, 12 threes, 16 free throws) all equal 96. Perth's equal 82. The extra point is not a team-only typo on top of a 95-point book.",
+    "Bendigo reaches 96 on Jade Melbourne's only three with 2:07 left. Samantha Ashby's three at 0:49 makes it 96-80 and her layup at 0:18 makes it 96-82. No Bendigo point is added after 2:07.",
+    "Borlase's 33 (11-of-19, 8 rebounds, 6 assists), Martin's 22, Maley's 11 and 12, and Amoore's 2 all equal those players' made shots. The weekly roundup and the Maley record story still match the uncorrected official result, so they are not changed.",
+    "Through 47 finals, Bendigo is 5-6, 948-905, scoring percentage 1.0475. At 95 points the percentage is 1.0464, still ahead of Tasmania's 0.9860 on 5 wins. Perth's percentage would rise from 1.0580 to 1.0592 and still trail Sydney's 1.0705.",
+    "The WNBL statement cites Rule 45.2 and 45.3.2. In the FIBA Official Basketball Rules 2024, correctable errors are Article 44, and 44.3.2's exception is not in the sentence the league quoted."
+  ],
+  "unverified": [
+    "Which made shot was the extra point. The Dec. 9 statement does not say, and the play-by-play does not isolate one that survives into the final.",
+    "EssentiallySports said the point was added mid-game. That timing is not in the statement, so it is not used.",
+    "No betting total was on the game feed or the statement, so none is published. A 172.5 line was not verified.",
+    "US viewing: the WNBL27 broadcast guide (checked Dec. 10) says overseas viewers get the FIBA YouTube channel. A separate how-to-watch page still names All Women's Sports Network and an Oct. 18 start, which is not WNBL27's Oct. 15 opener. This page follows the season guide.",
+    "Reddit discussion was not checked.",
+    "Pre-existing test failures on main, not from this page: kate-martin data-table lead, the dunkers hero jpg path, and national-team title lengths over 65 characters."
+  ]
+}

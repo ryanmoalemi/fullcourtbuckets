@@ -1,0 +1,18 @@
+bendigo-perth-dec-8-2026-score-check.csv
+Bendigo Spirit vs Perth Lynx, Dec. 8, 2026, official WNBL game centre.
+Read again Dec. 10, 2026. The final on the feed was still 96-82.
+Free to use and republish (CC0). https://creativecommons.org/publicdomain/zero/1.0/
+
+record_type
+  team_period: one row from the official team box score. period 0 is the whole game. periods 1-4 are quarters.
+  player_whole_game: one player, period 0. points is the official points column. detail includes the shot split. makes_add_to is 2 x two-point makes + 3 x three-point makes + free throws made. It matches points for every player in this game.
+  made_shots_sum: successful 2-point shots, 3-point shots and free throws in the official play-by-play, added by team.
+  scoring_play: a single made shot named in the story, with the score displayed on that row.
+  league_statement_final: the final the WNBL stated on Dec. 9, 2026. The league did not restate the quarters.
+
+team: Bendigo Spirit or Perth Lynx, or BEN / PER on player and play rows, as the feed labels them.
+period: 0 whole game, 1-4 quarter, or final.
+points: the points figure for that row.
+detail: the shot split, the displayed score, or the statement note.
+
+Scoring percentage elsewhere in the story is points for divided by points against, the points_percentage field on the league standings feed. It is not wins divided by games.
