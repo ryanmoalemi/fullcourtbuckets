@@ -40,14 +40,18 @@ PAGE_PATH = PAGE_DIR / 'index.html'
 SHELL_PAGE = ROOT / 'wnba' / 'viewership-attendance' / 'index.html'
 PUBLISHED = '2026-10-19'
 DATA_THROUGH = '2026-11-04'
+UPDATED = '2026-12-09'
 DATASET_VERSION = 'v3'
 LICENSE_URL = citation.CC0
 CONTACT = 'ryan@fullcourtbuckets.com'
 H1 = 'WNBA team owners 2026: who owns every team, plus sales and facility investments'
-TITLE = 'Who owns every WNBA team in 2026, with sales listed'
+TITLE = 'Who owns the WNBA? 2027 owners list'
 DESCRIPTION = (
-    'Who owns all 15 WNBA teams in 2026, with controlling owners, disclosed investors, sales and expansion fees, and sources. Data through November 4, 2026.'
+    'Who owns the WNBA? The 2027 owners list names each controlling owner, reported governors, expansion fees and the 2022 league investors.'
 )
+OG_IMAGE = CANONICAL + 'photos/cathy-engelbert.jpg'
+OG_W, OG_H = 1200, 630
+OG_ALT = 'Cathy Engelbert, WNBA commissioner, smiling at a 2024 press conference. Photo: John Mac, CC BY-SA 2.0.'
 COLLECTIONS = (
     'ownership', 'investors', 'entities', 'transactions',
     'facility_projects', 'facility_financials', 'valuations', 'sources', 'owner_photos',
@@ -155,6 +159,9 @@ PAGE_CSS = (
     '.ow-cite{font-size:12px;padding:8px}'
     '.ow-more{display:block;width:100%;margin:6px 0;padding:8px;border:1px solid #ff9800;background:none;color:#f5f3ef;font:800 13px Barlow,sans-serif}}'
     '.ow-more{display:none}@media (max-width:600px){.ow-more:not([hidden]){display:block}}'
+    '.ow-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:10px 0 4px}'
+    '.ow-photos figure{margin:0}.ow-photos img{width:100%;height:auto;display:block;background:#1b1a19}'
+    '.ow-photos figcaption{margin-top:4px}'
 )
 PAGE_JS = r"""(function(){
 if(window.matchMedia&&matchMedia('(max-width:600px)').matches){document.querySelectorAll('details.ow-collapse[open]').forEach(function(d){if(!location.hash||!d.closest(location.hash))d.removeAttribute('open');});}
@@ -497,8 +504,44 @@ def photo_credit_item(x: dict) -> str:
     return f'{esc(x["person"])}: Photo: {link}'
 
 
+def gallery_photos(data: dict) -> list[dict]:
+    return [x for x in data['owner_photos'] if x.get('team_id') == 'gallery' and x['display'] == 'photo']
+
+
+GALLERY_SIZE = {
+    'photo-cathy-engelbert-2024': (1200, 630),
+    'photo-dan-gilbert': (796, 999),
+    'photo-moda-center': (1600, 1067),
+}
+GALLERY_ALT = {
+    'photo-cathy-engelbert-2024': 'Cathy Engelbert smiling in profile at a press conference on August 15, 2024',
+    'photo-dan-gilbert': 'Dan Gilbert speaking at a Cleveland podium',
+    'photo-moda-center': 'Moda Center in Portland, home arena of the Portland Fire',
+}
+
+
+def gallery_html(data: dict) -> str:
+    items = []
+    for x in gallery_photos(data):
+        width, height = GALLERY_SIZE.get(x['photo_id'], (1200, 800))
+        alt = GALLERY_ALT.get(x['photo_id'], x['person'])
+        title = photo_title_text(x)
+        lic = (f'<a href="{esc(x["license_url"])}" target="_blank" rel="noopener">{esc(x["license"])}</a>'
+               if x.get('license_url') else esc(x['license']))
+        items.append(
+            '<figure>'
+            f'<img src="{esc(x["image_path"])}" alt="{esc(alt)}" width="{width}" height="{height}" loading="lazy">'
+            f'<figcaption class="ow-small">{esc(x["person"])}: '
+            f'<a href="{esc(x["source_url"])}" target="_blank" rel="noopener">{esc(title)}</a> '
+            f'by {esc(x["author"])}, {lic}. {esc(x["crop"])}.</figcaption></figure>'
+        )
+    if not items:
+        return ''
+    return '<div class="ow-photos">' + ''.join(items) + '</div>'
+
+
 def photo_credits(data: dict) -> str:
-    rows = [x for x in data['owner_photos'] if x['display'] == 'photo']
+    rows = [x for x in data['owner_photos'] if x['display'] == 'photo' and x.get('team_id') != 'gallery']
     n_init = sum(1 for x in data['owner_photos'] if x['display'] != 'photo')
     n_commons = sum(1 for x in rows if 'commons.wikimedia.org' in x['source_url'])
     n_other = len(rows) - n_commons
@@ -517,9 +560,17 @@ def photo_credits(data: dict) -> str:
         init_bit = '1 owner without a matched photo is shown with initials'
     else:
         init_bit = f'{n_init} owners without a matched photo are shown with initials'
+    gallery = gallery_photos(data)
+    gallery_line = ''
+    if gallery:
+        gallery_line = (
+            '<p><strong>Photos added Dec 9, 2026:</strong> '
+            + '; '.join(photo_credit_item(x) for x in gallery)
+            + '. Cropped or resized by FCB. These files were not used on this page before.</p>'
+        )
     return (f'<p><strong>Owner photos:</strong> {"; ".join(bits)}. '
             f'{init_bit}. Credits: {items}. '
-            'Details per photo are in owner_photos.csv.</p>')
+            'Details per photo are in owner_photos.csv.</p>' + gallery_line)
 
 
 def ownership_section(data: dict) -> str:
@@ -595,7 +646,8 @@ def prices_section(data: dict) -> str:
         rows.append((f'price-{TEAM_SLUGS.get(team, team)}', '', [team_link(team), esc(what), price, '<br>'.join(est) or 'Not rated', ev]))
     t = table(['Team', 'Relevant transaction', 'Price and status', 'Publisher estimates (credited)', 'Evidence'], rows)
     return (filter_box('prices', 'prices', [], t, 'valuations.csv')
-            + '<p class="ow-small">Valuations are CNBC and Sportico estimates, credited to each publisher and not transaction prices. '
+            + '<p class="ow-small">Valuations are CNBC (May 4, 2026) and Sportico (May 1, 2026) estimates, credited to each publisher and not transaction prices. '
+              'Forbes published a 2026 list on May 7, 2026. Revenue from that list is on the <a href="/wnba/team-revenue/">WNBA team revenue</a> page and is not copied here. '
               'The page shows no ratio, multiple or return. Bundled NBA and WNBA prices are never split.</p>')
 
 
@@ -725,7 +777,8 @@ def pending_sale_dd(data: dict, team: str) -> str:
         '<dt>Pending sale</dt><dd>Mark Walter put the Sparks up for sale in October 2026'
         f' ({listing}, citing Bloomberg). José E. Feliciano and Kwanza Jones are near a deal. '
         f'{sportico} reported {money(row["amount_usd_m"])} on Nov. 19, 2026, corrected from $750 million. '
-        f'{bloomberg} reported $750 million the same day. Not closed, and not a league approval.</dd>'
+        f'{bloomberg} reported $750 million the same day. Not closed, and not a league approval. '
+        'Checked December 9, 2026: no WNBA or Sparks release has announced an approval or a closing.</dd>'
     )
 
 
@@ -780,9 +833,25 @@ def future_section(data: dict) -> str:
     fee_txt = (f' Each fee was reported at {money(fee["amount_usd_m"])} ({src_link(fee["amount_source_url"])}).' if fee else '')
     shared_now = sum(1 for r in active(data) if r['nba_relationship_current'].startswith('shared'))
     total = len(active(data)) + len(future)
+    partners = [r['investor'] for r in data['investors'] if r['team'].startswith('Cleveland') and r['investor'] != 'Dan Gilbert']
+    partner_line = ''
+    if partners:
+        partner_line = (
+            '<p>On March 24, 2026, Rock Entertainment Group named minority investors in the Sirens group, '
+            'subject to league approval, and did not state any stake: '
+            + esc(', '.join(partners))
+            + f' ({src_link("https://rockeg.com/2026/03/24/cleveland-wnba-expands-ownership-group-with-addition-of-minority-partners/")}). '
+            'A reported 45.4 percent figure is not in that release, so it is not used here.</p>'
+        )
     return (
-        f'<ul>{items}</ul><p>The league announced all three on June 30, 2025, subject to Board approval.{fee_txt} '
-        f'They are outside every active count on this page. If they launch on schedule with these owners, {shared_now + len(future)} of {total} teams would share '
+        f'<ul>{items}</ul><p>The league announced all three on June 30, 2025. '
+        f'The WNBA and NBA boards formally approved them on April 9, 2026 ({src_link("https://www.wnba.com/news/board-of-governors-approve-wnba-expansion-teams")}).'
+        f'{fee_txt} Detroit and Philadelphia still have no announced names '
+        f'({src_link("https://www.wnba.com/detroit/faq", label="Detroit FAQ")}, '
+        f'{src_link("https://www.wnba.com/philadelphia/faq", label="Philadelphia FAQ")}, checked December 9, 2026). '
+        'Cleveland announced the Sirens name on August 4, 2026.</p>'
+        + partner_line
+        + f'<p>They are outside every active count on this page. If they launch on schedule with these owners, {shared_now + len(future)} of {total} teams would share '
         'control with an NBA team by 2030. That is a projection, not a finding.</p>'
         '<p>The full expansion story is at <a href="/news/wnba-expansion-teams/">WNBA expansion teams</a>.</p>'
     )
@@ -805,8 +874,9 @@ def faq(data: dict, s: dict) -> list[tuple[str, str]]:
     brady = next((r for r in data['investors'] if r['investor'] == 'Tom Brady'), None)
     bird = next((r for r in data['investors'] if r['investor'] == 'Sue Bird'), None)
     items = [
+        ('Who owns the WNBA?', 'No single person owns the league. The 15 teams have their own controlling owners. A February 3, 2022 league release named the investors in a capital raise and did not state a price or a split. Sports Business Journal, citing The Athletic on November 17, 2026, reported 42 percent for the NBA, 42 percent for WNBA team owners and 16 percent for the 2022 investors, who paid $75 million.'),
         ('Who owns WNBA teams?', f'Each of the {s["teams"]} teams has its own controlling owner; the ownership table above lists each one with the document that names them.'),
-        ('Does the NBA own the WNBA?', 'No single owner holds every team. The NBA relationship column in the ownership table shows, team by team, where a WNBA team shares an owner with an NBA team and what document supports it.'),
+        ('Does the NBA own the WNBA?', 'The NBA does not own every team. Sports Business Journal, citing The Athletic on November 17, 2026, reported that the NBA holds 42 percent of league equity, WNBA team owners hold 42 percent, and the 2022 investors hold 16 percent. The ownership table shows, team by team, where a WNBA club shares an owner with an NBA team.'),
         ('Which WNBA investors played professionally?', f'{names_list(s["athletes"])} were publicly identified as investors, per the investor register. Not every holding has been reconfirmed as of {human_date(DATA_THROUGH)}.'),
         ('What did the Mohegan Tribe pay for the Sun?', f'$10 million in 2003: $2 million in cash plus an $8 million note to the league, according to SEC filings.'),
     ]
@@ -845,7 +915,7 @@ def acquisition_section(rows: list[dict]) -> str:
         '<p class="ow-small">For how these franchises make money, see <a href="/wnba/team-revenue/">WNBA team revenue</a>. '
         'Owner timelines for <a href="/wnba/owners/mark-davis/">Mark Davis</a> and '
         '<a href="/wnba/owners/mark-walter/">Mark Walter</a>.</p>'
-        '<p class="ow-small">Data through November 4, 2026, checked November 23, 2026. Facility inventory updated Dec. 3, 2026. Methods: one row per active team, '
+        '<p class="ow-small">Updated Dec 9, 2026. Data through November 4, 2026, checked November 23, 2026. Sales, governors and expansion checked December 9, 2026. Facility inventory updated Dec. 3, 2026. Methods: one row per active team, '
         "using the current controlling owner from Full Court Buckets' owners register (dataset v3). Year is when that owner "
         'acquired the team or, for expansion clubs, when the franchise was awarded. Price is the consideration for that deal '
         'only, not a current franchise value. "Not disclosed" means no WNBA-only price was established from available sources, '
@@ -855,21 +925,78 @@ def acquisition_section(rows: list[dict]) -> str:
     )
 
 
+def league_answer() -> str:
+    release = src_link('https://pr.nba.com/wnba-capital-raise/', label='February 3, 2022 league release')
+    sbj = src_link(
+        'https://www.sportsbusinessjournal.com/Articles/2026/11/17/report-engelbert-eyes-path-for-wnba-to-regain-investor-stake/',
+        'original journalism',
+        'Sports Business Journal report',
+    )
+    return (
+        '<div class="ow-answer" id="who-owns-the-wnba"><p><strong>Who owns the WNBA?</strong> '
+        'No one person owns the league. Each of the 15 teams has its own controlling owner, and those names are in the table above. '
+        'The league itself is owned separately. On February 3, 2022, the WNBA said it had closed a capital raise. '
+        f'The {release} names Nike and a group that includes people who already own teams: Joe and Clara Tsai, Herb and Steve Simon, Ted Leonsis, '
+        'Mark Walter, Eric Holoman, Ginny Gilder and Bill Cameron. It also names Condoleezza Rice, Laurene Powell Jobs, Michael and Susan Dell and Swin Cash. '
+        'It does not give a price or a percentage. '
+        f'{sbj} on November 17, 2026, citing The Athletic, put the split at 42 percent for the NBA, 42 percent for the WNBA team owners, and 16 percent for that 2022 group, which paid $75 million. '
+        'The same story said the split came up at Cathy Engelbert\'s last board meeting, on Monday, November 16, 2026, and was not put to a vote. '
+        'No league document checked for this update restates those shares after Toronto and Portland started play.</p></div>'
+    )
+
+
+def governors_section() -> str:
+    sparks = src_link(
+        'https://sparks.wnba.com/news/los-angeles-sparks-name-ariana-andonian-general-manager',
+        label='Sparks release',
+    )
+    portland = src_link('https://www.wnba.com/news/portland-15th-franchise-announcement', label='League release')
+    suns = src_link(
+        'https://www.nba.com/suns/news/mat-ishbia-assumes-controlling-ownership-interest-of-phoenix-suns-and-phoenix-mercury',
+        label='League release',
+    )
+    sbj = src_link(
+        'https://www.sportsbusinessjournal.com/Articles/2026/11/17/report-engelbert-eyes-path-for-wnba-to-regain-investor-stake/',
+        'original journalism',
+        'Sports Business Journal report',
+    )
+    return (
+        '<section class="ow-section" id="governors"><h2 class="section-title">WNBA Board of Governors</h2>'
+        '<p>The league has not published who represents each team. No release checked for this update names a chair. '
+        'These are the seats that are actually written down:</p><ul>'
+        f'<li><strong>Los Angeles Sparks:</strong> Eric Holoman. On September 4, 2026, the {sparks} calls him managing partner and governor.</li>'
+        f'<li><strong>Portland Fire:</strong> The September 18, 2024 {portland} says Lisa Bhathal Merage is the controlling owner and the WNBA governor, and Alex Bhathal is the alternate governor. '
+        'Nothing through December 9, 2026 replaces that.</li>'
+        f'<li><strong>Phoenix Mercury:</strong> The February 7, 2023 {suns} calls Justin Ishbia an alternate governor. '
+        'No 2026 document checked for this update repeats that title, so he is not listed as the current governor. Mat Ishbia is the controlling owner.</li>'
+        f'<li><strong>The last meeting:</strong> The {sbj} says Commissioner Cathy Engelbert addressed the board for the final time on Monday, November 16, 2026. '
+        'She ran the meeting. That is not the same as a published chair title, and the story does not name a representative for each club.</li>'
+        '<li><strong>The other 12 teams:</strong> a current governor was not in a team or league release checked on December 9, 2026.</li>'
+        '</ul></section>'
+    )
+
+
 def body(data: dict, s: dict) -> str:
     p = []
     # Ryan's rule (academic data-publication norms): only supporting material sits above the first table:
     # the data-through line, a one- or two-sentence answer and the coverage line. No lists, findings or news.
-    p.append(f'<p class="ow-meta">Published {esc(human_date(PUBLISHED))} · Data through {esc(human_date(DATA_THROUGH))} · Dataset {DATASET_VERSION}</p>')
+    p.append(
+        f'<p class="ow-meta">Updated Dec 9, 2026 · Published {esc(human_date(PUBLISHED))} · '
+        f'Data through {esc(human_date(DATA_THROUGH))} · Dataset {DATASET_VERSION}</p>'
+    )
     p.append(f'<p class="ow-intro">Controlling owners, investors, sales and facility projects for all {s["teams"]} WNBA teams, each linked to its source.</p>')
     missing = [f"{r['team']}: {r['controlling_owner_evidence']}" for r in active(data) if r['controlling_owner_evidence'] != 'sourced']
     miss_txt = f' (not yet primary-sourced for control: {"; ".join(missing)})' if missing else ''
     p.append('<section class="ow-section" id="year-price"><h2 class="section-title">WNBA owners, year acquired and price paid</h2>'
              '<p>Here is who controls each of the 15 WNBA teams, when that owner or group acquired the franchise, and the price when it has been disclosed or reliably reported.</p>'
              + acquisition_section(load_year_price()) + '</section>')
+    p.append(league_answer())
     p.append('<section class="ow-section" id="ownership"><h2 class="section-title">Who owns every WNBA team</h2>' + ownership_section(data)
              + '<p class="ow-small">Future teams (not in active counts): '
              + ', '.join(esc(r['team']) for r in data['ownership'] if str(r['scope']).startswith('future'))
              + '. See <a href="#future">future teams</a>.</p></section>')
+    p.append(gallery_html(data))
+    p.append(governors_section())
     p.append('<section class="ow-section" id="investors"><h2 class="section-title">Publicly disclosed investors</h2>'
              '<p>Governor and executive titles never create an ownership row. Parent-company percentages are never converted into franchise percentages. '
              '"Former pro athlete" means the person played professionally; tags overlap and are never added together.</p>' + investor_section(data) + '</section>')
@@ -912,7 +1039,8 @@ def body(data: dict, s: dict) -> str:
         '<li><strong>Valuations:</strong> CNBC (May 4, 2026) and Sportico (May 1, 2026) estimates, each credited to its publisher.</li>'
         + coverage_li
         + f'<li><strong>Governors:</strong> {s["governors_sourced"]} of {s["teams"]} sourced ({esc(", ".join(gov_teams))}). '
-        'That name is in the team profile, with the check date and the source. The ownership table leaves the column out because the other rows were not yet sourced.</li>'
+        'Those names, the check date and the source are in the Board of Governors section and in the team profile. '
+        'The ownership table leaves the column out. The other teams were checked on December 9, 2026 and still had no sourced governor.</li>'
         '<li><strong>Not yet sourced:</strong> defunct franchises and the transactions listed as known gaps.</li></ul>'
         + photo_credits(data)
         + coverage_table(data)
@@ -955,7 +1083,7 @@ def findings_record(data: dict, s: dict) -> dict:
 def jsonld(data: dict) -> str:
     article = {
         '@context': 'https://schema.org', '@type': 'Article', 'headline': H1, 'description': DESCRIPTION,
-        'url': CANONICAL, 'mainEntityOfPage': CANONICAL, 'datePublished': PUBLISHED, 'dateModified': DATA_THROUGH,
+        'url': CANONICAL, 'mainEntityOfPage': CANONICAL, 'datePublished': PUBLISHED, 'dateModified': UPDATED,
         'author': links.article_author(),
         'publisher': {'@type': 'Organization', 'name': 'Full Court Buckets', 'url': SITE + '/'},
     }
@@ -970,7 +1098,7 @@ def jsonld(data: dict) -> str:
     dataset = {
         '@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Full Court Buckets WNBA ownership dataset',
         'description': 'Controlling owners, publicly disclosed investors, franchise transactions, facility projects and credited valuation estimates for every WNBA team, each row linked to its source document.',
-        'url': CANONICAL, 'version': DATASET_VERSION, 'temporalCoverage': temporal(data), 'dateModified': DATA_THROUGH,
+        'url': CANONICAL, 'version': DATASET_VERSION, 'temporalCoverage': temporal(data), 'dateModified': UPDATED,
         'creator': {'@type': 'Organization', 'name': 'Full Court Buckets', 'url': SITE + '/'},
         'license': LICENSE_URL, 'isAccessibleForFree': True, 'isBasedOn': primary,
         'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': f'{CANONICAL}{n}.csv'} for n in COLLECTIONS]
@@ -1019,6 +1147,15 @@ def render(data: dict, s: dict) -> str:
     OWNER_PAGES.clear()
     OWNER_PAGES.update({p: f'/wnba/owners/{profiles_mod.slug(p)}/' for p in profiles_mod.eligible(data)})
     head, top, bottom = shell_parts()
+    head += (
+        f'<meta property="og:image" content="{esc(OG_IMAGE)}">'
+        f'<meta property="og:image:width" content="{OG_W}">'
+        f'<meta property="og:image:height" content="{OG_H}">'
+        f'<meta property="og:image:alt" content="{esc(OG_ALT)}">'
+        f'<meta name="twitter:image" content="{esc(OG_IMAGE)}">'
+    )
+    head = head.replace('<meta name="twitter:card" content="summary">',
+                        '<meta name="twitter:card" content="summary_large_image">', 1)
     head += f'<style id="{STYLE_ID}">{PAGE_CSS}</style>{jsonld(data)}'
     main = (
         '<main id="content" class="page"><div class="standings-shell"><div class="page-header">'
@@ -1079,7 +1216,7 @@ def update_sitemap() -> None:
     if f'<loc>{CANONICAL}</loc>' in text:
         def keep_newer(match: re.Match) -> str:
             current = match.group(2)
-            chosen = current if current > DATA_THROUGH else DATA_THROUGH
+            chosen = current if current > UPDATED else UPDATED
             return f'{match.group(1)}{chosen}{match.group(3)}'
         bumped = re.sub(
             rf'(<loc>{re.escape(CANONICAL)}</loc>\s*<lastmod>)(\d{{4}}-\d{{2}}-\d{{2}})(</lastmod>)',
@@ -1090,7 +1227,7 @@ def update_sitemap() -> None:
         if bumped != text:
             path.write_text(bumped, encoding='utf-8')
         return
-    entry = (f'  <url>\n    <loc>{CANONICAL}</loc>\n    <lastmod>{DATA_THROUGH}</lastmod>\n'
+    entry = (f'  <url>\n    <loc>{CANONICAL}</loc>\n    <lastmod>{UPDATED}</lastmod>\n'
              '    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n')
     text = text.replace('</urlset>', entry + '</urlset>', 1)
     path.write_text(text, encoding='utf-8')
