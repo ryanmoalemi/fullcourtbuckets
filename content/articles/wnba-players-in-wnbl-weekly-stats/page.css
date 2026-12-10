@@ -1,3 +1,6 @@
+/* Table headshots. .article img {width:100%} would stretch these to the cell. */
+html body .article img.roster-face{display:inline-block;width:32px;height:32px;max-width:32px;border-radius:50%;object-fit:cover;object-position:center 18%;vertical-align:middle;margin-right:.45rem;background:#e9e9ef}
+
 /* Weekly roundup cards. Same grid the free-agency cards use, scoped to this story. */
 html body .article .wnbl-card-grid{display:grid;grid-template-columns:1fr;gap:8px;margin:8px 0 16px}
 @media (min-width:700px){
