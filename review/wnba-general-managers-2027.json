@@ -1,0 +1,106 @@
+{
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Hire dates, titles, and the three championships in the current jobs were checked against team or league pages on Dec. 10, 2026. The Mystics row follows a WJLA report of a Monumental statement while WNBA.com still lists Jamila Wideman. Tuck's day and Wright Rogers's day are from reports of team announcements, not a team-site release found that day. Boston's dollars were left out because the Fever release does not state them."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "A 15-row file of seasons already served, the job left, any NBA basketball job, college or pro playing, and WNBA titles in the current job. The count is Fargas 3, everyone else 2 combined, median 2 seasons, and Bonner tied with Andonian at zero."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Each row was opened against a team or league page, including stale WNBA.com team pages that still name Amber Cox, Raegan Pebley, and Jamila Wideman."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the title count and the tenure file, not a rewrite of the hiring story. FCB's Dec. 9 leadership table counts former WNBA players. This file counts titles, seasons entering 2027, and NBA jobs."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 8,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The disclosure matches the other news pages."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "H1, card, and social title match. The table sits under the byline, hero, one-line lead, section title, and one finding. Methods, sources, and the CC0 download sit in the muted caption. Mobile uses the site's stacked cards."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Photo credit and license are on the hero. The Mystics conflict, the Aces staff-list conflict, the missing Sun release, and the missing Boston dollars are stated in the story. Dataset license is CC0, which is the site rule."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "No em dashes. Sentences carry dates and page names. In-article links open in a new tab through the publisher."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader can see who holds each job, how long, and what the Fever release actually says about Clark, Boston, Mitchell, and White. The page does not promise a Dec. 9 transcript the release does not contain."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The voice is a count with named pages, not a hiring-story rewrite. A tidy three-item closer was cut before publish."
+      }
+    ],
+    "info_gain": [
+      "Fifteen rows for 2027 with seasons already served, previous job, any NBA basketball job, college or pro playing, and WNBA titles in the current job, each tied to a team or league page.",
+      "Nikki Fargas's Aces bio credits three titles in the current job. Jonathan Kolb and Ohemaa Nyanin have one each. The other rows have zero. Cheryl Reeve's four Lynx titles predate the Nov. 3, 2022 president title.",
+      "Median seasons entering 2027 is 2. Becky Bonner and Ariana Andonian are at zero. Three people left an NBA front office for the job.",
+      "The Fever release puts Boston under contract through 2029 and does not state the dollars. It does not mention an extension for Caitlin Clark or a change for Stephanie White."
+    ],
+    "ai_flags": []
+  },
+  "unique": [
+    "Fargas has three WNBA titles in the current Aces job, more than the other 14 basketball bosses combined.",
+    "Median tenure entering 2027 is 2 seasons. Bonner, hired Dec. 8, 2026, is tied with Andonian at zero.",
+    "Only Tuck and Wright Rogers are former WNBA players. Seven bios name some college or pro playing career.",
+    "League team pages checked Dec. 10 still listed Amber Cox, Raegan Pebley, and Jamila Wideman."
+  ],
+  "unverified": [
+    "Mystics: WJLA on April 6, 2026 reported a Monumental statement that Wideman and the team split and that Sydney Johnson would run basketball operations. WNBA.com still listed Wideman on Dec. 10. No Mystics release naming a new GM was found.",
+    "Morgan Tuck's Dec. 3, 2024 date is the Associated Press account of a Sun announcement. A matching page was not on the Sun news list.",
+    "Monica Wright Rogers's Feb. 20, 2025 date is Virginia athletics saying the club announced her that day.",
+    "Dan Padover's Dream bio says October 2021 and does not give the day.",
+    "The Aces bio says president and general manager. The Aces staff list says president and does not list a general manager.",
+    "No Fever release was found stating that Caitlin Clark's fourth-year option was exercised.",
+    "Reported dollar figures for Aliyah Boston's extension are not in the team release and were dropped.",
+    "The Dec. 8 release says a welcome media availability is expected in the coming weeks. Likes and views on the Fever's X post were not checked, so they are not in the story.",
+    "No Commons file of Becky Bonner was found. Circle headshots are not in the table because none of the 15 executives is in the licensed player-portrait list."
+  ],
+  "opening_check": {
+    "hook": "pass",
+    "hook_test": "pass",
+    "photo_match": "pass",
+    "unseen_refs": "pass",
+    "lead_candidates": [
+      "Nikki Fargas's Aces bio credits three WNBA titles in the current job, more than the other 14 combined.",
+      "Becky Bonner was named Indiana Fever general manager on Dec. 8, 2026. No licensed photo of her was found, so she is not the lead.",
+      "Cheryl Reeve won Basketball Executive of the Year on Oct. 12, 2026, her third time, tied with Dan Padover."
+    ],
+    "chosen": "Nikki Fargas's three titles in the current job, more than the other 14 combined."
+  }
+}

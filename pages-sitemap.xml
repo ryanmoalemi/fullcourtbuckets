@@ -1031,4 +1031,10 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/news/wnba-general-managers-2027/</loc>
+    <lastmod>2026-12-10T12:00:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
