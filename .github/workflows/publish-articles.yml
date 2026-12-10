@@ -7,6 +7,7 @@ on:
       - 'content/articles/**'
       - 'automation/publish_articles.py'
       - '.github/workflows/publish-articles.yml'
+      - 'data/seo-meta.json'
 permissions:
   contents: write
 jobs:
