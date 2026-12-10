@@ -274,7 +274,7 @@
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-expansion-teams/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-10-28</lastmod>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-finals-2026-audience-growth-dream-valkyries/</loc>
@@ -298,11 +298,11 @@
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-head-coaches-2027/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-leadership-table/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-players-famous-relatives/</loc>
@@ -498,7 +498,7 @@
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/wnba/where-to-watch/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/wnbl/</loc>
@@ -891,6 +891,12 @@
   <url>
     <loc>https://fullcourtbuckets.com/news/anneli-maley-lauren-jackson-double-double-record/</loc>
     <lastmod>2026-12-09T11:00:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/news/wnba-players-in-wnbl-weekly-stats/</loc>
+    <lastmod>2026-12-10T00:30:00-08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
