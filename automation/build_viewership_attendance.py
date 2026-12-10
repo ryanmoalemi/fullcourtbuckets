@@ -32,12 +32,12 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = 'data/viewership-attendance.json'
 ROUTE = '/wnba/viewership-attendance/'
 BASE = 'https://fullcourtbuckets.com'
-PAGE_TITLE = 'WNBA Viewership & Attendance Statistics 2026'
-TITLE = '2026 WNBA viewership, attendance and Finals audiences'
+PAGE_TITLE = '2026 WNBA viewership: attendance, networks and Finals'
+TITLE = PAGE_TITLE
 QUESTION = 'How many people watch the WNBA?'
 DESCRIPTION = (
-    'The WNBA drew a record 3.79 million regular-season fans in 2026, 11,474 per game, '
-    'and a 1.88 million average Finals audience, each figure with its source.'
+    'The 2026 WNBA drew 3.79 million fans, 11,474 a game, and a 1.88 million Finals average, '
+    'the most since 1999. NBC, CBS, ESPN, Ion and USA rows are sourced.'
 )
 ADSENSE_TAG = (
     '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
