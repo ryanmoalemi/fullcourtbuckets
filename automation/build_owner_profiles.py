@@ -68,8 +68,8 @@ def timeline(rec: dict, person: str) -> list[tuple[str, str, str, str]]:
             stake = r['disclosed_stake'] or 'not disclosed'
             ev.append((r['effective_date'], 'Ownership role on record', f'{r["role_as_described"]}; stake {stake}.', r['primary_source_url']))
     own = rec['own']
-    if own.get('governor_source_url') and own['governor'] != 'not yet sourced':
-        ev.append(('2026-09-04', 'Team governor named', own['governor'], own['governor_source_url']))
+    if own.get('governor_source_url') and own['governor'] != 'not yet sourced' and own.get('governor_as_of'):
+        ev.append((own['governor_as_of'], 'Team governor named', own['governor'], own['governor_source_url']))
     for p in rec['fac']:
         if p['announced']:
             ev.append((p['announced'], 'Facility announced', p['project_name'], p['primary_source_url']))
@@ -107,6 +107,8 @@ def eligible(data: dict) -> dict:
     """person -> records, for owners with enough sourced, person-specific data for an information-gain page."""
     out, seen = {}, {}
     for ph in data['owner_photos']:
+        if ph.get('team_id') == 'gallery':
+            continue
         rec = records(data, ph)
         if rec['own']['controlling_owner_evidence'] != 'sourced':
             continue
@@ -124,7 +126,7 @@ def eligible(data: dict) -> dict:
 
 def skipped(data: dict) -> list[str]:
     ok = eligible(data)
-    return [ph['person'] for ph in data['owner_photos'] if ph['person'] not in ok]
+    return [ph['person'] for ph in data['owner_photos'] if ph.get('team_id') != 'gallery' and ph['person'] not in ok]
 
 
 CSS = B.PAGE_CSS + (
@@ -162,7 +164,8 @@ def render_page(data: dict, person: str, rec: dict) -> str:
     head += f'<style id="{B.STYLE_ID}">{CSS}</style>' + ''.join(
         '<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace('<', '\\u003c') + '</script>' for x in (person_ld, ds_ld, crumbs))
     if ph['display'] == 'photo':
-        av = f'<img class="ow-av" src="{B.esc(ph["image_path"].split("/")[-1])}" alt="{B.esc(person)}" width="48" height="48">'
+        av = (f'<img class="ow-av" src="{B.esc(ph["image_path"].split("/")[-1])}" alt="{B.esc(person)}" '
+              'width="48" height="48" decoding="async" loading="lazy">')
     else:
         av = f'<span class="ow-av" aria-hidden="true">{B.esc(B.initials(person))}</span>'
     src_ = own['controlling_owner_source_url']
@@ -225,7 +228,8 @@ def render_page(data: dict, person: str, rec: dict) -> str:
         '</article></div></main>'
     )
     bottom = bottom.replace('</body>', f'<script id="{B.SCRIPT_ID}">{B.PAGE_JS}</script>\n</body>', 1)
-    return head + top + main + bottom
+    import site_nav
+    return site_nav.ensure_assets(head + top + main + bottom)
 
 
 def build(data: dict) -> dict:

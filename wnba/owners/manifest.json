@@ -4,12 +4,12 @@
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "files": {
   "data-dictionary.md": {
-   "sha256": "6b2919a6d674151529f4bfc02bb758612baea1637aff99dd949ba4153ad9d668",
-   "bytes": 10610
+   "sha256": "af6432cdadaf6fdf0576fa8bb0be9ddbbbf458fb78a8ba09445c2329601a720d",
+   "bytes": 11437
   },
   "entities.csv": {
-   "sha256": "66fc6d2ab1bbb24825d0e38e4d12a380e6d4286bf01de9167feea562ab740cb5",
-   "bytes": 11392
+   "sha256": "5a1d890fea3b22d81878910473489b52823922dcff49fa30ed9bf18e6039b298",
+   "bytes": 11406
   },
   "facility_financials.csv": {
    "sha256": "e1f26c9da5348d4a01793450e2ee0dd32e5ce7878c9943d1b810811396560260",
@@ -20,51 +20,51 @@
    "bytes": 6432
   },
   "findings.json": {
-   "sha256": "1c6746be78936f8a1364d0493d90d6b8a33cdc00b64839806e8a05d2b4177e8d",
+   "sha256": "272443b1285d76ea94ce0a555d094aa8e69ca0b338d0dabb626b5a38d3da5860",
    "bytes": 712
   },
   "investors.csv": {
-   "sha256": "660551f2ab21cea82ed0563ac1d3170a6f1f498f03df870d258c4c6e22ef816d",
-   "bytes": 35770
+   "sha256": "94d32a3a80e04f4cd42f163f24bcf329025cb6b21a7adf4760a973f00473bc65",
+   "bytes": 44166
   },
   "owner_photos.csv": {
-   "sha256": "57ed89f496c835489e9cfbd9636d5723233c3b1fb7be8557284f40ae9a14bd04",
-   "bytes": 7704
+   "sha256": "ed6d007089bf2380b45b1a18b1603b5515349edf16702d547a05ee30d0fb3b99",
+   "bytes": 9006
   },
   "owners-year-price.csv": {
    "sha256": "a06f9e6d9cc0cd8175e43f698862cebd861f0104360b7af0a045ab0a1be04cc5",
    "bytes": 1487
   },
   "ownership.csv": {
-   "sha256": "75896078f678cbd449718aca3e349ff7c9ec12edb9b2742e20aee9206fd15bdd",
-   "bytes": 8694
+   "sha256": "f8f4eef67536711d34f6812f4e8d7ae655e468ada932bc6f2fa8c6bbb9ca3756",
+   "bytes": 9102
   },
   "sources.csv": {
-   "sha256": "3180ad1681e7e93a64319c8b75975e2dce62c4a4b51cd86cca995209f8e96c7c",
-   "bytes": 15434
+   "sha256": "5ac7630a5f7a2d52a00fb112a13c01c10ac3879877c66f8f8f830ed4f62cf35e",
+   "bytes": 17301
   },
   "transactions.csv": {
-   "sha256": "be9dc6cd9e6f9c290a5f00f88f7a09a875d8654a3520b68bdcb5329e00e94ef6",
-   "bytes": 12805
+   "sha256": "27daefa605e92e2d3c7ec208862dd91f8d80f0b520d80564346cb96117a9624d",
+   "bytes": 14645
   },
   "valuations.csv": {
    "sha256": "3f5e57b99049b54e66170678b2967cb96ddcc78a8ac4b859fda0382400e808c2",
    "bytes": 13044
   },
   "wnba-owners.json": {
-   "sha256": "050185b71ead7a82b6181724084d373a8f37ab2402986fd221cde1925d9fdf3e",
-   "bytes": 240644
+   "sha256": "74aed964f3654af2aa584a0aa3ef6e5ca99f90bfd5df7174e4edf3926c8ca349",
+   "bytes": 267484
   }
  },
  "records": {
   "ownership": 18,
-  "investors": 62,
+  "investors": 73,
   "entities": 24,
-  "transactions": 23,
+  "transactions": 25,
   "facility_projects": 12,
   "facility_financials": 18,
   "valuations": 53,
-  "sources": 85,
-  "owner_photos": 22
+  "sources": 96,
+  "owner_photos": 25
  }
 }
