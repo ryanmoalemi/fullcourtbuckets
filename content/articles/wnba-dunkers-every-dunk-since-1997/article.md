@@ -15,16 +15,16 @@ teams:
   - seattle-storm
   - dallas-wings
   - new-york-liberty
-hero_alt: "Sylvia Fowles of the Minnesota Lynx in a blue Lynx jersey rises toward the rim with the ball in her raised hand while a defender's hand reaches up"
-photo_credit: "Sylvia Fowles of the Lynx goes up for a shot against the Indiana Fever on Sept. 1, 2019. Her two WNBA dunks both came in All-Star Games. Photo: Lorie Shaull, CC BY-SA 2.0, via Wikimedia Commons"
-photo_credit_url: "https://commons.wikimedia.org/wiki/File:Sylvia_Fowles_(48666527352).jpg"
-license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
-focal_y: "center 50%"
+hero_alt: "Brittney Griner in a red long-sleeve shirt, looking down"
+photo_credit: "Brittney Griner in 2025. She has 27 of the 38 WNBA dunks in this ledger. Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons"
+photo_credit_url: "https://commons.wikimedia.org/wiki/File:Brittney_Griner_2025_(cropped).jpg"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+focal_y: "center 28%"
 table_headshots: true
 sortable_tables: true
 ---
 
-[Sylvia Fowles](/wnba/sylvia-fowles/) dunked in two WNBA All-Star Games, two of the 38 dunks we could verify since 1997. [Brittney Griner](/wnba/brittney-griner/) has 27 of them, and 20 of the 24 in the regular season and playoffs. No one has dunked in a regular-season or playoff game in the 1,243 days since her July 9, 2023 slam, and the only dunk of 2026 was [Dominique Malonga](/wnba/dominique-malonga/)'s in the All-Star Game on July 25.
+[Brittney Griner](/wnba/brittney-griner/) has 27 of the 38 dunks we could verify since 1997, and 20 of the 24 in the regular season and playoffs. [Sylvia Fowles](/wnba/sylvia-fowles/) dunked in two WNBA All-Star Games, two of those 38. No one has dunked in a regular-season or playoff game in the 1,243 days since Griner's July 9, 2023 slam, and the only dunk of 2026 was [Dominique Malonga](/wnba/dominique-malonga/)'s in the All-Star Game on July 25.
 
 The reason to look now is a 31-second workout video that [Enjoy HER Game posted on TikTok](https://www.tiktok.com/@enjoyhergame/video/7714829565490646285) on Dec. 2. Its caption promises "reverse dunks and posters," credits @isomaddy and @dominiquemalonga, and the narrator says Malonga "fully put this man on a poster." We can't say where or when it was filmed, and a workout dunk does not count here. The ledger holds only dunks in WNBA games.
 

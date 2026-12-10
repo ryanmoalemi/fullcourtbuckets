@@ -8,9 +8,9 @@
   "files": [
     "news/liberty-dream-semis-game-1-recap/index.html"
   ],
-  "hero_image": "images/articles/liberty-dream-semis-game-1-recap/angel-reese-1b.webp",
-  "hero_image_alt": "Angel Reese of the Atlanta Dream in a white jersey, number 5, looking to her right at Gateway Center Arena",
-  "hero_image_credit": "Photo: Michaelcohnphoto / CC BY-SA 4.0. Wikimedia Commons File:Angel-Reese-1b.jpg. Taken May 22, 2026, at Gateway Center Arena.",
+  "hero_image": "images/articles/liberty-dream-semis-game-1-recap/hero-1200.webp",
+  "hero_image_alt": "Jordin Canada of the Los Angeles Sparks in a purple and gold jersey, rising for a shot",
+  "hero_image_credit": "Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons. File:Jordin Canada 2023.jpg.",
   "espn_game_id": "401918295",
   "espn_box_score": "https://www.espn.com/wnba/boxscore/_/gameId/401918295",
   "espn_game_page": "https://www.espn.com/wnba/game/_/gameId/401918295",
@@ -100,10 +100,10 @@
     "photo_match": true,
     "unseen_refs": true,
     "lead_candidates": [
-      "Angel Reese pass with 1:30 left restored a 10-point lead in a 92-82 win",
-      "Jordin Canada scored 25, named in the next sentence",
+      "Jordin Canada scored 25 in a 92-82 Game 1 win",
+      "Her three off Angel Reese's pass restored a 10-point lead",
       "Dream outscored the Liberty 32-15 in the third quarter"
     ],
-    "chosen": "Angel Reese"
+    "chosen": "Jordin Canada"
   }
 }

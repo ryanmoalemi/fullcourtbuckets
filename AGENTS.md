@@ -60,7 +60,7 @@ Hard gate for every article and every auto-generated page, before publish. `revi
 
 (b) Hook test: the first two sentences must not provoke "so what?".
 
-(c) The hero and og image show the person or team the first paragraph names.
+(c) The hero and og image show the person or team the first paragraph names. Pick the best lead first, then find the photo. Never weaken a lead to fit a photo. Only if no licensed photo exists, fall back to the next-best standout.
 
 (d) No sentence refers to a table, chart, or section the reader cannot see from where it sits. Do not write "the table", "the chart", "below", or "above" for a page element that is not already on screen. A stat can still sit "above her average."
 
