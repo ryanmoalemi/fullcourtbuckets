@@ -307,6 +307,7 @@ SUB_HEADING_CSS = ('<style class="sub-h-css">.article h3.sub-h3{margin:26px 0 10
 BODY_PHOTO_RE = re.compile(r'!photo:\s*(.+)')
 # !chart: /images/articles/<slug>/chart.png | alt text | caption
 CHART_RE = re.compile(r'!chart:\s*(.+)')
+SCATTER_RE = re.compile(r'!scatter:\s*(.+)')
 # !card: Name | identity | 39=PTS | 15-26=FG | takeaway | credit | wnba-slug | optional /images/ path
 # !note: one methods line, rendered as .section-note and not moved by place_notes
 # !open: class-name  and  !close:  wrap the next blocks in a div (for a card grid).
@@ -477,6 +478,36 @@ def player_card_html(parts: list) -> str:
     )
 
 
+def scatter_html(path: str) -> str:
+    """Volume vs efficiency chart. The JSON is embedded so the page does not wait on a second file."""
+    import json
+    file_path = ROOT / path.lstrip('/')
+    if not file_path.is_file():
+        raise SystemExit(f'scatter data missing: {path}')
+    payload = json.loads(file_path.read_text(encoding='utf-8'))
+    blob = json.dumps(payload, ensure_ascii=False).replace('<', '\\u003c')
+    found = []
+    for row in payload.get('points') or []:
+        team = row.get('team') or ''
+        if team and team not in found:
+            found.append(team)
+    teams = ['All'] + sorted(found)
+    options = ''.join(f'<option value="{esc(team)}">{esc(team)}</option>' for team in teams)
+    return (
+        '<figure class="scatter no-crop" id="wnbl-scatter">'
+        '<div class="scatter-bar"><label for="wnbl-team-filter">Team '
+        f'<select id="wnbl-team-filter">{options}</select></label></div>'
+        '<svg viewBox="0 0 640 420" role="img" aria-labelledby="scatter-title scatter-desc">'
+        '<title id="scatter-title">Field-goal attempts per 40 minutes against true shooting</title>'
+        '<desc id="scatter-desc">Each dot is one WNBA player in the WNBL. '
+        'Use the team menu to dim the other clubs. Tab to a dot for her rates.</desc>'
+        '</svg>'
+        '<p id="wnbl-scatter-tip" class="scatter-tip" role="status">Tab to a dot, or hover it, for her rates.</p>'
+        f'<script type="application/json" id="wnbl-chart-data">{blob}</script>'
+        '</figure>'
+    )
+
+
 def chart_html(parts: list) -> str:
     """A shareable chart. class=chart keeps the crop rules from slicing it."""
     src = parts[0] if parts else ''
@@ -524,20 +555,101 @@ def video_html(parts: list) -> str:
     )
 
 
+def cell_sort_number(text: str):
+    """Number a table cell sorts by. A percent sign means the percentage, not the makes."""
+    import re
+    raw = (text or '').replace('\u2212', '-').strip()
+    percents = re.findall(r'(\d+(?:\.\d+)?)\s*%', raw)
+    if percents:
+        return float(percents[-1])
+    cleaned = re.sub(r'[^0-9.\-]', '', raw)
+    match = re.match(r'-?\d+(?:\.\d+)?', cleaned)
+    if not match:
+        return None
+    try:
+        return float(match.group(0))
+    except ValueError:
+        return None
+
+
+_SORT_JS = r'''<script>(function(){
+function fcbNum(text){
+  text=String(text||"").replace(/\u2212/g,"-").trim();
+  var pct=text.match(/(\d+(?:\.\d+)?)\s*%/g);
+  if(pct){return parseFloat(pct[pct.length-1]);}
+  var cleaned=text.replace(/[^0-9.\-]/g,"");
+  if(cleaned===""||cleaned==="-"||cleaned==="."||cleaned==="-."){return NaN;}
+  return parseFloat(cleaned);
+}
+function fcbTable(node){
+  if(!node){return null;}
+  if(node.tagName==="TABLE"){return node;}
+  return node.querySelector("table");
+}
+function fcbSort(node, idx, dir){
+  var table=fcbTable(node);
+  if(!table){return;}
+  var body=table.tBodies[0];
+  if(!body){return;}
+  var ths=table.querySelectorAll("thead th");
+  ths.forEach(function(h){h.removeAttribute("data-sort");});
+  if(ths[idx]){ths[idx].setAttribute("data-sort", dir);}
+  var rows=Array.prototype.slice.call(body.rows);
+  rows.sort(function(a,b){
+    var at=(a.cells[idx]?a.cells[idx].innerText:"").trim();
+    var bt=(b.cells[idx]?b.cells[idx].innerText:"").trim();
+    var an=fcbNum(at), bn=fcbNum(bt);
+    var c;
+    if(at!==""&&bt!==""&&!isNaN(an)&&!isNaN(bn)&&/[0-9]/.test(at)&&/[0-9]/.test(bt)){c=an-bn;}
+    else {c=at.localeCompare(bt);}
+    return dir==="asc"?c:-c;
+  });
+  rows.forEach(function(r){body.appendChild(r);});
+}
+window.fcbSortTable=fcbSort;
+document.querySelectorAll(".article table").forEach(function(table){
+  table.querySelectorAll("thead th").forEach(function(th, idx){
+    th.style.cursor="pointer";
+    th.title="Sort by this column";
+    th.addEventListener("click", function(){
+      var next=th.getAttribute("data-sort")==="asc"?"desc":"asc";
+      fcbSort(table, idx, next);
+    });
+  });
+});
+document.querySelectorAll(".mobile-sort").forEach(function(bar){
+  var table=fcbTable(document.getElementById(bar.getAttribute("data-sort-for")));
+  if(!table){return;}
+  bar.querySelectorAll("button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var label=btn.getAttribute("data-col");
+      var idx=0;
+      table.querySelectorAll("thead th").forEach(function(th,i){
+        if(th.innerText.trim()===label){idx=i;}
+      });
+      fcbSort(table, idx, btn.getAttribute("data-dir")||"desc");
+      bar.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed","false");});
+      btn.setAttribute("aria-pressed","true");
+    });
+  });
+});
+})();</script>'''
+
+
 def sort_script() -> str:
-    """Click a header to sort that article table. Numbers sort as numbers."""
+    """Click a header to sort that article table. A percent sign sorts by the percentage."""
+    return _SORT_JS
+
+
+def mobile_sort_html(table_id: str = 'wnba-roundup') -> str:
+    """Short sort control for the stacked mobile cards. Hidden on wide screens."""
     return (
-        '<script>(function(){document.querySelectorAll(".article table").forEach(function(table){'
-        'var ths=table.querySelectorAll("thead th");ths.forEach(function(th,idx){th.style.cursor="pointer";'
-        'th.title="Sort by this column";th.addEventListener("click",function(){var body=table.tBodies[0];'
-        'if(!body)return;var rows=Array.prototype.slice.call(body.rows);'
-        'var asc=th.getAttribute("data-sort")!=="asc";ths.forEach(function(h){h.removeAttribute("data-sort");});'
-        'th.setAttribute("data-sort",asc?"asc":"desc");rows.sort(function(a,b){'
-        'var at=(a.cells[idx]?a.cells[idx].innerText:"").trim();'
-        'var bt=(b.cells[idx]?b.cells[idx].innerText:"").trim();'
-        'var an=parseFloat(at.replace(/[^0-9.\\-]/g,""));var bn=parseFloat(bt.replace(/[^0-9.\\-]/g,""));'
-        'var c;if(at!==""&&bt!==""&&!isNaN(an)&&!isNaN(bn)&&/[0-9]/.test(at)&&/[0-9]/.test(bt))c=an-bn;'
-        'else c=at.localeCompare(bt);return asc?c:-c;});rows.forEach(function(r){body.appendChild(r);});});});});})();</script>'
+        f'<div class="mobile-sort" data-sort-for="{esc(table_id)}">'
+        '<span class="mobile-sort-label">Sort</span>'
+        '<button type="button" data-col="PPG" data-dir="desc">Points</button>'
+        '<button type="button" data-col="MPG" data-dir="desc">Minutes</button>'
+        '<button type="button" data-col="WNBL team" data-dir="asc">Team</button>'
+        '</div>'
     )
 
 
@@ -660,6 +772,12 @@ def body_html(markdown: str, table_headshots: bool = False, sortable: bool = Fal
             flush_bullets()
             blocks.append(('chart', [x.strip() for x in chart.group(1).split('|')]))
             continue
+        scatter = SCATTER_RE.fullmatch(line.strip())
+        if scatter:
+            flush_paragraph()
+            flush_bullets()
+            blocks.append(('scatter', scatter.group(1).strip()))
+            continue
         video = VIDEO_RE.fullmatch(line.strip())
         if video:
             flush_paragraph()
@@ -730,6 +848,9 @@ def body_html(markdown: str, table_headshots: bool = False, sortable: bool = Fal
             continue
         if kind == 'chart':
             html_blocks.append(chart_html(value))
+            continue
+        if kind == 'scatter':
+            html_blocks.append(scatter_html(value))
             continue
         if kind == 'video':
             if not any('video-css' in b for b in html_blocks):
@@ -1081,6 +1202,16 @@ def apply_page_theme(page: str, meta: dict) -> str:
     href = f'/news/{slug}/page.css'
     if href not in page:
         page = page.replace('</head>', f'<link rel="stylesheet" href="{href}">\n</head>', 1)
+    script = CONTENT / slug / 'page.js'
+    if script.is_file():
+        script_dest = ROOT / 'news' / slug / 'page.js'
+        script_dest.parent.mkdir(parents=True, exist_ok=True)
+        js = script.read_text(encoding='utf-8')
+        if not script_dest.is_file() or script_dest.read_text(encoding='utf-8') != js:
+            script_dest.write_text(js, encoding='utf-8')
+        script_href = f'/news/{slug}/page.js'
+        if script_href not in page:
+            page = page.replace('</body>', f'<script src="{script_href}" defer></script>\n</body>', 1)
     if _is_halloween(meta) and 'class="fcb-halloween"' not in page:
         page = page.replace('<body>', '<body class="fcb-halloween">', 1)
     if _is_halloween(meta) and 'class="hw-field"' not in page:
@@ -1134,6 +1265,14 @@ def archive_note_html(meta: dict) -> str:
     )
 
 
+def update_line_html(meta: dict) -> str:
+    """Dated line directly under the byline. The H1 stays evergreen."""
+    text = str(meta.get('update_line') or '').strip()
+    if not text:
+        return ''
+    return f'<p class="update-line">{inline(text)}</p>'
+
+
 def top_link_html(meta: dict) -> str:
     """Optional one-line link under the byline (front matter top_link_text + top_link_url)."""
     text, url = str(meta.get('top_link_text') or '').strip(), str(meta.get('top_link_url') or '').strip()
@@ -1173,6 +1312,8 @@ def render_page(meta: dict, markdown: str, article: dict, articles: list) -> str
     if str(meta.get('summary_cards') or '').strip().lower() in ('true', 'yes', '1'):
         import fcb_card
         body = fcb_card.wrap_player_stat_cards(body)
+    if str(meta.get('mobile_sort') or '').strip().lower() in ('true', 'yes', '1'):
+        body = body.replace('<div class="table-wrap"', mobile_sort_html() + '<div class="table-wrap"', 1)
     if str(meta.get('data_table_first') or '').strip().lower() in ('true', 'yes', '1'):
         # Ryan's news exception: headline, byline, 16:9 lead photo, one-line opening, then this table.
         body = re.sub(
@@ -1194,7 +1335,7 @@ def render_page(meta: dict, markdown: str, article: dict, articles: list) -> str
         f'<h1>{esc(title)}</h1>'
         f'<div class="byline-row">{links.BYLINE_HTML}'
         f'<time class="article-date" datetime="{esc(stamp)}">{esc(when)}</time>{updated_bit}</div>'
-        f'{archive_note_html(meta)}{top_link_html(meta)}{figure_html(article, meta)}{body}{how}'
+        f'{update_line_html(meta)}{archive_note_html(meta)}{top_link_html(meta)}{figure_html(article, meta)}{body}{how}'
         '<p class="brand-sign">Full Court Buckets &middot; WNBA News. Analysis. Commentary.</p>'
         '</article>'
     )

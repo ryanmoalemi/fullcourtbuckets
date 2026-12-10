@@ -470,7 +470,7 @@ def overseas_page(rows: list[dict], slugs: dict) -> dict:
     lead, photo, og, og_alt = lead_pack('overseas')
     intro = (
         '<h1>WNBA players overseas: 2026-27 tracker</h1>'
-        f'<p>{ui.esc(lead)}</p>'
+        f'<p class="lead">{ui.esc(lead)}</p>'
     )
     sections = [
         ('summary', 'Where the verified list stands', ui.cards([
@@ -549,7 +549,7 @@ def turkey_page(rows: list[dict], slugs: dict) -> dict:
     lead, photo, og, og_alt = lead_pack('turkey')
     intro = (
         '<h1>WNBA players in Turkey, 2026-27</h1>'
-        f'<p>{ui.esc(lead)}</p>'
+        f'<p class="lead">{ui.esc(lead)}</p>'
     )
     cup = (
         '<div class="intl-card"><span>Turkish Women\'s Presidential Cup</span><b>Fenerbahçe 76, Galatasaray 72</b></div>'
@@ -654,7 +654,7 @@ def euroleague_page(rows: list[dict], slugs: dict) -> dict:
     lead, photo, og, og_alt = lead_pack('euroleague-women')
     intro = (
         '<h1>EuroLeague Women 2026-27: how to watch, standings and WNBA players</h1>'
-        f'<p>{ui.logo("euroleague-women")}{ui.esc(lead)}</p>'
+        f'<p class="lead">{ui.logo("euroleague-women")}{ui.esc(lead)}</p>'
     )
     watch = (
         '<p>I have not confirmed a US television partner. The competition posts games on its YouTube channel, and that feed is geo-blocked in some countries. Check the channel before the Dec 16 tip.</p>'
@@ -711,7 +711,7 @@ def china_page(rows: list[dict], slugs: dict) -> dict:
     lead, photo, og, og_alt = lead_pack('china')
     intro = (
         '<h1>WNBA players in China: 2026-27 WCBA tracker</h1>'
-        f'<p>{ui.esc(lead)}</p>'
+        f'<p class="lead">{ui.esc(lead)}</p>'
     )
     sections = [
         ('summary', 'What is confirmed', ui.cards([
@@ -786,7 +786,7 @@ def team_page(slug: str, meta: dict, rankings: list[dict], exposure: dict, slugs
         photo = ui.figure(meta['photo'], meta.get('photo_alt') or meta['h1'], meta.get('credit') or '')
         og = f'https://fullcourtbuckets.com/images/international/{meta["photo"]}-og.jpg'
         og_alt = meta.get('photo_alt') or meta['h1']
-    intro = f'<h1>{ui.esc(meta["h1"])}</h1><p>{ui.esc(lead)}</p>'
+    intro = f'<h1>{ui.esc(meta["h1"])}</h1><p class="lead">{ui.esc(lead)}</p>'
     sections = [
         ('facts', 'Key facts', facts),
         ('players', 'WNBA players on the exposure list', player_table),
@@ -832,7 +832,7 @@ def index_page(rankings: list[dict], published_slugs: set[str], exposure: dict) 
     lead, photo, og, og_alt = lead_pack('national-teams')
     intro = (
         '<h1>Women\'s national basketball teams and FIBA rankings</h1>'
-        f'<p>{ui.esc(lead)}</p>'
+        f'<p class="lead">{ui.esc(lead)}</p>'
     )
     sections = [
         ('ranking', 'FIBA ranking', ui.table(
@@ -889,7 +889,7 @@ def regional_page(hub: str, title_name: str, rankings: list[dict], published_slu
     lead, photo, og, og_alt = lead_pack(hub)
     intro = (
         f'<h1>{ui.esc(title_name)} teams in the FIBA women\'s ranking</h1>'
-        f'<p>{ui.esc(lead)}</p>'
+        f'<p class="lead">{ui.esc(lead)}</p>'
     )
     sections = [
         ('table', 'Teams on this path', ui.table(

@@ -1,7 +1,7 @@
 {
   "site": "fullcourtbuckets.com",
   "title": "International women's basketball coverage",
-  "standards": "Same categories as review/miela-sowah-townsville-fire-wnbl-stats.json. Ready means overall 8+, Accuracy 9+, Information gain 6+, Human voice 7+.",
+  "standards": "Same categories as review/miela-sowah-townsville-fire-wnbl-stats.json. Ready means overall 8+, Accuracy 9+, Information gain 6+, Human voice 7+, and the opening check (positive hook, photo match, no unseen table pointer).",
   "pages": [
     {"url": "/overseas/", "overall": 8, "accuracy": 9, "info_gain": 7, "human_voice": 8, "grade": "Ready", "reason": "Opens on the Dec 9 Cup. Counts and rows are only placements with a source."},
     {"url": "/overseas/turkey/", "overall": 8, "accuracy": 9, "info_gain": 8, "human_voice": 8, "grade": "Ready", "reason": "Cup box from the federation, Galatasaray, and Fanatik, plus FIBA rates where a page printed them."},

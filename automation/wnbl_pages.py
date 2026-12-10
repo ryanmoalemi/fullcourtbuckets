@@ -610,7 +610,9 @@ def hub_body(players: list[dict], published: set[str], wnba_lines: dict, label: 
         + '<section class="section" id="tracker"><h2>WNBA players in the WNBL</h2>'
         + '<p>These 15 players already have WNBA pages. The WNBL line is on that page, not a second profile.</p>'
         + '<p>The weekly roundup, <a href="/news/wnba-players-in-wnbl-weekly-stats/">every WNBA player in the WNBL</a>, '
-        + 'has the full line and each player\'s latest game. Through Round 8, updated Dec. 9, 2026.</p>'
+        + 'has the full line and each player\'s latest game. '
+        + esc((data.read_json(data.DATA / 'weekly.json', {}) or {}).get('line') or '')
+        + '</p>'
         + tracker_table(players, wnba_lines)
         + '</section>'
         + '<section class="section" id="leaders"><h2>League leaders</h2>'

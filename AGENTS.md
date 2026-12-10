@@ -52,6 +52,20 @@ Any page that shows an author byline puts that byline directly under the H1 and 
 
 News articles follow `docs/EDITORIAL_STYLE.md` first, then `docs/style-guide.md`. Read the editorial guide before writing or editing any `/news/` article, including a WNBA bot draft. It covers sentence-case headlines, the matching H1, news card, og/twitter title and JSON-LD headline, openings, filler, evidence, stats-source credit, archive notes, and betting lines. The order is the headline, then the byline and date directly under it, then the lead photo with a short credit line under it, then a quick-cite box when the page has one, then the hook and body. The photo is the same width as the headline and the body at every breakpoint, at a fixed 16:9 crop (`aspect-ratio: 16/9`, `object-fit: cover`, default `object-position: center 20%`). Optional `imageFocal` moves that crop. The same focal point is the `object-position` on news, home, author, and team thumbnails. Social images use a 1.91:1 crop of it. `hero-1200.webp` (and `hero-2x.webp` when the source is wide enough) is the file the article shows. On a 390px-wide phone the headline and the byline come first, then the photo. The lead image keeps its width and height, uses `fetchpriority="high"`, and is not lazy-loaded. `order_news_lead` applies it. The shared rules are `assets/news-lead.css`.
 
+## Opening check
+
+Hard gate for every article and every auto-generated page, before publish. `review/<slug>.json` records it as `opening_check`. Ready requires every flag true. An `opening_override` object with a `reason` is the only skip, and the reason has to say why that page is exempt.
+
+(a) The first paragraph is the single most interesting positive standout in the piece: a record, streak, career high, big game, breakout, trophy, signing, or surprising number. Never a slump, a low stat, an injury, a definition, or background. Rank 3 candidates and pick the best. The rest of the page goes in descending order of interest.
+
+(b) Hook test: the first two sentences must not provoke "so what?".
+
+(c) The hero and og image show the person or team the first paragraph names.
+
+(d) No sentence refers to a table, chart, or section the reader cannot see from where it sits. Do not write "the table", "the chart", "below", or "above" for a page element that is not already on screen. A stat can still sit "above her average."
+
+`opening_check` is `{hook, hook_test, photo_match, unseen_refs, lead_candidates, chosen}`. `automation/test_opening_check.py` fails the publish workflow when a news intro breaks the mechanical parts of (a), (c), or (d), unless that slug has an `opening_override` reason. Generators that write an intro, including `automation/wnbl_weekly.py`, have to satisfy the same gate.
+
 ## Adding an article
 
 Read `docs/EDITORIAL_STYLE.md` before writing or editing a post. `automation/test_editorial_style.py` runs on every `/news/` article and blocks a merge when the headline fields disagree, the headline is all caps, a banned filler phrase shows up, the copy credits ESPN as the stats source, a betting section is missing the 21+ / 1-800-GAMBLER line, or a preview whose game date has passed has no archive note linking a recap. Existing ESPN box-score links can stay.

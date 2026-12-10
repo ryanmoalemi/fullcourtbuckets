@@ -2,12 +2,12 @@
   {
     "slug": "wnba-players-in-wnbl-weekly-stats",
     "url": "/news/wnba-players-in-wnbl-weekly-stats/",
-    "title": "Isobel Borlase scores 33 as every 2026 WNBA player in the WNBL gets a Round 8 line",
-    "description": "Through Round 8, updated Dec. 9, 2026. Season lines and each Round 8 game for all 15 WNBA players in the WNBL, plus the draft prospects.",
+    "title": "WNBA players in the WNBL, 2026-27",
+    "description": "Season lines through Round 8 for all 15 WNBA players in the WNBL: team, roster tag, minutes, points and each player's latest game.",
     "category": "news",
     "date": "2026-12-10T00:30:00-08:00",
-    "imageAlt": "Maddy Westbeld in a black Chicago Sky warm-up, in profile, with her hair in a ponytail during a 2025 game",
-    "imageCredit": "Photo: John Mac (John McClellan), CC BY-SA 4.0, via Wikimedia Commons",
+    "imageAlt": "Isobel Borlase in a green Australia number 20 jersey, March 11, 2026",
+    "imageCredit": "Photo: Zafer, CC BY 4.0, via Wikimedia Commons",
     "teams": [
       "atlanta-dream",
       "toronto-tempo",
@@ -22,20 +22,21 @@
       "los-angeles-sparks",
       "chicago-sky"
     ],
-    "imageFocal": "76% 48%",
+    "imageFocal": "40% 38%",
     "image": "/images/articles/wnba-players-in-wnbl-weekly-stats/hero-1200.webp",
     "imageSource": "/images/articles/wnba-players-in-wnbl-weekly-stats/photo.jpg",
     "imageHero": "/images/articles/wnba-players-in-wnbl-weekly-stats/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-players-in-wnbl-weekly-stats/hero-2x.webp",
-    "imageHero2xWidth": 1584,
-    "imageHero2xHeight": 891,
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
     "imageOg": "/images/articles/wnba-players-in-wnbl-weekly-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "dateModified": "2026-12-10T20:59:18+11:00"
   },
   {
     "slug": "lauren-betts-fenerbahce-stats-schedule",
