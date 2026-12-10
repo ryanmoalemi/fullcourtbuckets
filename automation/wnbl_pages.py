@@ -626,6 +626,7 @@ def hub_body(players: list[dict], published: set[str], wnba_lines: dict, label: 
         + 'and on ESPN through Disney+.</p>'
         + '<p>League site: <a href="https://www.wnbl.com.au/" target="_blank" rel="noopener">wnbl.com.au</a>. '
         + f'<a href="/wnbl/players/">Player pages</a> cover every non-WNBA player in this season, outside the 15 WNBA crossovers.</p>'
+        + '<p><a href="/overseas/">WNBA players overseas</a> has the winter list outside Australia, including Turkey and EuroLeague Women.</p>'
         + '</section>'
         + source_note(label, data.parse_updated(updated))
     )

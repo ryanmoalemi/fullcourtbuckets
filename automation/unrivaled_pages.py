@@ -534,6 +534,7 @@ def hub_part(root: Path, schedule: dict, absences: dict, roster: list[dict]) -> 
         + '<section class="section" id="related"><h2>More offseason coverage</h2><ul class="unr-cards">'
         + '<li><a href="/news/wnba-2027-offseason-fiba-exposure/">2027 offseason and FIBA exposure</a><p>Where WNBA players are this winter and who has national-team duty in June and July.</p></li>'
         + '<li><a href="/wnbl/">2026-27 WNBL</a><p>Stats for the WNBA players in Australia this season.</p></li>'
+        + '<li><a href="/overseas/">WNBA players overseas</a><p>Verified winter clubs outside Unrivaled, plus who is on a 2027 club instead.</p></li>'
         + '<li><a href="/wnba/viewership-attendance/">WNBA viewership and attendance</a><p>Our tracker of WNBA audiences and crowds.</p></li>'
         + '</ul></section>'
         + downloads_block()

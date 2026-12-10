@@ -1,0 +1,85 @@
+name: Full Court Buckets international updater
+on:
+  schedule:
+    # 9:00 a.m. Pacific, daily. The script exits without a commit from May through September.
+    - cron: '0 9 * * *'
+      timezone: America/Los_Angeles
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Update even outside the overseas season window
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: fcb-intl
+  cancel-in-progress: false
+jobs:
+  dispatch-to-production:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Dispatch to main, never publish from another branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh api --method POST "repos/$REPO/actions/workflows/fcb-intl.yml/dispatches" -f ref=main -F inputs[force]=false
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh international pages and opening lines
+        # Opening lines come from data/international/lead-facts.json.
+        # A new fact replaces the lead only when it is at least as striking.
+        id: sync
+        continue-on-error: true
+        env:
+          FORCE_REFRESH: ${{ inputs.force || false }}
+        run: |
+          if [ "$FORCE_REFRESH" = true ]; then
+            python automation/intl_sync.py --force
+          else
+            python automation/intl_sync.py
+          fi
+      - name: Commit updated international pages
+        id: commit
+        continue-on-error: true
+        run: |
+          git config user.name 'Full Court Buckets updater'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/international overseas national-teams assets/intl.css images/international pages-sitemap.xml sitemap/index.html docs/international-unpublished.md
+          git add -- wnba/lauren-betts/index.html wnba/kate-martin/index.html wnba/han-xu/index.html wnba/madina-okot/index.html wnba/gianna-kneepkens/index.html wnba/gabby-williams/index.html wnba/marine-johannes/index.html wnba/dominique-malonga/index.html wnba/natasha-howard/index.html
+          git add -- news/lauren-betts-fenerbahce-stats-schedule/index.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh international overseas and national-team pages'
+            for attempt in 1 2 3; do
+              if git pull --rebase -X ours origin main && git push origin HEAD:main; then break; fi
+              git rebase --abort 2>/dev/null || true
+              [ "$attempt" = 3 ] && exit 1
+              sleep $((attempt * 5))
+            done
+          fi
+      - name: IndexNow for changed URLs
+        if: steps.commit.outcome == 'success'
+        continue-on-error: true
+        run: python automation/indexnow.py || true
+      - name: Keep the job green so a miss does not email
+        if: always()
+        run: |
+          echo "International sync step: ${{ steps.sync.outcome }}"
+          echo "Commit step: ${{ steps.commit.outcome }}"
+          echo "Failed steps are logged above and do not fail this workflow."

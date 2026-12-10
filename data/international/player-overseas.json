@@ -1,0 +1,264 @@
+{
+  "lauren-betts": {
+    "slug": "lauren-betts",
+    "publish_block": true,
+    "line": "This winter: Fenerbah\u00e7e, Turkish league (TKBL) and EuroLeague Women, Turkey.",
+    "note": "Latest result: Presidential Cup, Dec 9, 2026, Fenerbah\u00e7e 76, Galatasaray 72. Betts scored 6, in the Fanatik box. The Turkish federation recap confirms the score, the venue in Gaziantep, and Meesseman as MVP. A Turkish-league per-game line is not on this page.",
+    "links": [
+      [
+        "All WNBA players overseas",
+        "/overseas/"
+      ],
+      [
+        "Turkey",
+        "/overseas/turkey/"
+      ],
+      [
+        "EuroLeague Women",
+        "/overseas/euroleague-women/"
+      ],
+      [
+        "The Fenerbah\u00e7e story",
+        "/news/lauren-betts-fenerbahce-stats-schedule/"
+      ]
+    ],
+    "club_stats": [
+      {
+        "competition": "EuroLeague Women",
+        "gp": 6,
+        "min": 21.6,
+        "ppg": 13.2,
+        "rpg": 7.7,
+        "apg": 1.0,
+        "fg_pct": "72.5%",
+        "as_of": "Dec 10, 2026"
+      }
+    ],
+    "updated_label": "Dec 10, 2026",
+    "winter_status": "set"
+  },
+  "kate-martin": {
+    "slug": "kate-martin",
+    "publish_block": true,
+    "line": "This winter: Bendigo Spirit, WNBL, Australia.",
+    "note": "The full WNBL line, including plus-minus, is in the WNBL season section on this page. These averages are the same official feed.",
+    "links": [
+      [
+        "All WNBA players overseas",
+        "/overseas/"
+      ],
+      [
+        "WNBL hub",
+        "/wnbl/"
+      ],
+      [
+        "Country page",
+        "/national-teams/australia/"
+      ]
+    ],
+    "club_stats": [
+      {
+        "competition": "WNBL",
+        "gp": 5,
+        "min": 23.7,
+        "ppg": 13.6,
+        "rpg": 4.4,
+        "apg": 1.0,
+        "fg_pct": "54.5%",
+        "as_of": "Dec 7, 2026"
+      }
+    ],
+    "updated_label": "Dec 10, 2026",
+    "winter_status": "set"
+  },
+  "han-xu": {
+    "slug": "han-xu",
+    "publish_block": true,
+    "line": "This winter: Geelong Venom, WNBL, Australia.",
+    "note": "The full WNBL line, including plus-minus, is in the WNBL season section on this page. These averages are the same official feed.",
+    "links": [
+      [
+        "All WNBA players overseas",
+        "/overseas/"
+      ],
+      [
+        "WNBL hub",
+        "/wnbl/"
+      ],
+      [
+        "Country page",
+        "/national-teams/australia/"
+      ]
+    ],
+    "club_stats": [
+      {
+        "competition": "WNBL",
+        "gp": 10,
+        "min": 33.5,
+        "ppg": 22.5,
+        "rpg": 8.5,
+        "apg": 1.1,
+        "fg_pct": "52.4%",
+        "as_of": "Dec 7, 2026"
+      }
+    ],
+    "updated_label": "Dec 10, 2026",
+    "winter_status": "set"
+  },
+  "madina-okot": {
+    "slug": "madina-okot",
+    "publish_block": true,
+    "line": "This winter: Tasmania Jewels, WNBL, Australia.",
+    "note": "The full WNBL line, including plus-minus, is in the WNBL season section on this page. These averages are the same official feed.",
+    "links": [
+      [
+        "All WNBA players overseas",
+        "/overseas/"
+      ],
+      [
+        "WNBL hub",
+        "/wnbl/"
+      ],
+      [
+        "Country page",
+        "/national-teams/kenya/"
+      ]
+    ],
+    "club_stats": [
+      {
+        "competition": "WNBL",
+        "gp": 5,
+        "min": 22.0,
+        "ppg": 13.4,
+        "rpg": 9.2,
+        "apg": 1.8,
+        "fg_pct": "63.3%",
+        "as_of": "Dec 7, 2026"
+      }
+    ],
+    "updated_label": "Dec 10, 2026",
+    "winter_status": "set"
+  },
+  "gianna-kneepkens": {
+    "slug": "gianna-kneepkens",
+    "publish_block": true,
+    "line": "This winter: Tasmania Jewels, WNBL, Australia.",
+    "note": "The full WNBL line, including plus-minus, is in the WNBL season section on this page. These averages are the same official feed.",
+    "links": [
+      [
+        "All WNBA players overseas",
+        "/overseas/"
+      ],
+      [
+        "WNBL hub",
+        "/wnbl/"
+      ],
+      [
+        "Country page",
+        "/national-teams/australia/"
+      ]
+    ],
+    "club_stats": [
+      {
+        "competition": "WNBL",
+        "gp": 9,
+        "min": 28.7,
+        "ppg": 12.3,
+        "rpg": 3.4,
+        "apg": 2.4,
+        "fg_pct": "45.2%",
+        "as_of": "Dec 7, 2026"
+      }
+    ],
+    "updated_label": "Dec 10, 2026",
+    "winter_status": "set"
+  },
+  "gabby-williams": {
+    "slug": "gabby-williams",
+    "publish_block": true,
+    "line": "This winter: Unrivaled, Laces. No overseas club is listed on this page.",
+    "note": "The Nov 4, 2026 Unrivaled roster release puts Williams on Laces. A European club is not confirmed here.",
+    "links": [
+      [
+        "Unrivaled",
+        "/unrivaled/"
+      ],
+      [
+        "All WNBA players overseas",
+        "/overseas/"
+      ],
+      [
+        "France",
+        "/national-teams/france/"
+      ]
+    ],
+    "club_stats": [],
+    "updated_label": "Dec 10, 2026",
+    "winter_status": "set"
+  },
+  "marine-johannes": {
+    "slug": "marine-johannes",
+    "publish_block": true,
+    "line": "This winter: Unrivaled, Laces. No overseas club is listed on this page.",
+    "note": "The Nov 4, 2026 Unrivaled roster release puts Johann\u00e8s on Laces. She was also left off France's November qualifier list of 14.",
+    "links": [
+      [
+        "Unrivaled",
+        "/unrivaled/"
+      ],
+      [
+        "All WNBA players overseas",
+        "/overseas/"
+      ],
+      [
+        "France",
+        "/national-teams/france/"
+      ]
+    ],
+    "club_stats": [],
+    "updated_label": "Dec 10, 2026",
+    "winter_status": "set"
+  },
+  "dominique-malonga": {
+    "slug": "dominique-malonga",
+    "publish_block": true,
+    "line": "This winter: Unrivaled, Breeze. No overseas club is listed on this page.",
+    "note": "The Nov 4, 2026 Unrivaled roster release puts Malonga on the Breeze. She was not on France's November list of 14.",
+    "links": [
+      [
+        "Unrivaled",
+        "/unrivaled/"
+      ],
+      [
+        "All WNBA players overseas",
+        "/overseas/"
+      ],
+      [
+        "France",
+        "/national-teams/france/"
+      ]
+    ],
+    "club_stats": [],
+    "updated_label": "Dec 10, 2026",
+    "winter_status": "set"
+  },
+  "natasha-howard": {
+    "slug": "natasha-howard",
+    "publish_block": true,
+    "line": "This winter: Galatasaray, Turkish league and EuroLeague Women, Turkey.",
+    "note": "Galatasaray.org lists 10 points, 5 rebounds and 2 assists in the Dec 9 Presidential Cup. A EuroLeague per-game line was not on the team leaders card I checked, so it is not printed.",
+    "links": [
+      [
+        "All WNBA players overseas",
+        "/overseas/"
+      ],
+      [
+        "Turkey",
+        "/overseas/turkey/"
+      ]
+    ],
+    "club_stats": [],
+    "updated_label": "Dec 10, 2026",
+    "winter_status": "set"
+  }
+}
