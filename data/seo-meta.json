@@ -283,7 +283,8 @@
     "title": "Belgium women's national team: Belgian Cats and WNBA ties"
   },
   "/national-teams/china/": {
-    "title": "China women's national team: Han Xu, Li Yueru, WNBA ties"
+    "title": "China women's national team: Han Xu, Li Yueru, WNBA ties",
+    "description": "China is No. 7 in the FIBA women's ranking. Han Xu is in the WNBL, and Li Yueru's reported WCBA exit is dated and sourced on this page."
   },
   "/national-teams/czechia/": {
     "title": "Czechia women's national team: qualifier standing and USK Praha"
@@ -304,16 +305,19 @@
     "title": "Italy women's national team: qualifier standing and WNBA ties"
   },
   "/national-teams/netherlands/": {
-    "title": "Netherlands women's national team: Emese Hof and the qualifier"
+    "title": "Netherlands women's national team: Emese Hof and the qualifier",
+    "description": "The Netherlands is No. 55 in the FIBA women's ranking. Emese Hof is the WNBA tie, and the qualifier group was 2-1 when it was checked on Dec 1."
   },
   "/national-teams/serbia/": {
     "title": "Serbia women's national team: WNBA ties and qualifier standing"
   },
   "/national-teams/slovenia/": {
-    "title": "Slovenia women's national team: Jessica Shepard and the qualifier"
+    "title": "Slovenia women's national team: Jessica Shepard and the qualifier",
+    "description": "Slovenia is No. 26 in the FIBA women's ranking. Jessica Shepard is the WNBA tie, and the qualifier group was 2-1 when it was checked on Dec 1."
   },
   "/national-teams/spain/": {
-    "title": "Spain women's national team: FIBA rank and WNBA players"
+    "title": "Spain women's national team: FIBA rank and WNBA players",
+    "description": "Spain is No. 3 in the FIBA women's ranking. This page lists the WNBA players, the qualifier standing, and Awa Fam's confirmed winter status."
   },
   "/national-teams/usa/": {
     "title": "USA women's national team: FIBA rank and overseas tracker"
