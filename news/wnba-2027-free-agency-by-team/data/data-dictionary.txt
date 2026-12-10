@@ -1,0 +1,14 @@
+Full Court Buckets, 2027 WNBA free agents by team
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+
+One row per player whose 2027 rights were pending as of Dec. 9, 2026.
+status is the Her Hoop Stats category, mapped as follows:
+  Unrestricted, Restricted, Reserved, Suspended contract expired, Retiring, Unsigned.
+  Reserved is the CBA status for a player with three or fewer years of service, or a developmental deal, if the team sends a qualifying offer.
+  Qualifying offers have not been sent. The list assumes the offer, which is how Her Hoop Stats builds it.
+  Re-signed and signed elsewhere are real statuses on this tracker. Both counts are zero. No 2027 contract had been reported.
+core_path is not a league designation. No means the team core slot is already used, the player is listed at 7 or more years, or she is reserved, suspended, retiring or unsigned.
+  Possible means Spotrac lists 6 or fewer years and the team core slot is open. not reported means Spotrac did not list a year count.
+salary_2026_aav is Spotrac average annual value for 2026. Blank means not reported. Do not treat a blank as zero.
+Committed team salary and cap room are not in this player file. They are on the page, from the Her Hoop Stats cap sheets checked Nov. 23, 2026, at a $7.91 million ceiling the CBA allows and the league has not announced.
+Team guides newer than Sep. 25 replace that team's names. Teams without a later guide still use the Sep. 25 list.

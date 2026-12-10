@@ -55,6 +55,8 @@ ROWS = (
      'Head coach openings, hires and vacancy clocks for the 2027 season, dated to when each status was checked.'),
     ('/news/wnba-free-agents-2027/', '2027 free agents', 'Table',
      'Players whose contracts end after 2026 and the share of 2026 production that could reach the market.'),
+    ('/news/wnba-2027-free-agency-by-team/', '2027 free agency by team', 'Filterable table, CSV',
+     'Pending 2027 free agents for all 15 teams, with status, 2026 salary when a source reports it, and each club\'s committed salary and cap room.'),
     ('/wnba/draft-lottery-2027/', '2027 draft lottery', 'Simulator, CSV',
      'Exact chance each 2027 lottery slot lands picks 1 through 7, from the Oct. 28, 2026 league release, plus a draw simulator.'),
     ('/wnba/where-to-watch/', 'Where to watch', 'Searchable directory, CSV',

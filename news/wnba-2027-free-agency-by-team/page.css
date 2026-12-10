@@ -1,0 +1,12 @@
+.article img.roster-face{width:32px;height:32px;max-width:32px;border:0;border-radius:50%;object-fit:cover;display:inline-block;vertical-align:middle;margin-right:8px;background:#111}
+.article .row-note{display:block;margin-top:4px;color:#5a554e;font-size:13px;line-height:1.45;font-weight:400}
+.article .aka{color:#5a554e;font-weight:500}
+.tracker-tools{margin:0 0 14px}
+.tool-label,.tool-count{margin:0 0 8px;color:#151413;font-size:14px;font-weight:600}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.chip{border:1px solid #d8d0e8;background:#fff;color:#2a1458;font:600 13px/1 Inter,sans-serif;padding:8px 10px;border-radius:999px;cursor:pointer}
+.chip.is-on{background:#5b22c9;color:#fff;border-color:#5b22c9}
+.finder{display:flex;flex-direction:column;gap:6px;margin:4px 0 8px;color:#151413;font-size:13px;font-weight:600}
+.finder input{width:100%;max-width:420px;background:#fff;color:#151413;border:1px solid #bdb6ad;padding:10px 12px;font:500 16px/1.3 Inter,sans-serif}
+.article tr[hidden]{display:none}
+.empty-note{color:#151413;font-size:15px}
