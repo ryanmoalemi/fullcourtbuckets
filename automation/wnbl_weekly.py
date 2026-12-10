@@ -485,14 +485,14 @@ def _cards(players: list[dict], prospects: list[dict], beats: dict) -> str:
             cards.append((
                 prospect['name'], f"{prospect['team']}, this round",
                 [(str(prospect_games[0]['pts']), 'High'), (str(prospect_games[1]['pts']), 'Other'), (str(prospect['g']), 'G')],
-                f"Not one of the 15. {prospect_games[0]['pts']} and {prospect_games[1]['pts']} this round. Full line in the CSV.",
+                f"Not one of the 15. {prospect_games[0]['pts']} and {prospect_games[1]['pts']} this round.",
                 '',
             ))
         elif prospect_games:
             cards.append((
                 prospect['name'], f"{prospect['team']}, this round",
                 [(str(prospect_games[0]['pts']), 'PTS'), (str(prospect['g']), 'G'), (prospect['tag'], 'Tag')],
-                f"Not one of the 15. {prospect['pts']} points in {prospect['g']} games. Full line in the CSV.",
+                f"Not one of the 15. {prospect['pts']} points in {prospect['g']} games.",
                 '',
             ))
     lines = ['!open: wnbl-card-grid']
@@ -545,24 +545,71 @@ def _rate_text(pts40, ts) -> str:
     return f'{pts}, {shooting}'
 
 
-def _lead(players: list[dict], rnd: int) -> str:
-    played = [player for player in players if player['round_games']]
-    lead = max(played, key=lambda player: player['round_games'][0]['pts'])
-    game = lead['round_games'][0]
-    verb = 'win over' if game['won'] else 'loss to'
-    text = (
-        f"{lead['name']} scored {game['pts']} in {lead['team']}'s {verb} {game['opponent']}. "
-        f"The table is every 2026 WNBA player in the WNBL through Round {rnd}."
-    )
+def _matching_game(player: dict, beat: str):
+    """The round line a sourced beat is about, else the line farthest from her average."""
+    games = player.get('round_games') or []
+    if not games:
+        return None
+    for game in games:
+        if pretty_day(game['date']) in (beat or ''):
+            return game
+    average = player.get('ppg') or 0
+    return max(games, key=lambda game: abs(game['pts'] - average))
+
+
+def striking_score(player: dict, beats: dict) -> tuple:
+    """How hard this player's week is to skip.
+
+    A sourced injury or streak outranks a plain rate gap. Otherwise the lead is
+    the largest points-per-40 gap against a 2026 WNBA season of at least 15
+    games, or this round's points versus her WNBL average when that swing is
+    bigger. The average is the week-over-week change we can measure from one round.
+    """
+    beat = beats.get(player['slug']) or ''
+    game = _matching_game(player, beat)
+    swing = abs(game['pts'] - (player.get('ppg') or 0)) if game else 0
+    wnba = player.get('wnba') or {}
+    gap = 0.0
+    if (wnba.get('g') or 0) >= 15 and player.get('pts40') is not None and wnba.get('pts40') is not None:
+        gap = abs(player['pts40'] - wnba['pts40'])
+    if beat:
+        return (25 + swing, 2, gap)
+    return (max(gap, swing), 0 if gap >= swing else 1, gap)
+
+
+def _lead(players: list[dict], beats: dict) -> str:
+    """One sentence: the single most striking fact, with the source when we have one."""
+    ranked = sorted(players, key=lambda player: striking_score(player, beats), reverse=True)
+    player = ranked[0]
+    beat = beats.get(player['slug']) or ''
+    game = _matching_game(player, beat)
+    if beat and game:
+        text = (
+            f"{player['name']} scored {game['pts']} points on {pretty_day(game['date'])} "
+            f"after averaging {player['ppg']:.1f}. {beat}"
+        )
+    elif game and striking_score(player, beats)[1] == 1:
+        gap = game['pts'] - (player.get('ppg') or 0)
+        word = 'above' if gap >= 0 else 'under'
+        text = (
+            f"{player['name']} scored {game['pts']} on {pretty_day(game['date'])}, "
+            f"{abs(gap):.1f} points {word} her {player['ppg']:.1f} average."
+        )
+    else:
+        wnba = player.get('wnba') or {}
+        text = (
+            f"{player['name']} is at {player['pts40']:.1f} points per 40 in the WNBL "
+            f"after {wnba.get('pts40'):.1f} per 40 in the WNBA."
+        )
     if len(text) > 400:
         raise RuntimeError('Lead is over 400 characters')
     return text
 
 
-def _description(update_line: str) -> str:
+def _description(rnd: int) -> str:
     text = (
-        f"{update_line} Season lines, 2026 WNBA teams, roster tags and the latest game "
-        f"for all 15 WNBA players in the WNBL."
+        f"Season lines through Round {rnd} for all 15 WNBA players in the WNBL: "
+        f"team, roster tag, minutes, points and each player's latest game."
     )
     if not 130 <= len(text) <= 160:
         raise RuntimeError(f'Description length {len(text)} is outside 130-160: {text}')
@@ -577,9 +624,9 @@ def _methods(state: dict, csv_name: str) -> str:
 
 Every WNBL line on this page is the official game centre box score, the whole-game row, for the {state['games']} regular-season games through {pretty_date(state['last_game'])}. The league's public match feed is the same one wnbl.com.au uses. One preseason game is on the feed and is not in these totals. No later game had a final score when this page was built.{nxt}
 
-Averages are totals divided by games, rounded half up to one decimal. Points per 40, and field-goal attempts per 40, are the counting total divided by minutes, times 40. True shooting is points divided by two times (field-goal attempts plus 0.44 times free-throw attempts). The round column is the Round {state['round']} game with the most points. If she played twice, the other line is in the CSV. The feed lists Maddy Westbeld as Madeline Westbeld.
+Averages are totals divided by games, rounded half up to one decimal. Points per 40, and field-goal attempts per 40, are the counting total divided by minutes, times 40. True shooting is points divided by two times (field-goal attempts plus 0.44 times free-throw attempts). Each Round column is that player's highest-scoring game in the round. If she played twice, the other game is in the [download](/news/{SLUG}/data/{csv_name}). The feed lists Maddy Westbeld as Madeline Westbeld.
 
-Tag is her 2026 WNBA role, from the counting totals on her player page on this site. Rotation means at least 20 games and 15.0 minutes a game. Roster bubble means she played that season and missed one of those bars. Draft stash means no 2026 regular-season games, which is why the prospects are in the CSV and not in the table of 15. Teonni Key is 84 points in 39 games, 2.2 a game. Those figures are not from a box-score vendor.
+Tag is her 2026 WNBA role, from the counting totals on her player page on this site. Rotation means at least 20 games and 15.0 minutes a game. Roster bubble means she played that season and missed one of those bars. Draft stash means no 2026 regular-season games, so those prospects stay out of the 15. Teonni Key is 84 points in 39 games, 2.2 a game. Those figures are not from a box-score vendor.
 
 A beat line is included only when a primary report is saved for that player. Georgia Amoore's Dec. 8 line is an injury-shortened game: [AAP](https://aapnews.aap.com.au/news/bendigo-pummel-perth-to-continue-wnbl-resurgence) and the [Perth Lynx](https://perthlynx.wnbl.com.au/news/lynx-go-down-to-bendigo-as-spirit-extend-winning-streak-to-four) reported the calf injury. Anneli Maley's 17 straight double-doubles are the official box scores, written up in [her record story](/news/anneli-maley-lauren-jackson-double-double-record/). Everyone else is not reported. Nyadiew Puoch was not in the Dec. 6 box score, and Madison Ryan was not in either Southside box score. The reason is not reported, so this page does not invent one.
 
@@ -606,7 +653,7 @@ slug: {SLUG}
 date: {published}
 updated: {state['updated_stamp']}
 category: news
-description: "{_description(update_line)}"
+description: "{_description(rnd)}"
 update_line: "{update_line}"
 stats_hash: "{state['stats_hash']}"
 tags:
@@ -627,11 +674,11 @@ sortable_tables: true
 mobile_sort: true
 ---
 
-{_lead(state['players'], rnd)}
+{_lead(state['players'], beats)}
 
 ## The 15 from the 2026 WNBA
 
-Sorted by points per game. A tie goes to points per 40. The tag uses her 2026 WNBA minutes, and the rule is in the notes. The last column is her highest-scoring Round {rnd} game.
+All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through Round {rnd}. Sorted by points per game. A tie goes to points per 40. Tag is her 2026 WNBA role. The last column is her highest-scoring Round {rnd} game.
 
 {{#wnba-roundup}}
 
@@ -719,7 +766,7 @@ def _csv_rows(state: dict) -> list[dict]:
 
 def _dictionary(state: dict, csv_name: str) -> str:
     return f"""WNBA players and notable draft prospects in the 2026-27 WNBL
-Through Round {state['round']}, {state['update_line']}
+{state['update_line']}
 Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
 Corrections: ryan@fullcourtbuckets.com
 
@@ -827,15 +874,12 @@ def refresh(root: Path = ROOT) -> dict:
     if article_path.is_file():
         existing = article_path.read_text(encoding='utf-8')
     old_hash = (re.search(r'^stats_hash:\s*"?([0-9a-f]+)"?\s*$', existing, re.M) or type('M', (), {'group': lambda self, n: ''})()).group(1)
-    old_line = (re.search(r'^update_line:\s*"(.*)"\s*$', existing, re.M) or type('M', (), {'group': lambda self, n: ''})()).group(1)
     old_stamp = (re.search(r'^updated:\s*(\S+)\s*$', existing, re.M) or type('M', (), {'group': lambda self, n: ''})()).group(1)
-    if old_hash == digest and old_line and old_stamp:
-        bundle['update_line'] = old_line
+    bundle['update_line'] = f"Through Round {bundle['round']}."
+    if old_hash == digest and old_stamp:
         bundle['updated_stamp'] = old_stamp
     else:
-        today = datetime.now(SYDNEY)
-        bundle['update_line'] = f"Through Round {bundle['round']}, updated {pretty_date(today.date())}."
-        bundle['updated_stamp'] = today.isoformat(timespec='seconds')
+        bundle['updated_stamp'] = datetime.now(SYDNEY).isoformat(timespec='seconds')
     bundle['stats_hash'] = digest
     write_outputs(bundle, root)
     return bundle

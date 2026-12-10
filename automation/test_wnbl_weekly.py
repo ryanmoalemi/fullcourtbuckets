@@ -70,13 +70,19 @@ class RenderTests(unittest.TestCase):
             'round': 8, 'games': 47, 'last_game': date(2026, 12, 8),
             'next_round': 9, 'next_start': date(2026, 12, 11),
             'players': players, 'prospects': [prospect],
-            'update_line': 'Through Round 8, updated Dec. 10, 2026.',
+            'update_line': 'Through Round 8.',
             'updated_stamp': '2026-12-10T09:20:00+11:00',
             'stats_hash': 'abc123',
         }
         text = weekly.render(state)
         self.assertIn('title: "WNBA players in the WNBL, 2026-27"', text)
-        self.assertIn('update_line: "Through Round 8, updated Dec. 10, 2026."', text)
+        self.assertIn('update_line: "Through Round 8."', text)
+        self.assertIn('All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through Round 8.', text)
+        lead = text.split('## The 15', 1)[0]
+        self.assertIn('Georgia Amoore scored 33 points on Dec. 8', lead)
+        self.assertNotIn('The table is', text)
+        self.assertNotIn("Bendigo's win", lead)
+        self.assertNotIn('in the notes', text)
         self.assertIn('| Player | WNBL team | 2026 WNBA team | G | MPG | PPG | Tag | Round 8 game |', text)
         self.assertIn('Roster bubble', text)
         self.assertIn('not reported', text)
