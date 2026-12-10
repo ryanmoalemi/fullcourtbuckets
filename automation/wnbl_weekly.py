@@ -460,12 +460,15 @@ def _cards(players: list[dict], prospects: list[dict], beats: dict) -> str:
         f"{shooter['fg3m']}-of-{shooter['fg3a']} from three. {shooter['pts']} points in {shooter['g']} games.",
         shooter['slug'] if shooter.get('wnba_slug') else '',
     ))
-    beat_slug = next((slug for slug in beats if any(player['slug'] == slug for player in players)), '')
+    beat_slug = next((
+        slug for slug in beats
+        if beat_kind(beats, slug) != 'injury' and any(player['slug'] == slug for player in players)
+    ), '')
     beat_player = next(player for player in players if player['slug'] == beat_slug) if beat_slug else ranked[2]
-    beat_text = beats.get(beat_player['slug']) or 'not reported'
+    note = beat_text(beats, beat_player['slug']) or 'not reported'
     beat_game = None
     for candidate in beat_player['round_games']:
-        if pretty_day(candidate['date']) in beat_text:
+        if pretty_day(candidate['date']) in note:
             beat_game = candidate
             break
     if beat_game is None and beat_player['round_games']:
@@ -474,7 +477,7 @@ def _cards(players: list[dict], prospects: list[dict], beats: dict) -> str:
         cards.append((
             beat_player['name'], f"{beat_player['team']}, {pretty_day(beat_game['date'])}",
             [(str(beat_game['pts']), 'PTS'), (f"{beat_game['fgm']}-{beat_game['fga']}", 'FG'), (f"{beat_game['seconds'] // 60}:{beat_game['seconds'] % 60:02d}", 'MIN')],
-            beat_text,
+            note,
             beat_player['slug'] if beat_player.get('wnba_slug') else '',
         ))
     prospect_pool = [player for player in prospects if player['round_games']] or prospects
@@ -532,7 +535,7 @@ def _compare(players: list[dict], beats: dict) -> str:
         wnba = player['wnba'] or {}
         wnbl_text = _rate_text(player.get('pts40'), player.get('ts'))
         wnba_text = _rate_text(wnba.get('pts40'), wnba.get('ts')) if wnba else 'not reported'
-        beat = beats.get(player['slug']) or 'not reported'
+        beat = beat_text(beats, player['slug']) or 'not reported'
         rows.append(f"| {_link(player)} | {wnbl_text} | {wnba_text} | {player['role']} | {beat} |")
     return '\n'.join(rows)
 
@@ -545,64 +548,105 @@ def _rate_text(pts40, ts) -> str:
     return f'{pts}, {shooting}'
 
 
-def _matching_game(player: dict, beat: str):
-    """The round line a sourced beat is about, else the line farthest from her average."""
-    games = player.get('round_games') or []
+def beat_text(beats: dict, slug: str) -> str:
+    raw = beats.get(slug)
+    if isinstance(raw, dict):
+        return str(raw.get('text') or '')
+    return str(raw or '')
+
+
+def beat_kind(beats: dict, slug: str) -> str:
+    """Injury and slump notes never compete for the lead. Streaks and records do."""
+    raw = beats.get(slug)
+    if isinstance(raw, dict) and raw.get('kind'):
+        return str(raw['kind'])
+    text = beat_text(beats, slug).lower()
+    if re.search(r'injur|did not return|out for the', text):
+        return 'injury'
+    if re.search(r'straight|record', text):
+        return 'streak'
+    return 'note'
+
+
+def _best_game(player: dict, beats: dict):
+    """Highest-scoring round line. A low box (under 10 points) is not a standout."""
+    games = [game for game in player.get('round_games') or [] if game['pts'] >= 10]
     if not games:
         return None
+    text = beat_text(beats, player['slug'])
     for game in games:
-        if pretty_day(game['date']) in (beat or ''):
+        if text and pretty_day(game['date']) in text and beat_kind(beats, player['slug']) == 'streak':
             return game
-    average = player.get('ppg') or 0
-    return max(games, key=lambda game: abs(game['pts'] - average))
+    return max(games, key=lambda game: (game['pts'], game.get('reb', 0) + game.get('ast', 0)))
 
 
-def striking_score(player: dict, beats: dict) -> tuple:
-    """How hard this player's week is to skip.
+def standout_rank(player: dict, beats: dict) -> tuple:
+    """Positive standouts only. Records and streaks, then a big game, then a jump.
 
-    A sourced injury or streak outranks a plain rate gap. Otherwise the lead is
-    the largest points-per-40 gap against a 2026 WNBA season of at least 15
-    games, or this round's points versus her WNBL average when that swing is
-    bigger. The average is the week-over-week change we can measure from one round.
+    The jump is this round's points minus her season average, the week-over-week
+    change one round of box scores can show. Slumps, low scores and injuries score 0.
     """
-    beat = beats.get(player['slug']) or ''
-    game = _matching_game(player, beat)
-    swing = abs(game['pts'] - (player.get('ppg') or 0)) if game else 0
-    wnba = player.get('wnba') or {}
-    gap = 0.0
-    if (wnba.get('g') or 0) >= 15 and player.get('pts40') is not None and wnba.get('pts40') is not None:
-        gap = abs(player['pts40'] - wnba['pts40'])
-    if beat:
-        return (25 + swing, 2, gap)
-    return (max(gap, swing), 0 if gap >= swing else 1, gap)
+    if beat_kind(beats, player['slug']) == 'injury':
+        return (0, 0, 0)
+    game = _best_game(player, beats)
+    if beat_kind(beats, player['slug']) == 'streak' and game:
+        raw = beats.get(player['slug'])
+        length = raw.get('length') if isinstance(raw, dict) else 1
+        return (3, int(length or 1), game['pts'])
+    if not game:
+        return (0, 0, 0)
+    if game['pts'] >= 20:
+        return (2, game['pts'], game.get('reb', 0) + game.get('ast', 0))
+    jump = game['pts'] - (player.get('ppg') or 0)
+    if jump > 0:
+        return (1, jump, game['pts'])
+    return (0, 0, 0)
 
 
-def _lead(players: list[dict], beats: dict) -> str:
-    """One sentence: the single most striking fact, with the source when we have one."""
-    ranked = sorted(players, key=lambda player: striking_score(player, beats), reverse=True)
-    player = ranked[0]
-    beat = beats.get(player['slug']) or ''
-    game = _matching_game(player, beat)
-    if beat and game:
-        text = (
-            f"{player['name']} scored {game['pts']} points on {pretty_day(game['date'])} "
-            f"after averaging {player['ppg']:.1f}. {beat}"
+def choose_standout(players: list[dict], beats: dict, heroes: dict) -> dict:
+    """Best positive standout who has a licensed hero. Otherwise the best who does."""
+    ranked = sorted(players, key=lambda player: standout_rank(player, beats), reverse=True)
+    ranked = [player for player in ranked if standout_rank(player, beats)[0] > 0]
+    if not ranked:
+        raise RuntimeError('No positive standout to lead the weekly roundup')
+    with_photo = [player for player in ranked if player['slug'] in heroes]
+    player = with_photo[0] if with_photo else ranked[0]
+    return {
+        'player': player,
+        'game': _best_game(player, beats),
+        'hero': heroes.get(player['slug']),
+        'candidates': [item['name'] for item in ranked[:3]],
+    }
+
+
+def _lead_sentence(player: dict, game: dict, beats: dict) -> str:
+    place = 'at' if game.get('away') else 'against'
+    mark = 'won' if game['won'] else 'lost'
+    score = f"{game['her_score']}-{game['opp_score']}"
+    if beat_kind(beats, player['slug']) == 'streak':
+        raw = beats.get(player['slug'])
+        length = raw.get('length') if isinstance(raw, dict) else ''
+        streak = f"{length} straight double-doubles" if length else 'a double-double streak'
+        return (
+            f"{player['name']} ran {streak}, with {game['pts']} points and {game['reb']} rebounds "
+            f"{place} {game['opponent']}, and {player['team']} {mark} {score}."
         )
-    elif game and striking_score(player, beats)[1] == 1:
-        gap = game['pts'] - (player.get('ppg') or 0)
-        word = 'above' if gap >= 0 else 'under'
-        text = (
-            f"{player['name']} scored {game['pts']} on {pretty_day(game['date'])}, "
-            f"{abs(gap):.1f} points {word} her {player['ppg']:.1f} average."
-        )
-    else:
-        wnba = player.get('wnba') or {}
-        text = (
-            f"{player['name']} is at {player['pts40']:.1f} points per 40 in the WNBL "
-            f"after {wnba.get('pts40'):.1f} per 40 in the WNBA."
-        )
+    made = f"{game['fgm']}-of-{game['fga']}" if game.get('fga') else ''
+    shot = f", {made}" if made else ''
+    return (
+        f"{player['name']} put up {game['pts']} {place} {game['opponent']}{shot} "
+        f"with {game['reb']} rebounds and {game['ast']} assists, "
+        f"and {player['team']} {mark} {score}."
+    )
+
+
+def _lead(players: list[dict], beats: dict, heroes: dict) -> str:
+    choice = choose_standout(players, beats, heroes)
+    text = _lead_sentence(choice['player'], choice['game'], beats)
     if len(text) > 400:
         raise RuntimeError('Lead is over 400 characters')
+    if re.search(r'injur|did not return|scored [0-2]\b', text, re.I):
+        raise RuntimeError(f'Lead is a slump or injury: {text}')
     return text
 
 
@@ -638,7 +682,11 @@ More on these players: [Kate Martin](/news/kate-martin-wnbl-bendigo-stats/), [Gi
 
 def render(state: dict, root: Path = ROOT) -> str:
     beats = json.loads((ARTICLE / 'beats.json').read_text(encoding='utf-8'))
-    hero = json.loads((ARTICLE / 'hero.json').read_text(encoding='utf-8'))
+    heroes = json.loads((ARTICLE / 'heroes.json').read_text(encoding='utf-8'))
+    choice = choose_standout(state['players'], beats, heroes)
+    hero = choice['hero'] or json.loads((ARTICLE / 'hero.json').read_text(encoding='utf-8'))
+    if choice['player']['name'].split()[-1] not in hero.get('hero_alt', ''):
+        raise RuntimeError('Hero photo does not show the lead player')
     voice = (ARTICLE / 'voice.md').read_text(encoding='utf-8').strip()
     existing = (ARTICLE / 'article.md').read_text(encoding='utf-8') if (ARTICLE / 'article.md').is_file() else ''
     date_match = re.search(r'^date:\s*(\S+)\s*$', existing, re.M)
@@ -674,7 +722,7 @@ sortable_tables: true
 mobile_sort: true
 ---
 
-{_lead(state['players'], beats)}
+{_lead(state['players'], beats, heroes)}
 
 ## The 15 from the 2026 WNBA
 

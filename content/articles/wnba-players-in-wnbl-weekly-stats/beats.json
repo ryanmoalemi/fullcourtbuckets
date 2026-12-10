@@ -1,4 +1,11 @@
 {
-  "georgia-amoore": "AAP and the Perth Lynx reported a calf injury on the first play of Dec. 8. She did not return after halftime.",
-  "anneli-maley": "Dec. 8 tied Lauren Jackson at 17 straight double-doubles, from the official box scores."
+  "georgia-amoore": {
+    "kind": "injury",
+    "text": "AAP and the Perth Lynx reported a calf injury on the first play of Dec. 8. She did not return after halftime."
+  },
+  "anneli-maley": {
+    "kind": "streak",
+    "length": 17,
+    "text": "Dec. 8 tied Lauren Jackson at 17 straight double-doubles, from the official box scores."
+  }
 }

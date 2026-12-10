@@ -2,11 +2,11 @@
 title: "WNBA players in the WNBL, 2026-27"
 slug: wnba-players-in-wnbl-weekly-stats
 date: 2026-12-10T00:30:00-08:00
-updated: 2026-12-10T20:45:42+11:00
+updated: 2026-12-10T20:59:18+11:00
 category: news
 description: "Season lines through Round 8 for all 15 WNBA players in the WNBL: team, roster tag, minutes, points and each player's latest game."
 update_line: "Through Round 8."
-stats_hash: "1a0ce94794f09d53"
+stats_hash: "83a5d6fe5aec95aa"
 tags:
   - wnbl
   - wnba
@@ -36,7 +36,7 @@ sortable_tables: true
 mobile_sort: true
 ---
 
-Georgia Amoore scored 2 points on Dec. 8 after averaging 17.9. AAP and the Perth Lynx reported a calf injury on the first play of Dec. 8. She did not return after halftime.
+Isobel Borlase put up 33 against Perth, 11-of-19 with 8 rebounds and 6 assists, and Bendigo won 96-82.
 
 ## The 15 from the 2026 WNBA
 
@@ -65,7 +65,7 @@ All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through
 !open: wnbl-card-grid
 !card: Isobel Borlase | Bendigo, Dec. 8 | 33=PTS | 8=REB | 6=AST | 11-of-19 in the win over Perth. |  | isobel-borlase
 !card: Kate Martin | Bendigo, 6 games | 50.0%=3P | 90=PTS | 6=G | 13-of-26 from three. 90 points in 6 games. |  | kate-martin
-!card: Georgia Amoore | Perth, Dec. 8 | 2=PTS | 0-7=FG | 17:38=MIN | AAP and the Perth Lynx reported a calf injury on the first play of Dec. 8. She did not return after halftime. |  | georgia-amoore
+!card: Anneli Maley | Perth, Dec. 8 | 11=PTS | 4-21=FG | 38:06=MIN | Dec. 8 tied Lauren Jackson at 17 straight double-doubles, from the official box scores. |  | anneli-maley
 !card: Saffron Shiels | Southside, this round | 21=High | 17=Other | 2=G | Not one of the 15. 21 and 17 this round. |  | 
 !close:
 
@@ -101,8 +101,6 @@ X is field-goal attempts per 40 minutes. Y is true shooting. The menu dims the o
 
 ## Who is helping, and who had a bad week
 
-Perth came in 7-1 and lost both games, 105-81 to Sydney and 96-82 at Bendigo. The line that changes the week is [Georgia Amoore](/wnba/georgia-amoore/). Her season is the point guard job, 17.9 points and 7.7 assists. Dec. 8 is not a full game to put on a scouting tape. [AAP](https://aapnews.aap.com.au/news/bendigo-pummel-perth-to-continue-wnbl-resurgence) reported she got up hobbling after the first play, sat the second half, and was back on the bench in the third quarter with ice on her calf. Perth coach Ryan Petrik said she would be sent for scans, and that all he got at halftime was a thumbs down. The [Lynx report](https://perthlynx.wnbl.com.au/news/lynx-go-down-to-bendigo-as-spirit-extend-winning-streak-to-four) calls it a lower-leg injury in the opening minutes, with ice at halftime. The box score is 2 points, both free throws, on 0-of-7 in 17:38, all before the half. Her better Round 8 line is still Dec. 4: 14 points and 6 assists, in the Sydney loss.
-
 !photo: /images/articles/wnba-players-in-wnbl-weekly-stats/anneli-maley.jpg | Anneli Maley in a light blue shirt over a black top, in profile, on a WNBA sideline | Anneli Maley on a WNBA sideline in 2026. She tied Lauren Jackson's 17-game double-double run on Dec. 8, on 4-of-21 shooting. Photo: John Mac (John McClellan), CC BY-SA 4.0, via Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Anneli_Maley_2026.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | center 28%
 
 [Anneli Maley](/wnba/anneli-maley/) had the better box on Dec. 4, 20 and 14, in the Sydney loss. The game people will remember is Dec. 8, 11 and 12, which [tied Lauren Jackson at 17 straight double-doubles](/news/anneli-maley-lauren-jackson-double-double-record/). She got there on 4-of-21. The record helps her name. That shot diet does not help a team that already has the boards.
@@ -128,6 +126,8 @@ Saffron Shiels is the prospect tape. On Nov. 30 she had no games, and Sandy Bron
 [Gianna Kneepkens](/wnba/gianna-kneepkens/) is the quiet one, and the number people are searching is still true. She is 16-of-36 from three, 44.4%, the same rate as the [Tasmania story](/news/gianna-kneepkens-tasmania-jewels-wnbl-stats/). Round 8 was 9 points on 3-of-11, including 1-of-4 from three. The season mark held. The week did not add to it.
 
 The rest of the 15, briefly. [Shay Ciezki](/wnba/shay-ciezki/) scored 24 with 6 assists, then 14 in a loss at Townsville, and she is -31 on a 4-6 Adelaide team. [Maddy Westbeld](/wnba/maddy-westbeld/) was 21 and 7, then 12 and 9. That is a steady week, not a leap. [Stephanie Talbot](/wnba/stephanie-talbot/) is 1-of-11 from three in six games. For a wing trying to stick, that is the number that hurts, and 14 points on Dec. 5 does not erase it. [Nyadiew Puoch](/wnba/nyadiew-puoch/) scored 13 in Canberra's 45-point loss and was not in the Dec. 6 box score. She is -61 for the season. Nothing in Round 8 moves that. [Alex Wilson](/wnba/alex-wilson/) played 25:29 with 8 points and 5 assists in Sydney's win at Perth. She has three games. That is a sighting, not a stock move.
+
+[Georgia Amoore](/wnba/georgia-amoore/) is the injury note, not the week. Her season is still the point guard job, 17.9 points and 7.7 assists. [AAP](https://aapnews.aap.com.au/news/bendigo-pummel-perth-to-continue-wnbl-resurgence) reported she got up hobbling after the first play on Dec. 8, sat the second half, and was back on the bench in the third quarter with ice on her calf. Perth coach Ryan Petrik said she would be sent for scans. The [Lynx report](https://perthlynx.wnbl.com.au/news/lynx-go-down-to-bendigo-as-spirit-extend-winning-streak-to-four) calls it a lower-leg injury, with ice at halftime. The box score is 2 points, both free throws, on 0-of-7 in 17:38. Her better Round 8 line is Dec. 4: 14 points and 6 assists, in the Sydney loss. Perth came in 7-1 and lost both games that round.
 
 The 2026 WNBA averages in this section are the regular-season lines on each player page. That season is over.
 

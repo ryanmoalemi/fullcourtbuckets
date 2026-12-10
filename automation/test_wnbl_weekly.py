@@ -79,9 +79,11 @@ class RenderTests(unittest.TestCase):
         self.assertIn('update_line: "Through Round 8."', text)
         self.assertIn('All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through Round 8.', text)
         lead = text.split('## The 15', 1)[0]
-        self.assertIn('Georgia Amoore scored 33 points on Dec. 8', lead)
+        self.assertIn('Isobel Borlase put up 33 against Perth', lead)
+        self.assertIn('hero_alt: "Isobel Borlase', text)
+        self.assertNotIn('Georgia Amoore', lead)
         self.assertNotIn('The table is', text)
-        self.assertNotIn("Bendigo's win", lead)
+        self.assertNotIn('injur', lead.lower())
         self.assertNotIn('in the notes', text)
         self.assertIn('| Player | WNBL team | 2026 WNBA team | G | MPG | PPG | Tag | Round 8 game |', text)
         self.assertIn('Roster bubble', text)
