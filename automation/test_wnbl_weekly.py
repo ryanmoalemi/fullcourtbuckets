@@ -79,7 +79,7 @@ class RenderTests(unittest.TestCase):
         self.assertIn('update_line: "Through Round 8."', text)
         self.assertIn('All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through Round 8.', text)
         lead = text.split('## The 15', 1)[0]
-        self.assertIn('Isobel Borlase put up 33 against Perth', lead)
+        self.assertIn('[Isobel Borlase](/wnba/isobel-borlase/) put up 33 against Perth', lead)
         self.assertIn('hero_alt: "Isobel Borlase', text)
         self.assertNotIn('Georgia Amoore', lead)
         self.assertNotIn('The table is', text)

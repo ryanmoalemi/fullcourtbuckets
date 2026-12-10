@@ -64,7 +64,9 @@ Hard gate for every article and every auto-generated page, before publish. `revi
 
 (d) No sentence refers to a table, chart, or section the reader cannot see from where it sits. Do not write "the table", "the chart", "below", or "above" for a page element that is not already on screen. A stat can still sit "above her average."
 
-`opening_check` is `{hook, hook_test, photo_match, unseen_refs, lead_candidates, chosen}`. `automation/test_opening_check.py` fails the publish workflow when a news intro breaks the mechanical parts of (a), (c), or (d), unless that slug has an `opening_override` reason. Generators that write an intro, including `automation/wnbl_weekly.py`, have to satisfy the same gate.
+(e) The first mention of a player, team, or topic that has a Full Court Buckets page links to that page (`/wnba/<slug>/`, `/wnbl/players/<slug>/`, `/wnba/teams/<slug>/`, or the topic's own URL). Link out only for a fact this site does not cover: a box score, an official document, or a primary report. Do not send the name to Basketball-Reference, a league site, or any other site in place of our page.
+
+`opening_check` is `{hook, hook_test, photo_match, unseen_refs, lead_candidates, chosen}`. `automation/test_opening_check.py` fails the publish workflow when a news intro breaks the mechanical parts of (a), (c), or (d), or when a player's first own-name link leaves the site while `/wnba/<slug>/` or `/wnbl/players/<slug>/` exists, unless that slug has an `opening_override` reason. Generators that write an intro, including `automation/wnbl_weekly.py`, have to satisfy the same gate. The weekly lead links the standout to her page on this site.
 
 ## Adding an article
 
@@ -96,7 +98,7 @@ The only source for cards, prices, comps, and notes is `data/reese-cards.json`. 
 
 ## Player pages
 
-Link the first body-text mention of each player in every article to the existing page at `/wnba/<slug>/`, with `target="_blank" rel="noopener"`. Do not link player names to WNBA.com. Do not create a separate `/players/` system. Use the slug already published in `wnba/<slug>/index.html` and `data/wnba/players-index.json`. If that page does not exist, leave the name as plain text. Do not create a new player page for an article mention.
+Link the first body-text mention of each player, team, or topic to the page we already publish: `/wnba/<slug>/`, `/wnbl/players/<slug>/`, `/wnba/teams/<slug>/`, or that topic's own URL. Use `target="_blank" rel="noopener"` on links inside the article body. Do not link a name to WNBA.com, Basketball-Reference, or any other site when our page exists. A box score, an official document, or a primary report can still link out, because those are facts this site does not cover. Do not create a separate `/players/` system. Use the slug already published in `wnba/<slug>/index.html` and `data/wnba/players-index.json`. If that page does not exist, a Basketball-Reference player link is allowed. Do not create a new player page for an article mention.
 
 Player pages show one visible line under the stats, not inside the collapsed "About these numbers" box: "Built by Full Court Buckets from game data we gather and verify ourselves. Profile text and FAQs drafted with AI tools and checked against the stats on this page. Portrait is an AI illustration. How we make Full Court Buckets" (linked to `/how-we-make-full-court-buckets/`). Do not name a stats source in that line. Leave out "Portrait is an AI illustration." when the page has no AI portrait. The player generator adds that line. Do not change the byline text "By Ryan Moalemi".
 

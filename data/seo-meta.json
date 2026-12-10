@@ -278,5 +278,47 @@
   "/wnba/rhyne-howard/": {
     "title": "Rhyne Howard WNBA stats: Atlanta Dream guard and game logs",
     "description": "Rhyne Howard is a guard for the Atlanta Dream. See her WNBA regular-season and playoff stats, plus team history and game logs from 2022 to 2026."
+  },
+  "/national-teams/belgium/": {
+    "title": "Belgium women's national team: Belgian Cats and WNBA ties"
+  },
+  "/national-teams/china/": {
+    "title": "China women's national team: Han Xu, Li Yueru, WNBA ties"
+  },
+  "/national-teams/czechia/": {
+    "title": "Czechia women's national team: qualifier standing and USK Praha"
+  },
+  "/national-teams/finland/": {
+    "title": "Finland women's national team: Awak Kuier and EuroBasket 2027"
+  },
+  "/national-teams/france/": {
+    "title": "France women's national team: roster, WNBA players, results"
+  },
+  "/national-teams/germany/": {
+    "title": "Germany women's national team: roster ties and qualifier standing"
+  },
+  "/national-teams/hungary/": {
+    "title": "Hungary women's national team: Dorka Juhasz and the qualifier"
+  },
+  "/national-teams/italy/": {
+    "title": "Italy women's national team: qualifier standing and WNBA ties"
+  },
+  "/national-teams/netherlands/": {
+    "title": "Netherlands women's national team: Emese Hof and the qualifier"
+  },
+  "/national-teams/serbia/": {
+    "title": "Serbia women's national team: WNBA ties and qualifier standing"
+  },
+  "/national-teams/slovenia/": {
+    "title": "Slovenia women's national team: Jessica Shepard and the qualifier"
+  },
+  "/national-teams/spain/": {
+    "title": "Spain women's national team: FIBA rank and WNBA players"
+  },
+  "/national-teams/usa/": {
+    "title": "USA women's national team: FIBA rank and overseas tracker"
+  },
+  "/overseas/euroleague-women/": {
+    "title": "EuroLeague Women 2026-27: how to watch, standings, WNBA players"
   }
 }

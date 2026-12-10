@@ -36,7 +36,7 @@ sortable_tables: true
 mobile_sort: true
 ---
 
-Isobel Borlase put up 33 against Perth, 11-of-19 with 8 rebounds and 6 assists, and Bendigo won 96-82.
+[Isobel Borlase](/wnba/isobel-borlase/) put up 33 against Perth, 11-of-19 with 8 rebounds and 6 assists, and Bendigo won 96-82.
 
 ## The 15 from the 2026 WNBA
 

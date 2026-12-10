@@ -2,6 +2,7 @@
 import unittest
 from pathlib import Path
 
+import own_name_links
 import opening_check
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,6 +35,29 @@ class OpeningCheckTests(unittest.TestCase):
     def test_published_news_openings(self):
         failures = opening_check.audit_news(ROOT)
         self.assertEqual(failures, [], 'news openings:\n' + '\n'.join(failures))
+
+    def test_own_name_link_stays_on_our_page(self):
+        sample = (
+            '<article><p><a href="https://www.basketball-reference.com/wnba/players/b/borlais01w.html">'
+            'Isobel Borlase</a> scored.</p></article>'
+        )
+        paths = {'isobel borlase': '/wnba/isobel-borlase/'}
+        problems = own_name_links.audit_html(sample, paths, '/news/example/')
+        self.assertEqual(len(problems), 1)
+        self.assertIn('/wnba/isobel-borlase/', problems[0])
+        fixed = own_name_links.retarget_html(sample, paths)
+        self.assertIn('href="/wnba/isobel-borlase/"', fixed)
+        self.assertEqual(own_name_links.audit_html(fixed, paths, '/news/example/'), [])
+        source = (
+            '<article><p><a href="https://www.wnbl.com.au/game?id=1">33 pts vs Perth</a> '
+            'by Isobel Borlase.</p></article>'
+        )
+        self.assertEqual(own_name_links.audit_html(source, paths, '/news/example/'), [])
+        self.assertIn('wnbl.com.au', own_name_links.retarget_html(source, paths))
+
+    def test_published_name_links_stay_internal(self):
+        failures = own_name_links.audit_news(ROOT)
+        self.assertEqual(failures, [], 'external name links:\n' + '\n'.join(failures))
 
     def test_international_openings(self):
         failures = []

@@ -32,13 +32,33 @@ URL_RE = re.compile(
 class PlayerLinkTests(unittest.TestCase):
     def test_first_plain_mention_is_linked_once(self):
         html = '<p>Gabby Williams scored. Gabby Williams scored again.</p>'
-        out = bref_player_links.link_html(html, PLAYERS)
+        out = bref_player_links.link_html(html, PLAYERS, own_pages={})
         self.assertEqual(out.count(GABBY), 1)
         self.assertTrue(out.startswith(
             f'<p><a class="inline-link" href="{GABBY}" target="_blank" rel="noopener">Gabby Williams</a> scored.'
         ))
-        self.assertEqual(bref_player_links.link_html(out, PLAYERS), out)
+        self.assertEqual(bref_player_links.link_html(out, PLAYERS, own_pages={}), out)
         self.assertNotIn('\u2014', out)
+
+    def test_own_page_is_used_instead_of_basketball_reference(self):
+        own = {'gabby williams': '/wnba/gabby-williams/'}
+        html = '<p>Gabby Williams scored. Gabby Williams scored again.</p>'
+        out = bref_player_links.link_html(html, PLAYERS, own_pages=own)
+        self.assertIn('href="/wnba/gabby-williams/"', out)
+        self.assertNotIn('basketball-reference.com', out)
+        self.assertEqual(out.count('/wnba/gabby-williams/'), 1)
+        self.assertEqual(bref_player_links.link_html(out, PLAYERS, own_pages=own), out)
+
+    def test_existing_reference_name_link_moves_to_our_page(self):
+        own = {'gabby williams': '/wnba/gabby-williams/'}
+        html = (
+            f'<p><a class="inline-link" href="{GABBY}" target="_blank" rel="noopener">'
+            'Gabby Williams</a> scored.</p>'
+        )
+        out = bref_player_links.link_html(html, PLAYERS, own_pages=own)
+        self.assertIn('href="/wnba/gabby-williams/"', out)
+        self.assertNotIn(GABBY, out)
+        self.assertEqual(bref_player_links.link_html(out, PLAYERS, own_pages=own), out)
 
     def test_headings_tables_existing_links_and_asides_are_skipped(self):
         html = (
@@ -48,7 +68,7 @@ class PlayerLinkTests(unittest.TestCase):
             '<p><a class="inline-link" href="/wnba/gabby-williams/">Gabby Williams</a> scored. '
             'Gabby Williams added a steal.</p>'
         )
-        out = bref_player_links.link_html(html, PLAYERS)
+        out = bref_player_links.link_html(html, PLAYERS, own_pages={})
         self.assertIn('<h2>Gabby Williams</h2>', out)
         self.assertIn('<td>Gabby Williams</td>', out)
         self.assertIn('<aside class="article-end"><p>Gabby Williams</p></aside>', out)
@@ -62,7 +82,7 @@ class PlayerLinkTests(unittest.TestCase):
 
     def test_unknown_names_and_urls_are_not_invented(self):
         html = '<p>Gabby Williams and Not A Real Person. Courtney Williams too.</p>'
-        out = bref_player_links.link_html(html, PLAYERS)
+        out = bref_player_links.link_html(html, PLAYERS, own_pages={})
         self.assertIn('Not A Real Person', out)
         self.assertNotIn('Not A Real Person</a>', out)
         self.assertIn(GABBY, out)
@@ -73,7 +93,7 @@ class PlayerLinkTests(unittest.TestCase):
 
     def test_apostrophe_entity_and_possessive(self):
         html = "<p>A&#x27;ja Wilson's line, then A'ja Wilson again.</p>"
-        out = bref_player_links.link_html(html, PLAYERS)
+        out = bref_player_links.link_html(html, PLAYERS, own_pages={})
         self.assertEqual(out.count(AJA), 1)
         self.assertIn("A&#x27;ja Wilson</a>'s", out)
         self.assertIn("then A'ja Wilson again.", out)
@@ -83,7 +103,7 @@ class PlayerLinkTests(unittest.TestCase):
             '<p>Gabby Williams outside.</p>'
             '<article class="article"><p>Gabby Williams inside.</p></article>'
         )
-        out = bref_player_links.link_document(html, PLAYERS)
+        out = bref_player_links.link_document(html, PLAYERS, own_pages={})
         self.assertIn('<p>Gabby Williams outside.</p>', out)
         self.assertEqual(out.count(GABBY), 1)
 
