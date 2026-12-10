@@ -8,11 +8,11 @@
     "photo_match": true,
     "unseen_refs": true,
     "lead_candidates": [
-      "Chase Center hosted the Game 2 anthem, matching the arena photo",
-      "Alanis Morissette sang it, next sentence",
-      "Too $hort on the pregame drum"
+      "Alanis Morissette sang the Game 2 national anthem",
+      "Too $hort on the pregame drum",
+      "Goapele sang before Game 1"
     ],
-    "chosen": "Chase Center"
+    "chosen": "Alanis Morissette"
   },
   "scorecard": {
     "overall": 8,
