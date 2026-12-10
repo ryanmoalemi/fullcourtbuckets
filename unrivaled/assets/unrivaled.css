@@ -40,10 +40,20 @@
 .unr-lead-photo{margin:18px 0 0}
 .unr-lead-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid #e2ddd6;background:#0c091e}
 .unr-lead-photo figcaption{margin:6px 0 0;font-size:12px;line-height:1.4;color:#5a554e}
+.unr-jump{margin:12px 0 0;font-size:14px}
+.unr-jump a{font-weight:700;margin-right:4px}
+.unr-coach{margin:0 0 8px;font-size:13px;color:#5a554e}
+.unr-club-photo{margin:0 0 8px}
+.unr-club-photo img{display:block;width:100%;height:220px;object-fit:cover;object-position:center 12%;border-radius:6px}
+.unr-club-photo figcaption{margin:4px 0 0;font-size:11px;line-height:1.35;color:#5a554e}
+.unr-signings{display:grid;grid-template-columns:minmax(140px,200px) minmax(0,1fr);gap:16px;align-items:start}
+.unr-signings .unr-club-photo img{height:auto;object-fit:contain}
 @media(max-width:700px){
   .unr-hero h1{font-size:32px}
   .unr-filters select{min-width:0;width:100%}
   .unr-filters label{flex:1 1 100%}
+  .unr-signings{grid-template-columns:1fr}
+  .unr-signings .unr-club-photo img{max-width:240px}
 }
 .unr-table th,.unr-table td{text-align:left}
 .unr-table caption{text-align:left}

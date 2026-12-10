@@ -8,7 +8,7 @@ the CC0 downloads in /unrivaled/data/, the main menu on every page, both
 sitemaps and the search index.
 
 House rules this file enforces:
-- Every game line reads "TV: X. Streaming: Y." TV is "not yet announced" until an
+- Every game line reads "TV: X. Streaming: Y." TV is "not announced yet" until an
   official league or broadcaster release names a channel for that game.
 - No em dashes anywhere in the output.
 - No ticket affiliate links and no betting content.
@@ -50,17 +50,36 @@ CC0 = 'https://creativecommons.org/publicdomain/zero/1.0/'
 CORRECTIONS = 'hello@fullcourtbuckets.com'
 ET = ZoneInfo('America/New_York')
 CLUB_ORDER = ('Breeze', 'Hive', 'Laces', 'Lunar Owls', 'Mist', 'Phantom', 'Rose', 'Vinyl')
-TV_UNANNOUNCED = 'not yet announced'
+TV_UNANNOUNCED = 'not announced yet'
 NUMBER_WORDS = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight', 9: 'Nine', 10: 'Ten'}
 ROSTER_RELEASE = 'https://www.unrivaled.basketball/news/unrivaled-announces-2027-club-rosters-j51bz0hxvcux'
 MATCHUPS_RELEASE = 'https://www.unrivaled.basketball/news/unrivaled-reveals-season-three-matchups-and-clubs-competing-in-tour-stops-ftugcxnvnpa7'
 OFFICIAL_SITE = 'https://www.unrivaled.basketball/'
 TICKETS_OFFICIAL = 'https://www.unrivaled.basketball/schedule'
+LAUNCH_RELEASE = 'https://www.unrivaled.basketball/news/unrivaled-announces-rosters-and-coaches-for-all-six-clubs-and-releases-schedule-for-inaugural-2025-season-5a17djrnlu12'
+CBS_RULES = 'https://www.cbssports.com/wnba/news/what-are-the-rules-of-the-new-unrivaled-basketball-league-how-the-3-on-3-games-will-work/'
+ARENA_PAGE = 'https://www.unrivaled.basketball/arena'
+PLAYOFFS_2026 = 'https://www.unrivaled.basketball/playoffs/2026'
+PLAYOFF_PREVIEW_2026 = 'https://www.unrivaled.basketball/news/win-or-go-home-breaking-down-the-2026-unrivaled-playoffs-36j35xxr0q51'
+TNT_2026 = 'https://www.unrivaled.basketball/news/unrivaled-tnt-sports-announce-schedule-for-2026-season-fourth-night-expansion-on-tnt-sports-networks-bpn6m5geqrzf'
+BR_DEC8 = 'https://bleacherreport.com/articles/25541053-unrivaled-and-tnt-sports-announce-2027-regular-season-schedule'
+CC_BY_SA = 'https://creativecommons.org/licenses/by-sa/4.0/'
+COACHES = {
+    'Breeze': 'Jarell Christian',
+    'Hive': 'Barb Turner',
+    'Laces': 'Andrew Wade',
+    'Lunar Owls': 'Pokey Chatman',
+    'Mist': "Zach O'Brien",
+    'Phantom': 'Roneeka Hodges',
+    'Rose': 'Nola Henry',
+    'Vinyl': 'Teresa Weatherspoon',
+}
 
-# Hero images are drawn by automation/unrivaled_heroes.py from the league's own SVG shield.
+# Hero images: the hub uses a photographed player. The other two pages stay line art
+# from automation/unrivaled_heroes.py.
 HERO_DIR = 'images/unrivaled'
 HEROES = {
-    HUB: ('hub', 'The Unrivaled Basketball shield logo, a crown above a shield with a U and basketball seams, beside a line drawing of a half court'),
+    HUB: ('hub', 'Chelsea Gray in a USA jersey. She plays for Rose in Unrivaled 2027.'),
     SCHEDULE: ('schedule', 'The Unrivaled Basketball shield logo beside a grid of 56 squares, one for each Season 3 game, with the six games that have a confirmed TV channel filled in'),
     ABSENCES: ('who-is-not-playing', 'The Unrivaled Basketball shield logo lit by a spotlight above a row of 12 empty circles, one for each notable WNBA player who is not playing in Season 3'),
 }
@@ -296,147 +315,12 @@ def dataset_ld(name: str, description: str, route: str, files: list[str], update
     }
 
 
-# ----------------------------------------------------------------- hub
-
-def hub_part(root: Path, schedule: dict, absences: dict, roster: list[dict]) -> dict:
-    updated = schedule['checked']
-    link = Linker(root, roster_slugs(roster))
-    games = schedule['games']
-    opening = [g for g in games if g['date'] == '2027-01-08']
-    title = page_title('Unrivaled 2027: rosters, schedule and TV')
-    description = page_desc(
-        'Unrivaled Season 3 tips off Jan. 8, 2027: all 48 players by club, the 56-game schedule with TV and '
-        'streaming, who is not playing, and CSV and calendar files.'
-    )
-    trail = [('Home', '/'), ('Unrivaled', HUB)]
-    opening_rows = ''.join(
-        f'<li><b>{esc(g["club_a"])} vs. {esc(g["club_b"])}</b>, {esc(tip_text(g))} ({esc(g["tip_pt"])} PT), '
-        f'{esc(g["arena"])}, {esc(g["city"])}. <span class="unr-watch">{esc(watch_line(g))}</span></li>'
-        for g in opening
-    )
-    clubs = club_players(roster)
-    club_html = []
-    for club in CLUB_ORDER:
-        items = ''.join(
-            f'<li>{link(row["player"])}<span>{esc(row["wnba_team_2026"])}</span></li>'
-            for row in clubs.get(club, [])
-        )
-        club_html.append(f'<section class="unr-club" id="club-{esc(club.lower().replace(" ", "-"))}"><h3>{esc(club)}</h3><ul>{items}</ul></section>')
-    pool = ', '.join(link(name) for name in absences['pool'])
-    tour = []
-    seen = set()
-    for g in games:
-        if g['tour_stop'] and (g['date'], g['arena']) not in seen:
-            seen.add((g['date'], g['arena']))
-            clubs_here = sorted({x for h in games if h['date'] == g['date'] and h['arena'] == g['arena'] for x in (h['club_a'], h['club_b'])})
-            tour.append(
-                f'<tr><th scope="row">{esc(short_day(g["date"]))}</th><td>{esc(g["city_label"])}</td>'
-                f'<td>{esc(g["arena"])}, {esc(g["city"])}</td><td>{esc(", ".join(clubs_here))}</td>'
-                f'<td>{esc(watch_line(g))}</td>'
-                f'<td>{ext(g["tv_source"] or schedule["schedule_source"], "Unrivaled")}</td></tr>'
-            )
-    tour_table = (
-        '<div class="table-scroll" role="region" aria-label="Season 3 tour stops" tabindex="0"><table class="unr-table">'
-        '<caption>Season 3 tour stops. Every other regular-season game is at Sephora Arena in Miami.</caption>'
-        '<thead><tr><th scope="col">Date</th><th scope="col">Stop</th><th scope="col">Arena</th><th scope="col">Clubs</th>'
-        '<th scope="col">Where to watch</th><th scope="col">Source</th></tr></thead><tbody>' + ''.join(tour) + '</tbody></table></div>'
-    )
-    out_names = [r['player'] for r in absences['rows'] if r['slug'] != 'brittney-griner'][:4]
-    countdown = (
-        '<p class="unr-countdown" id="unr-countdown" data-start="2027-01-09T00:00:00Z" hidden></p>'
-        '<script>(function(){var el=document.getElementById("unr-countdown");if(!el)return;'
-        'var start=new Date(el.getAttribute("data-start"));var now=new Date();var ms=start-now;'
-        'if(ms<=0)return;var days=Math.ceil(ms/86400000);'
-        'el.textContent=days===1?"Tips off in 1 day":"Tips off in "+days+" days";el.hidden=false;})();</script>'
-    )
-    body = (
-        crumbs(trail)
-        + '<div class="unr-hero">'
-        + '<h1>Unrivaled Season 3 (2027): rosters, schedule and who is out</h1>'
-        + byline(updated)
-        + '<p class="lede">Unrivaled\'s third season tips off Fri., Jan. 8, 2027, with doubleheaders in Boston and Los Angeles. '
-        + 'Eight clubs of six players each play 14 games, 56 in all, and the regular season ends March 5 in Miami. '
-        + 'The league has not posted playoff dates yet.</p>'
-        + '</div>'
-        + hero_figure(HUB)
-        + '<section class="unr-opening" id="opening-night"><h2>Opening night: Fri., Jan. 8, 2027</h2>'
-        + countdown
-        + f'<ul>{opening_rows}</ul>'
-        + f'<p><a href="{SCHEDULE}">See all 56 games with TV and streaming</a></p></section>'
-        + '<section class="section" id="pages"><h2>Season 3 pages</h2><ul class="unr-cards">'
-        + f'<li><a href="{SCHEDULE}">Schedule, TV and streaming</a><p>Every game with the tip time in ET and PT, the arena, and a TV and streaming line. Filter by club or WNBA team, or add it to your calendar.</p></li>'
-        + f'<li><a href="{ABSENCES}">Who is not playing</a><p>Caitlin Clark, A\'ja Wilson, Angel Reese and nine more, with each status sourced and dated.</p></li>'
-        + f'<li><a href="{ROSTER_ARTICLE}">Rosters by WNBA team</a><p>Wings and Tempo each send six players. All 48 players, arenas and matchups, with three CSV files.</p></li>'
-        + '</ul></section>'
-        + '<section class="section" id="clubs"><h2>The eight clubs and their 48 players</h2>'
-        + f'<p>Rosters as announced by Unrivaled on Nov. 4, 2026, with each player\'s 2026 WNBA team. Player pool, assigned to clubs only as needed: {pool}.</p>'
-        + '<div class="unr-clubs">' + ''.join(club_html) + '</div></section>'
-        + '<section class="section" id="tour-stops"><h2>Eight tour stops</h2>' + tour_table + '</section>'
-        + '<section class="section" id="key-dates"><h2>Key dates</h2><div class="table-scroll" role="region" aria-label="Key dates" tabindex="0"><table class="unr-table">'
-        + '<caption>Season 3 calendar from Unrivaled releases and the official schedule page.</caption>'
-        + '<thead><tr><th scope="col">Date</th><th scope="col">What happens</th><th scope="col">Source</th></tr></thead><tbody>'
-        + f'<tr><th scope="row">Fri., Jan. 8</th><td>Opening night: Boston (TD Garden) and Los Angeles (Intuit Dome), four games</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
-        + f'<tr><th scope="row">Tue., Jan. 19</th><td>First game in Miami; Mist Season 2 championship banner raised</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
-        + f'<tr><th scope="row">Feb. 16 to 22</th><td>Regular-season games pause for the 1-on-1 tournament</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
-        + f'<tr><th scope="row">Feb. 18 to 20</th><td>1-on-1 tournament, Sephora Arena (Round 1 Feb. 18, 7:00 PM ET; Round 2 and quarterfinals Feb. 19, 7:30 PM ET; semifinals and final Feb. 20, 6:00 PM ET). Bracket not announced.</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
-        + f'<tr><th scope="row">Fri., March 5</th><td>Regular-season finale in Miami ("305 Day"): four games in two sessions, matchup times set closer to the night</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
-        + '<tr><th scope="row">To be announced</th><td>Playoff dates, venue and championship date. The championship prize pool is $600,000.</td>'
-        + f'<td>{ext(ROSTER_RELEASE, "Unrivaled, Nov. 4")}</td></tr>'
-        + '</tbody></table></div></section>'
-        + '<section class="section" id="where-to-watch"><h2>Where to watch Unrivaled in 2027</h2>'
-        + '<p>The Boston, Los Angeles and Detroit games are simulcast on TNT, truTV and HBO Max, according to Unrivaled\'s tour-stop releases. '
-        + 'For those games: TV: TNT and truTV (simulcast). Streaming: HBO Max.</p>'
-        + '<p>For every other date, the official schedule page shows an HBO Max streaming mark and still lists the TV channel as to be determined. '
-        + 'We write those games as TV: not yet announced. Streaming: HBO Max. We will add each channel when the league or the network announces it.</p>'
-        + f'<p><a href="{SCHEDULE}#watch">Game-by-game TV and streaming</a> · <a href="/wnba/where-to-watch/">Where to watch WNBA games</a></p></section>'
-        + '<section class="section" id="not-playing"><h2>Notable players not in Season 3</h2>'
-        + f'<p>{", ".join(link(n) for n in out_names[:3])} and {link(out_names[3])} are not on a 2027 club roster or in the player pool. '
-        + f'<a href="{ABSENCES}">See all 12 players we track, with sources</a>.</p></section>'
-        + '<section class="section" id="related"><h2>More offseason coverage</h2><ul class="unr-cards">'
-        + '<li><a href="/news/wnba-2027-offseason-fiba-exposure/">2027 offseason and FIBA exposure</a><p>Where WNBA players are this winter and who has national-team duty in June and July.</p></li>'
-        + '<li><a href="/wnbl/">2026-27 WNBL</a><p>Stats for the WNBA players in Australia this season.</p></li>'
-        + '<li><a href="/wnba/viewership-attendance/">WNBA viewership and attendance</a><p>Our tracker of WNBA audiences and crowds.</p></li>'
-        + '</ul></section>'
-        + downloads_block()
-        + '<section class="section" id="sources"><h2>Sources and notes</h2><ul class="unr-sources">'
-        + f'<li>Rosters and prize pool: {ext(ROSTER_RELEASE, "Unrivaled 2027 club rosters release, Nov. 4, 2026")}.</li>'
-        + f'<li>Player pool: {ext(absences["pool_source"], "Unrivaled player pool release, Nov. 4, 2026")}.</li>'
-        + f'<li>Matchups and tour-stop clubs: {ext(MATCHUPS_RELEASE, "Unrivaled release, Nov. 6, 2026")}.</li>'
-        + f'<li>Dates, tip times and streaming marks: {ext(schedule["schedule_source"], "unrivaled.basketball/schedule")}, checked {esc(day_label(updated, weekday=False))}.</li>'
-        + '<li>Tickets: use the official links on the Unrivaled schedule page. Full Court Buckets does not use ticket affiliate links.</li>'
-        + f'<li>Data through {esc(day_label(updated, weekday=False))}. FCB gathers and verifies its own data.</li>'
-        + '</ul></section>'
-        + how_made()
-    )
-    graph = {
-        '@context': 'https://schema.org',
-        '@graph': [
-            {'@type': 'CollectionPage', 'name': title, 'url': BASE + HUB, 'description': description, 'dateModified': updated,
-             'about': {'@type': 'SportsOrganization', 'name': 'Unrivaled', 'url': OFFICIAL_SITE}},
-            breadcrumb_ld(trail),
-            dataset_ld('Unrivaled Season 3 (2027) schedule and player status', description, HUB,
-                       [SCHEDULE_CSV, SCHEDULE_ICS, ABSENCES_CSV], updated),
-        ],
-    }
-    return {'title': title, 'description': description, 'route': HUB, 'body': body, 'graph': graph}
-
-
-# ----------------------------------------------------------------- schedule
-
-def schedule_part(root: Path, schedule: dict, roster: list[dict]) -> dict:
-    updated = schedule['checked']
-    link = Linker(root, roster_slugs(roster))
-    games = schedule['games']
+def schedule_table(games: list[dict], roster: list[dict]) -> str:
+    """Filterable 56-game table. Same markup on the hub and the schedule page."""
     teams_by_club = wnba_teams_by_club(roster)
     all_teams = sorted({row['wnba_team_2026'] for row in roster})
-    title = page_title('Unrivaled TV schedule 2027: every game')
-    description = page_desc(
-        'All 56 Unrivaled Season 3 games with tip times in ET and PT, arenas, and TV and streaming per game. '
-        'Filter by club or WNBA team, or add it to your calendar.'
-    )
-    trail = [('Home', '/'), ('Unrivaled', HUB), ('Schedule', SCHEDULE)]
     rows = []
-    for i, g in enumerate(games, start=1):
+    for g in games:
         teams = sorted(teams_by_club.get(g['club_a'], set()) | teams_by_club.get(g['club_b'], set()))
         tags = []
         if g['tour_stop']:
@@ -460,7 +344,7 @@ def schedule_part(root: Path, schedule: dict, roster: list[dict]) -> dict:
         )
     club_opts = ''.join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in CLUB_ORDER)
     team_opts = ''.join(f'<option value="{esc(t)}">{esc(t)}</option>' for t in all_teams)
-    table = (
+    return (
         '<form class="unr-filters" id="unr-filters" aria-label="Filter the schedule">'
         f'<label>Club<select id="unr-club"><option value="">All eight clubs</option>{club_opts}</select></label>'
         f'<label>WNBA team<select id="unr-team"><option value="">All WNBA teams</option>{team_opts}</select></label>'
@@ -478,6 +362,262 @@ def schedule_part(root: Path, schedule: dict, roster: list[dict]) -> dict:
         'r.hidden=!ok;if(ok)shown++;});n.textContent=shown===rows.length?"Showing all "+shown+" games.":"Showing "+shown+" of "+rows.length+" games.";}'
         'c.addEventListener("change",f);t.addEventListener("change",f);})();</script>'
     )
+
+
+# ----------------------------------------------------------------- hub
+
+def hub_part(root: Path, schedule: dict, absences: dict, roster: list[dict]) -> dict:
+    updated = schedule['checked']
+    link = Linker(root, roster_slugs(roster))
+    games = schedule['games']
+    opening = [g for g in games if g['date'] == '2027-01-08']
+    title = page_title('Unrivaled 2027 TV schedule, start date, rosters')
+    description = page_desc(
+        'When does Unrivaled start in 2027? Jan. 8. The regular season ends March 5, and playoff dates are '
+        'not announced yet. TV times in ET and PT, plus every roster.'
+    )
+    trail = [('Home', '/'), ('Unrivaled', HUB)]
+    opening_rows = ''.join(
+        f'<li><b>{esc(g["club_a"])} vs. {esc(g["club_b"])}</b>, {esc(tip_text(g))} ({esc(g["tip_pt"])} PT), '
+        f'{esc(g["arena"])}, {esc(g["city"])}. <span class="unr-watch">{esc(watch_line(g))}</span></li>'
+        for g in opening
+    )
+    countdown = (
+        '<p class="unr-countdown" id="unr-countdown" data-start="2027-01-09T00:00:00Z" hidden></p>'
+        '<script>(function(){var el=document.getElementById("unr-countdown");if(!el)return;'
+        'var start=new Date(el.getAttribute("data-start"));var now=new Date();var ms=start-now;'
+        'if(ms<=0)return;var days=Math.ceil(ms/86400000);'
+        'el.textContent=days===1?"Tips off in 1 day":"Tips off in "+days+" days";el.hidden=false;})();</script>'
+    )
+    # Sabrina is linked here, before the roster cards, so the cards keep the one link for each rostered player.
+    sabrina = link('Sabrina Ionescu')
+    watch = (
+        '<section class="section" id="watch"><div class="unr-answer">'
+        '<h2>How to watch, and when it starts</h2>'
+        + countdown
+        + '<p>The regular season starts Friday, Jan. 8, 2027, and ends Friday, March 5 at Sephora Arena in Miami. '
+        + 'Playoff dates, the playoff venue and the championship date are not announced yet.</p>'
+        + '<p>Every date on the official schedule has an HBO Max mark. A Standard or Premium subscription is required. '
+        + 'TNT and truTV simulcast the Jan. 8 games in Boston and Los Angeles and the Jan. 11 games in Detroit, along with HBO Max. '
+        + f'For every other game, the TV channel is {TV_UNANNOUNCED}. The schedule page still says TV TBD there.</p>'
+        + f'<p>On Dec. 8, 2026, {ext(BR_DEC8, "Bleacher Report")} wrote that Unrivaled and TNT Sports had set coverage on TNT, truTV and HBO Max, '
+        + 'including the Feb. 20 1-on-1 semifinals and final. We have not found a league or TNT Sports release that names a channel for each of those games, '
+        + f'so they stay {TV_UNANNOUNCED} here until the schedule or a release does.</p>'
+        + f'<p>{sabrina} is not on a 2027 club roster or in the player pool. Sonia Citron is. She plays for the Hive.</p>'
+        + f'<ul>{opening_rows}</ul>'
+        + '<p><a href="#schedule">Full 56-game schedule, with ET and PT</a></p>'
+        + '</div></section>'
+    )
+    photos = {
+        'Hive': (
+            '/images/unrivaled/players/sonia-citron.webp',
+            'Sonia Citron of the Washington Mystics, on the Hive for Unrivaled 2027',
+            'John McClellan',
+            'https://commons.wikimedia.org/wiki/File:Sonia_Citron.jpg',
+        ),
+        'Mist': (
+            '/images/unrivaled/players/breanna-stewart.webp',
+            'Breanna Stewart shooting for the United States. She plays for Mist in Unrivaled 2027',
+            'Zafer',
+            'https://commons.wikimedia.org/wiki/File:Breanna_Stewart_10_United_States_20260913_(1).JPG',
+        ),
+    }
+    clubs = club_players(roster)
+    club_html = []
+    for club in CLUB_ORDER:
+        items = ''.join(
+            f'<li>{link(row["player"])}<span>{esc(row["wnba_team_2026"])}</span></li>'
+            for row in clubs.get(club, [])
+        )
+        photo = ''
+        if club in photos:
+            src, alt, author, page = photos[club]
+            photo = (
+                '<figure class="unr-club-photo">'
+                f'<img src="{src}" alt="{esc(alt)}" width="800" height="1000" loading="lazy" decoding="async">'
+                f'<figcaption>{photo_credit(author, page)}</figcaption></figure>'
+            )
+        club_html.append(
+            f'<section class="unr-club" id="club-{esc(club.lower().replace(" ", "-"))}">'
+            f'<h3>{esc(club)}</h3>'
+            f'<p class="unr-coach">Coach: {esc(COACHES[club])}</p>'
+            f'{photo}<ul>{items}</ul></section>'
+        )
+    pool = ', '.join(link(name) for name in absences['pool'])
+    tour = []
+    seen = set()
+    for g in games:
+        if g['tour_stop'] and (g['date'], g['arena']) not in seen:
+            seen.add((g['date'], g['arena']))
+            clubs_here = sorted({x for h in games if h['date'] == g['date'] and h['arena'] == g['arena'] for x in (h['club_a'], h['club_b'])})
+            tour.append(
+                f'<tr><th scope="row">{esc(short_day(g["date"]))}</th><td>{esc(g["city_label"])}</td>'
+                f'<td>{esc(g["arena"])}, {esc(g["city"])}</td><td>{esc(", ".join(clubs_here))}</td>'
+                f'<td>{esc(watch_line(g))}</td>'
+                f'<td>{ext(g["tv_source"] or schedule["schedule_source"], "Unrivaled")}</td></tr>'
+            )
+    tour_table = (
+        '<div class="table-scroll" role="region" aria-label="Season 3 tour stops" tabindex="0"><table class="unr-table">'
+        '<caption>Season 3 tour stops. Every other regular-season game is at Sephora Arena in Miami.</caption>'
+        '<thead><tr><th scope="col">Date</th><th scope="col">Stop</th><th scope="col">Arena</th><th scope="col">Clubs</th>'
+        '<th scope="col">Where to watch</th><th scope="col">Source</th></tr></thead><tbody>' + ''.join(tour) + '</tbody></table></div>'
+    )
+    out_names = [r['player'] for r in absences['rows'] if r['slug'] != 'brittney-griner'][:4]
+    miles_credit = photo_credit('John McClellan', 'https://commons.wikimedia.org/wiki/File:Olivia_Miles_Lynx.jpg')
+    body = (
+        crumbs(trail)
+        + '<div class="unr-hero">'
+        + '<h1>Unrivaled 2027: TV schedule, start date and rosters</h1>'
+        + byline(updated)
+        + '<p class="lede">Unrivaled tips off Friday, Jan. 8, 2027, in Boston and Los Angeles. The regular season ends Friday, March 5 '
+        + 'at Sephora Arena in Miami. Playoff dates are not announced yet. Eight clubs of six players play 14 games each, 56 in all.</p>'
+        + '<p class="unr-jump"><a href="#watch">How to watch</a> · <a href="#clubs">Rosters</a> · '
+        + '<a href="#schedule">Full schedule</a> · <a href="#format">Format and venue</a></p>'
+        + '</div>'
+        + hero_figure(HUB)
+        + watch
+        + '<section class="section" id="clubs"><h2>The eight clubs and their 48 players</h2>'
+        + '<p>Unrivaled named these 48 players on Nov. 4, 2026. Each name sits next to her 2026 WNBA team. '
+        + f'The longer cut, grouped by WNBA team, is in <a href="{ROSTER_ARTICLE}">our roster story</a>.</p>'
+        + '<div class="unr-clubs">' + ''.join(club_html) + '</div>'
+        + f'<p>Player pool, assigned to a club only as needed: {pool}.</p></section>'
+        + '<section class="section" id="schedule"><h2>Full Unrivaled 2027 schedule</h2>'
+        + '<p>Tip times are the ones on the official schedule, in ET and PT. Minneapolis and Houston also show local Central time. '
+        + f'A filterable copy, plus a calendar file, is on the <a href="{SCHEDULE}">schedule page</a>.</p>'
+        + schedule_table(games, roster)
+        + '</section>'
+        + '<section class="section" id="format"><h2>Format, the venue, and what changed</h2>'
+        + '<div class="unr-signings"><figure class="unr-club-photo">'
+        + '<img src="/images/unrivaled/players/olivia-miles.webp" alt="Olivia Miles of the Minnesota Lynx, who headlines the Hive in Unrivaled 2027" '
+        + 'width="800" height="1000" loading="lazy" decoding="async">'
+        + f'<figcaption>{miles_credit}</figcaption></figure><div>'
+        + '<h3>How a game works</h3>'
+        + '<p>Unrivaled is 3-on-3 on a compressed full court, with a basket at each end. The league\'s 2025 launch release described that floor as 70 feet by 50 feet. '
+        + f'{ext(CBS_RULES, "CBS Sports")}, writing up the rules at the launch, said the first three quarters run seven minutes. '
+        + 'The fourth quarter has no game clock. The target is the leading score plus 11, and the first club to reach it wins, so there is no overtime. '
+        + 'The shot clock is 18 seconds. A shooting foul is one free throw, worth two points on a two-point shot and three on a three. '
+        + 'A player fouls out on the sixth foul. Unrivaled has not announced a different rule set for 2027.</p>'
+        + '<h3>Where the games are</h3>'
+        + f'<p>Home nights are at Sephora Arena, 7321 NW 75th St, Medley, Florida. {ext(ARENA_PAGE, "The arena page")} says one ticket covers both games that night. '
+        + 'The other games are tour stops at TD Garden, Intuit Dome, Little Caesars Arena, Chase Center, Barclays Center, Target Center, Toyota Center and Xfinity Mobile Arena.</p>'
+        + '<h3>New and moved for 2027</h3>'
+        + f'<p>The Nov. 4 roster release put Unrivaled newcomer {link("Gabby Williams")}, the 2026 WNBA Finals MVP, at the front of the Laces, '
+        + f'and unanimous Rookie of the Year {link("Olivia Miles")} at the front of the Hive. {link("Sonia Citron")} is on the Hive, the same club as in 2026. '
+        + f'{link("Allisha Gray")}, who was on Mist in 2026, is on Vinyl. All eight clubs from 2026 are back. '
+        + 'The league said half the players are returning to a club they have already played for, and more than 75 percent are on multiyear deals. '
+        + 'The new apparel partner is adidas. The championship prize pool is $600,000. Head coaches are on the roster cards above.</p>'
+        + '</div></div></section>'
+        + '<section class="section" id="tour-stops"><h2>Eight tour stops</h2>' + tour_table + '</section>'
+        + '<section class="section" id="key-dates"><h2>Key dates</h2><div class="table-scroll" role="region" aria-label="Key dates" tabindex="0"><table class="unr-table">'
+        + '<caption>Season 3 calendar from Unrivaled releases and the official schedule page.</caption>'
+        + '<thead><tr><th scope="col">Date</th><th scope="col">What happens</th><th scope="col">Source</th></tr></thead><tbody>'
+        + f'<tr><th scope="row">Fri., Jan. 8</th><td>Opening night: Boston (TD Garden) and Los Angeles (Intuit Dome), four games</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
+        + f'<tr><th scope="row">Tue., Jan. 19</th><td>First game in Miami; Mist Season 2 championship banner raised</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
+        + f'<tr><th scope="row">Feb. 16 to 22</th><td>Regular-season games pause for the 1-on-1 tournament</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
+        + f'<tr><th scope="row">Feb. 18 to 20</th><td>1-on-1 tournament, Sephora Arena (Round 1 Feb. 18, 7:00 PM ET; Round 2 and quarterfinals Feb. 19, 7:30 PM ET; semifinals and final Feb. 20, 6:00 PM ET). The bracket is not announced yet.</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
+        + f'<tr><th scope="row">Fri., March 5</th><td>Regular-season finale in Miami ("305 Day"): four games in two sessions, matchup times set closer to the night</td><td>{ext(schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
+        + '<tr><th scope="row">Not announced yet</th><td>Playoff dates, venue and championship date. The championship prize pool is $600,000.</td>'
+        + f'<td>{ext(ROSTER_RELEASE, "Unrivaled, Nov. 4")}</td></tr>'
+        + '</tbody></table></div></section>'
+        + '<section class="section" id="not-playing"><h2>Notable players not in Season 3</h2>'
+        + f'<p>{", ".join(link(n) for n in out_names[:3])} and {link(out_names[3])} are not on a 2027 club roster or in the player pool. '
+        + f'<a href="{ABSENCES}">See all 12 players we track, with sources</a>.</p></section>'
+        + '<section class="section" id="earlier"><h2>Earlier seasons</h2>'
+        + f'<p>Season 1 opened Jan. 17, 2025, with six clubs. Rose beat Vinyl 62-54 for the title. Season 2 expanded to eight clubs. '
+        + f'Mist beat Phantom 80-74 in the final. The 2026 playoffs took six of the eight clubs, and the top two seeds had a first-round bye. '
+        + 'Unrivaled has not said whether 2027 will use that bracket. Playoff dates are not announced yet.</p></section>'
+        + '<section class="section" id="pages"><h2>Season 3 pages</h2><ul class="unr-cards">'
+        + f'<li><a href="{SCHEDULE}">Schedule, TV and streaming</a><p>The same 56 games, with a club filter, a WNBA-team filter, and a calendar file.</p></li>'
+        + f'<li><a href="{ABSENCES}">Who is not playing</a><p>Caitlin Clark, A\'ja Wilson, Angel Reese and nine more, with each status sourced and dated.</p></li>'
+        + f'<li><a href="{ROSTER_ARTICLE}">Rosters by WNBA team</a><p>Wings and Tempo each send six players. All 48 players, with the previous-club column and three CSV files.</p></li>'
+        + '</ul></section>'
+        + '<section class="section" id="related"><h2>More offseason coverage</h2><ul class="unr-cards">'
+        + '<li><a href="/news/wnba-2027-offseason-fiba-exposure/">2027 offseason and FIBA exposure</a><p>Where WNBA players are this winter and who has national-team duty in June and July.</p></li>'
+        + '<li><a href="/wnbl/">2026-27 WNBL</a><p>Stats for the WNBA players in Australia this season.</p></li>'
+        + '<li><a href="/wnba/viewership-attendance/">WNBA viewership and attendance</a><p>Our tracker of WNBA audiences and crowds.</p></li>'
+        + '</ul></section>'
+        + downloads_block()
+        + '<section class="section" id="sources"><h2>Sources and notes</h2><ul class="unr-sources">'
+        + f'<li>Rosters, coaches, prize pool, Adidas and the newcomer notes: {ext(ROSTER_RELEASE, "Unrivaled 2027 club rosters release, Nov. 4, 2026")}.</li>'
+        + f'<li>Who was on which club in 2026: <a href="{ROSTER_ARTICLE}">our roster story</a>, from that same release.</li>'
+        + f'<li>Player pool: {ext(absences["pool_source"], "Unrivaled player pool release, Nov. 4, 2026")}.</li>'
+        + f'<li>Matchups and tour-stop clubs: {ext(MATCHUPS_RELEASE, "Unrivaled release, Nov. 6, 2026")}.</li>'
+        + f'<li>Dates, tip times and the HBO Max mark: {ext(schedule["schedule_source"], "unrivaled.basketball/schedule")}, checked {esc(day_label(updated, weekday=False))}.</li>'
+        + '<li>Boston, Los Angeles and Detroit channels: the tour-stop releases linked in the schedule table.</li>'
+        + f'<li>Court size and the 3-on-3 setup: {ext(LAUNCH_RELEASE, "Unrivaled launch release, Nov. 20, 2024")}. '
+        + f'Quarters, the winning score, the shot clock and free throws: {ext(CBS_RULES, "CBS Sports, Jan. 17, 2025")}. No 2027 rule change has been posted.</li>'
+        + f'<li>Arena address: {ext(ARENA_PAGE, "Sephora Arena page")}.</li>'
+        + f'<li>2025 champion and the 2026 playoff bracket: {ext(PLAYOFF_PREVIEW_2026, "Unrivaled, Feb. 28, 2026")}. '
+        + f'2026 final score: {ext(PLAYOFFS_2026, "Unrivaled 2026 playoffs page")}.</li>'
+        + f'<li>2026 TV partnership, which we do not copy onto unassigned 2027 games: {ext(TNT_2026, "Unrivaled and TNT Sports, Nov. 12, 2025")}.</li>'
+        + f'<li>Dec. 8 programming report, not used as a per-game channel: {ext(BR_DEC8, "Bleacher Report")}.</li>'
+        + '<li>Tickets: use the official links on the Unrivaled schedule page. Full Court Buckets does not use ticket affiliate links.</li>'
+        + f'<li>Data through {esc(day_label(updated, weekday=False))}. FCB gathers and verifies its own data.</li>'
+        + '</ul></section>'
+        + how_made()
+    )
+    graph = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'Article',
+                'headline': title,
+                'name': title,
+                'url': BASE + HUB,
+                'description': description,
+                'dateModified': updated,
+                'datePublished': '2026-12-03',
+                'author': {'@type': 'Person', 'name': 'Ryan Moalemi', 'url': BASE + '/authors/ryan-moalemi/'},
+                'publisher': {'@type': 'Organization', 'name': 'Full Court Buckets', 'url': BASE + '/'},
+                'mainEntityOfPage': BASE + HUB,
+                'about': {'@type': 'SportsOrganization', 'name': 'Unrivaled', 'url': OFFICIAL_SITE},
+            },
+            {
+                '@type': 'SportsEvent',
+                'name': 'Unrivaled Season 3 regular season',
+                'sport': 'Basketball',
+                'startDate': '2027-01-08T19:00:00-05:00',
+                'endDate': '2027-03-05',
+                'eventStatus': 'https://schema.org/EventScheduled',
+                'eventAttendanceMode': 'https://schema.org/MixedEventAttendanceMode',
+                'description': 'Regular season from Jan. 8 to March 5, 2027, at Sephora Arena and eight tour stops. Playoff dates are not announced yet.',
+                'location': {
+                    '@type': 'Place',
+                    'name': 'Sephora Arena',
+                    'address': {
+                        '@type': 'PostalAddress',
+                        'streetAddress': '7321 NW 75th St',
+                        'addressLocality': 'Medley',
+                        'addressRegion': 'FL',
+                        'postalCode': '33166',
+                        'addressCountry': 'US',
+                    },
+                },
+                'organizer': {'@type': 'SportsOrganization', 'name': 'Unrivaled', 'url': OFFICIAL_SITE},
+                'url': BASE + HUB,
+            },
+            breadcrumb_ld(trail),
+            dataset_ld('Unrivaled Season 3 (2027) schedule and player status', description, HUB,
+                       [SCHEDULE_CSV, SCHEDULE_ICS, ABSENCES_CSV], updated),
+        ],
+    }
+    return {'title': title, 'description': description, 'route': HUB, 'body': body, 'graph': graph}
+
+
+
+# ----------------------------------------------------------------- schedule
+
+def schedule_part(root: Path, schedule: dict, roster: list[dict]) -> dict:
+    updated = schedule['checked']
+    link = Linker(root, roster_slugs(roster))
+    games = schedule['games']
+    title = page_title('Unrivaled TV schedule 2027: every game')
+    description = page_desc(
+        'All 56 Unrivaled Season 3 games with tip times in ET and PT, arenas, and TV and streaming per game. '
+        'Filter by club or WNBA team, or add it to your calendar.'
+    )
+    trail = [('Home', '/'), ('Unrivaled', HUB), ('Schedule', SCHEDULE)]
+    table = schedule_table(games, roster)
     one = ''.join(
         f'<tr><th scope="row">{esc(short_day(s["date"]))}</th><td>{esc(label)}</td><td>{esc(s["arena"])}, {esc(s["city"])}</td>'
         f'<td>TV: {TV_UNANNOUNCED}. Streaming: HBO Max.</td><td>{ext(schedule["schedule_source"], "Schedule")}</td></tr>'
@@ -509,7 +649,7 @@ def schedule_part(root: Path, schedule: dict, roster: list[dict]) -> dict:
         + f'Sources: {ext(schedule["games"][0]["tv_source"], "Boston release")}, '
         + f'{ext(schedule["games"][2]["tv_source"], "Los Angeles release")}, '
         + f'{ext(schedule["games"][4]["tv_source"], "Detroit release")}.</p>'
-        + '<p><b>Every other game:</b> TV: not yet announced. Streaming: HBO Max. The official schedule page shows HBO Max on every date '
+        + f'<p><b>Every other game:</b> TV: {TV_UNANNOUNCED}. Streaming: HBO Max. The official schedule page shows HBO Max on every date '
         + 'and notes that a Standard or Premium subscription is required. It still lists "TV TBD" for every date, including the three tour stops above.</p>'
         + '<p class="unr-note">We only add a channel to a game once Unrivaled or the broadcaster announces it. When that happens, this table, the CSV and the calendar file update together.</p>'
         + '</section>'
@@ -721,7 +861,7 @@ def schedule_ics(schedule: dict) -> str:
             f'DTSTART:{start.strftime("%Y%m%dT%H%M%SZ")}', f'DTEND:{(start + timedelta(minutes=150)).strftime("%Y%m%dT%H%M%SZ")}',
             f'SUMMARY:{_ics_escape("Unrivaled 1-on-1 tournament: " + label)}',
             f'LOCATION:{_ics_escape(s["arena"] + ", " + s["city"])}',
-            f'DESCRIPTION:{_ics_escape("TV: not yet announced. Streaming: HBO Max. Bracket not announced. Schedule: " + schedule["schedule_source"])}',
+            f'DESCRIPTION:{_ics_escape("TV: " + TV_UNANNOUNCED + ". Streaming: HBO Max. Bracket not announced. Schedule: " + schedule["schedule_source"])}',
             f'URL:{BASE}{SCHEDULE}', 'END:VEVENT',
         ]
     lines.append('END:VCALENDAR')
@@ -772,14 +912,28 @@ def hero_files(route: str) -> tuple[str, str, str]:
     return f'{base}/hero-1200.webp', f'{base}/hero-2x.webp', f'{base}/og-1200.jpg'
 
 
+def photo_credit(author: str, page: str) -> str:
+    return (
+        f'Photo: {esc(author)} / <a href="{esc(page)}" target="_blank" rel="noopener">Wikimedia Commons</a> '
+        f'(<a href="{CC_BY_SA}" target="_blank" rel="noopener">CC BY-SA 4.0</a>)'
+    )
+
+
+HUB_PHOTO_CREDIT = photo_credit(
+    'Zafer',
+    'https://commons.wikimedia.org/wiki/File:Chelsea_Gray_8_United_States_20260913_(9).JPG',
+)
+
+
 def hero_figure(route: str) -> str:
     one, two, _ = hero_files(route)
     alt = HEROES[route][1]
+    credit = HUB_PHOTO_CREDIT if route == HUB else esc(HERO_CREDIT)
     return (
         '<figure class="unr-lead-photo">'
         f'<img src="{one}" srcset="{one} 1200w, {two} 2400w" sizes="(max-width: 900px) calc(94vw - 40px), 842px" '
         f'alt="{esc(alt)}" width="1200" height="675" decoding="async" fetchpriority="high">'
-        f'<figcaption>{esc(HERO_CREDIT)}</figcaption></figure>'
+        f'<figcaption>{credit}</figcaption></figure>'
     )
 
 
@@ -853,7 +1007,14 @@ SITEMAP_LINKS = (
 def ensure_xml_sitemap(root: Path, lastmod: str) -> None:
     path = root / 'pages-sitemap.xml'
     text = path.read_text(encoding='utf-8')
+    # Each URL's lastmod matches that page's dateModified.
+    dates = {
+        HUB: lastmod,
+        SCHEDULE: lastmod,
+        ABSENCES: load_absences(root).get('checked', lastmod),
+    }
     for route, _label in SITEMAP_LINKS:
+        lastmod = dates[route]
         loc = BASE + route
         block = f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>\n'
         if f'<loc>{loc}</loc>' in text:

@@ -1,7 +1,7 @@
 Full Court Buckets, Unrivaled Season 3 (2027)
 Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
 Pages: https://fullcourtbuckets.com/unrivaled/ , https://fullcourtbuckets.com/unrivaled/schedule/ , https://fullcourtbuckets.com/unrivaled/who-is-not-playing/
-Schedule data through Dec. 3, 2026. Status data through Dec. 3, 2026.
+Schedule data through Dec. 9, 2026. Status data through Dec. 3, 2026.
 Corrections: hello@fullcourtbuckets.com
 
 unrivaled-2027-schedule.csv
@@ -13,10 +13,10 @@ unrivaled-2027-schedule.csv
   stop: the tour-stop city, or Miami for Sephora Arena. arena, city: venue and city, state.
   tour_stop: yes for the eight tour-stop nights.
   night: promo label on the official page (club night, banner presentation, Ally nights, 305 Day). Blank if none.
-  tv: the TV channel named by an official Unrivaled release, or "not yet announced". The official schedule page lists "TV TBD" for every date as of the checked date.
+  tv: the TV channel named by an official Unrivaled release, or "not announced yet". The official schedule page lists "TV TBD" for every date as of the checked date.
   streaming: the streaming service marked for that date on the official schedule page.
   watch_line: the same, written "TV: X. Streaming: Y."
-  tv_source: the release that names the channel. Blank when tv is "not yet announced".
+  tv_source: the release that names the channel. Blank when tv is "not announced yet".
   streaming_source, schedule_source: the official schedule page. checked: the date we read it.
 
 unrivaled-2027-schedule.ics
