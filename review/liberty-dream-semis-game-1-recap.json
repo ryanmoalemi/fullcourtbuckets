@@ -93,5 +93,17 @@
     ],
     "info_gain": "Canada's 1:30 step-back three made it 87-77, and Reese missed the free throw after her 3:43 layup. New York shot 15-of-15, scored 0 fast-break points, and turned it over 21 times. Reese's four steals were Johannes, Stewart at 6:47, Han Xu at 5:49, and Fiebich at 4:57. The third-quarter 20-2 run ended 59-45 on Canada's layups at 4:05.",
     "ai_flags": []
+  },
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Angel Reese pass with 1:30 left restored a 10-point lead in a 92-82 win",
+      "Jordin Canada scored 25, named in the next sentence",
+      "Dream outscored the Liberty 32-15 in the third quarter"
+    ],
+    "chosen": "Angel Reese"
   }
 }

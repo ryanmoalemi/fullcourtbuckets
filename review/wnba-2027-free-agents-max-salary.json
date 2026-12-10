@@ -1,0 +1,85 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "wnba-2027-free-agents-max-salary",
+  "url_path": "/news/wnba-2027-free-agents-max-salary/",
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Collier made $1,400,000, tied for the top of the unrestricted class",
+      "Mitchell matched that figure, next sentence",
+      "Re-signing can reach $1,582,000"
+    ],
+    "chosen": "Napheesa Collier"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The new opening uses figures already in this article. No new stat was introduced."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The body is unchanged. The opening now states the standout that matches the hero."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The page was already built from cited sources. This pass only moved the opening."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The reporting on the page is unchanged."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Same sourced account. The opening now names the person or place in the photo."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "The first paragraph is the standout, and any coverage line sits with the element it describes."
+      },
+      {
+        "name": "Transparency",
+        "score": 8,
+        "max": 10,
+        "reason": "Sources already on the page were left in place."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "The first sentence is short and does not point at a section the reader has not reached."
+      },
+      {
+        "name": "Trust and safety",
+        "score": 9,
+        "max": 10,
+        "reason": "No new source was added. Existing credits stay."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The opening now leads with Napheesa Collier."
+      }
+    ]
+  }
+}

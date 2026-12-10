@@ -17,11 +17,13 @@ focal_y: "center 30%"
 sortable_tables: true
 ---
 
-Only 5 of the 26 people running WNBA teams' basketball sides ever played in the league, and none of the 7 people who have led the WNBA as president or commissioner since 1996 did either. All 5 presidents of the players' union have. The tables below cover every team basketball job, every league leader, and every WNBPA president. The count is as of Dec. 9, 2026. The change since the Dec. 1 check is one hire: Becky Bonner as Fever general manager.
+Only 5 of the 26 people running WNBA teams' basketball sides ever played in the league, and none of the 7 people who have led the WNBA as president or commissioner since 1996 did either. All 5 presidents of the players' union have. The count is as of Dec. 9, 2026. The change since the Dec. 1 check is one hire: Becky Bonner as Fever general manager.
 
 Reporters and writers can use these tables, numbers, and CSVs freely, with no permission needed. Every row lists a source and the date we checked it. We will update the tables when the Liberty, the Sparks, or the league office make a hire.
 
 ## The count, as of Dec. 9, 2026
+
+These rows cover every team basketball job, every league leader, and every WNBPA president.
 
 - **5 of 26 people (19.2%)** in filled team basketball jobs are former WNBA players. Those 26 people fill 28 of 30 seats, because Cheryl Reeve (Minnesota Lynx) and Sydney Johnson (Washington Mystics) each hold both of their team's jobs. Neither of them played in the WNBA, so no former player is counted twice.
 - **2 of 15 filled top executive seats (13.3%):** [Morgan Tuck](/wnba/morgan-tuck/) of the Connecticut Sun and [Monica Wright Rogers](/wnba/monica-wright/) of the Toronto Tempo. Becky Bonner, named Fever general manager on Dec. 8, did not play in the WNBA.

@@ -95,5 +95,17 @@
     "Clarke's 3x3 Commonwealth Games gold, which the AAP report states and this page does not repeat",
     "Reddit discussion volume (Reddit blocked our fetches)"
   ],
-  "standards": "google-quality-scorecard and trusted-source-page-check skills were not in this environment. Scores use the same categories as review/georgia-amoore-opals-point-guard-wnbl-stats.json"
+  "standards": "google-quality-scorecard and trusted-source-page-check skills were not in this environment. Scores use the same categories as review/georgia-amoore-opals-point-guard-wnbl-stats.json",
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Sowah 26 points on 5-of-8 threes in a 94-74 win, eighth straight for Townsville",
+      "97 points in five WNBL games",
+      "2 points in 24 WNBA minutes, now a later sentence"
+    ],
+    "chosen": "Miela Sowah"
+  }
 }

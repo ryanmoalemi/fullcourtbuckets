@@ -26,7 +26,7 @@ table_headshots: true
 sortable_tables: true
 ---
 
-[Napheesa Collier](/wnba/napheesa-collier/) and [Kelsey Mitchell](/wnba/kelsey-mitchell/) each made $1,400,000 in 2026, the most in the 2027 unrestricted class. Re-signing can pay either up to $1,582,000 in 2027. Any other team is capped at $1,344,700, a $237,300 gap per season.
+[Napheesa Collier](/wnba/napheesa-collier/) made $1,400,000 in 2026, tied for the most in the 2027 unrestricted class. [Kelsey Mitchell](/wnba/kelsey-mitchell/) made the same $1,400,000. Re-signing can pay either up to $1,582,000 in 2027. Any other team is capped at $1,344,700, a $237,300 gap per season.
 
 ## Who has max cap space for 2027 {#cap-space}
 

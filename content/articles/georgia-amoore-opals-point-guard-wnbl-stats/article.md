@@ -24,11 +24,13 @@ table_headshots: true
 sortable_tables: true
 ---
 
-[Georgia Amoore](/wnba/georgia-amoore/) was not on [Australia's World Cup team](https://www.australia.basketball/news/4544352/opals-final-12-confirmed-for-fiba-womens-world-cup) in September. Eight games into her first WNBL season she is at 20.4 points and 8.5 assists a game, the best scoring rate of any Australian with at least four games and the best assist rate in the WNBL, for a Perth Lynx team that is 7-1 and scoring 98.3 points a game.
+Eight games into her first WNBL season, [Georgia Amoore](/wnba/georgia-amoore/) is at 20.4 points and 8.5 assists a game, the best scoring rate of any Australian with at least four games and the best assist rate in the WNBL, for a Perth Lynx team that is 7-1 and scoring 98.3 points a game. She was not on [Australia's World Cup team](https://www.australia.basketball/news/4544352/opals-final-12-confirmed-for-fiba-womens-world-cup) in September.
 
-Of the eight Australian guards averaging at least four assists, nobody shoots it better either: Amoore's true shooting is 64.6%. The two point guards who did go to Berlin, [Jade Melbourne](/wnba/jade-melbourne/) and [Steph Reid](/wnbl/players/stephanie-reid/), are both in the table below, and Amoore sees Melbourne again on Tuesday.
+Of the eight Australian guards averaging at least four assists, nobody shoots it better either: Amoore's true shooting is 64.6%.
 
 ## Amoore against every Australian guard running an offense
+
+[Jade Melbourne](/wnba/jade-melbourne/) and [Steph Reid](/wnbl/players/stephanie-reid/), the two point guards who did go to Berlin, are the next two rows. Amoore sees Melbourne again on Tuesday.
 
 {#australian-guards}
 

@@ -95,5 +95,17 @@
     "Away arena names other than Savannah are not on the team schedule page, so the CSV gives only the market.",
     "WFLA returned a 403 and was not re-read. The Tampa city event listing and the X reaction posts in the source package were not re-checked and are not used.",
     "The lead photo is a 2017 Gasparilla photo, not the team or arena. No licensed photo of Johnson, the logo or the reveal exists."
-  ]
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "The Tampa Bay Treasure name, matching the ship photo",
+      "Shenise Johnson named coach and GM in the next sentence",
+      "Opens May 8, 2027 at Savannah"
+    ],
+    "chosen": "Tampa Bay Treasure"
+  }
 }

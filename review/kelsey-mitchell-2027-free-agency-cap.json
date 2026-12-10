@@ -104,5 +104,17 @@
     "Rendered desktop/mobile layout, deployed CSV downloads, final publication date and Article/Dataset schema remain implementation checks.",
     "Google returned an access shell for the exact top-ten query; representative web-search competitor context was used, not represented as an extracted Google top ten."
   ],
-  "status": "Final manuscript editorial review. Ready for human review and implementation; not published."
+  "status": "Final manuscript editorial review. Ready for human review and implementation; not published.",
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Golden State could add Mitchell and have $45,672 left after minimum charges",
+      "$800,972 cushion at the $7.91 million ceiling",
+      "Las Vegas fits her if Jackie Young leaves"
+    ],
+    "chosen": "Kelsey Mitchell"
+  }
 }

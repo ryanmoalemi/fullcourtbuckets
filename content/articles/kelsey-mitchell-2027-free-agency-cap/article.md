@@ -26,7 +26,7 @@ updated: "2026-11-07T23:50:00-08:00"
 editorial_disclosure: "AI assisted research and editing. Full Court Buckets is responsible for the published analysis. Sources and calculation methods are provided above."
 ---
 
-**At an unchanged $7 million cap, Golden State could add [Kelsey Mitchell](/wnba/kelsey-mitchell/) and have $45,672 left above minimum roster charges. That cushion is $800,972 at the $7.91 million ceiling. Las Vegas fits her at a lower cap if Jackie Young leaves. Indiana's first-year supermax is $210,000 above an outside team's standard maximum at $7 million, and $237,300 above it at $7.91 million.**
+**At an unchanged $7 million cap, Golden State could add [Kelsey Mitchell](/wnba/kelsey-mitchell/) and have $45,672 left after minimum roster charges. That cushion is $800,972 at the $7.91 million ceiling. Las Vegas fits her at a lower cap if Jackie Young leaves. Indiana's first-year supermax is $210,000 more than an outside team's standard maximum at $7 million, and $237,300 more at $7.91 million.**
 
 ## What each team could afford {#cap-comparison}
 

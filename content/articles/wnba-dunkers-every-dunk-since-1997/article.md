@@ -24,13 +24,13 @@ table_headshots: true
 sortable_tables: true
 ---
 
-[Brittney Griner](/wnba/brittney-griner/) has 27 of the 38 dunks we could verify in WNBA games since 1997, and 20 of the 24 in the regular season and playoffs. No one has dunked in a regular-season or playoff game in the 1,243 days since her July 9, 2023 slam, and the only dunk of 2026 was [Dominique Malonga](/wnba/dominique-malonga/)'s in the All-Star Game on July 25. Below is every dunk with a date and a source, the firsts, the height and age records, and who could break the drought.
+[Sylvia Fowles](/wnba/sylvia-fowles/) dunked in two WNBA All-Star Games, two of the 38 dunks we could verify since 1997. [Brittney Griner](/wnba/brittney-griner/) has 27 of them, and 20 of the 24 in the regular season and playoffs. No one has dunked in a regular-season or playoff game in the 1,243 days since her July 9, 2023 slam, and the only dunk of 2026 was [Dominique Malonga](/wnba/dominique-malonga/)'s in the All-Star Game on July 25.
 
 The reason to look now is a 31-second workout video that [Enjoy HER Game posted on TikTok](https://www.tiktok.com/@enjoyhergame/video/7714829565490646285) on Dec. 2. Its caption promises "reverse dunks and posters," credits @isomaddy and @dominiquemalonga, and the narrator says Malonga "fully put this man on a poster." We can't say where or when it was filmed, and a workout dunk does not count here. The ledger holds only dunks in WNBA games.
 
 ## Nine players have dunked in a WNBA game
 
-Nine players have dunked in a WNBA game since the league began in 1997, and only four did it in a game that counts toward the standings or the playoffs. Griner accounts for 20 of the 24 dunks in those games. Here is each player's total, split by game type:
+Every dunk with a date and a source is in these rows, with the firsts, the height and age records, and who could break the drought. Nine players have dunked in a WNBA game since the league began in 1997, and only four did it in a game that counts toward the standings or the playoffs. Griner accounts for 20 of the 24 dunks in those games. Here is each player's total, split by game type:
 
 | Player | Listed height | Regular season | Playoffs | All-Star Game | Total | Share of 38 | First dunk | Latest dunk |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
