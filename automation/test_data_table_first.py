@@ -27,6 +27,7 @@ TAG = re.compile(r'<[^>]+>')
 MAX_TEXT = 700
 MAX_LEAD = 400  # one-line opening
 TOP_LINK = re.compile(r'^\s*<p class="top-link">.*?</p>', re.S)
+UPDATE_LINE = re.compile(r'^\s*<p class="update-line">.*?</p>', re.S)
 LEAD_PHOTO = re.compile(r'^\s*<figure class="lead-photo">.*?</figure>', re.S)
 LEAD_P = re.compile(r'^\s*<p class="lead">(.*?)</p>', re.S)
 WH = re.compile(r'<img\b[^>]*\bwidth="(\d+)"[^>]*\bheight="(\d+)"')
@@ -35,6 +36,7 @@ WH = re.compile(r'<img\b[^>]*\bwidth="(\d+)"[^>]*\bheight="(\d+)"')
 def strip_news_opening(between: str, max_lead: int = MAX_LEAD) -> str | None:
     """Drop the allowed news opening; return the rest, or an error string prefixed with '!'."""
     rest = TOP_LINK.sub('', between, count=1)
+    rest = UPDATE_LINE.sub('', rest, count=1)
     photo = LEAD_PHOTO.match(rest)
     if not photo:
         return None

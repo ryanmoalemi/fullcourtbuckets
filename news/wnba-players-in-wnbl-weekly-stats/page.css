@@ -20,3 +20,15 @@ html body .article .wnbl-card-grid .face,
 html body .article .wnbl-card-grid .av{width:56px;height:56px;max-width:56px}
 html body .article .wnbl-card-grid .av{display:inline-flex;align-items:center;justify-content:center;background:#efe6ff;color:#2a1458;font:800 13px/1 Barlow,sans-serif}
 html body .article .wnbl-card-grid p{font-size:13px;line-height:1.4;margin:0 0 6px;overflow-wrap:anywhere}
+html body .article .update-line{margin:0 0 12px;color:#3c3489;font-weight:700}
+html body .article .mobile-sort{display:none;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+html body .article .mobile-sort button{min-height:44px;padding:8px 12px;border:1px solid #cfc6ea;border-radius:8px;background:#fff;font:700 14px/1 Barlow,sans-serif}
+html body .article .mobile-sort button[aria-pressed="true"]{background:#2a1458;color:#fff}
+@media (max-width:700px){html body .article .mobile-sort{display:flex}}
+html body .article .scatter{margin:8px 0 16px}
+html body .article .scatter svg{width:100%;height:auto;display:block;background:#fbfbfe;border:1px solid #e6e1f4;border-radius:10px}
+html body .article .scatter-bar{margin:0 0 8px}
+html body .article .scatter-bar select{min-height:44px;font:700 15px/1 Barlow,sans-serif}
+html body .article .scatter-tip{font-size:14px;min-height:2.6em}
+html body .article .scatter .dot{cursor:pointer}
+html body .article .scatter .dot.is-dim{opacity:.18}
