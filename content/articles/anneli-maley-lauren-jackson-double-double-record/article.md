@@ -138,7 +138,7 @@ Perth (7-3) hosts Tasmania (5-4) on Sunday, Dec. 13, at 7 p.m. AEDT at Perth Hig
 
 It is her first WNBL game against the Jewels. Tasmania was not in the league last season, and Perth has not played them yet in WNBL27. Opponents have 3 double-doubles in Tasmania's nine games: Westbeld and Aokuso on Nov. 7, and Han Xu on Dec. 6. Tasmania has [Madina Okot](/wnba/madina-okot/) and [Gianna Kneepkens](/wnba/gianna-kneepkens/).
 
-TV: Sunday games air on 9GO!. Streaming: 9Now and ESPN via Disney+ in Australia, which this game's page lists, and the FIBA YouTube channel outside Australia, including the US. That is the league's [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season), checked Dec. 9.
+TV: Sunday games air on 9GO!. Stream: 9Now and ESPN via Disney+ in Australia, which this game's page lists, and the FIBA YouTube channel outside Australia, including the US. That is the league's [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season), checked Dec. 9.
 
 For more WNBL, see [Han Xu with Geelong](/news/han-xu-geelong-venom-wnbl-stats/), [Gianna Kneepkens with Tasmania](/news/gianna-kneepkens-tasmania-jewels-wnbl-stats/), [Kate Martin with Bendigo](/news/kate-martin-wnbl-bendigo-stats/) and [Georgia Amoore against the Australian guards](/news/georgia-amoore-opals-point-guard-wnbl-stats/). The [WNBL hub](/wnbl/) has every player.
 

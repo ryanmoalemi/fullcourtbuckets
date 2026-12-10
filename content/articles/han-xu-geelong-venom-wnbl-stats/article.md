@@ -179,7 +179,7 @@ Geelong plays at Bendigo on Saturday, Dec. 12, at 3 p.m. AEDT at Red Energy Aren
 
 Tasmania's next game is Sunday, Dec. 13, at Perth, 7 p.m. AEDT at Perth High Performance Centre. In the US that is 12 a.m. PT and 3 a.m. ET on Sunday, Dec. 13. [Game centre](https://www.wnbl.com.au/game?id=69fb67c9-7351-11f1-a6a2-f7e8d8f93460).
 
-TV: Sunday games air on 9GO!. Saturday's game is not one of those. Streaming: 9Now and ESPN via Disney+ in Australia, which the Dec. 12 game page lists as WNBL 9Now and ESPN on Disney, and the FIBA YouTube channel outside Australia, including the US. In China the games are on Douyin, Rednote and Kuaishou. That is the league's [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season), checked Dec. 6.
+TV: Sunday games air on 9GO!. Saturday's game is not one of those. Stream: 9Now and ESPN via Disney+ in Australia, which the Dec. 12 game page lists as WNBL 9Now and ESPN on Disney, and the FIBA YouTube channel outside Australia, including the US. In China the games are on Douyin, Rednote and Kuaishou. That is the league's [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season), checked Dec. 6.
 
 ## Left off this page
 

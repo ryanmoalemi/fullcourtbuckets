@@ -1,6 +1,6 @@
 ---
 title: "Kate Martin hits five threes in Bendigo's record 45-point win and passes her 2026 WNBA points total"
-seo_title: "Kate Martin WNBL stats: 68 points in 5 Bendigo games"
+seo_title: "Kate Martin WNBL: 68 points in 5 games"
 slug: kate-martin-wnbl-bendigo-stats
 date: 2026-11-30
 updated: 2026-12-04
@@ -159,7 +159,7 @@ Bendigo hosts the Perth Lynx on Tuesday, Dec. 8, at 7 p.m. AEDT at Red Energy Ar
 
 Perth is 7-2. The Lynx lost [105-81 to Sydney](https://www.wnbl.com.au/game?id=69eeda9f-7351-11f1-bda0-8f803db43451) on Friday, and they beat Bendigo [94-84 on Nov. 10](https://www.wnbl.com.au/game?id=69dc4125-7351-11f1-a716-5d1a014d3413), before Martin's debut.
 
-TV: none listed on the game centre. Streaming in Australia: 9Now and ESPN on Disney+, per the [game centre](https://www.wnbl.com.au/game?id=69ec9c69-7351-11f1-8359-4560d9157454). Outside Australia, including the US, the WNBL says every WNBL game will be broadcast live on the FIBA YouTube channel ([WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season), checked Dec. 4).
+TV: none listed on the game centre. Stream: 9Now and ESPN on Disney+ in Australia, per the [game centre](https://www.wnbl.com.au/game?id=69ec9c69-7351-11f1-8359-4560d9157454). Outside Australia, including the US, the WNBL says every WNBL game will be broadcast live on the FIBA YouTube channel ([WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season), checked Dec. 4).
 
 ## Left off this page
 

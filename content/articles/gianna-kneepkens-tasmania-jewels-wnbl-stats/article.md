@@ -147,7 +147,7 @@ The Dec. 7 page is a video of Kneepkens with Courtney Ward. The [write-up](https
 
 [Perth](https://www.wnbl.com.au/game?id=69fb67c9-7351-11f1-a6a2-f7e8d8f93460) plays Tasmania on Sunday, Dec. 13, at Perth High Performance Centre. Tip on the game feed is 8:00 a.m. UTC, which is 4 p.m. AWST. In the US that is 12 a.m. PT and 3 a.m. ET on Sunday, Dec. 13, midnight Saturday night on the West Coast. Perth is 7-2. [Georgia Amoore](/wnba/georgia-amoore/) is in that lineup, and [Stephanie Gorman](/wnbl/players/stephanie-gorman/) is the league's leader in three-point percentage. Her season is in [Amoore's WNBL stats](/news/georgia-amoore-opals-point-guard-wnbl-stats/).
 
-TV: Sunday games air on 9GO!. Streaming: 9Now and ESPN via Disney+ in Australia, which this game's page lists, and the FIBA YouTube channel outside Australia, including the US. In China the same guide lists Douyin, Rednote and Kuaishou ([WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season), Sept. 22, checked Dec. 7).
+TV: Sunday games air on 9GO!. Stream: 9Now and ESPN via Disney+ in Australia, which this game's page lists, and the FIBA YouTube channel outside Australia, including the US. In China the same guide lists Douyin, Rednote and Kuaishou ([WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season), Sept. 22, checked Dec. 7).
 
 ## Left off this page
 
