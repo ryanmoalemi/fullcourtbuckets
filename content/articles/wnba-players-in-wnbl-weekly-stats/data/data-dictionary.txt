@@ -1,32 +1,23 @@
 WNBA players and notable draft prospects in the 2026-27 WNBL
-Through Round 8, updated Dec. 9, 2026
+Through Round 8, Through Round 8, updated Dec. 10, 2026.
 Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
 Corrections: ryan@fullcourtbuckets.com
 
 File
-- wnba-players-in-wnbl-through-round-8.csv: one row per player. The wnba group is the 15 players who played in the 2026 WNBA regular season and have WNBL27 minutes. The prospect group is drafted players, 2026 camp signees, and the WNBL players Sandy Brondello named on Nov. 30 who are not in that 15.
+- wnba-players-in-wnbl-through-round-8.csv: one row per player. group wnba is the 15 who played in the 2026 WNBA regular season. group prospect is the drafted players and the names Sandy Brondello gave on Nov. 30.
 
 Sources
-- Every WNBL counting stat is the official WNBL game centre box score (https://www.wnbl.com.au/game?id=<match_id>), from the league's public match feed https://prod.rosetta.nbl.com.au/get/match/<match_id> with the header Origin: https://www.wnbl.com.au. Whole-game rows are player_match_statistics where period is 0.
-- The game list is https://prod.rosetta.nbl.com.au/get/wnbl/matches/in/season/2026/all. Season totals were checked against https://prod.rosetta.nbl.com.au/get/wnbl/stats/leaders/for/season/id/3145d6e5-36b0-4646-8bd1-0e422681ead0 for period 0. The two sources match on games, minutes, points, rebounds, assists, and shooting makes and attempts for every player in this file.
-- 2026 WNBA columns are the regular-season lines already on each Full Court Buckets player page. That season is over. Players with no WNBA page have those three columns blank.
+- Every WNBL counting stat is the official WNBL game centre box score, whole-game rows (period 0) from https://prod.rosetta.nbl.com.au/get/match/<external_id>. The game list is https://prod.rosetta.nbl.com.au/get/wnbl/matches/in/season/2026/all.
+- 2026 WNBA columns are the regular-season counting totals on each Full Court Buckets player page. Teonni Key is 84 points in 39 games, 2.2. Blank when she has no 2026 regular-season games.
 
 Columns
-group: wnba or prospect.
-player: name on the WNBL feed. Madeline Westbeld is the feed name. Her WNBA page is Maddy Westbeld.
-fcb_slug: site slug. WNBA players link to /wnba/<slug>/. Prospects with a page link to /wnbl/players/<slug>/. Saffron Shiels has no player page here.
-wnbl_team: 2026-27 club.
-g, minutes, pts, reb, ast: season totals through Round 8. minutes is decimal minutes.
-mpg, ppg, rpg, apg, pts_per_40: totals divided by games, or points divided by minutes times 40. Rounded half up to one decimal.
-fgm, fga, fg_pct, fg3m, fg3a, fg3_pct, ftm, fta, ft_pct: makes, attempts, and makes divided by attempts, times 100, rounded half up to one decimal.
-plus_minus: season total from the same feed.
-r8_date, r8_opponent, r8_result, r8_pts, r8_reb, r8_ast, r8_fg, r8_3p, r8_ft, r8_game_url: the Round 8 game with the most points. r8_result is her team's score first.
-r8_note: the other Round 8 line when she played twice, or a note when she did not play.
-wnba_2026_team, wnba_2026_g, wnba_2026_ppg: 2026 WNBA regular season. Points per game is the counting total divided by games, rounded half up to one decimal. Teonni Key is 84 points in 39 games, 2.2. Blank when she has no WNBA page.
+- wnba_2026_team: 2026 WNBA team abbreviations. A split season lists both.
+- tag: Rotation, Roster bubble, or Draft stash. Rotation is at least 20 games and 15.0 minutes a game in the 2026 WNBA regular season. Roster bubble is a 2026 player who missed one bar. Draft stash is no 2026 regular-season games.
+- latest_*: her highest-point game in Round 8. latest_note is the other game when she played twice, or a not-reported note when she did not play.
+- pts_per_40 and fga_per_40: counting total divided by minutes, times 40, rounded half up to one decimal.
+- ts_pct: true shooting percent, points / (2 * (FGA + 0.44 * FTA)), rounded half up to one decimal.
 
 Notes
-- Round 8 was Dec. 3 to Dec. 8, 2026 (Australia/Sydney). No WNBL game was played on Dec. 9. Round 9 starts Dec. 11.
-- One preseason game is on the feed and is not in these totals. The 47 games are regular season.
-- Madison Ryan was not in either Southside Melbourne Flyers box score in Round 8. The reason is not reported.
-- Nyadiew Puoch was not in the UC Capitals' Dec. 6 box score. The reason is not reported.
-- A tie on points per game is broken by points per 40.
+- 47 regular-season games through Dec. 8, 2026. Preseason is excluded.
+- Madison Ryan and Nyadiew Puoch absences in this round are not reported.
+- Georgia Amoore's latest line may be an injury-shortened game. The page cites AAP and the Perth Lynx.

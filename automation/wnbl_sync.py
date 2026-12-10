@@ -204,9 +204,16 @@ def sync(root: Path = ROOT, force: bool = False) -> int:
     if not data.in_season(season, force=force):
         print(f"Outside the WNBL season window ({season['start_date']} to {season['end_date']}). No update.")
         return 0
+    import wnbl_weekly
+    wnbl_weekly.refresh(root)
     rows = data.fetch_leaders(season['id'])
     players = data.normalize_leaders(rows, root)
-    data.require_fifteen(players)
+    try:
+        data.require_fifteen(players)
+    except RuntimeError as exc:
+        # The article is already written. Do not replace the full player file with a short feed.
+        print(f'WNBL pages left as they are: {exc}')
+        return 0
     published = data.published_slugs(root)
     by_slug = {player['slug']: player for player in players}
     profiles = {}
