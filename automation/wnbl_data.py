@@ -440,21 +440,28 @@ def build_ranks(players: list[dict]) -> dict[str, dict]:
     return ranks
 
 
-def _weighted(rows: list[dict], key: str):
-    total_g = 0
-    total = 0.0
-    seen = False
+def _counting_average(rows: list[dict], key: str):
+    """Per game from the recovered counting total, rounded half up.
+
+    Provider rows store a short decimal of total/games. Multiplying that float
+    and calling Python round() turns 2.15 into 2.1, so 84 points in 39 games
+    printed as 2.1 instead of 2.2. Recover the integer total first.
+    """
+    from decimal import Decimal, ROUND_HALF_UP
+    import per_game
+    total = 0
+    games = 0
     for row in rows:
-        games = row.get('games_played') or 0
-        value = row.get(key)
-        if not games or not isinstance(value, (int, float)):
+        played = row.get('games_played') or 0
+        part = per_game.counting_total(row.get(key), played)
+        if part is None:
             continue
-        total_g += games
-        total += float(value) * games
-        seen = True
-    if not seen or not total_g:
+        total += part
+        games += int(played)
+    if not games:
         return None
-    return total / total_g
+    shown = (Decimal(total) / Decimal(games)).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP)
+    return float(shown)
 
 
 def _pct_from_counts(rows: list[dict], made: str, att: str):
@@ -494,10 +501,10 @@ def wnba_line(root: Path, slug: str) -> dict | None:
             teams.append((label, abbr, row.get('games_played') or 0))
     return {
         'g': games,
-        'mpg': one(_weighted(rows, 'min')),
-        'ppg': one(_weighted(rows, 'pts')),
-        'rpg': one(_weighted(rows, 'reb')),
-        'apg': one(_weighted(rows, 'ast')),
+        'mpg': _counting_average(rows, 'min'),
+        'ppg': _counting_average(rows, 'pts'),
+        'rpg': _counting_average(rows, 'reb'),
+        'apg': _counting_average(rows, 'ast'),
         'fg_pct': _pct_from_counts(rows, 'fgm', 'fga'),
         'fg3_pct': _pct_from_counts(rows, 'fg3m', 'fg3a'),
         'ft_pct': _pct_from_counts(rows, 'ftm', 'fta'),

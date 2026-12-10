@@ -35,7 +35,11 @@ class WnblDataTests(unittest.TestCase):
         self.assertIsNotNone(line)
         self.assertEqual(line['g'], 10)
         self.assertEqual(len(line['teams']), 2)
-        self.assertAlmostEqual(line['ppg'], round((3.3 * 7 + 1 * 3) / 10, 1))
+        self.assertEqual(line['ppg'], 2.6)
+        key = data.wnba_line(root, 'teonni-key')
+        # 2.15 times 39 recovers 84 points. Half up is 2.2, not Python round()'s 2.1.
+        self.assertEqual(key['g'], 39)
+        self.assertEqual(key['ppg'], 2.2)
 
     def test_curated_file_is_not_a_stats_payload(self):
         curated = json.loads((ROOT / 'data/wnbl/players-curated.json').read_text(encoding='utf-8'))

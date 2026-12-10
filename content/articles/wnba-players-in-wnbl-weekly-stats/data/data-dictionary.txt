@@ -22,7 +22,7 @@ fgm, fga, fg_pct, fg3m, fg3a, fg3_pct, ftm, fta, ft_pct: makes, attempts, and ma
 plus_minus: season total from the same feed.
 r8_date, r8_opponent, r8_result, r8_pts, r8_reb, r8_ast, r8_fg, r8_3p, r8_ft, r8_game_url: the Round 8 game with the most points. r8_result is her team's score first.
 r8_note: the other Round 8 line when she played twice, or a note when she did not play.
-wnba_2026_team, wnba_2026_g, wnba_2026_ppg: 2026 WNBA regular season. Blank when she has no WNBA page.
+wnba_2026_team, wnba_2026_g, wnba_2026_ppg: 2026 WNBA regular season. Points per game is the counting total divided by games, rounded half up to one decimal. Teonni Key is 84 points in 39 games, 2.2. Blank when she has no WNBA page.
 
 Notes
 - Round 8 was Dec. 3 to Dec. 8, 2026 (Australia/Sydney). No WNBL game was played on Dec. 9. Round 9 starts Dec. 11.

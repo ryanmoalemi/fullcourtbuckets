@@ -64,7 +64,7 @@ Source: official [WNBL game centre](https://www.wnbl.com.au/stats) box scores, w
 !open: wnbl-card-grid
 !card: Isobel Borlase | Bendigo, Dec. 8 | 33=PTS | 8=REB | 6=AST | 11-of-19 in the win over Perth. Six games in, this is the line that helps her. |  | isobel-borlase
 !card: Kate Martin | Bendigo, six games | 50%=3P | 90=PTS | 22=Dec. 8 | 90 points here, after 49 in 19 WNBA games this year. The shot is the part that travels. |  | kate-martin
-!card: Georgia Amoore | Perth, Dec. 8 | 2=PTS | 0-7=FG | 17:38=MIN | The season is still 17.9 points and 7.7 assists. Tuesday's film is the part that hurts. |  | georgia-amoore
+!card: Georgia Amoore | Perth, Dec. 8 | 2=PTS | 0-7=FG | 17:38=MIN | Both points were free throws before halftime. She left with a calf injury and did not return. |  | georgia-amoore
 !card: Saffron Shiels | Southside, first two games | 21=Debut | 17=Game 2 | 2=Games | Not one of the 15. No games through Dec. 1, then she started both in Round 8. |  |
 !close:
 
@@ -76,9 +76,9 @@ Perth came into the round 7-1 and lost both games, 105-81 to Sydney and 96-82 at
 
 !photo: /images/articles/wnba-players-in-wnbl-weekly-stats/teonni-key.jpg | Teonni Key in a maroon warm-up hoodie stands on a WNBA sideline and looks to her left | Teonni Key on a WNBA sideline in 2026. She is at 20.0 points and 58.3% shooting for Perth. Photo: John Mac (John McClellan), CC BY-SA 4.0, via Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Teonni_Key_2026.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | center 32%
 
-Key is still the loudest per-40 number in the group, 30.4, on 58.3% shooting, and her season plus-minus is +74. She was also a minus in both losses, 17 points on Dec. 4 and 23 on Dec. 8. My read: the season line is what a front office should weigh, and it is a long way from 2.1 points in 39 games for the [Tempo](/wnba/teams/toronto-tempo/). This particular week does not add to it.
+Key is still the loudest per-40 number in the group, 30.4, on 58.3% shooting, and her season plus-minus is +74. She was also a minus in both losses, 17 points on Dec. 4 and 23 on Dec. 8. My read: the season line is what a front office should weigh, and it is a long way from 84 points in 39 games for the [Tempo](/wnba/teams/toronto-tempo/), 2.2 a game. This particular week does not add to it.
 
-Amoore's season line is the point guard job, 17.9 points and 7.7 assists. Then Dec. 8 happened: 2 points on 0-of-7 in 17:38, and Perth lost. I would not bury a 10-game sample under one night. I also would not pretend a scout who only watched Tuesday saw the same player as the season line.
+Amoore's season line is the point guard job, 17.9 points and 7.7 assists. Dec. 8 is not a full game to put on a scouting tape. [AAP](https://aapnews.aap.com.au/news/bendigo-pummel-perth-to-continue-wnbl-resurgence) reported she got up hobbling after the first play, sat the second half, and was back on the bench in the third quarter with ice on her calf. Perth coach Ryan Petrik said she would be sent for scans, and that all he got at halftime was a thumbs down. The [Lynx report](https://perthlynx.wnbl.com.au/news/lynx-go-down-to-bendigo-as-spirit-extend-winning-streak-to-four) calls it a lower-leg injury in the opening minutes, with ice at halftime. The box score is 2 points, both free throws, on 0-of-7 in 17:38, all before the half. Her better Round 8 line is still Dec. 4: 14 points and 6 assists, in the Sydney loss.
 
 !photo: /images/articles/wnba-players-in-wnbl-weekly-stats/anneli-maley.jpg | Anneli Maley in a light blue shirt over a black top, in profile, on a WNBA sideline | Anneli Maley on a WNBA sideline in 2026. She tied Lauren Jackson's 17-game double-double run on Dec. 8, on 4-of-21 shooting. Photo: John Mac (John McClellan), CC BY-SA 4.0, via Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Anneli_Maley_2026.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | center 28%
 
@@ -139,7 +139,7 @@ Every WNBL line on this page is the official game centre box score, the whole-ga
 
 Averages are totals divided by games, rounded half up to one decimal. Points per 40, used in the text and the CSV, is points divided by minutes, times 40. The standout column is the Round 8 game with the most points. If she played twice, the other line is in the CSV. The feed lists Maddy Westbeld as Madeline Westbeld. Plus-minus is the season total and, over a short run, it includes whoever else was on the floor.
 
-The 2026 WNBA figures are the regular-season lines on each player's page on this site. They are not from a box-score vendor. Saffron Shiels has no page here because she had not played when those pages were built. Nyadiew Puoch's absence on Dec. 6, and Madison Ryan's absence for the round, are not reported. This page will be updated after the next completed round.
+The 2026 WNBA figures are the regular-season counting totals on each player's page on this site, divided by games and rounded half up. Teonni Key is 84 points in 39 games, 2.2 a game. They are not from a box-score vendor. Saffron Shiels has no page here because she had not played when those pages were built. Nyadiew Puoch's absence on Dec. 6, and Madison Ryan's absence for the round, are not reported. This page will be updated after the next completed round.
 
 Free to use and republish (CC0). Download (CC0): [WNBA players and prospects through Round 8 (CSV)](/news/wnba-players-in-wnbl-weekly-stats/data/wnba-players-in-wnbl-through-round-8.csv). Corrections: ryan@fullcourtbuckets.com.
 
