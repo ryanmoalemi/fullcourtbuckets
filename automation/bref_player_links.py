@@ -1,12 +1,14 @@
-"""Link the first plain-text WNBA player mention to Basketball-Reference.
+"""Link the first plain-text player mention.
 
-Names and URLs come from data/wnba/bref-player-urls.json. That file only
-contains URLs that returned HTTP 200. This module never invents a URL.
+When Full Court Buckets has a page for that person, the link goes there.
+Basketball-Reference is only used for a player we do not cover. Names and
+reference URLs come from data/wnba/bref-player-urls.json, which only contains
+URLs that returned HTTP 200. This module never invents a URL.
 
 Headings, tables, existing links, and the related-stories aside are left
-alone. A Full Court Buckets player link stays as it is. When that link is
-the first mention, a later plain-text mention can still point at
-Basketball-Reference so the player id is in the article text.
+alone. An existing own-name link that points off-site is moved to our page
+before any new link is added. A later plain-text mention stays plain once
+the player already has our link.
 """
 from __future__ import annotations
 
@@ -172,15 +174,29 @@ def _default_matcher() -> tuple[dict[str, str], re.Pattern | None, dict[str, str
     return _DEFAULT
 
 
-def link_html(source: str, players: dict[str, str] | None = None) -> str:
-    """Link the first eligible mention of each mapped player."""
+def link_html(
+    source: str,
+    players: dict[str, str] | None = None,
+    own_pages: dict[str, str] | None = None,
+) -> str:
+    """Link the first eligible mention of each mapped player to our page when we have one."""
+    import own_name_links
     if players is None:
         players, pattern, keys = _default_matcher()
     else:
         pattern, keys = _phrases(players)
+    if own_pages is None:
+        own_pages = own_name_links.paths_by_name()
+    source = own_name_links.retarget_html(source, own_pages)
     if pattern is None:
         return source
     known = set(players.values())
+    path_to_bref = {}
+    for key, path in own_pages.items():
+        bref = keys.get(key)
+        if bref:
+            path_to_bref[path] = bref
+            path_to_bref[path.rstrip('/')] = bref
     used: set[str] = set()
     stack: list[str] = []
     out: list[str] = []
@@ -194,10 +210,18 @@ def link_html(source: str, players: dict[str, str] | None = None) -> str:
 
     def replace(match: re.Match) -> str:
         raw = match.group(0)
-        url = keys.get(_key(raw))
-        if not url or url in used or url not in known:
+        key = _key(raw)
+        own = own_pages.get(key)
+        url = own or keys.get(key)
+        if not url or url in used:
+            return raw
+        if not own and url not in known:
             return raw
         used.add(url)
+        if own:
+            bref = keys.get(key)
+            if bref:
+                used.add(bref)
         return _anchor(raw, url)
 
     while index < length:
@@ -217,6 +241,10 @@ def link_html(source: str, players: dict[str, str] | None = None) -> str:
                 target = _href(raw)
                 if target in known:
                     used.add(target)
+                bref = path_to_bref.get(target) or path_to_bref.get(target.rstrip('/'))
+                if bref:
+                    used.add(bref)
+                    used.add(target)
             stack.append(name)
         elif name and closing:
             for cursor in range(len(stack) - 1, -1, -1):
@@ -228,12 +256,16 @@ def link_html(source: str, players: dict[str, str] | None = None) -> str:
     return ''.join(out)
 
 
-def link_document(page: str, players: dict[str, str] | None = None) -> str:
+def link_document(
+    page: str,
+    players: dict[str, str] | None = None,
+    own_pages: dict[str, str] | None = None,
+) -> str:
     """Link inside the article body. Pages without an article are unchanged."""
     match = ARTICLE_RE.search(page)
     if not match:
         return page
-    linked = link_html(match.group(2), players)
+    linked = link_html(match.group(2), players, own_pages)
     if linked == match.group(2):
         return page
     return page[:match.start(2)] + linked + page[match.end(2):]

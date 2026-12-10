@@ -21,7 +21,7 @@ PUBLISHED = {
     'usa': {
         'elements': ['tie', 'story', 'club'],
         'h1': 'USA women\'s national basketball team',
-        'title': 'USA women\'s national basketball team: FIBA rank and overseas tracker | Full Court Buckets',
+        'title': 'USA women\'s national team: FIBA rank and overseas tracker',
         'description': 'The USA is No. 1 in the FIBA women\'s ranking. This page ties that ranking to the WNBA players spending the winter overseas and in Unrivaled.',
         'intro': 'The USA is No. 1 in the FIBA women\'s ranking, at 1,076.1 points on the list FIBA was still showing on Dec 10, 2026. I do not print a camp roster here, because I have not re-pulled a December training list. What I can keep current is where the American pros are this winter.',
         'angle_title': 'The winter is a club map, not a camp list',
@@ -30,7 +30,7 @@ PUBLISHED = {
     'france': {
         'elements': ['tie', 'result', 'story', 'photo', 'club'],
         'h1': 'France women\'s national basketball team',
-        'title': 'France women\'s national basketball team: roster, WNBA players, results | Full Court Buckets',
+        'title': 'France women\'s national team: roster, WNBA players, results',
         'description': 'France is No. 2 in the FIBA women\'s ranking. The November qualifier list, the WNBA-tied pool, two verified results, and the February window.',
         'photo': 'carla-leite-france',
         'photo_alt': 'Carla Leite in a white France jersey, number 0, during the 2026 World Cup',
@@ -42,7 +42,7 @@ PUBLISHED = {
     'spain': {
         'elements': ['tie', 'story', 'photo'],
         'h1': 'Spain women\'s national basketball team',
-        'title': 'Spain women\'s national basketball team: FIBA rank and WNBA players | Full Court Buckets',
+        'title': 'Spain women\'s national team: FIBA rank and WNBA players',
         'description': 'Spain is No. 3 in the FIBA women\'s ranking. The WNBA players on the exposure list, the qualifier standing, and Awa Fam\'s winter status as far as it is confirmed.',
         'photo': 'awa-fam-spain',
         'photo_alt': 'Awa Fam in a red Spain jersey, number 11, shouting from the sideline at the 2026 World Cup',
@@ -54,7 +54,7 @@ PUBLISHED = {
     'germany': {
         'elements': ['tie', 'result', 'story'],
         'h1': 'Germany women\'s national basketball team',
-        'title': 'Germany women\'s national basketball team: roster ties and qualifier standing | Full Court Buckets',
+        'title': 'Germany women\'s national team: roster ties and qualifier standing',
         'description': 'Germany is No. 4 in the FIBA women\'s ranking. Four WNBA players are on the exposure list, and the qualifier group was 2-1 when it was checked Dec 1.',
         'intro': 'Germany is No. 4, at 782.3 points, which is seven places above the April list. The exposure file has four WNBA players and a Group N record of 2-1, second, still in a qualifying spot, checked against FIBA boxes on Dec 1.',
         'angle_title': 'The Liberty and the Fire are both in this pool',
@@ -72,7 +72,7 @@ PUBLISHED = {
     'belgium': {
         'elements': ['tie', 'story', 'club'],
         'h1': 'Belgium women\'s national basketball team',
-        'title': 'Belgium women\'s national basketball team: Belgian Cats and WNBA ties | Full Court Buckets',
+        'title': 'Belgium women\'s national team: Belgian Cats and WNBA ties',
         'description': 'Belgium is No. 6 in the FIBA women\'s ranking and a EuroBasket 2027 co-host. The WNBA ties and the Dec 9 Presidential Cup lines for Meesseman and Allemand.',
         'intro': 'Belgium is No. 6, at 714.2 points, and it co-hosts EuroBasket Women 2027 with Finland, Lithuania and Sweden from June 16 to 27. The Belgian story this week is not a qualifier. It is two Belgian pros winning the Turkish Presidential Cup with Fenerbahçe.',
         'angle_title': 'Meesseman was the Cup MVP, Allemand ran the offense',
@@ -81,7 +81,7 @@ PUBLISHED = {
     'china': {
         'elements': ['tie', 'story', 'club'],
         'h1': 'China women\'s national basketball team',
-        'title': 'China women\'s national basketball team: Han Xu, Li Yueru, WNBA ties | Full Court Buckets',
+        'title': 'China women\'s national team: Han Xu, Li Yueru, WNBA ties',
         'description': 'China is No. 7 in the FIBA women\'s ranking. Han Xu is in the WNBL, and Li Yueru\'s reported WCBA exit is dated and sourced.',
         'intro': 'China is No. 7, at 711.7 points. The search interest is the national team, and the winter fact is that the two WNBA centers are not in the same place. Han Xu is with Geelong in the WNBL. Li Yueru is the one tied to a WCBA club in a source I could check.',
         'angle_title': 'Do not treat Han Xu as a WCBA player this month',
@@ -90,7 +90,7 @@ PUBLISHED = {
     'italy': {
         'elements': ['tie', 'result', 'story'],
         'h1': 'Italy women\'s national basketball team',
-        'title': 'Italy women\'s national basketball team: qualifier standing and WNBA ties | Full Court Buckets',
+        'title': 'Italy women\'s national team: qualifier standing and WNBA ties',
         'description': 'Italy is No. 13 in the FIBA women\'s ranking. Cecilia Zandalasini and Costanza Verona are the WNBA ties. The Schio exit is not confirmed here.',
         'intro': 'Italy is No. 13, at 480.4 points. The exposure file had Italy first in its EuroBasket qualifier group at 3-0 when the boxes were checked on Dec 1. That is the result I will stand behind.',
         'angle_title': 'A Schio exit for Zandalasini is still one newspaper\'s story',
@@ -99,7 +99,7 @@ PUBLISHED = {
     'serbia': {
         'elements': ['tie', 'result', 'story'],
         'h1': 'Serbia women\'s national basketball team',
-        'title': 'Serbia women\'s national basketball team: WNBA ties and qualifier standing | Full Court Buckets',
+        'title': 'Serbia women\'s national team: WNBA ties and qualifier standing',
         'description': 'Serbia is No. 15 in the FIBA women\'s ranking. Angela Dugalic and Jovana Nogic are the WNBA ties, and the qualifier group was 3-0 on Dec 1.',
         'intro': 'Serbia is No. 15, at 471.7 points. The exposure file has Angela Dugalic and Jovana Nogic, and it had Serbia first in its group at 3-0, in a qualifying spot, on the Dec 1 check.',
         'angle_title': 'Two Mystics and Mercury guards, one group lead',
@@ -108,7 +108,7 @@ PUBLISHED = {
     'hungary': {
         'elements': ['tie', 'result', 'club'],
         'h1': 'Hungary women\'s national basketball team',
-        'title': 'Hungary women\'s national basketball team: Dorka Juhasz and the qualifier | Full Court Buckets',
+        'title': 'Hungary women\'s national team: Dorka Juhasz and the qualifier',
         'description': 'Hungary is No. 16 in the FIBA women\'s ranking and led its qualifier group on Dec 1. Dorka Juhasz is at Galatasaray and on the Lynx.',
         'intro': 'Hungary is No. 16, at 418.8 points, and the exposure file had the team first in Group N at 3-0 on Dec 1. The WNBA tie is one player, and she is easy to find this month because she just played in the Turkish Cup final.',
         'angle_title': 'Juhasz is Hungary\'s WNBA player and a Galatasaray rebounder',
@@ -126,7 +126,7 @@ PUBLISHED = {
     'czechia': {
         'elements': ['tie', 'result', 'club'],
         'h1': 'Czechia women\'s national basketball team',
-        'title': 'Czechia women\'s national basketball team: qualifier standing and USK Praha | Full Court Buckets',
+        'title': 'Czechia women\'s national team: qualifier standing and USK Praha',
         'description': 'Czechia is No. 18 and was outside the EuroBasket qualifying spots on Dec 1. USK Praha is a different story: the club is in EuroLeague Women Group F.',
         'intro': 'Czechia is No. 18, at 397.3 points, one place behind Türkiye. The national team and the Prague club are having different winters, and that split is the reason this page exists.',
         'angle_title': 'The national team went 0-3. The club is second in Group F.',
@@ -135,7 +135,7 @@ PUBLISHED = {
     'slovenia': {
         'elements': ['tie', 'result', 'story'],
         'h1': 'Slovenia women\'s national basketball team',
-        'title': 'Slovenia women\'s national basketball team: Jessica Shepard and the qualifier | Full Court Buckets',
+        'title': 'Slovenia women\'s national team: Jessica Shepard and the qualifier',
         'description': 'Slovenia is No. 26 in the FIBA women\'s ranking. Jessica Shepard is the WNBA tie, and the qualifier group was 2-1 on Dec 1.',
         'intro': 'Slovenia is No. 26, at 242.1 points. The exposure file has one WNBA player, Jessica Shepard of the Wings, and a Group K record of 2-1, second, in a qualifying spot on Dec 1.',
         'angle_title': 'One WNBA starter is the whole tie',
@@ -144,7 +144,7 @@ PUBLISHED = {
     'netherlands': {
         'elements': ['tie', 'result', 'story'],
         'h1': 'Netherlands women\'s national basketball team',
-        'title': 'Netherlands women\'s national basketball team: Emese Hof and the qualifier | Full Court Buckets',
+        'title': 'Netherlands women\'s national team: Emese Hof and the qualifier',
         'description': 'The Netherlands is No. 55 in the FIBA women\'s ranking. Emese Hof is the WNBA tie, and the qualifier group was 2-1 on Dec 1.',
         'intro': 'The Netherlands is No. 55, at 121.3 points, which is a long way from the teams at the top of this index. The exposure file still has the team second in its group at 2-1, in a qualifying spot, on Dec 1.',
         'angle_title': 'A small federation with one Lynx player in the spot',
@@ -153,7 +153,7 @@ PUBLISHED = {
     'finland': {
         'elements': ['tie', 'result', 'club'],
         'h1': 'Finland women\'s national basketball team',
-        'title': 'Finland women\'s national basketball team: Awak Kuier and EuroBasket 2027 | Full Court Buckets',
+        'title': 'Finland women\'s national team: Awak Kuier and EuroBasket 2027',
         'description': 'Finland co-hosts EuroBasket Women 2027. Awak Kuier is the WNBA tie, at Galatasaray, with a FIBA qualifier line and a EuroLeague line.',
         'intro': 'Finland is No. 69, at 92.8 points, and it is one of the four EuroBasket Women 2027 hosts. The player who makes the page worth opening is Awak Kuier, who plays for the Wings and for Galatasaray.',
         'angle_title': 'Kuier\'s qualifier line and her EuroLeague line are both on FIBA',
@@ -685,7 +685,7 @@ def euroleague_page(rows: list[dict], slugs: dict) -> dict:
     ])
     body = intro + ui.layout('', photo, sections, notes)
     return part(
-        'EuroLeague Women 2026-27: how to watch in the US, standings, WNBA players | Full Court Buckets',
+        'EuroLeague Women 2026-27: how to watch, standings, WNBA players',
         'EuroLeague Women second-round groups and win-loss, the WNBA-tied players with a FIBA line, and the Dec 16 games with the tip times FIBA listed.',
         '/overseas/euroleague-women/',
         [('Home', '/'), ('Overseas', '/overseas/'), ('EuroLeague Women', '/overseas/euroleague-women/')],

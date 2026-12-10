@@ -623,18 +623,19 @@ def _lead_sentence(player: dict, game: dict, beats: dict) -> str:
     place = 'at' if game.get('away') else 'against'
     mark = 'won' if game['won'] else 'lost'
     score = f"{game['her_score']}-{game['opp_score']}"
+    name = _link(player)
     if beat_kind(beats, player['slug']) == 'streak':
         raw = beats.get(player['slug'])
         length = raw.get('length') if isinstance(raw, dict) else ''
         streak = f"{length} straight double-doubles" if length else 'a double-double streak'
         return (
-            f"{player['name']} ran {streak}, with {game['pts']} points and {game['reb']} rebounds "
+            f"{name} ran {streak}, with {game['pts']} points and {game['reb']} rebounds "
             f"{place} {game['opponent']}, and {player['team']} {mark} {score}."
         )
     made = f"{game['fgm']}-of-{game['fga']}" if game.get('fga') else ''
     shot = f", {made}" if made else ''
     return (
-        f"{player['name']} put up {game['pts']} {place} {game['opponent']}{shot} "
+        f"{name} put up {game['pts']} {place} {game['opponent']}{shot} "
         f"with {game['reb']} rebounds and {game['ast']} assists, "
         f"and {player['team']} {mark} {score}."
     )
