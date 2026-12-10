@@ -94,5 +94,17 @@
     ],
     "info_gain": "Vegas led for 11 seconds, from Wilson's layup at 1:36 to Williams's pull-up at 1:25. Burton made a 28-foot three at 41.5, assisted by Williams. Stokes blocked Gray's reverse layup at 3.0. Hayes scored 21 in 17 minutes. Golden State led 95 percent of the game.",
     "ai_flags": []
+  },
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Veronica Burton 28-foot three with 41.5 seconds left, game tied at 76",
+      "Kiah Stokes block with 3 seconds left",
+      "Gabby Williams assist, named in the next sentence"
+    ],
+    "chosen": "Veronica Burton"
   }
 }

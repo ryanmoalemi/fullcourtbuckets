@@ -35,7 +35,7 @@ table_headshots: true
 sortable_tables: true
 ---
 
-Unrestricted free agents scored 44.9% of the [Las Vegas Aces](/wnba/teams/las-vegas-aces/)' 2026 points and 41.1% of the [Indiana Fever](/wnba/teams/indiana-fever/)'s. No other team is above the [Chicago Sky](/wnba/teams/chicago-sky/) at 24.1%. League-wide, that group scored 15.7% of 57,493 points.
+Unrestricted free agents scored 44.9% of the [Las Vegas Aces](/wnba/teams/las-vegas-aces/)' 2026 points and 41.1% of the [Indiana Fever](/wnba/teams/indiana-fever/)'s. The next team is the [Chicago Sky](/wnba/teams/chicago-sky/) at 24.1%. League-wide, that group scored 15.7% of 57,493 points.
 
 ## Scoring that can leave this winter
 

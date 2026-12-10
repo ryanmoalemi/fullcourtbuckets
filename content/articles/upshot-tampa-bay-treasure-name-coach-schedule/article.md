@@ -17,7 +17,7 @@ focal_y: "center 40%"
 sortable_tables: true
 ---
 
-The Tampa Bay Treasure is the name of the UPSHOT League's new Tampa team, and former WNBA player [Shenise Johnson](/wnba/shenise-johnson/) is its first head coach and general manager. The team revealed its name, logo and colors on Tuesday, Dec. 1. It opens play Saturday, May 8, 2027, at Savannah, and its first home game is May 15 against Jacksonville at USF's Yuengling Center.
+The Tampa Bay Treasure is the name of the UPSHOT League's new Tampa team. Former WNBA player [Shenise Johnson](/wnba/shenise-johnson/) is its first head coach and general manager. The team revealed its name, logo and colors on Tuesday, Dec. 1. It opens play Saturday, May 8, 2027, at Savannah, and its first home game is May 15 against Jacksonville at USF's Yuengling Center.
 
 The Treasure are one of four expansion teams that take UPSHOT from four teams to eight in 2027. Each team plays 28 games, 14 home and 14 away, between May 7 and Aug. 15. UPSHOT and the WNBA are both expected to open on May 7.
 

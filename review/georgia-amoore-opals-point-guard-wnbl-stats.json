@@ -93,5 +93,17 @@
   "unverified": [
     "Why Amoore was not on the 2026 World Cup team (no official reason found)",
     "Reddit discussion volume (Reddit blocked our fetches)"
-  ]
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Amoore 20.4 points and 8.5 assists, best rates among Australian guards with four-plus games",
+      "64.6% true shooting",
+      "She was not on the World Cup team, now the second sentence"
+    ],
+    "chosen": "Georgia Amoore"
+  }
 }

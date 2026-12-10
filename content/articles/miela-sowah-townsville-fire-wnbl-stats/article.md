@@ -22,9 +22,7 @@ table_headshots: true
 sortable_tables: true
 ---
 
-[Miela Sowah](/wnba/miela-sowah/) scored 2 points in 24 minutes for the champion [Golden State Valkyries](/wnba/teams/golden-state-valkyries/). In five WNBL games back with Townsville she has 97.
-
-On Saturday she scored 26 on 5-of-8 threes in Townsville's [94-74 win over Adelaide](https://www.wnbl.com.au/game?id=6a16a6d4-7351-11f1-9bfd-db501b5fe18f). That was the Fire's eighth straight win, and it moved them to the top of the WNBL ladder.
+On Saturday [Miela Sowah](/wnba/miela-sowah/) scored 26 on 5-of-8 threes in Townsville's [94-74 win over Adelaide](https://www.wnbl.com.au/game?id=6a16a6d4-7351-11f1-9bfd-db501b5fe18f). That was the Fire's eighth straight win, and it moved them to the top of the WNBL ladder. In five WNBL games back with Townsville she has 97. She scored 2 points in 24 minutes for the champion [Golden State Valkyries](/wnba/teams/golden-state-valkyries/).
 
 ## Townsville with and without Sowah
 
