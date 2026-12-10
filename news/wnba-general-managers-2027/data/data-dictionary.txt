@@ -1,0 +1,25 @@
+WNBA general managers for 2027. Data through Dec. 10, 2026. Free to use and republish (CC0). https://creativecommons.org/publicdomain/zero/1.0/
+
+wnba-general-managers-2027.csv
+team: Franchise that will play in 2027. Houston Comets is the Connecticut Sun franchise. The May 13, 2026 league sale release moves the team to Houston in 2027. The Comets name is on the WNBA.com team page and a Nov. 1, 2026 league logo video.
+executive: Top basketball executive. General manager, or president of basketball operations when that person sits above a GM. Washington is Sydney Johnson on a reported arrangement, not a team release found on mystics.wnba.com.
+title: Wording on the cited team or league page.
+hired: Announcement date or, when the release gives a later start and the announcement is the same document, the announcement date. Padover is month-only (October 2021). Nyanin's release also says she starts May 13, 2024. Černivec's release says she starts Sept. 15, 2025. Bonner's release says she is expected to start Dec. 9, 2026.
+seasons_entering_2027: WNBA regular seasons the team played, through 2026, when the start date is before that season. A hire after opening night does not get that season. Expansion clubs count only seasons they played. Sorted values: 0, 0, 1, 1, 1, 2, 2, 2, 3, 3, 4, 5, 6, 6, 8. The middle value is 2.
+previous_job: The job the cited page describes as the one immediately before this seat.
+nba_front_office: Yes when the cited page names an NBA team, the NBA league office, or an NBA G League basketball job at any point. It is not limited to the previous job. Yes rows: Bonner, Andonian, U'Ren, Padover (76ers video coordinator), Černivec (Bulls international scout, 2022). The three whose previous job was an NBA front office are Bonner, Andonian and U'Ren.
+college_or_pro_player: Yes only when the cited page names a college or professional team the person played for. No means a career bio does not name one (Padover, Kolb). Not in source means the hiring release read here does not say.
+titles_in_this_job: WNBA championships while the person held this job, checked against https://www.wnba.com/all-time-wnba-champions. Fargas 3 (2022, 2023, 2025) follows the Aces bio page. Kolb 1 (2024). Nyanin 1 (2026). Reeve's Lynx titles in 2011, 2013, 2015 and 2017 predate the Nov. 3, 2022 president title and are not counted. Sum of the other 14 rows is 2.
+source_url: Page used for the row.
+source_note: Limit on that page.
+
+fever-bonner-decisions.csv
+item: A roster or coaching question in front of the new Fever general manager.
+status_on_2026-12-10: What a team, league, or Full Court Buckets page supported on that date. Dollar figures reported elsewhere for Aliyah Boston's extension are not in the Fever release and are not in this file.
+source_url: Page used for that status.
+
+Photos
+The article template inserts a circle headshot only for a licensed player-page portrait. None of these 15 executives is in content/player-photographs.json, so the table has no circles.
+Licensed photo used: Nikki Fargas, File:CES 2026 - Nikki Fargas 03.jpg, Xuthoria, CC BY-SA 4.0, Wikimedia Commons. That file is the hero.
+Commons files exist and were not cropped into the table: Cheryl Reeve (File:Cheryl Reeve Lynx vs Storm.jpg, Lorie Shaull, CC BY 2.0) and Curt Miller (File:CurtMiller.jpg, BDZ Sport, CC BY-SA 4.0).
+No Commons file found on Dec. 10, 2026 for: Becky Bonner, Ohemaa Nyanin, Jonathan Kolb, Dan Padover, Jeff Pagliocca, Morgan Tuck, Nick U'Ren, Vanja Černivec, Talisa Rhea, Monica Wright Rogers, Ariana Andonian, Sydney Johnson.
