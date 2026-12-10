@@ -29,6 +29,111 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
+    <loc>https://fullcourtbuckets.com/national-teams/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/afrobasket/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/americup/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/asia-cup/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/australia/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/belgium/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/china/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/czechia/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/eurobasket/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/finland/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/france/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/germany/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/hungary/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/italy/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/kenya/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/netherlands/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/serbia/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/slovenia/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/spain/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/turkiye/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/national-teams/usa/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://fullcourtbuckets.com/news/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -307,6 +412,26 @@
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-players-famous-relatives/</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/overseas/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/overseas/china/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/overseas/euroleague-women/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/overseas/turkey/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/privacy/</loc>
@@ -897,6 +1022,12 @@
   <url>
     <loc>https://fullcourtbuckets.com/news/wnba-players-in-wnbl-weekly-stats/</loc>
     <lastmod>2026-12-10T00:30:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/news/lauren-betts-fenerbahce-stats-schedule/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

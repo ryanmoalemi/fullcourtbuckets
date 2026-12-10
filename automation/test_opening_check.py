@@ -35,6 +35,15 @@ class OpeningCheckTests(unittest.TestCase):
         failures = opening_check.audit_news(ROOT)
         self.assertEqual(failures, [], 'news openings:\n' + '\n'.join(failures))
 
+    def test_international_openings(self):
+        failures = []
+        for folder in ('overseas', 'national-teams'):
+            for path in sorted((ROOT / folder).rglob('index.html')):
+                html = path.read_text(encoding='utf-8')
+                slug = path.parent.name
+                failures.extend(opening_check.audit_page(html, slug))
+        self.assertEqual(failures, [], 'international openings:\n' + '\n'.join(failures))
+
 
 if __name__ == '__main__':
     unittest.main()
