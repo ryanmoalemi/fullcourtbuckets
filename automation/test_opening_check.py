@@ -28,6 +28,58 @@ class OpeningCheckTests(unittest.TestCase):
         self.assertTrue(any('unseen' in item for item in problems))
         self.assertTrue(any('Amoore' in item for item in problems))
 
+    def test_team_logo_matches_a_lead_that_names_that_team(self):
+        pages = [
+            (
+                'italy',
+                "Italy women's national basketball team logo",
+                '/images/international/italy-fip-hero.jpg',
+                'Italy is 3-0 and first in its EuroBasket qualifier group.',
+            ),
+            (
+                'slovenia',
+                "Slovenia women's national basketball team logo",
+                '/images/international/slovenia-kzs-hero.jpg',
+                'Slovenia is 2-1 and still in a EuroBasket qualifying spot.',
+            ),
+            (
+                'kenya',
+                "Kenya women's national basketball team logo",
+                '/images/international/kenya-kbf-hero.jpg',
+                'Kenya is qualified for AfroBasket 2027.',
+            ),
+            (
+                'americup',
+                "FIBA Women's AmeriCup logo",
+                '/images/international/americup-logo-hero.jpg',
+                'Canada is qualified for AmeriCup 2027 in San Salvador.',
+            ),
+        ]
+        for slug, alt, src, lead in pages:
+            html = (
+                f'<figure class="lead-photo"><img alt="{alt}" src="{src}"></figure>'
+                f'<p class="lead">{lead}</p><h2>Next</h2>'
+            )
+            self.assertEqual(opening_check.audit_page(html, slug), [], slug)
+
+    def test_team_logo_does_not_cover_a_different_team_or_player(self):
+        html = (
+            '<figure class="lead-photo"><img alt="Kenya women\'s national basketball team logo" '
+            'src="/images/international/kenya-kbf-hero.jpg"></figure>'
+            '<p class="lead">Italy is 3-0 and first in its EuroBasket qualifier group.</p>'
+            '<h2>Next</h2>'
+        )
+        problems = opening_check.audit_page(html, 'kenya')
+        self.assertTrue(any('italy' in item.lower() or 'team logo' in item for item in problems))
+        html = (
+            '<figure class="lead-photo"><img alt="Italy women\'s national basketball team logo" '
+            'src="/images/international/italy-fip-hero.jpg"></figure>'
+            '<p class="lead">Lauren Betts is averaging 13 points for a club in Italy.</p>'
+            '<h2>Next</h2>'
+        )
+        problems = opening_check.audit_page(html, 'italy')
+        self.assertTrue(any('Betts' in item for item in problems))
+
     def test_override_skips_a_page(self):
         reason = opening_check.override_reason(ROOT, 'not-a-real-slug')
         self.assertEqual(reason, '')

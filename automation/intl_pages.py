@@ -53,16 +53,17 @@ def logo(name: str) -> str:
     return f'<img class="logo-inline" src="/images/international/logos/{name}.webp" alt="{esc(alt)}" width="22" height="22">'
 
 
-def figure(stem: str, alt: str, credit: str) -> str:
+def figure(stem: str, alt: str, credit: str, logo: bool = False) -> str:
     hero = ROOT / 'images' / 'international' / f'{stem}-hero.webp'
     if not hero.is_file():
         return ''
     jpg = f'/images/international/{stem}-hero.jpg'
     webp = f'/images/international/{stem}-hero.webp'
+    klass = 'intl-photo intl-logo' if logo else 'intl-photo'
     return (
         '<figure class="lead-photo">'
         f'<picture><source srcset="{webp}" type="image/webp">'
-        f'<img class="intl-photo" src="{jpg}" alt="{esc(alt)}" width="1600" height="900"></picture>'
+        f'<img class="{klass}" src="{jpg}" alt="{esc(alt)}" width="1600" height="900"></picture>'
         f'<figcaption class="intl-credit">{credit}</figcaption></figure>'
     )
 

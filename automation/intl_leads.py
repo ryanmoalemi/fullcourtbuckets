@@ -95,6 +95,10 @@ DEFAULTS = {
             'date': '2026-12-01',
             'interest': 80,
             'text': 'Canada is qualified for AmeriCup 2027 in San Salvador.',
+            'photo': 'americup-logo',
+            'alt': "FIBA Women's AmeriCup logo",
+            'credit': 'Logo: FIBA. <a href="https://commons.wikimedia.org/wiki/File:FIBA_Women%27s_AmeriCup_logo.svg" target="_blank" rel="noopener">File:FIBA Women\'s AmeriCup logo.svg</a>, public domain, via Wikimedia Commons.',
+            'logo': True,
         },
     ],
     'asia-cup': [
@@ -199,6 +203,10 @@ DEFAULTS = {
             'date': '2026-12-01',
             'interest': 80,
             'text': 'Italy is 3-0 and first in its EuroBasket qualifier group.',
+            'photo': 'italy-fip',
+            'alt': "Italy women's national basketball team logo",
+            'credit': 'Logo: Federazione Italiana Pallacanestro (FIP). <a href="https://commons.wikimedia.org/wiki/File:Logo_FIP_bianco.svg" target="_blank" rel="noopener">File:Logo FIP bianco.svg</a>, public domain, via Wikimedia Commons.',
+            'logo': True,
         },
     ],
     'serbia': [
@@ -251,6 +259,10 @@ DEFAULTS = {
             'date': '2026-12-01',
             'interest': 81,
             'text': 'Slovenia is 2-1 and still in a EuroBasket qualifying spot.',
+            'photo': 'slovenia-kzs',
+            'alt': "Slovenia women's national basketball team logo",
+            'credit': 'Logo: Košarkarska zveza Slovenije (KZS), from <a href="https://www.kzs.si/" target="_blank" rel="noopener">kzs.si</a>.',
+            'logo': True,
         },
     ],
     'netherlands': [
@@ -281,6 +293,10 @@ DEFAULTS = {
             'date': '2026-12-07',
             'interest': 89,
             'text': 'Kenya is qualified for AfroBasket 2027.',
+            'photo': 'kenya-kbf',
+            'alt': "Kenya women's national basketball team logo",
+            'credit': 'Logo: Kenya Basketball Federation (KBF). The mark is <a href="https://en.wikipedia.org/wiki/File:Kenya_Basketball_Federation.jpg" target="_blank" rel="noopener">File:Kenya Basketball Federation.jpg</a> on English Wikipedia, which credits the FIBA national federation profile.',
+            'logo': True,
         },
     ],
     'lauren-betts-story': [
@@ -330,6 +346,7 @@ def refresh(root: Path = ROOT) -> dict:
             'photo': winner.get('photo') or '',
             'alt': winner.get('alt') or '',
             'credit': winner.get('credit') or '',
+            'logo': bool(winner.get('logo')),
         }
     path = root / 'data' / 'international' / 'active-leads.json'
     previous = {}

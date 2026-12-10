@@ -187,7 +187,9 @@ def lead_pack(page_id: str):
     fact = intl_leads.opening(page_id)
     photo = og = alt = ''
     if fact.get('photo'):
-        photo = ui.figure(fact['photo'], fact.get('alt') or '', fact.get('credit') or '')
+        photo = ui.figure(
+            fact['photo'], fact.get('alt') or '', fact.get('credit') or '', logo=bool(fact.get('logo')),
+        )
         og = 'https://fullcourtbuckets.com/images/international/' + fact['photo'] + '-og.jpg'
         alt = fact.get('alt') or ''
     return fact['text'], photo, og, alt
