@@ -1,0 +1,74 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Isobel Borlase scores 33 as every 2026 WNBA player in the WNBL gets a Round 8 line",
+  "url_path": "/news/wnba-players-in-wnbl-weekly-stats/",
+  "through": "Round 8, updated Dec. 9, 2026",
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Season totals for all 23 players come from the 47 regular-season WNBL box scores through Dec. 8 and match the league leaders feed on games, minutes, points, rebounds, assists and shooting. Round 8 lines were read from those box scores. 2026 WNBA averages are the lines already on each player page. Shyla Heal's draft and four WNBA games, and Charlise Dunn's 36th pick, were opened on the WNBL signing pages. Madison Ryan's and Nyadiew Puoch's absences are marked not reported."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "One table now has every 2026 WNBA player in the WNBL through Round 8, with minutes, shooting splits and each player's highest-scoring game that round. Saffron Shiels' first two games (21 and 17) were not on the site. Kate Martin moves from 68 points in five games to 90 in six, and Borlase's 33 is new."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "47 box scores pulled and totaled, then checked against the leaders feed. Four fresh Commons photos cropped to 16:9 and inspected. CSV and data dictionary."
+      },
+      {
+        "name": "Originality",
+        "score": 7,
+        "max": 10,
+        "reason": "The weekly table and the stock takes are new. Several of the individual games already have their own stories, and this page links them instead of retelling them."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Built on the site's existing WNBL feed and the earlier player stories. No courtside reporting."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Headline, byline, 16:9 photo, one-line opening, then the table and four cards. Methods, sources and the CSV sit at the bottom. Existing article CSS."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Through Round 8, updated Dec. 9, 2026 is on the page. Preseason is excluded. Absences say not reported. CC0 download and a data dictionary. Photo credits name the photographer and license."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case headline, short sentences, no em dashes. The stock section groups the quiet weeks instead of giving all 15 the same paragraph."
+      },
+      {
+        "name": "Trust and safety",
+        "score": 9,
+        "max": 10,
+        "reason": "No ESPN or stats-vendor credit. Numbers are the official WNBL game centre, totaled here. The 2026 WNBA figures are labeled as this site's player pages."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Clear takes: Amoore's 0-for-7 is the film that hurts, Maley's record night was 4-of-21, Shiels' two starts are a tape and not a verdict, Talbot's 1-of-11 is the number that sticks."
+      }
+    ]
+  }
+}
