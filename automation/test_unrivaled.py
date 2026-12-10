@@ -200,6 +200,10 @@ class UnrivaledHeroTests(unittest.TestCase):
                 gray = np.asarray(im.convert('L'), dtype=np.float32)
             lap = (gray[1:-1, 1:-1] * 4 - gray[:-2, 1:-1] - gray[2:, 1:-1] - gray[1:-1, :-2] - gray[1:-1, 2:])
             self.assertGreater(lap.var(), 60, f'{route} hero looks soft')
+            if route == up.HUB:
+                # A photographed face, not the shield graphic.
+                self.assertIn('Chelsea Gray', up.HEROES[route][1])
+                continue
             # The shield's white outline and U are pure white; a hero without the logo has far fewer.
             white = float((gray > 245).mean())
             self.assertGreater(white, 0.012, f'{route} hero is missing the Unrivaled shield')

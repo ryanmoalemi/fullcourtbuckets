@@ -1,9 +1,9 @@
 {
  "season": "Unrivaled Season 3 (2027)",
- "checked": "2026-12-03",
+ "checked": "2026-12-09",
  "schedule_source": "https://www.unrivaled.basketball/schedule",
  "stream_note": "The official schedule page shows an HBO Max \"Stream On\" mark on every date (Standard or Premium subscription required, per the page).",
- "tv_note": "The official schedule page lists \"TV TBD\" on every date as of Dec. 3, 2026. League releases say the Boston, Los Angeles and Detroit games are simulcast on TNT, truTV and HBO Max.",
+ "tv_note": "The official schedule page lists \"TV TBD\" on every date as of Dec. 9, 2026. League releases say the Boston, Los Angeles and Detroit games are simulcast on TNT, truTV and HBO Max.",
  "games": [
   {
    "date": "2027-01-08",
