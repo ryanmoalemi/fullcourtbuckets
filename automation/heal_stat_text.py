@@ -205,12 +205,28 @@ def _pair_diff(slug: str, visible, expected) -> str:
     return f'{slug} FAQ does not match the stats data.'
 
 
+def published_meta(profile, root) -> tuple[str, str | None]:
+    """Title and description a published page should keep.
+
+    data/seo-meta.json is the explicit wording. The daily repair must not
+    replace those lines with the generic player title and description.
+    """
+    import seo_meta
+    slug = str(profile.get('slug') or '')
+    override = seo_meta.load_overrides(Path(root)).get(f'/wnba/{slug}/', {}) if slug else {}
+    if not isinstance(override, dict):
+        override = {}
+    name = players.player_name(profile) or 'This player'
+    title = override.get('title') or players.player_title(name)
+    description = override.get('description')
+    return title, description if isinstance(description, str) and description else None
+
+
 def stat_text_mismatches(profile, html: str, root) -> list[str]:
     """Page text that disagrees with the player data. Empty means the page can publish."""
     slug = profile.get('slug') or 'player'
-    name = players.player_name(profile) or 'This player'
     problems = []
-    expected_title = players.player_title(name)
+    expected_title, desc_override = published_meta(profile, root)
     title = _unescape(_first(_TITLE_RE, html))
     og_title = _unescape(_first(_OG_TITLE_RE, html))
     if title != expected_title:
@@ -223,11 +239,14 @@ def stat_text_mismatches(profile, html: str, root) -> list[str]:
             f'{slug} og:title does not match the player data: '
             f'page says "{players._faq_quote(og_title)}"; stats data says "{players._faq_quote(expected_title)}".'
         )
-    try:
-        expected_desc = players.player_description(profile, root)
-    except players.BuildError as exc:
-        problems.append(str(exc))
-        expected_desc = None
+    if desc_override:
+        expected_desc = desc_override
+    else:
+        try:
+            expected_desc = players.player_description(profile, root)
+        except players.BuildError as exc:
+            problems.append(str(exc))
+            expected_desc = None
     if expected_desc is not None:
         meta = _unescape(_first(_DESC_RE, html))
         og_desc = _unescape(_first(_OG_DESC_RE, html))
@@ -332,9 +351,9 @@ def _replace_schema(html: str, entity, title: str) -> str:
 
 def rewrite_stat_text(profile, html: str, root) -> str:
     """Replace FAQ, meta description, and schema text from the player data."""
-    name = players.player_name(profile) or 'This player'
-    title = players.player_title(name)
-    description = players.player_description(profile, root)
+    title, description = published_meta(profile, root)
+    if not description:
+        description = players.player_description(profile, root)
     block, entity = players.faq_section(profile, root)
     html = _fill(_TITLE_RE, html, title, 'title')
     html = _fill(_OG_TITLE_RE, html, title, 'og:title')

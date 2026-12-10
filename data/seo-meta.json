@@ -208,8 +208,8 @@
     "description": "All 15 WNBA teams with a current roster, including the Portland Fire and Toronto Tempo, with conference, 2026 record and links to every player profile."
   },
   "/wnba/viewership-attendance/": {
-    "title": "2026 WNBA viewership, attendance and Finals audiences",
-    "description": "The WNBA drew a record 3.79 million regular-season fans in 2026, 11,474 per game, and a 1.88 million average Finals audience, each figure with its source."
+    "title": "2026 WNBA viewership: attendance, networks and Finals",
+    "description": "The 2026 WNBA drew 3.79 million fans, 11,474 a game, and a 1.88 million Finals average, the most since 1999. NBC, CBS, ESPN, Ion and USA rows are sourced."
   },
   "/wnba/team-revenue/": {
     "title": "WNBA team revenue, ranked: 2025 estimates for 13 teams",
@@ -248,16 +248,32 @@
     "description": "If a contract ends, players with five or more seasons are unrestricted 2027 free agents. That group scored 56.0% of 2026 points, including 96.3% for Las Vegas."
   },
   "/wnba/brittney-griner/": {
-    "title": "Brittney Griner WNBA stats: Connecticut Sun center",
-    "description": "Brittney Griner is a center for the Connecticut Sun. See her WNBA regular-season and playoff stats, team history and game logs, from 2008 onward."
+    "title": "Brittney Griner stats: 13.2 points for the 2026 Sun",
+    "description": "Brittney Griner averaged 13.2 points, 5.8 rebounds and 2.5 assists in 18 Sun games in 2026. Season lines cover 2013-2021 and 2023-2026, plus playoff averages."
   },
   "/wnba/coaching-tracker/": {
     "title": "2027 WNBA coaching tracker: Sparks and Liberty jobs open",
     "description": "Both 2027 WNBA head-coaching jobs are still open. Through Nov. 11, 2026, the Sparks job has been open 47 days and the Liberty job 8 days. Track each vacancy."
   },
   "/wnba/odyssey-sims/": {
-    "title": "Odyssey Sims WNBA stats: Dallas Wings guard and game logs",
-    "description": "Odyssey Sims is a guard for the Dallas Wings. See her WNBA regular-season and playoff stats, plus team history and game logs from 2014 to 2026."
+    "title": "Odyssey Sims stats: 4.6 points for the 2026 Wings",
+    "description": "Odyssey Sims averaged 4.6 points and 2.0 assists in 35 Wings games in 2026. She signed a one-year deal on April 16, 2026. Season lines run from 2014 to 2026."
+  },
+  "/wnba/breanna-stewart/": {
+    "title": "Breanna Stewart stats: 20.8 points for the 2026 Liberty",
+    "description": "Breanna Stewart averaged 20.8 points, 8.3 rebounds and 3.3 assists in 42 Liberty games in 2026, plus 27.0 points in 5 playoff games. The table skips 2019."
+  },
+  "/wnba/cappie-pondexter/": {
+    "title": "Cappie Pondexter stats: WNBA seasons, 2008 to 2018",
+    "description": "Cappie Pondexter's table runs from 2008 to 2018, including 21.4 points, 4.5 rebounds and 4.9 assists in 34 Liberty games in 2010. She was the 2007 Finals MVP."
+  },
+  "/wnba/shoni-schimmel/": {
+    "title": "Shoni Schimmel stats: 2014 All-Star MVP, through 2018",
+    "description": "Shoni Schimmel averaged 8.3 points, 2.2 rebounds and 3.6 assists in 34 Dream games in 2014, her All-Star Game MVP year. Rows cover 2014, 2015, 2016 and 2018."
+  },
+  "/wnba/elizabeth-kitley/": {
+    "title": "Elizabeth Kitley: 2025 Aces stats and Virginia Tech staff",
+    "description": "Elizabeth Kitley averaged 1.3 points in 12 Aces games in 2025. Valkyries waived her Sept. 8, 2025, without a game. She joined Virginia Tech's staff on Oct. 23."
   },
   "/wnba/rhyne-howard/": {
     "title": "Rhyne Howard WNBA stats: Atlanta Dream guard and game logs",

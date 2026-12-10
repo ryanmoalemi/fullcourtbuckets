@@ -272,3 +272,22 @@ class HealStatTextTests(unittest.TestCase):
             if len(problems) >= 5:
                 break
         self.assertEqual(problems, [])
+
+    def test_seo_override_is_kept_instead_of_the_generic_title(self):
+        profile = _rich_profile()
+        custom_title = 'Example Player stats: 16.4 points in 43 games'
+        custom_desc = 'Example Player averaged 16.4 points in 43 games. This override is the published description.'
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            _write_faq(root, 'example-player', FAQ_ITEMS)
+            page = players.profile_page(profile, root)
+            (root / 'data').mkdir(exist_ok=True)
+            (root / 'data' / 'seo-meta.json').write_text(json.dumps({
+                '/wnba/example-player/': {'title': custom_title, 'description': custom_desc},
+            }), encoding='utf-8')
+            outcome = heal.heal_page(profile, page, root, previous=page)
+            html = outcome.html
+            self.assertEqual(outcome.action, 'fixed')
+            self.assertEqual(heal._unescape(heal._first(heal._TITLE_RE, html)), custom_title)
+            self.assertEqual(heal._unescape(heal._first(heal._DESC_RE, html)), custom_desc)
+            self.assertEqual(heal.stat_text_mismatches(profile, html, root), [])
