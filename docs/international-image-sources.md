@@ -1,6 +1,6 @@
 # International image sources
 
-Photos are Wikimedia Commons, CC BY-SA 4.0, photographer Zafer. None of these files were already on the site. Official club, league, and FIBA photos were not used. Logos are shown small next to a name, not as the hero.
+Photos are Wikimedia Commons, CC BY-SA 4.0, photographer Zafer. None of these files were already on the site. Official club, league, and FIBA photos were not used. Small crests sit next to a name. Four pages that had no licensed photo use the team's or competition's own logo as the hero, which Ryan approved.
 
 ## Photos
 
@@ -46,4 +46,17 @@ Each of these is a different Commons file from any photo already credited on a p
 
 Carla Leite's France photo is the hero on /national-teams/, /national-teams/france/, and /national-teams/eurobasket/, because those openings are about France. Awa Fam's Spain photo is the Spain hero. Lauren Betts is the hero wherever the opening is her EuroLeague line or the Fenerbahçe Cup.
 
-Not used: Jessica Shepard on crutches (an injury photo). Han Xu file (2), already credited on her player page. No licensed photo of Madina Okot turned up, so Kenya and the AfroBasket hub do not use a substitute face. Italy, Slovenia, and AmeriCup name a result, not a player we could not picture, and they have no hero.
+Not used: Jessica Shepard on crutches (an injury photo). Han Xu file (2), already credited on her player page. No licensed photo of Madina Okot turned up, so Kenya does not use a substitute face. The AfroBasket hub still has no hero. Italy, Slovenia, Kenya, and the AmeriCup hub use official logos instead.
+
+## Logo heroes
+
+Each hero is 1600x900. The og image is 1200x630, built the same way. The mark is centered, kept in proportion, and not stretched. WebP is the page image. JPG is the fallback and the og file.
+
+| Site file | What it is | Source | Page |
+| --- | --- | --- | --- |
+| italy-fip-hero and italy-fip-og | White FIP wordmark on FIP blue (#003DA7) | Commons File:Logo FIP bianco.svg, public domain. https://commons.wikimedia.org/wiki/File:Logo_FIP_bianco.svg | /national-teams/italy/ |
+| slovenia-kzs-hero and slovenia-kzs-og | KZS mark in #0093D4 on KZS navy (#003459) | Official file from https://www.kzs.si/ (`KZS_Logo_Main` SVG) | /national-teams/slovenia/ |
+| kenya-kbf-hero and kenya-kbf-og | KBF mark on a white card, on the green from the mark (#0D843A) | English Wikipedia File:Kenya Basketball Federation.jpg, which credits the FIBA national federation profile. The file is 366x272, so it is shown at 2x on the card and not blown up further. https://en.wikipedia.org/wiki/File:Kenya_Basketball_Federation.jpg | /national-teams/kenya/ |
+| americup-logo-hero and americup-logo-og | FIBA Women's AmeriCup wordmark on a warm off-white field | Commons File:FIBA Women's AmeriCup logo.svg, public domain. https://commons.wikimedia.org/wiki/File:FIBA_Women%27s_AmeriCup_logo.svg | /national-teams/americup/ |
+
+Alt text is "Italy women's national basketball team logo", and the same pattern for Slovenia and Kenya. The AmeriCup alt is "FIBA Women's AmeriCup logo".

@@ -1,7 +1,9 @@
 """Opening gate for news articles.
 
 The first paragraph has to be a positive standout, the hero has to show that
-person, and the intro cannot point at a table or chart the reader has not reached.
+person or that team's logo, and the intro cannot point at a table or chart the
+reader has not reached. A team or competition logo matches a lead that names
+that team or competition.
 A review/<slug>.json opening_override with a reason skips that page.
 """
 from __future__ import annotations
@@ -28,14 +30,18 @@ SLUMP = re.compile(
     re.I,
 )
 NOT_A_PERSON = {
-    'Center', 'Arena', 'Complex', 'Cup', 'Facts', 'Buckets', 'Player', 'Liberty',
+    'Center', 'Arena', 'Complex', 'Cup', 'Facts', 'Buckets', 'Player', 'Group', 'Liberty',
     'Aces', 'Flames', 'Valkyries', 'Dream', 'Lynx', 'Mercury', 'Sky', 'Fever',
     'Storm', 'Sun', 'Mystics', 'Wings', 'Fire', 'Tempo', 'Sparks', 'Game',
 }
 SKIP_NAMES = {
     'Full Court', 'Round', 'The Table', 'Las Vegas', 'New York', 'Los Angeles',
-    'Golden State', 'San Francisco',
+    'Golden State', 'San Francisco', 'San Salvador',
 }
+TEAM_LOGO = re.compile(
+    r"([a-z0-9][a-z0-9'’.-]*(?:\s+[a-z0-9][a-z0-9'’.-]*)*) women's national basketball team logo",
+    re.I,
+)
 
 
 def _plain(html: str) -> str:
@@ -50,7 +56,7 @@ def intro_text(html: str) -> str:
     photo = re.search(r'<figure class="lead-photo">.*?</figure>', head, re.S)
     body = head[photo.end():] if photo else head
     paras = [_plain(p) for p in re.findall(r'<p\b[^>]*>(.*?)</p>', body, re.S)]
-    skip = ('updated ', 'citations ', 'how this story', 'fast facts', 'sources:')
+    skip = ('updated ', 'citations ', 'how this story', 'fast facts', 'sources:', 'on this page')
     paras = [p for p in paras if p and not p.lower().startswith(skip)]
     if paras:
         return ' '.join(paras)
@@ -83,6 +89,16 @@ def unseen_pointer(text: str) -> str:
         if STATS_PLACE.search(window):
             continue
         return match.group(0)
+    return ''
+
+
+def logo_subject(blob: str) -> str:
+    """Team or competition named by a logo hero, lowercased. Empty when the hero is a photo."""
+    match = TEAM_LOGO.search(blob)
+    if match:
+        return match.group(1).strip().lower()
+    if re.search(r"fiba women's americup logo", blob, re.I):
+        return 'americup'
     return ''
 
 
@@ -127,11 +143,23 @@ def audit_page(html: str, slug: str) -> list[str]:
     pointer = unseen_pointer(intro)
     if pointer:
         problems.append(f'unseen reference "{pointer}"')
-    blob = hero_fields(html).lower()
-    for name in people(sentence):
-        if name.lower() not in blob and name.split()[-1].lower() not in blob:
-            problems.append(f'{name} is not in the hero alt, credit, or file name')
-            break
+    blob = hero_fields(html)
+    subject = logo_subject(blob)
+    low = blob.lower()
+    if subject:
+        if subject not in sentence.lower():
+            problems.append(f'team logo for {subject} is not the team named in the lead')
+        for name in people(sentence):
+            if subject in name.lower():
+                continue
+            if name.lower() not in low and name.split()[-1].lower() not in low:
+                problems.append(f'{name} is not in the hero alt, credit, or file name')
+                break
+    else:
+        for name in people(sentence):
+            if name.lower() not in low and name.split()[-1].lower() not in low:
+                problems.append(f'{name} is not in the hero alt, credit, or file name')
+                break
     return [f'{slug}: {item}' for item in problems]
 
 

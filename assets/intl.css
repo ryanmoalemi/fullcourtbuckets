@@ -3,7 +3,8 @@
 @media(min-width:860px){
   .intl-intro{grid-template-columns:minmax(0,1fr) minmax(220px,340px);align-items:start}
 }
-.intl-photo{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 22%;border-radius:10px;background:#111}
+.intl-photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 22%;border-radius:10px;background:#111}
+.intl-photo.intl-logo{object-fit:contain;object-position:center}
 .intl-credit{font-size:14px;color:#5c584f;margin:6px 0 0}
 .intl-layout{display:block}
 @media(min-width:1100px){
