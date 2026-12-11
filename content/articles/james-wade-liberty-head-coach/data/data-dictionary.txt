@@ -1,0 +1,50 @@
+James Wade and the New York Liberty head coaches
+Full Court Buckets. Free to use and republish (CC0).
+https://creativecommons.org/publicdomain/zero/1.0/
+Data through Dec. 11, 2026.
+
+Files
+- james-wade-sky-seasons.csv: one row per WNBA season James Wade was a head coach, plus a total row.
+- liberty-head-coaches-since-1997.csv: one row per Liberty head coach from Nancy Darsch through James Wade.
+
+james-wade-sky-seasons.csv
+- season: calendar year.
+- rs_w, rs_l: regular-season wins and losses in games he coached. 2023 stops after June 30.
+- win_pct: rs_w / (rs_w + rs_l), three digits, no leading zero in the article. The CSV stores the three-digit string and the unrounded ratio.
+- finish: playoff seed, or league place in 2020, or the July 1 exit in 2023.
+- po_w, po_l: playoff games won and lost. Blank when he did not coach a playoff game.
+- result: series outcome.
+- notable: one fact from the cited league page.
+- source: the page the row's record comes from.
+
+liberty-head-coaches-since-1997.csv
+- coach: name on the Liberty history page or the hiring release.
+- seasons: years assigned to that coach. See the assignment notes.
+- rs_w, rs_l: regular-season wins and losses in those years. Blank for Wade, who has not coached a Liberty game.
+- win_pct: rs_w / (rs_w + rs_l), three digits. Blank when there is no Liberty season.
+- playoff_wl: games, or the note when the history page does not print every round.
+- liberty_titles_or_finals: WNBA Finals trips or titles with the Liberty.
+- title_as_hc_before_hire: Yes only when a league or team page names that person as a championship head coach before the Liberty job.
+- how_it_ended: the history page's wording, or the dated release when that is the document.
+- assignment_note: years that are inferred, split, or left out of the win total.
+- source: the page to open first.
+
+Assignment notes
+- 1998 is Darsch. The history page names her in 1997 and names Adubato's takeover on June 10, 1999. It does not name a 1998 coach.
+- 1999 regular season is 18-14 on the history page. It is not in Darsch's total or Adubato's total, because the page does not split it. The 1999 playoffs are in Adubato's 14-12.
+- 2004 regular season is 18-16. The page says Coyle went 11-6 after replacing Adubato, so Adubato is 7-10.
+- 2009 regular season is 13-21. Donovan's interim is 7-10, so Coyle is 6-11.
+- 2010 and 2012 are Whisenant. The page names him in 2011, ends Donovan's interim in 2009, and calls Laimbeer new in 2013.
+- Laimbeer's 3-3 is the 2015 series only. 2016 and 2017 say the team lost a second-round game and do not print the first round.
+- Brondello's 6-9 adds the series the season lines print: 2022 was 1-2, the 2023 Finals were 1-3, the 2024 Finals were 3-2, and 2025 was 1-2. Rounds before the 2023 and 2024 Finals are not on those lines.
+- 2025 (27-17, lost to Phoenix 1-2) and 2026 (26-18, beat Minnesota 2-0, lost to Atlanta 0-3) are the Dec. 9 coach guide's reading of the WNBA standings and the WNBA brackets.
+
+Photos
+Licensed circles on the page: James Wade (crop of Lorie Shaull, CC BY-SA 4.0, File:James_Wade.jpg), Chris DeMarco (John Mac, CC BY-SA 4.0, the Dec. 9 coach-guide photo), Katie Smith (licensed player portrait).
+No licensed photo on this page, and no sitewide missing-photo list was in the repo, so the gap is recorded here: Nancy Darsch, Richie Adubato, Pat Coyle, Anne Donovan, John Whisenant, Bill Laimbeer, Walt Hopkins, Sandy Brondello.
+
+Not in this file
+The 2021 Sky regular-season record is 16-16. This file does not say that is the worst regular-season record of any WNBA champion. The champions list does not print every champion's wins and losses, and a full standings check of all 30 champions was not finished from official season lines.
+
+Corrections
+corrections@fullcourtbuckets.com

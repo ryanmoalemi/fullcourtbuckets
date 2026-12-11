@@ -1,5 +1,35 @@
 [
   {
+    "slug": "james-wade-liberty-head-coach",
+    "url": "/news/james-wade-liberty-head-coach/",
+    "title": "James Wade, coach of the only No. 6 seed to win a WNBA title, takes the Liberty job",
+    "description": "James Wade is the New York Liberty head coach. His 2021 Sky won the title from a No. 6 seed after a 16-16 season. Playoff games add to 13-8.",
+    "category": "news",
+    "date": "2026-12-11T12:00:00-08:00",
+    "imageAlt": "James Wade in a navy suit, white shirt and floral tie, standing on the sideline with the crowd behind him during a Chicago Sky game",
+    "imageCredit": "Photo: Lorie Shaull, CC BY-SA 4.0, via Wikimedia Commons",
+    "teams": [
+      "new-york-liberty",
+      "chicago-sky",
+      "indiana-fever",
+      "los-angeles-sparks"
+    ],
+    "imageFocal": "center 22%",
+    "image": "/images/articles/james-wade-liberty-head-coach/hero-1200.webp",
+    "imageSource": "/images/articles/james-wade-liberty-head-coach/photo.jpg",
+    "imageHero": "/images/articles/james-wade-liberty-head-coach/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageHero2x": "/images/articles/james-wade-liberty-head-coach/hero-2x.webp",
+    "imageHero2xWidth": 2400,
+    "imageHero2xHeight": 1350,
+    "imageOg": "/images/articles/james-wade-liberty-head-coach/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageWidth": 1200,
+    "imageHeight": 675
+  },
+  {
     "slug": "wnba-general-managers-2027",
     "url": "/news/wnba-general-managers-2027/",
     "title": "Nikki Fargas has three WNBA titles in her Aces job, more than the other 14 basketball bosses combined",
@@ -769,7 +799,7 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-11"
   },
   {
     "slug": "wnba-free-agents-2027",

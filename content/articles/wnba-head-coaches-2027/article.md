@@ -3,7 +3,7 @@ title: "Liberty fire Chris DeMarco: only 3 WNBA coaches have lasted more than tw
 seo_title: "Only 3 of 15 WNBA coaches have lasted past two seasons"
 slug: wnba-head-coaches-2027
 date: 2026-11-04
-updated: 2026-12-09
+updated: 2026-12-11
 category: news
 description: "Only 3 of 15 WNBA head coaches have lasted more than two seasons. Reeve has 17 with the Lynx. Six coaches at two seasons and four at one have 16 combined."
 tags:
@@ -29,7 +29,7 @@ The [New York Liberty](/wnba/teams/new-york-liberty/) will not keep Chris DeMarc
 
 ## Every WNBA head coach, Nov. 4, 2026
 
-Cheryl Reeve, [Becky Hammon](/wnba/becky-hammon/) and Nate Tibbetts are the three. New York and Los Angeles have no head coach on their WNBA.com team pages.
+Cheryl Reeve, [Becky Hammon](/wnba/becky-hammon/) and Nate Tibbetts are the three. Los Angeles has no head coach on the WNBA.com team page. New York's row is James Wade, hired Dec. 10, 2026.
 
 | Team | Head coach | Hire date | Seasons | Regular season | Win % | 2026 playoffs |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -46,22 +46,22 @@ Cheryl Reeve, [Becky Hammon](/wnba/becky-hammon/) and Nate Tibbetts are the thre
 | [Toronto Tempo](/wnba/teams/toronto-tempo/) | Sandy Brondello | [Nov. 4, 2025](https://tempo.wnba.com/news/toronto-tempo-name-sandy-brondello-as-inaugural-head-coach) | 1 | 11-33 | .250 | Missed |
 | [Portland Fire](/wnba/teams/portland-fire/) | Alex Sarama | [Oct. 17, 2025](https://fire.wnba.com/news/portland-fire-names-alex-sarama-as-head-coach) | 1 | 17-27 | .386 | Missed |
 | [Seattle Storm](/wnba/teams/seattle-storm/) | Sonia Raman | [Oct. 29, 2025](https://storm.wnba.com/news/coach-sonia-raman) | 1 | 8-36 | .182 | Missed |
-| [New York Liberty](/wnba/teams/new-york-liberty/) | Vacant | [Nov. 3, 2026](https://x.com/nyliberty/status/2117607590326644854) | 0 |  |  |  |
+| [New York Liberty](/wnba/teams/new-york-liberty/) | [James Wade](/news/james-wade-liberty-head-coach/) | [Dec. 10, 2026](https://liberty.wnba.com/news/james-wade-named-head-coach-of-new-york-liberty) | 0 |  |  |  |
 | [Los Angeles Sparks](/wnba/teams/los-angeles-sparks/) | Vacant | [Sept. 25, 2026](https://sparks.wnba.com/news/los-angeles-sparks-part-ways-with-head-coach-lynne-roberts) | 0 |  |  |  |
 
-Source: hire dates are the dateline or publish date on the linked team or WNBA.com release. For New York and Los Angeles, the date is the day the job opened. Regular-season wins and losses are that team's line on the [WNBA.com standings](https://www.wnba.com/standings) for each season in the stint. The 2026 playoffs column is that postseason only. White's row is her current stint. The [Fever hiring release](https://www.wnba.com/news/indiana-fever-hire-stephanie-white-as-head-coach) says she also coached Indiana in 2015 and 2016, a 37-31 overall record and a 6-6 playoff record. Data through Nov. 4, 2026. Methods: one season is one WNBA regular season the coach was that team's head coach, in the current uninterrupted stint. The coach is the name on the WNBA.com team page on Nov. 4, 2026. Missed means no 2026 playoff game. No current row is an interim. Download (CC0): [head coaches (CSV)](/news/wnba-head-coaches-2027/data/wnba-head-coaches.csv).
+Source: hire dates are the dateline or publish date on the linked team or WNBA.com release. For New York and Los Angeles, the date is the day the job opened. Regular-season wins and losses are that team's line on the [WNBA.com standings](https://www.wnba.com/standings) for each season in the stint. The 2026 playoffs column is that postseason only. White's row is her current stint. The [Fever hiring release](https://www.wnba.com/news/indiana-fever-hire-stephanie-white-as-head-coach) says she also coached Indiana in 2015 and 2016, a 37-31 overall record and a 6-6 playoff record. Data through Nov. 4, 2026. Methods: one season is one WNBA regular season the coach was that team's head coach, in the current uninterrupted stint. The coach is the name on the WNBA.com team page on Nov. 4, 2026, except the Liberty row, which was updated Dec. 11, 2026 from the Dec. 10 hiring release. Wade has coached no Liberty season, so the seasons cell is 0. Missed means no 2026 playoff game. No current row is an interim. Download (CC0): [head coaches (CSV)](/news/wnba-head-coaches-2027/data/wnba-head-coaches.csv).
 
-!chart: /images/articles/wnba-head-coaches-2027/seasons-chart.png | Bar chart of WNBA seasons with the current team. Cheryl Reeve has 17, Becky Hammon 5, Nate Tibbetts 3. Six coaches have 2 and four have 1, 16 seasons combined. New York and Los Angeles are vacant. | Seasons with the current team. Orange bars are more than two seasons. Free to use and republish (CC0).
+!chart: /images/articles/wnba-head-coaches-2027/seasons-chart.png | Bar chart of WNBA seasons with the current team, drawn for the Nov. 4 table. Cheryl Reeve has 17, Becky Hammon 5, Nate Tibbetts 3. Six coaches have 2 and four have 1. James Wade's Liberty row is 0 seasons and is not a bar on this chart. | Seasons with the current team as of Nov. 4, 2026. Orange bars are more than two seasons. Free to use and republish (CC0).
 
 ## Checked again on Dec. 9, 2026
 
-New York and Los Angeles still have no head coach. The [2027 WNBA coaching tracker](/wnba/coaching-tracker/) counts the Sparks job at 75 days, from the Sept. 25 announcement, and the Liberty job at 36 days, from Nov. 3. On Dec. 8, Pacers Sports & Entertainment named Becky Bonner general manager of the [Indiana Fever](/wnba/teams/indiana-fever/). The [hiring release](https://fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever) says she will lead coaching decisions and that she starts Dec. 9. The 15 general managers, with seasons and titles, are in [every WNBA general manager for 2027](/news/wnba-general-managers-2027/). Stephanie White is still the head coach in the table above. The [Sparks news list](https://sparks.wnba.com/news) and the [Liberty news list](https://liberty.wnba.com/news) on Dec. 9 have no head-coach announcement.
+New York and Los Angeles still had no head coach on Dec. 9. On Dec. 10 the Liberty named James Wade. His Sky seasons and the full list of Liberty coaches since 1997 are in [James Wade, coach of the only No. 6 seed to win a WNBA title, takes the Liberty job](/news/james-wade-liberty-head-coach/). Los Angeles still has no head-coach announcement. On Dec. 9 the [2027 WNBA coaching tracker](/wnba/coaching-tracker/) counted the Sparks job at 75 days, from the Sept. 25 announcement, and the Liberty job at 36 days, from Nov. 3. The Dec. 11 update of that tracker marks the Liberty job filled on Dec. 10. On Dec. 8, Pacers Sports & Entertainment named Becky Bonner general manager of the [Indiana Fever](/wnba/teams/indiana-fever/). The [hiring release](https://fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever) says she will lead coaching decisions and that she starts Dec. 9. The 15 general managers, with seasons and titles, are in [every WNBA general manager for 2027](/news/wnba-general-managers-2027/). Stephanie White is still the Fever head coach in the coach table. The [Sparks news list](https://sparks.wnba.com/news) and the [Liberty news list](https://liberty.wnba.com/news) on Dec. 9 have no head-coach announcement.
 
 The median stint among the 13 coaches still in a job is 2 seasons.
 
 ## Liberty head coaches, 2022 through 2026
 
-Sandy Brondello coached 2025 and Chris DeMarco coached 2026, so the next hire is the third Liberty coach in three seasons. Brondello coached the team from 2022 through 2025, the [Toronto Tempo release](https://tempo.wnba.com/news/toronto-tempo-name-sandy-brondello-as-inaugural-head-coach) says, and that release calls her a 2024 WNBA champion.
+Sandy Brondello coached 2025 and Chris DeMarco coached 2026. James Wade, hired Dec. 10, 2026, is the third Liberty coach in three seasons. Brondello coached the team from 2022 through 2025, the [Toronto Tempo release](https://tempo.wnba.com/news/toronto-tempo-name-sandy-brondello-as-inaugural-head-coach) says, and that release calls her a 2024 WNBA champion.
 
 | Season | Coach | Regular season | Seed | Playoff result |
 | --- | --- | --- | --- | --- |
