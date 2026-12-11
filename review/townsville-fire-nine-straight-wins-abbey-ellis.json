@@ -1,0 +1,115 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Townsville Fire win nine straight by 152 points, and Abbey Ellis was on the floor for 151 of them",
+  "url_path": "/news/townsville-fire-nine-straight-wins-abbey-ellis/",
+  "files": [
+    "news/townsville-fire-nine-straight-wins-abbey-ellis/index.html",
+    "news/townsville-fire-nine-straight-wins-abbey-ellis/data/townsville-streak-on-off.csv",
+    "news/townsville-fire-nine-straight-wins-abbey-ellis/data/townsville-fire-wnbl27-games.csv",
+    "news/townsville-fire-nine-straight-wins-abbey-ellis/data/wnbl27-plus-minus-leaders.csv",
+    "images/articles/townsville-fire-nine-straight-wins-abbey-ellis/nine-wins-margin-vs-ellis.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Townsville is +152 in nine straight wins and +151 with Abbey Ellis on the floor",
+      "Seven of the WNBL's top nine in plus-minus play for Townsville",
+      "Lauren Jensen scored 24 off the bench, her biggest WNBL game, in the 103-79 win"
+    ],
+    "chosen": "Townsville is +152 in nine straight wins and +151 with Abbey Ellis on the floor"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Re-pulled all 49 completed WNBL27 regular-season box scores on Dec. 11, 2026, plus the Friday play-by-play. Townsville 103-79, quarters 22-22-34-25 and 20-19-16-24, the 18-0 run to 73-51, and Froling's free throws to 91-57 (lead of 34) match the feed. The nine-game margin is +152 and Ellis is +151 on the floor. Season plus-minus ranks for 116 players match the whole-game rows. Seebohm's quotes match the AAP report on wnbl.com.au. WNBL26 results show a best run of eight, ending with the Feb. 15 semifinal. Not 10 because plus-minus is shared by the lineup, and the historic-night story says largest in 21 years and equal fifth-highest, which is the wording used here."
+      },
+      {
+        "name": "Information gain",
+        "score": 9,
+        "max": 10,
+        "reason": "The AAP recap has the 103-79 score, Jensen's 24, and the coach quotes. It does not have the streak on/off split, the game-by-game margin versus Ellis plus-minus chart, or the 116-player season plus-minus table. Five of the nine wins were on the road. Woods is 279.4 minutes and +129 in the streak; Martin is 147.9 minutes and +89 for the season."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Forty-nine official box scores and the Friday play-by-play were totaled, the WNBL26 result list was counted for the title-year runs, and the page has a chart, three CSVs and a data dictionary. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is where the +152 margin sat: +151 with Ellis on the floor and +1 in her 67.6 minutes on the bench, with the lineup limit of plus-minus stated in the open."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes the WNBL hub, the weekly roundup and the Sowah streak story. No WNBL beat reporting from the arena."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Ellis, one-line opening, then the on/off table with the key line and the source note. Chart, Friday's game, the 12-game log, the league plus-minus table, Sunday and where to watch follow. Notes sit at the bottom."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 11 read, CC0 downloads, the John McClellan CC BY-SA 2.0 credit, and a left-off list for streak records before WNBL26, the AAP 32, and the blocked Reddit request. The how-made note is on the page."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The on/off arithmetic is spelled out once. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader who wants the result gets it in the headline and the first two sentences: 103-79, nine straight, +151 with Ellis on the floor and +1 in 67.6 minutes on the bench. Sunday's tip time and where to watch are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The judgment is specific: Woods has the points and the season plus-minus, Sowah's per-40 is higher on a six-game sample, and the raw margin still sits with Ellis. The off numbers for Jensen and Froling are described as a lineup effect, which is the limit of the stat."
+      }
+    ],
+    "info_gain": "Townsville is +152 across nine wins and +151 with Abbey Ellis on the floor, +1 in her 67.6 bench minutes. Seven of the league's top nine in season plus-minus play for Townsville, from all 116 players with minutes in 49 games. The Friday play-by-play peaks at 91-57, a 34-point lead.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:231210_Gophers_Purdue_JohnMc038_(53390231360).jpg",
+      "author": "John McClellan",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:231210_Gophers_Purdue_JohnMc038_(53390231360).jpg",
+      "note": "Abbey Ellis in Purdue No. 23 at Minnesota, Dec. 10, 2023. Crop box 1300,900 to 6900,4050. photo.jpg is 1600x900, about 149 KB. Focal point 48% 42%."
+    }
+  ],
+  "unique": [
+    "On/off split for the whole nine-game streak from official box scores (CSV): Townsville +152, +151 with Abbey Ellis on the floor and +1 in 67.6 bench minutes.",
+    "Game-by-game chart of Townsville's final margin against Ellis's plus-minus, including the Nov. 15 game she was minus 7 in a 7-point win.",
+    "League-wide plus-minus table for all 116 players with minutes in the 49 completed WNBL27 games (CSV). Seven of the top nine play for Townsville.",
+    "The nine-game run set next to the WNBL26 title season, whose longest run was eight counting the first finals game."
+  ],
+  "unverified": [
+    "Club and league win-streak records. Seasons before WNBL26 were not counted. The title-year comparison uses the league's 2025-26 results only.",
+    "AAP's \"as much as 32\" lead. The play-by-play shows 34, at 91-57, and that is the figure used.",
+    "A direct Reddit request returned 403, so no thread is cited.",
+    "The words \"club record\" for Ellis's 47 are not in the WNBL historic-night story pulled for this page. That story says the largest individual score in 21 years and the equal fifth-highest in WNBL history, which is the line used here."
+  ]
+}

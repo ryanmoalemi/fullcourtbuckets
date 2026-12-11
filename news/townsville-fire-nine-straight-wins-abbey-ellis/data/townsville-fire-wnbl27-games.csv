@@ -1,0 +1,13 @@
+game,local_date,round,opponent,venue,townsville,opponent_pts,result,margin,in_streak,top_scorer,top_pts,ellis_min,ellis_pts,ellis_ast,ellis_plus_minus,team_minutes,game_centre
+1,2026-10-17,1,Perth Lynx,away,83,86,L,-3,no,Marie Gülich,23,35:44,9,7,-13,200.0,https://www.wnbl.com.au/game?id=69badede-7351-11f1-9409-ab9bb49b7906
+2,2026-10-20,1,Adelaide Lightning,away,86,68,W,18,no,Abbey Ellis,47,40:00,47,2,18,200.0,https://www.wnbl.com.au/game?id=69ce1464-7351-11f1-8fd3-837d8bbd023a
+3,2026-10-25,2,Sydney Flames,home,77,90,L,-13,no,Marie Gülich,21,29:27,9,6,-22,200.0,https://www.wnbl.com.au/game?id=69d907b5-7351-11f1-aae8-35eafe1ad2e9
+4,2026-10-27,2,Bendigo Spirit,away,91,68,W,23,yes,Courtney Woods,27,38:47,14,7,24,200.0,https://www.wnbl.com.au/game?id=69e18c87-7351-11f1-b6f0-8d74e8c1d09b
+5,2026-11-03,3,Perth Lynx,home,99,86,W,13,yes,Courtney Woods,24,37:17,21,6,8,200.0,https://www.wnbl.com.au/game?id=6a0349e0-7351-11f1-b3a4-11a5cc8928e3
+6,2026-11-05,4,Geelong Venom,away,80,67,W,13,yes,Lauren Jensen,23,30:43,14,3,20,200.0,https://www.wnbl.com.au/game?id=69eb20e4-7351-11f1-b7fa-e3861d03ba50
+7,2026-11-15,5,UC Capitals,away,85,78,W,7,yes,Miela Sowah,27,31:17,12,3,-7,200.0,https://www.wnbl.com.au/game?id=69e98cd7-7351-11f1-beaa-efdb90f529db
+8,2026-11-22,6,Bendigo Spirit,home,92,72,W,20,yes,Abbey Ellis,24,30:54,24,4,27,200.0,https://www.wnbl.com.au/game?id=69eb392f-7351-11f1-8742-1d5775919810
+9,2026-11-28,7,Sydney Flames,away,76,66,W,10,yes,Courtney Woods,18,33:40,9,6,3,200.0,https://www.wnbl.com.au/game?id=69ea4daa-7351-11f1-9b4d-5f73359fa50c
+10,2026-12-01,7,Geelong Venom,away,98,76,W,22,yes,Abbey Ellis,25,31:09,25,3,23,200.0,https://www.wnbl.com.au/game?id=69f6a692-7351-11f1-ac10-e93d858dba63
+11,2026-12-05,8,Adelaide Lightning,home,94,74,W,20,yes,Miela Sowah,26,30:52,18,9,26,200.0,https://www.wnbl.com.au/game?id=6a16a6d4-7351-11f1-9bfd-db501b5fe18f
+12,2026-12-11,9,Southside Melbourne Flyers,home,103,79,W,24,yes,Lauren Jensen,24,27:46,6,6,27,200.0,https://www.wnbl.com.au/game?id=69f15d4c-7351-11f1-8f89-49feadbf0ca0

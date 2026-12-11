@@ -1,0 +1,48 @@
+Townsville Fire, nine straight WNBL27 wins, and Abbey Ellis's on-court plus-minus
+Data through Dec. 11, 2026 (games through Friday, Dec. 11 in Australia)
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- townsville-streak-on-off.csv: one row per Townsville player who played at least a minute in the nine-game win streak (Oct. 27 to Dec. 11, 2026).
+- townsville-fire-wnbl27-games.csv: all 12 Townsville regular-season games through Dec. 11, 2026. Streak games are marked in_streak=yes.
+- wnbl27-plus-minus-leaders.csv: all 116 players with at least one minute in the 49 completed WNBL27 regular-season games through Dec. 11, 2026.
+
+Sources
+- Every counting stat is the official WNBL game centre box score (https://www.wnbl.com.au/game?id=<match_id>). Whole-game rows are the player lines where period is 0. Players with no minutes are left out.
+- The game list is the league's WNBL27 regular-season fixtures. One completed preseason game on that list is excluded. Finals have not started.
+- Friday's quarters, threes and turnovers are the team box score for Townsville Fire vs Southside Melbourne Flyers, Dec. 11, 2026. The 18-0 run, the 13-0 run and the 34-point lead are that game's official play-by-play.
+- WNBL26 run lengths are the league's completed results for the 2025-26 season (scores and dates), not a new player-by-player box-score total. Seasons before WNBL26 were not counted.
+- Quotes are from the AAP match report published on wnbl.com.au. The 47-point line is the WNBL's own account of Oct. 20. The Rachael Sporn Medal line is the title of the WNBL's Woods award page. Where to watch is the WNBL27 broadcast guide, checked against the Sunday game record, which lists 9Go.
+
+Streak columns (townsville-streak-on-off.csv)
+player: name as the official box score lists it.
+games: streak games she played. Sowah and Gülich played six. Their off numbers cover only those six.
+minutes_on: official clock, summed in seconds, divided by 60, shown to one decimal, half up.
+plus_minus_on: sum of her official whole-game plus-minus in those games.
+minutes_off: 40 times games, minus minutes_on. The two minute columns add to 40 times her games. Every streak game was 40 minutes, no overtime, 200 player-minutes.
+margin_off: Townsville's combined margin in the games she played, minus plus_minus_on.
+on_per40, off_per40: the margin divided by the minutes shown in that column, times 40, half up to one decimal. Fowler's off per 40 is 9.0 (10 / 44.2 x 40 = 9.05, and the next digit is 4, so half up stays at 9.0).
+points: her points in the games she played during the streak.
+
+Shown minutes that differ by a tenth from a raw-second rounding of the off column are the add-up rule above. Woods is 279.4 minutes on and 80.6 off (360 minus 279.4). Kate Martin's season minutes are 8,871 seconds, 147.85, shown as 147.9. Antoniette Emma-Nnopu is 1.2 minutes. The other six players' shown minutes add to 106.6, which is 5.9 percent of 1,800. The story rounds that share to 6 percent.
+
+Game log columns (townsville-fire-wnbl27-games.csv)
+game: Townsville's regular-season game number, 1 to 12.
+local_date: date in the host city. Queensland games are AEST. Perth is AWST. Adelaide is ACDT. The other host cities are AEDT.
+round, opponent, venue: home or away for Townsville.
+townsville, opponent_pts, result, margin: Townsville's score first. Margin is Townsville minus the opponent.
+in_streak: yes for the nine wins starting Oct. 27.
+top_scorer, top_pts: the Townsville player with the most points. No game in this file had a tie.
+ellis_min, ellis_pts, ellis_ast, ellis_plus_minus: Abbey Ellis's official line. ellis_min is minutes:seconds.
+team_minutes: sum of Townsville player minutes. 200.0 in every game here.
+game_centre: official game page.
+
+League leaders (wnbl27-plus-minus-leaders.csv)
+rank: 1 is the highest plus-minus. Ties break on minutes, then name. Ranks are unique.
+player, team, games, minutes, plus_minus, per40: season totals through Dec. 11, 2026. per40 uses the minutes shown.
+
+Notes
+- Plus-minus is shared by every player on the floor. A high off number can mean she sat next to teammates who were still in, not that the team was better without her.
+- Townsville is 10-2. Sydney and Perth are 7-3. Southside is 2-10. Perth's longest WNBL27 run is 5. Bendigo's current run is 4. Five of Townsville's nine streak wins were on the road.
+- The combined margin of the nine wins is +152. The average is 16.9.
