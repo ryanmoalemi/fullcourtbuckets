@@ -130,7 +130,7 @@ footer{background:#020202;border-top:1px solid var(--line);padding:30px 0 40px;c
 <script>
 (function () {
   function formatDate(iso) {
-    var p = String(iso).split("-");
+    var p = String(iso).slice(0, 10).split("-");
     return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).toLocaleDateString("en-US", {month: "long", day: "numeric", year: "numeric", timeZone: "UTC"});
   }
   function articlePath(a){return (a.url && a.url.charAt(0)==="/") ? a.url : ("/news/" + a.slug + "/");}

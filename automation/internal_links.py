@@ -334,9 +334,24 @@ def _format_date(iso: str) -> str:
     if 'T' in raw:
         when = dt.date.fromisoformat(published_iso(raw)[:10])
     else:
-        year, month, day = (int(part) for part in raw.split('-')[:3])
+        year, month, day = (int(part) for part in raw[:10].split('-')[:3])
         when = dt.date(year, month, day)
     return f'{when.strftime("%B")} {when.day}, {when.year}'
+
+
+# Homepage cards re-read articles.json in the browser. A full timestamp such as
+# 2026-12-10T12:00:00-08:00 must use the YYYY-MM-DD calendar day. Splitting the
+# whole string makes the day "10T12:00:00", which Date.UTC turns into NaN.
+_CARD_DATE_SPLIT = re.compile(
+    r'(function formatDate\(iso\) \{\s*var p = String\(iso\))'
+    r'(?:\.slice\(0,\s*10\))?'
+    r'(\.split\("-"\);)'
+)
+
+
+def repair_card_date_script(text: str) -> str:
+    """Keep the homepage date formatter on the first 10 characters of the date."""
+    return _CARD_DATE_SPLIT.sub(r'\1.slice(0, 10)\2', text, count=1)
 
 
 def _image_dims(article: dict) -> str:
@@ -807,6 +822,7 @@ def apply_ticker(html: str, articles: list, now: dt.datetime | None = None) -> s
 
 def apply_homepage(text: str, articles: list, rail_html: str | None = None, pin: dict | None = None) -> str:
     """Crawlable story and hub links. Leaves the small test homepage untouched."""
+    text = repair_card_date_script(text)
     text = ensure_site_organization_same_as(text)
     if 'id="latest"' not in text or 'id="older-stories"' not in text:
         return text
