@@ -1,10 +1,10 @@
 ---
 title: "Nikki Fargas has three WNBA titles in her Aces job, more than the other 14 basketball bosses combined"
-seo_title: "Fargas has three WNBA titles as Aces president, more than the other 14"
+seo_title: "Fargas: three WNBA titles, ahead of 14"
 slug: wnba-general-managers-2027
 date: 2026-12-10T12:00:00-08:00
 category: news
-description: "Nikki Fargas's Aces bio credits three WNBA titles in her current job, more than the other 14 basketball bosses combined. Becky Bonner, hired Dec. 8, has zero seasons entering 2027."
+description: "Nikki Fargas's Aces bio credits three WNBA titles in this job, more than the other 14 bosses combined. Becky Bonner enters 2027 with zero seasons."
 tags:
   - general managers
   - data

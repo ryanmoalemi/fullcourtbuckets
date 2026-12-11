@@ -16,6 +16,16 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 PT = ZoneInfo('America/Los_Angeles')
+
+
+def wnba_in_season(day: dt.date) -> bool:
+    """Regular season through the Finals: May 1 through October 31."""
+    return dt.date(day.year, 5, 1) <= day <= dt.date(day.year, 10, 31)
+
+
+def wnba_postseason(day: dt.date) -> bool:
+    """Playoffs and Finals: September 15 through October 31."""
+    return dt.date(day.year, 9, 15) <= day <= dt.date(day.year, 10, 31)
 SCOREBOARD = 'https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/scoreboard'
 RECENT = dt.timedelta(days=14)
 LATEST_LIMIT = 4
@@ -383,15 +393,128 @@ def render_scores(rows: list) -> str:
     )
 
 
-def render_rail(events: list, articles: list, standings: dict | None, now: dt.datetime | None = None) -> str:
-    """Static rail HTML. Offseason (no active or recent games) is final standings."""
+def _slug(name: str) -> str:
+    return re.sub(r'[^a-z0-9]+', '-', str(name or '').lower()).strip('-')
+
+
+def render_wnbl_ladder(root: Path | None = None) -> str:
+    """WNBL ladder card. Team links point at the hub sections when we have them."""
+    root = root or Path(__file__).resolve().parents[1]
+    path = root / 'data' / 'wnbl' / 'ladder.json'
+    if not path.is_file():
+        return ''
+    try:
+        payload = json.loads(path.read_text(encoding='utf-8'))
+    except (OSError, json.JSONDecodeError):
+        return ''
+    teams = [team for team in payload.get('teams') or [] if isinstance(team, dict)]
+    if not teams:
+        return ''
+    hub = (root / 'wnbl' / 'index.html').read_text(encoding='utf-8') if (root / 'wnbl' / 'index.html').is_file() else ''
+    rows = []
+    for team in teams:
+        rank = team.get('rank')
+        name = str(team.get('name') or '')
+        line = f'{rank}. {name} {team.get("wins")}-{team.get("losses")}'
+        slug = str(team.get('slug') or _slug(name))
+        href = f'/wnbl/#{slug}'
+        if f'id="{slug}"' not in hub:
+            href = '/wnbl/#ladder'
+        rows.append(f'<li><a href="{esc(href)}">{esc(line)}</a></li>')
+    updated = str(payload.get('updated') or '')[:10]
+    label = ''
+    if len(updated) == 10:
+        day = dt.date.fromisoformat(updated)
+        label = f'<p class="rail-meta">Updated {day.strftime("%B")} {day.day}, {day.year}</p>'
+    return (
+        '<section class="rail-box" id="wnbl-ladder"><h2>WNBL ladder</h2>'
+        f'<ul class="rail-list">{"".join(rows)}</ul>{label}'
+        '<p class="rail-more"><a href="/wnbl/#ladder">Full ladder</a></p></section>'
+    )
+
+
+def render_unrivaled(root: Path | None = None, now: dt.datetime | None = None) -> str:
+    """Opening-night preview until Season 3 games are played, then standings."""
+    root = root or Path(__file__).resolve().parents[1]
+    path = root / 'data' / 'unrivaled' / 'schedule.json'
+    if not path.is_file():
+        return ''
+    try:
+        payload = json.loads(path.read_text(encoding='utf-8'))
+    except (OSError, json.JSONDecodeError):
+        return ''
+    games = [game for game in payload.get('games') or [] if isinstance(game, dict) and game.get('date')]
+    if not games:
+        return ''
     moment = now or dt.datetime.now(PT)
-    if not games_active(events, moment):
-        inner = render_standings(standings)
-    else:
-        inner = render_series(playoff_series(events, articles)) + render_scores(latest_finals(events, articles))
-        if not inner.strip():
+    today = moment.astimezone(PT).date() if moment.tzinfo else moment.date()
+    played = []
+    for game in games:
+        day = dt.date.fromisoformat(str(game['date'])[:10])
+        scored = game.get('score_a') not in (None, '') and game.get('score_b') not in (None, '')
+        if day < today or scored:
+            played.append(game)
+    if not played:
+        opener = games[0]
+        tip = str(opener.get('tip_pt') or '').replace(' PM', '').replace(' AM', '')
+        day = dt.date.fromisoformat(str(opener['date'])[:10])
+        short = ('Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.')
+        when = f'{short[day.month - 1]} {day.day}, {day.year}'
+        return (
+            '<section class="rail-box" id="unrivaled-preview"><h2>Unrivaled</h2>'
+            f'<p>Season 3 opens {esc(when)}. {esc(opener.get("club_a") or "")} vs. '
+            f'{esc(opener.get("club_b") or "")} tips at {esc(tip)} PT in {esc(opener.get("city_label") or "")}.</p>'
+            '<p class="rail-more"><a href="/unrivaled/">Opening night</a></p></section>'
+        )
+    records: dict[str, list[int]] = {}
+    scored_any = False
+    for game in played:
+        if game.get('score_a') in (None, '') or game.get('score_b') in (None, ''):
+            continue
+        scored_any = True
+        home, away = str(game.get('club_a') or ''), str(game.get('club_b') or '')
+        home_score, away_score = int(game['score_a']), int(game['score_b'])
+        for name in (home, away):
+            records.setdefault(name, [0, 0])
+        if home_score == away_score:
+            continue
+        winner, loser = (home, away) if home_score > away_score else (away, home)
+        records[winner][0] += 1
+        records[loser][1] += 1
+    if not scored_any:
+        return (
+            '<section class="rail-box" id="unrivaled-standings"><h2>Unrivaled standings</h2>'
+            '<p>Season 3 is underway. Final scores are not in the schedule file yet.</p>'
+            '<p class="rail-more"><a href="/unrivaled/">Schedule</a></p></section>'
+        )
+    ranked = sorted(records, key=lambda name: (-records[name][0], records[name][1], name))
+    rows = ''.join(
+        f'<li>{esc(f"{index}. {name} {records[name][0]}-{records[name][1]}")}</li>'
+        for index, name in enumerate(ranked, 1)
+    )
+    return (
+        '<section class="rail-box" id="unrivaled-standings"><h2>Unrivaled standings</h2>'
+        f'<ul class="rail-list">{rows}</ul>'
+        '<p class="rail-more"><a href="/unrivaled/">Full schedule</a></p></section>'
+    )
+
+
+def render_rail(events: list, articles: list, standings: dict | None, now: dt.datetime | None = None, root: Path | None = None) -> str:
+    """WNBL ladder and Unrivaled, plus WNBA standings only while that season is on."""
+    moment = now or dt.datetime.now(PT)
+    root = root or Path(__file__).resolve().parents[1]
+    if wnba_in_season(moment.astimezone(PT).date() if moment.tzinfo else moment.date()):
+        if not games_active(events, moment):
             inner = render_standings(standings)
+        else:
+            inner = render_series(playoff_series(events, articles)) + render_scores(latest_finals(events, articles))
+            if not inner.strip():
+                inner = render_standings(standings)
+    else:
+        inner = ''
+    inner += render_wnbl_ladder(root) + render_unrivaled(root, moment)
+    if not inner.strip():
+        inner = render_standings(standings)
     html_text = f'<aside class="rail" id="home-rail">{inner}</aside>'
     for slogan in SLOGANS:
         if slogan in html_text:

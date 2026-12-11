@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html
+import json
 from pathlib import Path
 
 import wnbl_data as data
@@ -588,6 +589,43 @@ def tracker_table(players: list[dict], wnba_lines: dict[str, dict]) -> str:
     )
 
 
+def ladder_section() -> str:
+    path = data.DATA / 'ladder.json'
+    if not path.is_file():
+        return ''
+    try:
+        payload = json.loads(path.read_text(encoding='utf-8'))
+    except (OSError, json.JSONDecodeError):
+        return ''
+    teams = [team for team in payload.get('teams') or [] if isinstance(team, dict)]
+    if not teams:
+        return ''
+    rows = []
+    for team in teams:
+        slug = str(team.get('slug') or data.slugify(str(team.get('name') or ''), ''))
+        name = str(team.get('name') or '')
+        line = f'{team.get("wins")}-{team.get("losses")}'
+        rows.append(
+            '<tr>'
+            f'<td>{esc(team.get("rank"))}</td>'
+            f'<th scope="row"><a href="#{esc(slug)}">{esc(name)}</a></th>'
+            f'<td>{esc(line)}</td>'
+            '</tr>'
+        )
+    updated = str(payload.get('updated') or '')[:10]
+    note = ''
+    if len(updated) == 10:
+        year, month, day = (int(part) for part in updated.split('-'))
+        note = f'<p>Updated {data.MONTHS[month - 1]} {day}, {year}. Wins and losses are complete games on the official feed.</p>'
+    return (
+        '<section class="section" id="ladder"><h2>Ladder</h2>'
+        + note
+        + '<div class="table-scroll"><table><caption>2026-27 WNBL ladder from the official match feed.</caption>'
+        + '<thead><tr><th scope="col">#</th><th scope="col">Team</th><th scope="col">W-L</th></tr></thead>'
+        + f'<tbody>{"".join(rows)}</tbody></table></div></section>'
+    )
+
+
 def hub_body(players: list[dict], published: set[str], wnba_lines: dict, label: str, updated: str) -> dict:
     leaders = ''.join(
         f'<h3>{esc(spec[1])}</h3>{leader_table(players, spec, published)}'
@@ -607,6 +645,7 @@ def hub_body(players: list[dict], published: set[str], wnba_lines: dict, label: 
         + '<p class="lede">Live numbers for all nine teams, the 15 WNBA players in this season, '
         + 'and how to watch every game free outside Australia.</p>'
         + '</div></header>'
+        + ladder_section()
         + '<section class="section" id="tracker"><h2>WNBA players in the WNBL</h2>'
         + '<p>These 15 players already have WNBA pages. The WNBL line is on that page, not a second profile.</p>'
         + '<p>The weekly roundup, <a href="/news/wnba-players-in-wnbl-weekly-stats/">every WNBA player in the WNBL</a>, '

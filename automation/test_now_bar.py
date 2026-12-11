@@ -28,21 +28,17 @@ class NowBarTests(unittest.TestCase):
         self.assertIsNotNone(first)
         self.assertEqual(first.group(1), item['url'])
         pin = links.load_new_bar_pin(ROOT)
+        self.assertIsNone(pin)
+        site_nav._BAR_CACHE['token'] = None
         data = site_nav.load_now()
         bar = site_nav.now_bar_html()
-        if pin:
-            self.assertEqual(data['url'], pin['url'])
-            self.assertEqual(data['text'], pin['text'])
-            self.assertIn(f'href="{pin["url"]}"', bar)
-            self.assertIn('2027 WNBA Draft Lottery odds', data['text'])
-        else:
-            self.assertEqual(data['url'], item['url'])
-            self.assertEqual(data['text'], item['text'])
-            self.assertEqual(data['date'], item['date'])
-            self.assertIn(item['title'], data['text'])
-            if item['description'] and item['description'].casefold() not in item['title'].casefold():
-                self.assertIn(item['description'], data['text'])
-            self.assertIn(f'href="{item["url"]}"', bar)
+        self.assertEqual(data['url'], item['url'])
+        self.assertEqual(data['text'], item['text'])
+        self.assertEqual(data['date'], item['date'])
+        self.assertIn(item['title'], data['text'])
+        if item['description'] and item['description'].casefold() not in item['title'].casefold():
+            self.assertIn(item['description'], data['text'])
+        self.assertIn(f'href="{item["url"]}"', bar)
         self.assertNotIn('tonight', data['text'].lower())
         self.assertNotIn('\u2014', data['text'])
         self.assertNotIn(GAME7, data['text'])
@@ -51,16 +47,20 @@ class NowBarTests(unittest.TestCase):
         self.assertNotIn('data-fallback', bar)
 
     def test_pin_file_overrides_the_newest_article(self):
-        pin = links.load_new_bar_pin(ROOT)
-        self.assertIsNotNone(pin)
-        self.assertEqual(pin['url'], '/wnba/draft-lottery-2027/')
-        self.assertEqual(pin['title'], '2027 WNBA Draft Lottery odds')
-        item = links.ticker_item_from_article(pin)
-        self.assertEqual(item['text'], '2027 WNBA Draft Lottery odds')
-        self.assertEqual(site_nav.load_now()['url'], '/wnba/draft-lottery-2027/')
-        disabled = dict(pin)
-        # load_new_bar_pin should ignore enabled: false
-        import json, tempfile
+        self.assertIsNone(links.load_new_bar_pin(ROOT))
+        import json
+        import datetime as dt
+        fresh = {
+            'enabled': True,
+            'url': '/news/fresh-story/',
+            'title': 'Fresh story',
+            'text': 'Fresh story',
+            'date': '2026-12-10',
+        }
+        item = links.ticker_item_from_article(fresh)
+        self.assertTrue(site_nav._within_week(item, dt.datetime(2026, 12, 11, 12, tzinfo=dt.timezone.utc)))
+        stale = links.ticker_item_from_article({**fresh, 'date': '2026-11-09', 'title': 'Old lottery'})
+        self.assertFalse(site_nav._within_week(stale, dt.datetime(2026, 12, 11, 12, tzinfo=dt.timezone.utc)))
         tmp = Path(tempfile.mkdtemp())
         (tmp / 'content').mkdir()
         (tmp / 'content' / 'new-bar-pin.json').write_text(json.dumps({'enabled': False, 'url': '/wnba/draft-lottery-2027/', 'title': 'X'}), encoding='utf-8')

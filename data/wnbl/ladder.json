@@ -1,0 +1,88 @@
+{
+  "updated": "2026-12-12T08:44:41+11:00",
+  "source": "https://prod.rosetta.nbl.com.au/get/wnbl/season/current",
+  "season": "WNBL27",
+  "teams": [
+    {
+      "rank": 1,
+      "name": "Townsville Fire",
+      "wins": 10,
+      "losses": 2,
+      "point_diff": 154,
+      "slug": "townsville-fire",
+      "href": "/wnbl/#townsville-fire"
+    },
+    {
+      "rank": 2,
+      "name": "Sydney Flames",
+      "wins": 7,
+      "losses": 3,
+      "point_diff": 54,
+      "slug": "sydney-flames",
+      "href": "/wnbl/#sydney-flames"
+    },
+    {
+      "rank": 3,
+      "name": "Perth Lynx",
+      "wins": 7,
+      "losses": 3,
+      "point_diff": 52,
+      "slug": "perth-lynx",
+      "href": "/wnbl/#perth-lynx"
+    },
+    {
+      "rank": 4,
+      "name": "Tasmania Jewels",
+      "wins": 5,
+      "losses": 4,
+      "point_diff": -11,
+      "slug": "tasmania-jewels",
+      "href": "/wnbl/#tasmania-jewels"
+    },
+    {
+      "rank": 5,
+      "name": "Bendigo Spirit",
+      "wins": 5,
+      "losses": 6,
+      "point_diff": 43,
+      "slug": "bendigo-spirit",
+      "href": "/wnbl/#bendigo-spirit"
+    },
+    {
+      "rank": 6,
+      "name": "Geelong Venom",
+      "wins": 5,
+      "losses": 6,
+      "point_diff": -52,
+      "slug": "geelong-venom",
+      "href": "/wnbl/#geelong-venom"
+    },
+    {
+      "rank": 7,
+      "name": "Adelaide Lightning",
+      "wins": 4,
+      "losses": 7,
+      "point_diff": -30,
+      "slug": "adelaide-lightning",
+      "href": "/wnbl/#adelaide-lightning"
+    },
+    {
+      "rank": 8,
+      "name": "UC Capitals",
+      "wins": 4,
+      "losses": 8,
+      "point_diff": -105,
+      "slug": "uc-capitals",
+      "href": "/wnbl/#uc-capitals"
+    },
+    {
+      "rank": 9,
+      "name": "Southside Melbourne Flyers",
+      "wins": 2,
+      "losses": 10,
+      "point_diff": -105,
+      "slug": "southside-melbourne-flyers",
+      "href": "/wnbl/#southside-melbourne-flyers"
+    }
+  ]
+}

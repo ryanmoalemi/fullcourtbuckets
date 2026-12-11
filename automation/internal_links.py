@@ -401,16 +401,25 @@ def glue_headline_scores(html: str) -> str:
     )
 
 
-def _story_card(article: dict, compact: bool = False) -> str:
+def category_label(value) -> str:
+    """Visible category. The catalog stores news in lowercase."""
+    text = str(value or '').strip()
+    if text.casefold() == 'news':
+        return 'News'
+    return text
+
+
+def _story_card(article: dict, compact: bool = False, eager: bool = False) -> str:
     title = article['title']
     image = article.get('image') or ''
     alt = article.get('imageAlt') or title
     klass = 'article-card is-compact' if compact else 'article-card'
+    loading = ' decoding="async" fetchpriority="high"' if eager else ' decoding="async" loading="lazy"'
     return (
         f'<a class="{klass}" href="{esc(article_href(article))}">'
         f'<div class="article-visual"><img src="{esc(image)}" alt="{esc(alt)}"{_image_dims(article)}'
-        f' decoding="async" loading="lazy"{focal_style(article)}></div>'
-        f'<div class="article-copy"><div class="cat">{esc(article.get("category") or "")}</div>'
+        f'{loading}{focal_style(article)}></div>'
+        f'<div class="article-copy"><div class="cat">{esc(category_label(article.get("category") or ""))}</div>'
         f'<h3>{glue_scores(esc(title))}</h3><p>{esc(article.get("description") or "")}</p>'
         f'<div class="date">{esc(_format_date(article["date"]))}</div></div></a>'
     )
@@ -433,16 +442,29 @@ def _replace_marker(text: str, name: str, inner: str) -> str:
     return text
 
 
-HUBS = (
-    '<!-- fcb-hubs:start --><section class="section" id="site-hubs">'
-    '<div class="section-head"><h2 class="section-title">Players and standings</h2></div>'
-    '<div class="coverage-grid">'
-    '<a class="coverage-card" href="/standings/"><b>Standings</b>'
-    '<p>Current WNBA standings and where each team sits in the playoff race.</p></a>'
-    '<a class="coverage-card" href="/wnba/"><b>Players</b>'
-    '<p>Season statistics and profiles for WNBA players, past and present.</p></a>'
-    '</div></section><!-- fcb-hubs:end -->'
-)
+def standings_blurb(day: dt.date | None = None) -> str:
+    """Playoff-race wording only while the WNBA season is on the calendar."""
+    day = day or dt.datetime.now(PT).date()
+    if homepage_rail.wnba_in_season(day):
+        return 'Current WNBA standings and where each team sits in the playoff race.'
+    year = day.year if day.month >= 5 else day.year - 1
+    return f'{year} WNBA standings. The season is over, and the next one opens in {year + 1}.'
+
+
+def hubs_html(day: dt.date | None = None) -> str:
+    return (
+        '<!-- fcb-hubs:start --><section class="section" id="site-hubs">'
+        '<div class="section-head"><h2 class="section-title">Players and standings</h2></div>'
+        '<div class="coverage-grid">'
+        '<a class="coverage-card" href="/standings/"><b>Standings</b>'
+        f'<p>{esc(standings_blurb(day))}</p></a>'
+        '<a class="coverage-card" href="/wnba/"><b>Players</b>'
+        '<p>Season statistics and profiles for WNBA players, past and present.</p></a>'
+        '</div></section><!-- fcb-hubs:end -->'
+    )
+
+
+HUBS = hubs_html(dt.date(2026, 10, 2))
 
 
 MATCHUP_IMAGE = '/images/articles/2026-wnba-finals-ratings-tracker/matchup-1200.webp'
@@ -489,8 +511,8 @@ def _featured_credit(article: dict) -> str:
 
 
 def _homepage_feature_card(article: dict) -> str:
-    """Homepage lead. Same post card the other stories use. No credit on the card."""
-    card = _story_card(_featured_source(article))
+    """Homepage lead. Same post card the other stories use. The photo loads first."""
+    card = _story_card(_featured_source(article), eager=True)
     return card.replace('<a class="article-card"', '<a class="article-card" id="featured-story"', 1)
 
 
@@ -511,11 +533,12 @@ def _place_hubs(text: str) -> str:
     """Players and standings sits above the story list, not after it."""
     text = re.sub(r'<!-- fcb-hubs:start -->.*?<!-- fcb-hubs:end -->', '', text, count=1, flags=re.S)
     needle = '<section class="section" id="more-stories">'
+    block = hubs_html()
     if needle in text:
-        return text.replace(needle, HUBS + needle, 1)
+        return text.replace(needle, block + needle, 1)
     fallback = '<section class="section"><div class="section-head"><h2 class="section-title">What We Cover</h2>'
     if fallback in text:
-        return text.replace(fallback, HUBS + fallback, 1)
+        return text.replace(fallback, block + fallback, 1)
     return text
 
 
@@ -829,10 +852,14 @@ def apply_homepage(text: str, articles: list, rail_html: str | None = None, pin:
     text = ensure_footer_hubs(text)
     text = _place_hubs(text)
     text = _ensure_all_news(text)
-    ordered = sorted(articles, key=lambda article: article.get('date') or '', reverse=True)
-    if pin:
-        pin_url = str(pin.get('url') or article_href(pin)).rstrip('/') + '/'
-        ordered = [pin] + [article for article in ordered if article_href(article).rstrip('/') + '/' != pin_url]
+    # The lead is always the newest story. A New-bar pin does not replace it,
+    # and the same story is left out of More Stories.
+    del pin
+    ordered = sorted(
+        articles,
+        key=lambda article: _publish_moment(article.get('date')) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),
+        reverse=True,
+    )
     if ordered:
         featured = ordered[0]
         text = re.sub(

@@ -233,12 +233,16 @@ class SiteNavTests(unittest.TestCase):
         self.assertEqual(missing, [])
 
     def test_nav_order_and_shared_header(self):
-        menu = site_nav.build_menu(ROOT)
+        import datetime as dt
+        menu = site_nav.build_menu(ROOT, today=dt.date(2026, 10, 2))
         labels = [item['label'] for item in menu]
         self.assertEqual(
             labels,
             ['Home', 'News', 'Playoffs', 'Players', 'Teams', 'Standings', 'WNBL', 'Unrivaled', 'Data & research', 'About'],
         )
+        offseason = [item['label'] for item in site_nav.build_menu(ROOT, today=dt.date(2026, 12, 11))]
+        self.assertNotIn('Playoffs', offseason)
+        self.assertEqual(offseason[0:2], ['Home', 'News'])
         playoffs = next(item for item in menu if item['label'] == 'Playoffs')
         self.assertTrue(playoffs.get('highlight'))
         self.assertTrue(playoffs['href'].startswith('/news/'))

@@ -212,6 +212,59 @@ def fetch_json(url: str) -> dict:
         return json.loads(response.read().decode('utf-8'))
 
 
+def fetch_ladder() -> dict:
+    """Win-loss ladder from complete games on the official season feed.
+
+    The standings endpoint does not list the current season. The match list
+    on season/current does, and it is the same Rosetta host.
+    """
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+
+    payload = fetch_json(SEASON_URL)
+    rows = payload.get('data') or []
+    if not rows:
+        raise RuntimeError('WNBL season/current returned no season.')
+    season = rows[0]
+    table: dict[str, dict] = {}
+    for match in season.get('matches') or []:
+        if match.get('match_status') != 'complete':
+            continue
+        home = (match.get('home_team') or {}).get('name') or ''
+        away = (match.get('away_team') or {}).get('name') or ''
+        if not home or not away:
+            continue
+        home_score, away_score = int(match['home_score']), int(match['away_score'])
+        for name in (home, away):
+            table.setdefault(name, {'wins': 0, 'losses': 0, 'diff': 0})
+        if home_score == away_score:
+            continue
+        winner, loser, margin = (home, away, home_score - away_score) if home_score > away_score else (away, home, away_score - home_score)
+        table[winner]['wins'] += 1
+        table[winner]['diff'] += margin
+        table[loser]['losses'] += 1
+        table[loser]['diff'] -= margin
+    order = sorted(table, key=lambda name: (-table[name]['wins'], table[name]['losses'], -table[name]['diff'], name))
+    teams = []
+    for rank, name in enumerate(order, 1):
+        slug = slugify(name, '')
+        teams.append({
+            'rank': rank,
+            'name': name,
+            'wins': table[name]['wins'],
+            'losses': table[name]['losses'],
+            'point_diff': table[name]['diff'],
+            'slug': slug,
+            'href': f'/wnbl/#{slug}',
+        })
+    return {
+        'updated': datetime.now(ZoneInfo('Australia/Sydney')).isoformat(timespec='seconds'),
+        'source': SEASON_URL,
+        'season': season.get('name') or '',
+        'teams': teams,
+    }
+
+
 def fetch_season() -> dict:
     payload = fetch_json(SEASON_URL)
     rows = payload.get('data') or []

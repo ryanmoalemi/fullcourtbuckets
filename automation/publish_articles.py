@@ -1330,7 +1330,7 @@ def render_page(meta: dict, markdown: str, article: dict, articles: list) -> str
     article_html = (
         '<article class="article">'
         f'{kicker}'
-        f'<div class="meta-row"><span class="cat">{esc(article["category"])}</span>'
+        f'<div class="meta-row"><span class="cat">{esc(links.category_label(article["category"]))}</span>'
         '<span class="divider"></span><span>Full Court Buckets</span></div>'
         f'<h1>{esc(title)}</h1>'
         f'<div class="byline-row">{links.BYLINE_HTML}'
