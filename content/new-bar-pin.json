@@ -1,14 +1,14 @@
 {
   "enabled": true,
-  "url": "/wnba/draft-lottery-2027/",
-  "title": "2027 WNBA Draft Lottery odds",
-  "text": "2027 WNBA Draft Lottery odds",
-  "description": "Official odds for every pick, team needs, live results, and a free CSV. The drawing is Nov. 15, 2026.",
-  "date": "2026-11-09",
-  "category": "WNBA",
-  "image": "/images/articles/wnba-draft-lottery-2027/hero-1200.webp",
-  "imageAlt": "JuJu Watkins smiling, seated in front of a blue curtain",
+  "url": "/news/james-wade-liberty-head-coach/",
+  "title": "James Wade, coach of the only No. 6 seed to win a WNBA title, takes the Liberty job",
+  "text": "James Wade, coach of the only No. 6 seed to win a WNBA title, takes the Liberty job",
+  "description": "James Wade is the New York Liberty head coach. His 2021 Sky won the title from a No. 6 seed after a 16-16 season. Playoff games add to 13-8.",
+  "date": "2026-12-11",
+  "category": "news",
+  "image": "/images/articles/james-wade-liberty-head-coach/hero-1200.webp",
+  "imageAlt": "James Wade in a navy suit, white shirt and floral tie, standing on the sideline with the crowd behind him during a Chicago Sky game",
   "imageWidth": 1200,
   "imageHeight": 675,
-  "imageFocal": "center 30%"
+  "imageFocal": "center 22%"
 }

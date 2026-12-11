@@ -1,0 +1,105 @@
+{
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Sky seasons, playoff games, the July 1, 2023 exit, the Dec. 10 release, and both quotes are tied to WNBA, Sky, Liberty, or Raptors pages. The 81-59 and 13-8 totals are the sum of those games. Liberty regular-season lines are the team history page, with the 1999, 2004, and 2009 splits shown as arithmetic. 1998 and Whisenant's 2010 and 2012 seasons are labeled assignments. Asterisks mark playoff series the history page does not fully print. The net rating is quoted from the release and is not recomputed. The page does not claim 16-16 is the worst champion record."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "A season-by-season Sky file and a Liberty head-coach file back to 1997, with the count that Wade is the fourth Liberty coach hired after he had already won a WNBA title as a head coach. Outlet stories carried the 81-59 aggregate and the third-coach-in-three-seasons line, not those two tables."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Built from hiring releases, season reviews, playoff brackets, and game pages, plus the Liberty history page. Two CC0 CSVs, a chart, and a data dictionary. Not a game-by-game playoff log for every Liberty coach."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The piece leads with the No. 6 seed title, then the original season file and the 11-coach comparison. It is not a rewrite of the release."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Ryan Moalemi byline linked to his author page. No interview and no claim of being in the room. The releases and game pages are linked from the captions."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "The H1, card, and social title match. The season table sits under a one-line lead. The Liberty comparison is the next section. Phone tables stack into cards. No placeholders."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "The standard how-this-story-was-made note is on the page. Photos name Lorie Shaull and John Mac with CC BY-SA 4.0. The CSVs are CC0. The caption states which years are assigned, which series are incomplete, and which eight coaches have no licensed photo."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain sentences, no em dashes, and in-article links open in a new tab. The source captions are long because each row has its own page."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the hire, the 16-16 title season, the 81-59 and 13-8 totals, where Wade sits among Liberty coaches, and the status of the Fever and Sparks jobs."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Specific dates, scores, and the July 1, 2023 correction. No stock phrases and no tidy three-part closer. It is not a 10 because there is no first-hand scene. No public AI detector was run."
+      }
+    ],
+    "info_gain": [
+      "Season-by-season Sky regular-season and playoff lines for 2019 through July 1, 2023, summed to 81-59 and 13-8 from league pages rather than the release's aggregate.",
+      "Every Liberty head coach since 1997, with regular-season totals and a count of who had already won a WNBA title as a head coach: Donovan, Laimbeer, Brondello, and Wade.",
+      "The July 1, 2023 Sky statement, against the idea that he left Chicago in 2024, and the Dec. 11 check that the Sparks job is still open and the Fever have not named a new coach."
+    ],
+    "ai_flags": []
+  },
+  "unique": [
+    "James Wade's WNBA head-coaching record, season by season, from official game pages and season reviews, including the 7-9 record on the day he stepped down.",
+    "Wade is the fourth Liberty head coach who had already won a WNBA title as a head coach.",
+    "The 1999 regular season is left out of both Darsch's and Adubato's win totals because the history page does not split the 18-14."
+  ],
+  "unverified": [
+    "Whether 16-16 is the worst regular-season record of any WNBA champion. Among the 25 champion seasons in the site's WNBA.com-sourced history file, it is the lowest. Houston 1997-2000 and Sacramento 2005 are not in that file, so the page does not make the claim.",
+    "The 1999 regular-season split between Nancy Darsch and Richie Adubato. The history page says Adubato took over June 10 and does not give each coach's wins.",
+    "The 1998 coach is not named on the history page. The file assigns that 18-12 season to Darsch.",
+    "John Whisenant is named in 2011. The 2010 and 2012 seasons are assigned to him because Donovan's interim ends in 2009 and Laimbeer is new in 2013.",
+    "Liberty playoff games before the 2016 and 2017 second-round losses, and rounds before the 2023 and 2024 Finals, are not on the history page's season lines.",
+    "The day Wade left the Raptors. The Liberty release describes the job as 2023 through 2026 and does not give a departure date.",
+    "Stephanie White's interview for the Liberty job. No Fever, league, or White statement was found, so the page does not report it.",
+    "Cori Close's words are the New York Post's Dec. 10 report of her answer. A UCLA transcript was not found.",
+    "The release's plus-7.48 playoff net rating and plus-6.05 point differential are quoted, not recomputed from box scores."
+  ],
+  "opening_check": {
+    "hook": "pass",
+    "hook_test": "pass",
+    "photo_match": "pass",
+    "own_pages": "pass",
+    "unseen_refs": "pass",
+    "lead_candidates": [
+      "His 2021 Sky won the WNBA title from a No. 6 seed after a 16-16 regular season.",
+      "Five Sky seasons add to 81-59, and the playoff games add to 13-8.",
+      "He is the fourth Liberty head coach who had already won a WNBA title as a head coach."
+    ],
+    "chosen": "His 2021 Sky won the WNBA title from a No. 6 seed after a 16-16 regular season."
+  }
+}
