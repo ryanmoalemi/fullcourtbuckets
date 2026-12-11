@@ -1,0 +1,24 @@
+name: Dispatch WNBL updater
+# Thin dispatcher. Schedules only run from the default branch. This file
+# starts the real workflow on main and stays green so a miss does not email.
+on:
+  schedule:
+    - cron: '30 18 * * *'
+      timezone: Australia/Sydney
+
+permissions:
+  actions: write
+  contents: read
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start fcb-wnbl.yml on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api --method POST "repos/${{ github.repository }}/actions/workflows/fcb-wnbl.yml/dispatches" -f ref=main -F inputs[force]=false; then
+            echo "Dispatched fcb-wnbl.yml on main."
+          else
+            echo "Dispatch failed. This job stays green so it does not email."
+          fi

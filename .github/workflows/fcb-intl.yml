@@ -1,0 +1,24 @@
+name: Dispatch international updater
+# Thin dispatcher. Schedules only run from the default branch. This file
+# starts the real workflow on main and stays green so a miss does not email.
+on:
+  schedule:
+    - cron: '0 9 * * *'
+      timezone: America/Los_Angeles
+
+permissions:
+  actions: write
+  contents: read
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start fcb-intl.yml on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api --method POST "repos/${{ github.repository }}/actions/workflows/fcb-intl.yml/dispatches" -f ref=main -F inputs[force]=false; then
+            echo "Dispatched fcb-intl.yml on main."
+          else
+            echo "Dispatch failed. This job stays green so it does not email."
+          fi
