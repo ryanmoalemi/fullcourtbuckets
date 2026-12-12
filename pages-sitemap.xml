@@ -1008,4 +1008,10 @@
     <loc>https://fullcourtbuckets.com/wnbl/players/zoey-miller/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/news/isobel-borlase-triple-double-bendigo-comeback/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
