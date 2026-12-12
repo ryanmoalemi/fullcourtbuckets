@@ -1,0 +1,38 @@
+Isobel Borlase triple-double, Bendigo Spirit 99, Geelong Venom 91
+Dec. 12, 2026, Red Energy Arena, Bendigo
+Data through Dec. 12, 2026
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- bendigo-geelong-dec-12-2026.csv: quarter scores and every Isobel Borlase made shot.
+- bendigo-geelong-dec-12-2026-lines.csv: the six player lines named in the story.
+
+Sources
+- Official WNBL game centre box score and play-by-play for https://www.wnbl.com.au/game?id=69f43fcf-7351-11f1-b73b-0b8369d93cc9
+- Whole-game player lines are period 0. Quarter points are the team box, periods 1 to 4.
+- The "first triple-double" check uses the whole-game rows of all 50 completed WNBL27 regular-season games through Dec. 12, 2026. A triple-double here is 10 or more points, 10 or more rebounds and 10 or more assists. One preseason game on the fixture list is excluded.
+- Quotes are the AAP match report published on wnbl.com.au. The X post is not a source for any number.
+- Friday's tip time is the league listing, 2026-12-18 08:00 UTC, which is 7 p.m. AEDT. The game record lists 9Now and ESPN on Disney. The Sunday 9Go window is the WNBL27 broadcast guide.
+
+Columns in bendigo-geelong-dec-12-2026.csv
+record_type: quarter, or borlase_make.
+team: Bendigo Spirit or Geelong Venom.
+period: 1 to 4.
+clock: time remaining in the quarter on a Borlase make. Blank on quarter rows.
+shot: layup, three, free throw, fadeaway, or driving layup.
+points: quarter points, or the points on that make.
+bendigo, geelong: the score after a Borlase make, Bendigo first.
+in_last_5_30: yes when the clock is 5:30 or later. Those rows add to 15. The 8:31 layup is no.
+
+Her made shots add to 29. The fourth-quarter makes add to 17. The first three quarters add to 12.
+
+Columns in bendigo-geelong-dec-12-2026-lines.csv
+player, team, points, rebounds, assists, plus_minus, minutes, fg, threes, free_throws.
+minutes are the official clock. plus_minus is the official whole-game figure. Booth at +31 and Pollerd at +26 are higher than Borlase at +17.
+
+Notes
+- 66-82 with 7:13 left is Bendigo 66, Geelong 82, after Shyla Heal's second free throw. The AAP report lists that lead as 82-66.
+- Pollerd's three at 2:36 made it 86-85. Borlase's three at 1:29 made it 92-85. Booth's layup at 1:09, with Borlase's assist on the same clock, made it 94-86. That assist is her 10th in the play-by-play order.
+- Adelaide is 4-7 through Dec. 12, not 4-8. Bendigo is 6-6, Geelong 5-7, Sydney 7-3.
+- The team name on the box score is Bendigo Spirit.
