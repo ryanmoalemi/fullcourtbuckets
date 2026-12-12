@@ -1,5 +1,5 @@
-files rewritten: 76
-html files rewritten: 817
+files rewritten: 6
+html files rewritten: 815
 images missing alt: 0
 
 resized apple-touch-icon.png to (180, 180) (14305 bytes) + apple-touch-icon.webp
@@ -7,77 +7,7 @@ resized favicon-16.png to (16, 16) (925 bytes) + favicon-16.webp
 resized favicon-32.png to (32, 32) (2363 bytes) + favicon-32.webp
 resized icon-192.png to (192, 192) (23660 bytes) + icon-192.webp
 resized icon-512.png to (512, 512) (84970 bytes) + icon-512.webp
-resized images/articles/anneli-maley-lauren-jackson-double-double-record/photo.jpg to (1688, 950) (53166 bytes) + photo.webp
-resized images/articles/anneli-maley-lauren-jackson-double-double-record/two-streaks-points-rebounds.png to (1024, 576) (95874 bytes) + two-streaks-points-rebounds.webp
-fallback dropped images/articles/atlanta-dream-buy-116000-square-foot-training-facility/dream-announcement-cover.jpg; serving dream-announcement-cover.webp (116286 bytes)
-resized images/articles/bendigo-96-82-win-stands/official-quarter-scores.png to (1600, 900) (59888 bytes) + official-quarter-scores.webp
-fallback dropped images/articles/bendigo-96-82-win-stands/photo.jpg; serving photo.webp (31034 bytes)
-resized images/articles/dream-valkyries-finals-game-1-recap/gabby-williams-valkyries.jpg to (1688, 950) (92479 bytes) + gabby-williams-valkyries.webp
-resized images/articles/dream-valkyries-finals-game-7-recap/photo.jpg to (1688, 950) (70514 bytes) + photo.webp
-resized images/articles/finals-game-3-preview-valkyries-dream/photo.jpg to (1688, 950) (67908 bytes) + photo.webp
-resized images/articles/finals-game-6-preview-valkyries-dream/photo.jpg to (1688, 950) (76557 bytes) + photo.webp
-fallback dropped images/articles/finals-game-6-preview-valkyries-dream/state-farm-arena.jpg; serving state-farm-arena.webp (191832 bytes)
-fallback dropped images/articles/finals-game-6-preview-valkyries-dream/veronica-burton.jpg; serving veronica-burton.webp (62276 bytes)
-resized images/articles/finals-game-7-preview-dream-valkyries/photo.jpg to (1688, 950) (69580 bytes) + photo.webp
-resized images/articles/georgia-amoore-opals-point-guard-wnbl-stats/photo.webp to (1688, 949) (60544 bytes) + photo.webp
-resized images/articles/gianna-kneepkens-tasmania-jewels-wnbl-stats/photo.jpg to (1688, 950) (47221 bytes) + photo.webp
-resized images/articles/han-xu-geelong-venom-wnbl-stats/photo.jpg to (1688, 950) (60207 bytes) + photo.webp
-resized images/articles/juste-jocyte-does-not-want-to-return-valkyries/photo.webp to (1688, 950) (19278 bytes) + photo.webp
-fallback dropped images/articles/kate-martin-wnbl-bendigo-stats/kate-martin-iowa-2024.jpg; serving kate-martin-iowa-2024.webp (72502 bytes)
-resized images/articles/kate-martin-wnbl-bendigo-stats/photo.jpg to (1688, 950) (94482 bytes) + photo.webp
-fallback dropped images/articles/kelsey-mitchell-2027-free-agency-cap/aja-wilson-aces-2026.jpg; serving aja-wilson-aces-2026.webp (96976 bytes)
-fallback dropped images/articles/kelsey-mitchell-2027-free-agency-cap/gabby-williams-valkyries-2026.jpg; serving gabby-williams-valkyries-2026.webp (58250 bytes)
-fallback dropped images/articles/kelsey-mitchell-2027-free-agency-cap/kelsey-mitchell-defense-2024.jpg; serving kelsey-mitchell-defense-2024.webp (100388 bytes)
-resized images/articles/kelsey-mitchell-2027-free-agency-cap/photo.jpg to (1688, 950) (82195 bytes) + photo.webp
-fallback dropped images/articles/lauren-betts-fenerbahce-stats-schedule/photo.jpg; serving photo.webp (47234 bytes)
-fallback dropped images/articles/liberty-dream-semis-game-1-recap/jordin-canada-2023.jpg; serving jordin-canada-2023.webp (90050 bytes)
-resized images/articles/madina-okot-isobel-borlase-wnbl-stats/photo.jpg to (1688, 950) (94028 bytes) + photo.webp
-resized images/articles/miela-sowah-townsville-fire-wnbl-stats/photo.webp to (1688, 950) (56422 bytes) + photo.webp
-fallback dropped images/articles/sandy-brondello-wnbl-wnba-prospects/isabelle-bourne.jpg; serving isabelle-bourne.webp (57986 bytes)
-resized images/articles/sandy-brondello-wnbl-wnba-prospects/photo.webp to (1688, 950) (62904 bytes) + photo.webp
-resized images/articles/upshot-tampa-bay-treasure-name-coach-schedule/photo.webp to (1688, 950) (89044 bytes) + photo.webp
-resized images/articles/valkyries-dream-finals-game-4-recap/photo.jpg to (1688, 950) (91152 bytes) + photo.webp
-resized images/articles/valkyries-dream-finals-game-5-recap/photo.jpg to (1688, 949) (71378 bytes) + photo.webp
-resized images/articles/valkyries-dream-finals-game-6-recap/photo.jpg to (1688, 950) (76800 bytes) + photo.webp
-fallback dropped images/articles/valkyries-wnba-finals-performers/alanis-morissette-2013.jpg; serving alanis-morissette-2013.webp (109360 bytes)
-resized images/articles/wnba-2027-free-agents-max-salary/photo.jpg to (1688, 950) (69936 bytes) + photo.webp
-resized images/articles/wnba-2027-offseason-fiba-exposure/photo.jpg to (1688, 950) (64813 bytes) + photo.webp
-resized images/articles/wnba-dunkers-every-dunk-since-1997/brittney-griner-2025.jpg to (1688, 950) (66798 bytes) + brittney-griner-2025.webp
-fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/fowles-griner.jpg; serving fowles-griner.webp (137052 bytes)
-fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/griner-mercury.jpg; serving griner-mercury.webp (81548 bytes)
-fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/jones-liberty.jpg; serving jones-liberty.webp (79100 bytes)
-fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/kuier-wings.jpg; serving kuier-wings.webp (86966 bytes)
-fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/malonga-storm.jpg; serving malonga-storm.webp (60832 bytes)
-fallback dropped images/articles/wnba-dunkers-every-dunk-since-1997/parker-sparks.jpg; serving parker-sparks.webp (69890 bytes)
-resized images/articles/wnba-dunkers-every-dunk-since-1997/photo.webp to (1688, 950) (64478 bytes) + photo.webp
-resized images/articles/wnba-finals-bonus-2026-champions-60000/photo.jpg to (1688, 950) (69580 bytes) + photo.webp
-resized images/articles/wnba-free-agents-2027/photo.jpg to (1688, 950) (57290 bytes) + photo.webp
-resized images/articles/wnba-general-managers-2027/photo.jpg to (1688, 950) (87661 bytes) + photo.webp
-fallback dropped images/articles/wnba-leadership-table/engelbert.jpg; serving engelbert.webp (93328 bytes)
-resized images/articles/wnba-leadership-table/photo.jpg to (1688, 950) (66425 bytes) + photo.webp
-fallback dropped images/articles/wnba-players-in-wnbl-weekly-stats/anneli-maley.jpg; serving anneli-maley.webp (61420 bytes)
-fallback dropped images/articles/wnba-players-in-wnbl-weekly-stats/gianna-kneepkens.jpg; serving gianna-kneepkens.webp (109442 bytes)
-fallback dropped images/articles/wnba-players-in-wnbl-weekly-stats/photo.jpg; serving photo.webp (49028 bytes)
-fallback dropped images/articles/wnba-players-in-wnbl-weekly-stats/shyla-heal.jpg; serving shyla-heal.webp (50958 bytes)
-fallback dropped images/articles/wnba-players-in-wnbl-weekly-stats/teonni-key.jpg; serving teonni-key.webp (48372 bytes)
-fallback dropped images/international/aminata-gueye-france-hero.jpg; serving aminata-gueye-france-hero.webp (59072 bytes)
-fallback dropped images/international/angela-dugalic-zvezda-hero.jpg; serving angela-dugalic-zvezda-hero.webp (37788 bytes)
-fallback dropped images/international/awa-fam-spain-hero.jpg; serving awa-fam-spain-hero.webp (104980 bytes)
-fallback dropped images/international/carla-leite-france-hero.jpg; serving carla-leite-france-hero.webp (49664 bytes)
-fallback dropped images/international/dorka-juhasz-lynx-hero.jpg; serving dorka-juhasz-lynx-hero.webp (56062 bytes)
-fallback dropped images/international/emese-hof-galatasaray-hero.jpg; serving emese-hof-galatasaray-hero.webp (48628 bytes)
-fallback dropped images/international/emma-meesseman-fenerbahce-hero.jpg; serving emma-meesseman-fenerbahce-hero.webp (40424 bytes)
-fallback dropped images/international/han-xu-china-hero.jpg; serving han-xu-china-hero.webp (82562 bytes)
-fallback dropped images/international/han-xu-china-og.jpg; serving han-xu-china-og.webp (56768 bytes)
-fallback dropped images/international/jade-melbourne-australia-hero.jpg; serving jade-melbourne-australia-hero.webp (55770 bytes)
-fallback dropped images/international/lauren-betts-euroleague-hero.jpg; serving lauren-betts-euroleague-hero.webp (62378 bytes)
-fallback dropped images/international/lauren-betts-tkbl-hero.jpg; serving lauren-betts-tkbl-hero.webp (66234 bytes)
-fallback dropped images/international/leonie-fiebich-germany-hero.jpg; serving leonie-fiebich-germany-hero.webp (42242 bytes)
-fallback dropped images/international/sevgi-uzun-galatasaray-hero.jpg; serving sevgi-uzun-galatasaray-hero.webp (61894 bytes)
 KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
 KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
 KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
 fallback dropped images/social/players/rebekkah-brunson.jpg; serving rebekkah-brunson.webp (17024 bytes)
-resized wnba/owners/photos/cathy-engelbert.jpg to (1200, 630) (96078 bytes) + cathy-engelbert.webp
-resized wnba/owners/photos/dan-gilbert.jpg to (796, 999) (92640 bytes) + dan-gilbert.webp
-fallback dropped wnba/owners/photos/moda-center.jpg; serving moda-center.webp (190868 bytes)
