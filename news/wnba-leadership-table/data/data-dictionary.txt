@@ -1,4 +1,4 @@
-WNBA leadership table, data through Dec. 9, 2026 for the Fever general manager and the two open coaching jobs. Other rows were checked Dec. 1, 2026. Free to use (CC0).
+WNBA leadership table, data through Dec. 9, 2026 for the Fever general manager and the two open coaching jobs. Other team rows were checked Dec. 1, 2026. The Engelbert line and the named-not-started Tatum line were checked Dec. 12, 2026. Free to use (CC0).
 
 team_leadership.csv
 One row per seat. Each of the 15 teams that played in 2026 has two seats: the top basketball executive and the head coach.
@@ -19,7 +19,7 @@ source_date: Dates on those sources.
 checked_date: 2026-12-09 for the Fever general manager and the two open coaching jobs, and 2026-12-01 for the other rows.
 
 wnba_commissioners.csv
-One row per stint. Mark Tatum has two rows.
+One row per stint served, plus one row for the interim Silver named on Dec. 11, 2026 that has not started. Mark Tatum has three rows. The third is not a stint already served.
 name: Person who led the league.
 title: President, commissioner, or the interim title.
 former_wnba_player: No for every row. None of the seven people played in the WNBA.

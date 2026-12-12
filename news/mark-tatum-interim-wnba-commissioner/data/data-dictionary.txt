@@ -1,0 +1,20 @@
+WNBA leadership handoffs, data through Dec. 12, 2026. Free to use and republish (CC0). https://creativecommons.org/publicdomain/zero/1.0/
+
+wnba-leadership-handoffs.csv
+One row per change of the person leading the WNBA, from Val Ackerman through the open search after Cathy Engelbert. A cell is blank, or says a date is not on the current league pages, when wnba.com, nba.com, or pr.nba.com did not give that day.
+
+outgoing: The leader whose exit opened the search.
+exit_date: The date used as the start of the gap. For Richie and Engelbert this is the day the departure was announced. For Orender and Borders the league page gives one date.
+exit_date_note: What that page actually says.
+last_day: The last day in office when a release prints one. Borders's release does not print a later day, so the release date is used.
+interim: Who the league release says will oversee the WNBA on an interim basis. Not a title the release did not print.
+successor_named: The day the next permanent leader was named.
+successor_start: The day that person joined, when the naming release gives one.
+days_to_a_name: Successor named minus exit date. Engelbert's row is the open count through Dec. 12, 2026, marked "99 so far."
+interim_days: Successor start minus the outgoing leader's last day, when both days are known. This is longer than days_to_a_name when the successor is named before the start date.
+notes: Arithmetic and anything left out.
+source_url: The league pages used for that row.
+
+Left out on purpose: Ackerman's resignation day and last day, Orender's start day, and a day of the month for Richie's May 2011 start, because those days are not on the current wnba.com, nba.com, or pr.nba.com pages. Chris Granger, because no league release opened for this file names him. Renee Brown, because her Oct. 4, 2016 WNBA release calls her chief of basketball operations and player relations, not interim president.
+
+Photo licenses are third-party and are not CC0. They are credited on the article page.

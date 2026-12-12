@@ -1,0 +1,105 @@
+{
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Exit dates, naming dates, and start dates used in the day counts are on current WNBA.com or pr.nba.com releases. Silver's quotes are from the NBA.com video of the Dec. 11, 2026 news conference. Days are plain subtraction. Dates that are not on those pages are blank, including Ackerman's resignation day, Orender's start day, and a day in May 2011 for Richie. The Dec. 3, 2010 Orender date is the timeline's only date, and the note says so."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "A handoff file the outlets did not publish: 98, 139, and 225 days from exit to naming, against an open search at 99 days. A first-quarter 2027 naming would be 119 to 208 days, still short of the 225-day Borders-to-Engelbert search. The 225-day mark from Sept. 4 lands on April 17, 2027. Tatum's two earlier turns are the league releases, and Silver on Friday mentioned only the later one."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Built from the league releases back to the 2012 WNBA timeline, the 2014 Tatum appointment, and a full pass of the official Dec. 11 video. One CC0 CSV, a chart, a data dictionary, and licensed headshots. Not a minute-by-minute log of every search meeting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The piece leads with the length comparison, then the releases that show Tatum has already been asked twice. It is not a rewrite of the Friday news conference."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Ryan Moalemi byline linked to his author page. No interview and no claim of being in the room. The releases and the NBA.com video are linked from the page."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "The H1, card, and social title match. The handoff table sits under a one-line lead. Phone rows stack into cards. No placeholders."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "The standard how-this-story-was-made note is on the page. Photos name the photographers and licenses. The CSV is CC0. The caption states which dates were left blank and why Granger and Renee Brown are not in the interim column."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain sentences, no em dashes, and in-article links open in a new tab. The source caption is long because the dropped dates are spelled out there."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the open search, Silver's timing, how that timing compares with the three completed searches, and that Tatum has already covered two gaps."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Specific dates and the distinction that Silver named only the last transition while the 2015 release is the other one. No stock phrases. It is not a 10 because there is no first-hand scene. No public AI detector was run."
+      }
+    ],
+    "info_gain": [
+      "Days from each confirmed exit date to the day a successor was named: 139 (Orender to Richie), 98 (Richie to Borders), 225 (Borders to Engelbert), and 99 so far for Engelbert.",
+      "A naming anywhere in the first quarter of 2027 would be 119 to 208 days, still short of 225. The 225-day mark from Sept. 4, 2026 is April 17, 2027.",
+      "League releases put Tatum in charge after Richie and after Borders. On Dec. 11 Silver named him again and referred only to the last transition. The 133-day and 288-day interim lengths are the start dates minus the last days, separate from the naming gaps."
+    ],
+    "ai_flags": []
+  },
+  "unique": [
+    "The day count from each WNBA leadership exit to the day the next leader was named, from the current league pages, with the open Engelbert search set against those gaps.",
+    "A first-quarter 2027 hiring would still be a shorter search than the 225 days from Lisa Borders's Oct. 2, 2018 release to Cathy Engelbert's May 15, 2019 appointment.",
+    "Mark Tatum is the only person those releases name between permanent leaders more than once, and Silver's Dec. 11 answer mentioned the later turn, not the 2015 one."
+  ],
+  "unverified": [
+    "Val Ackerman's resignation announcement and last day. They are not on the current wnba.com, nba.com, or pr.nba.com pages, so the gap from her exit is not computed.",
+    "The day Donna Orender started in 2005. The WNBA timeline gives Feb. 15, 2005 as the appointment and does not give a start day.",
+    "The day in May 2011 when Laurel J. Richie started. The Nov. 4, 2015 release says May 2011 and does not give the day.",
+    "Chris Granger as interim after Orender. Contemporaneous news stories name him. No league release opened for this count does.",
+    "Renee Brown as an interim league leader. Her Oct. 4, 2016 WNBA release calls her chief of basketball operations and player relations.",
+    "Reported candidate names, the search firm, and a WNBPA meeting with finalists. They are not in the Dec. 11 video or a league release opened for this story.",
+    "A numeral December 31. The Sept. 4 release says the end of this year. Silver said the end of December. The leadership table records Dec. 31 as that month's last day.",
+    "The thank-you clause in Silver's answer just after he says the end of Cathy's term. That stretch of the NBA.com video was not clear enough to quote.",
+    "The Liberty head coach seat. It was still open on the Dec. 9 leadership table. Draft PR 685 is the Wade hire, so this draft does not edit that row."
+  ],
+  "opening_check": {
+    "hook": "pass",
+    "hook_test": "pass",
+    "photo_match": "pass",
+    "own_pages": "pass",
+    "unseen_refs": "pass",
+    "lead_candidates": [
+      "A first-quarter 2027 hiring would still be shorter than the 225-day search that named Cathy Engelbert.",
+      "Mark Tatum is the only person a league release has named to run the WNBA between permanent leaders more than once, and Silver named him again.",
+      "The open search is already 99 days, one day longer than the 98 days from Richie's announcement to Borders's naming."
+    ],
+    "chosen": "A first-quarter 2027 hiring would still be shorter than the 225-day search that named Cathy Engelbert. Engelbert is the person in the licensed photo. The usable photo of Tatum is a 193-pixel crop, too small for a sharp hero."
+  }
+}
