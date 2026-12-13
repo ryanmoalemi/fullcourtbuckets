@@ -134,8 +134,8 @@
   {
     "slug": "anneli-maley-lauren-jackson-double-double-record",
     "url": "/news/anneli-maley-lauren-jackson-double-double-record/",
-    "title": "Anneli Maley ties Lauren Jackson at 17 straight WNBL double-doubles, with both runs rebuilt game by game",
-    "description": "Anneli Maley's 11 and 12 at Bendigo tied Lauren Jackson's WNBL record of 17 straight double-doubles. We rebuilt both runs from official box scores, game by game.",
+    "title": "Anneli Maley finishes level with Lauren Jackson at 17 straight WNBL double-doubles as Tasmania wins 78-71",
+    "description": "Anneli Maley had 5 points and 9 rebounds on Sunday, so her WNBL double-double run ends at 17, tied with Lauren Jackson. Tasmania beat Perth 78-71.",
     "category": "news",
     "date": "2026-12-09T11:00:00-08:00",
     "image": "/images/articles/anneli-maley-lauren-jackson-double-double-record/hero-1200.webp",
@@ -151,13 +151,15 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/anneli-maley-lauren-jackson-double-double-record/hero-2x.webp",
-    "imageHero2xWidth": 1680,
-    "imageHero2xHeight": 945,
+    "imageHero2xWidth": 2400,
+    "imageHero2xHeight": 1350,
     "imageOg": "/images/articles/anneli-maley-lauren-jackson-double-double-record/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "dateModified": "2026-12-13T15:00:00-08:00",
+    "statSource": "wnbl"
   },
   {
     "slug": "wnba-2027-free-agency-by-team",

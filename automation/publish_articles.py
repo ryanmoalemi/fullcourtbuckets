@@ -1046,6 +1046,9 @@ def record_for(meta: dict, folder: Path, existing: dict | None) -> dict:
     disclosure = str(meta.get('editorial_disclosure') or '').strip()
     if disclosure:
         article['editorialDisclosure'] = disclosure
+    stat_source = str(meta.get('stat_source') or '').strip().lower()
+    if stat_source:
+        article['statSource'] = stat_source
     return article
 
 
@@ -1322,9 +1325,7 @@ def render_page(meta: dict, markdown: str, article: dict, articles: list) -> str
             body,
             count=1,
         )
-    linked = bool(meta.get('photo_credit_url') or meta.get('license_url'))
-    sentence = (esc(article['editorialDisclosure']) if article.get('editorialDisclosure')
-                else links.HOW_MADE_OTHER if linked else links.HOW_MADE_OTHER_UNLINKED)
+    sentence = links.how_made_sentence(body, article)
     how = f'<p class="how-made">{sentence} {links.HOW_MADE_LINK}</p>'
     kicker = halloween_kicker_html() if _is_halloween(meta) else ''
     article_html = (

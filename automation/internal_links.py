@@ -2627,13 +2627,19 @@ def how_made_sentence(html_text: str, article: dict | None) -> str:
     """Name sources only when this page links them above the disclosure."""
     disclosure = str((article or {}).get('editorialDisclosure') or '').strip()
     if disclosure:
-        return html.escape(disclosure)
-    linked = bool(outbound_source_links(html_text))
-    if (article or {}).get('authorWrote'):
-        return HOW_MADE_RYAN if linked else HOW_MADE_RYAN_UNLINKED
-    if story_uses_box_score(html_text, article):
-        return HOW_MADE_RECAP if linked else HOW_MADE_RECAP_BOX_ONLY
-    return HOW_MADE_OTHER if linked else HOW_MADE_OTHER_UNLINKED
+        sentence = html.escape(disclosure)
+    else:
+        linked = bool(outbound_source_links(html_text))
+        if (article or {}).get('authorWrote'):
+            sentence = HOW_MADE_RYAN if linked else HOW_MADE_RYAN_UNLINKED
+        elif story_uses_box_score(html_text, article):
+            sentence = HOW_MADE_RECAP if linked else HOW_MADE_RECAP_BOX_ONLY
+        else:
+            sentence = HOW_MADE_OTHER if linked else HOW_MADE_OTHER_UNLINKED
+    league = str((article or {}).get('statSource') or '').strip().lower()
+    if league == 'wnbl':
+        sentence = sentence.replace('official WNBA box scores', 'official WNBL box scores')
+    return sentence
 
 
 def assert_disclosure_matches_sources(html_text: str) -> None:

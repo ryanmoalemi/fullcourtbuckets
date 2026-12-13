@@ -1,10 +1,26 @@
 {
   "site": "fullcourtbuckets.com",
-  "title": "Anneli Maley ties Lauren Jackson at 17 straight WNBL double-doubles, with both runs rebuilt game by game",
+  "title": "Anneli Maley finishes level with Lauren Jackson at 17 straight WNBL double-doubles as Tasmania wins 78-71",
   "url_path": "/news/anneli-maley-lauren-jackson-double-double-record/",
   "files": [
-    "news/anneli-maley-lauren-jackson-double-double-record/index.html"
+    "news/anneli-maley-lauren-jackson-double-double-record/index.html",
+    "news/anneli-maley-lauren-jackson-double-double-record/data/maley-17-straight-double-doubles.csv",
+    "news/anneli-maley-lauren-jackson-double-double-record/data/wnbl27-double-doubles-through-2026-12-13.csv",
+    "news/anneli-maley-lauren-jackson-double-double-record/data/wnbl27-rebound-games-12-plus-through-2026-12-13.csv",
+    "images/articles/anneli-maley-lauren-jackson-double-double-record/two-streaks-points-rebounds.png"
   ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Anneli Maley finishes level at 17 straight double-doubles, 5 points and 1 rebound short",
+      "Tasmania won 78-71 at Perth after trailing 20-11",
+      "Madina Okot's 19 rebounds are the WNBL27 high"
+    ],
+    "chosen": "Anneli Maley had 5 points and 9 rebounds on Sunday, 5 points and 1 rebound short of an 18th straight double-double, so she finishes level at 17"
+  },
   "scorecard": {
     "overall": 8,
     "max": 10,
@@ -15,64 +31,64 @@
         "name": "Accuracy",
         "score": 9,
         "max": 10,
-        "reason": "Both 17-game runs rebuilt from all 34 official WNBL box scores (Jackson's 2000/01 season included). Run bookends checked: Jackson's Nov. 24, 2000 game (37 and 5), missed Dec. 1 game, 2001 grand final (22 and 20), and eight missed 2001/02 games. Maley's 10th rebound time (1:53) from the official play-by-play. Quotes only from the WNBL site, the WNBL match report and the Lynx report. Sunday start time converted to PT and ET."
+        "reason": "The official box score is Tasmania Jewels 78, Perth Lynx 71. Quarters are Perth 20, 11, 23, 17 and Tasmania 15, 24, 26, 13. Maley is 5 points, 9 rebounds, 6 assists, 2-of-12, 36:31. Reid is 17 points and 6 assists. Kneepkens is 16. Okot is 14 and 19, with 12 of the rebounds in the first half. Peters is 27, not 24. Key is 23. The play-by-play, after dropping rows whose score the next play does not continue, has 14-5, 20-11, the 10-0 to 21-20, 68-56, the 14-2 tie at 70, Froling's putback, Reid's three, and seven missed Perth field goals. A scan of all 52 completed regular-season boxes finds 19 as the rebound high and this as the end of the only 17-game run. Not 10 because Amoore's illness is the WNBL report's wording. The box only shows 0:00."
       },
       {
         "name": "Information gain",
-        "score": 9,
+        "score": 8,
         "max": 10,
-        "reason": "No other story has the two runs side by side: Jackson 21.0/15.2 with 69 blocks vs Maley 18.6/13.6 with 65 assists, both full game logs, how close each came to ending, that Jackson's run ended only because the season did, the 26-years-to-the-day start date, and Maley's 9 of the league's 36 WNBL27 double-doubles."
+        "reason": "The wire story has the 78-71, the 5 and 9, and the 17-game tie. It does not plot Sunday under the 10-and-10 lines, count the miss as 5 points and 1 rebound, rank 19 rebounds against all 52 games, or correct Peters from 24 to 27. The standings file has Perth third and Sydney second, both 7-4, so the loss did not move Perth past Sydney."
       },
       {
         "name": "Effort and replication cost",
         "score": 8,
         "max": 10,
-        "reason": "34 historical and current box scores pulled and totaled, play-by-play timing, custom chart, three CSVs and a data dictionary. No interview and no own photos."
+        "reason": "The Dec. 13 box score and play-by-play were read, and all 52 completed regular-season box scores were checked for double-doubles and rebound highs. The page updates the chart, the 18-row file, and two new CSVs. No courtside reporting."
       },
       {
         "name": "Originality",
         "score": 8,
         "max": 10,
-        "reason": "The angle is the game-by-game comparison of both runs, not a rewrite of the record-chase previews."
+        "reason": "The angle is the finished comparison: both 17-game runs stay above the lines, and Sunday is the one dot underneath."
       },
       {
         "name": "Experience and expertise",
         "score": 7,
         "max": 10,
-        "reason": "Real byline linked to Ryan's author page. FCB has prior WNBL stories and player pages. No WNBL beat history."
+        "reason": "Byline is Ryan Moalemi. This is an update of the Dec. 9 page that rebuilt both runs. No WNBL beat reporting from the arena."
       },
       {
         "name": "Main content and layout",
         "score": 8,
         "max": 10,
-        "reason": "Result in the headline and first lines, comparison table first, chart right under it, headshots, short sections, where to watch, notes at the bottom."
+        "reason": "Same URL, updated headline, byline, Updated December 13, 2026, the existing 16:9 photo, one-line opening, then the comparison table and the chart. Quarter line, player lines, the rebound rank, and where to watch follow."
       },
       {
         "name": "Transparency",
         "score": 9,
         "max": 10,
-        "reason": "How-made note, methods, data-through dates, Left off section, CC BY-SA photo credit, CC0 data downloads."
+        "reason": "Methods, the Dec. 13 read, CC0 downloads, the John Mac CC BY-SA 4.0 credit, and a left-off list for the 24-point line, the player-of-the-game label, the ladder wording, and the X posts. The how-made note names WNBL box scores."
       },
       {
         "name": "Writing craft",
         "score": 8,
         "max": 10,
-        "reason": "Sentence-case result-first headline, no em dashes, short plain sentences."
+        "reason": "Sentence-case result headline. No em dashes. The 5-and-1 shortfall is stated once, then the table. In-article links open in a new tab."
       },
       {
-        "name": "Trust and safety",
-        "score": 9,
+        "name": "People-first purpose",
+        "score": 8,
         "max": 10,
-        "reason": "No ESPN or stats API credit. Stats credited to official WNBL box scores, totaled by Full Court Buckets. Absences stated as facts from the feed, with no guessed reasons."
+        "reason": "A reader who had the Sunday preview gets the result in the first two sentences, then the 17-game comparison, then Thursday and Saturday tip times and where to watch."
       },
       {
         "name": "Human voice",
-        "score": 7,
+        "score": 8,
         "max": 10,
-        "reason": "Clear Our read on which run was stronger and a hook built on the date. Still mostly data-led copy."
+        "reason": "Jackson's 17 ended because the season ended. Maley's ended on 2-of-12, and the 6 assists were more than the 5 points. Peters' 27 is left as 27."
       }
     ],
-    "info_gain": "Jackson 21.0 pts, 15.2 reb, 69 blocks, team 14-3 vs Maley 18.6 pts, 13.6 reb, 65 assists, team 12-5; Jackson's run started Dec. 8, 2000 and ended only with the 2001 grand final; Maley tied it Dec. 8, 2026; Maley has 9 of 36 WNBL27 double-doubles.",
+    "info_gain": "Sunday is 5 points and 9 rebounds, 5 points and 1 rebound short, and it is the only dot under the 10-and-10 lines. Okot's 19 rebounds are the high in 52 WNBL27 games. Peters scored 27, not 24. Perth is third at 7-4, level with Sydney on wins and behind on points percentage. Maley is 9 of 41 double-doubles, current streak 0. Okot's 2 is the longest active run.",
     "ai_flags": []
   },
   "photos": [
@@ -81,21 +97,20 @@
       "author": "John Mac (John McClellan)",
       "license": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:260927_Lynx_Liberty_JohnMc41_(55555214708).jpg",
-      "note": "Maley with the Liberty in the 2026 WNBA playoffs vs Minnesota. 16:9 lead crop, quality 82, about 195 KB, checked sharp."
+      "note": "Existing licensed photo kept. Maley with the Liberty before the Sept. 27, 2026 playoff game. 16:9, focal 60% 40%."
     }
   ],
   "unique": [
-    "Jackson's 17 (Dec. 8, 2000 to Mar. 30, 2001, Canberra): 21.0 pts, 15.2 reb, 4.1 blk (69), 48.9% FG, team 14-3, 2 finals games",
-    "Maley's 17 (Jan. 25 to Dec. 8, 2026, Perth): 18.6 pts, 13.6 reb, 3.8 ast (65), 43.0% FG, team 12-5, 4 finals games",
-    "Jackson's run began 26 years to the day before Maley tied it",
-    "Jackson's run ended only with the 2001 grand final (22 and 20 in a 65-69 loss); her next game, Dec. 14, 2001, was 20 and 6",
-    "Closest calls: Jackson 10 points twice; Maley 10 rebounds twice (Feb. 7 triple-double, Nov. 15). 20-point games 12 vs 7, 15-rebound games 10 vs 4",
-    "Maley's 10th rebound on Tuesday came with 1:53 left; she has 9 of the league's 36 WNBL27 double-doubles, next best Aokuso 6"
+    "Row 18 is 5 points and 9 rebounds. The 17-game averages stay 18.6 and 13.6 and do not include Sunday. She needed 5 more points and 1 more rebound.",
+    "The chart plots all 34 games of the two runs on or above 10 and 10, and circles Dec. 13 at 5 and 9.",
+    "Okot's 19 rebounds, 12 of them in the first half, are the high in all 52 completed WNBL27 games. The next figures are Sharp's 17 and Okot's 15.",
+    "Perth's first 44 points were Peters, Key, and Ciabattoni. Maley's first basket made it 46. Peters finished with 27 on 11-of-20."
   ],
   "unverified": [
-    "Why Maley missed Perth's Oct. 17 opener and why Jackson missed Canberra's Dec. 1, 2000 game and first eight 2001/02 games: the feed only shows they did not play, so no reason is given",
-    "Reddit fetches returned 403, so Reddit discussion was not checked",
-    "Where to watch outside Australia is from the WNBL broadcast guide checked Dec. 9; FIBA YouTube availability can change per game",
-    "Tests: test_image_focal errors on the box (cv2 missing) and one existing kate-martin where-to-watch test fails; neither is from this page"
+    "Georgia Amoore's illness. The box score lists her at 0:00. The reason is the AAP report on wnbl.com.au, not the box.",
+    "The report's line that several other Lynx players were affected by illness. Other zeros are on the box. No reason is used.",
+    "Why Okot has played 6 of Tasmania's 10 games. The boxes show the games she played. They do not say why she sat.",
+    "Posts on X were not used for any number.",
+    "Where to watch outside Australia is the WNBL broadcast guide checked Dec. 13. The Thursday and Saturday game pages list 9Now and ESPN on Disney."
   ]
 }
