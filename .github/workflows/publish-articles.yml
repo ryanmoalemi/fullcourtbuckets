@@ -18,13 +18,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install Pillow
-        run: python -m pip install --disable-pip-version-check Pillow
+      - name: Install Pillow and OpenCV
+        run: python -m pip install --disable-pip-version-check 'pillow>=11.3,<13' 'opencv-python-headless>=4.10,<5'
       - name: Generate pages from content/articles
         env:
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
           python automation/publish_articles.py
+          # The data refresh normalizes every news page with these three steps (lead
+          # photo placement, byline, player links). Run them here too so the two
+          # workflows write the same markup and stop flipping pages back and forth.
+          python automation/build_players.py
+          python automation/apply_portraits.py
+          python automation/rollout_player_design.py
           # Same image step as the data refresh. publish_articles.py writes each
           # photo once (compressed, real WebP); this adds the face thumbs, WebP
           # chart versions, <picture> wrappers, and dimensions so the pages match
