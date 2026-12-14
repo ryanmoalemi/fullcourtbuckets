@@ -8,6 +8,7 @@ listings the last recap was added to. Running it again changes nothing.
 from __future__ import annotations
 
 from datetime import date, datetime
+import hashlib
 import html
 import json
 import re
@@ -334,22 +335,25 @@ _NON_PLAYER_SLUGS = frozenset({
 _LICENSED_SLUGS: set[str] | None = None
 
 
-def ensure_body_photo_files(src: str, webp: str, root: Path | None = None) -> None:
-    """Every in-body <picture> needs both files on disk: the webp source and the jpg <img> fallback.
-    If one is missing, build it from the other; if neither exists, stop the build."""
-    from PIL import Image
+def ensure_body_photo_files(src: str, webp: str, root: Path | None = None) -> str:
+    """Make sure an in-body <picture> has a file to load and return the <img> src to use.
+
+    The webp is the source. The jpg is only a fallback, and optimize_images.py drops a
+    bulky one once the webp exists. A missing jpg is not rebuilt (that put 100 to 300 KB
+    files back on every publish run): the <img> points at the webp instead.
+    A missing webp is built from the jpg at the site's article quality.
+    If neither exists, stop the build."""
     root = root or ROOT
     jpg_path, webp_path = root / src.lstrip('/'), root / webp.lstrip('/')
     if jpg_path.is_file() and webp_path.is_file():
-        return
+        return src
     if not jpg_path.is_file() and not webp_path.is_file():
         raise SystemExit(f'in-body photo missing: {src} (and {webp})')
     if not jpg_path.is_file():
-        with Image.open(webp_path) as im:
-            im.convert('RGB').save(jpg_path, 'JPEG', quality=85, optimize=True, progressive=True)
-    else:
-        with Image.open(jpg_path) as im:
-            im.convert('RGB').save(webp_path, 'WEBP', quality=82)
+        return webp
+    import optimize_images as opt
+    opt.save_webp(opt.load_image(jpg_path), webp_path, opt.quality_for(webp.lstrip('/'), False))
+    return src
 
 
 def body_photo_html(parts: list) -> str:
@@ -358,7 +362,7 @@ def body_photo_html(parts: list) -> str:
     license_url = parts[4] if len(parts) > 4 else ''
     focal = parts[5] if len(parts) > 5 and parts[5] else 'center 20%'
     webp = src.rsplit('.', 1)[0] + '.webp'
-    ensure_body_photo_files(src, webp)
+    img_src = ensure_body_photo_files(src, webp)
     small = src.rsplit('.', 1)[0] + '-1200.webp'
     if (ROOT / small.lstrip('/')).is_file():
         srcset = f'{esc(small)} 1200w, {esc(webp)} 1600w'
@@ -368,7 +372,7 @@ def body_photo_html(parts: list) -> str:
         sizes = ''
     return (
         f'<figure class="inline-photo body-photo"><picture><source srcset="{srcset}" type="image/webp"{sizes}>'
-        f'<img src="{esc(src)}" alt="{esc(alt)}" width="1600" height="900" loading="lazy" decoding="async" '
+        f'<img src="{esc(img_src)}" alt="{esc(alt)}" width="1600" height="900" loading="lazy" decoding="async" '
         f'style="object-position:{esc(focal)}"></picture>'
         f'<figcaption>{caption_html(credit, credit_url, license_url)}</figcaption></figure>'
     )
@@ -1052,14 +1056,35 @@ def record_for(meta: dict, folder: Path, existing: dict | None) -> dict:
     return article
 
 
+def photo_sha(photo: bytes) -> str:
+    return hashlib.sha256(photo).hexdigest()
+
+
 def images_ready(article: dict, photo: bytes) -> bool:
+    """True when the page copy and the crops already come from this content photo.
+
+    The page copy under images/ is shrunk to display size and re-encoded by
+    optimize_images.py, so its bytes never equal content/articles/<slug>/photo.jpg.
+    The record keeps the sha256 of the content photo it was built from instead.
+    A record without that sha is a legacy record that was never optimized, so it
+    falls back to the old byte comparison.
+    """
     source = str(article.get('imageSource') or '')
     hero = str(article.get('imageHero') or '')
     og = str(article.get('imageOg') or '')
     if not source or not hero or not og:
         return False
     source_path = ROOT / source.lstrip('/')
-    if not source_path.is_file() or source_path.read_bytes() != photo:
+    if not source_path.is_file():
+        # optimize_images.py drops a bulky jpg once a webp sits beside it.
+        if not source_path.with_suffix('.webp').is_file():
+            return False
+        source_path = source_path.with_suffix('.webp')
+    recorded = str(article.get('imageSourceSha') or '')
+    if recorded:
+        if recorded != photo_sha(photo):
+            return False
+    elif source_path.read_bytes() != photo:
         return False
     for key in ('imageHero', 'imageOg'):
         if not (ROOT / str(article[key]).lstrip('/')).is_file():
@@ -1069,14 +1094,35 @@ def images_ready(article: dict, photo: bytes) -> bool:
     return True
 
 
+def write_source_image(photo_path: Path, dest: Path) -> None:
+    """Write the page copy at display size, encoded to match its extension.
+
+    Copying the full-size content photo put JPEG bytes into photo.webp and
+    shipped 2 to 4 MB files. This is the same box and quality that
+    optimize_images.py uses, so the later optimize pass finds nothing to do.
+    """
+    import optimize_images as opt
+    rel = dest.relative_to(ROOT).as_posix()
+    image = opt.load_image(photo_path)
+    size = opt.fit_size(image.size, opt.ARTICLE_BOX)
+    if size != image.size:
+        from PIL import Image
+        image = image.resize(size, Image.Resampling.LANCZOS)
+    quality = opt.quality_for(rel, False)
+    if dest.suffix.lower() == '.webp':
+        opt.save_webp(image, dest, quality)
+    else:
+        opt.save_fallback(image, dest, quality)
+
+
 def write_images(article: dict, photo_path: Path, photo: bytes) -> None:
     slug = article['slug']
     dest_dir = ROOT / 'images' / 'articles' / slug
     dest_dir.mkdir(parents=True, exist_ok=True)
     source_name = Path(str(article.get('imageSource') or '')).name or 'photo.jpg'
     source = dest_dir / source_name
-    if not source.is_file() or source.read_bytes() != photo:
-        shutil.copyfile(photo_path, source)
+    write_source_image(photo_path, source)
+    article['imageSourceSha'] = photo_sha(photo)
     article['image'] = '/' + source.relative_to(ROOT).as_posix()
     article['imageSource'] = article['image']
     news_heroes.ensure_article_hero(ROOT, article)

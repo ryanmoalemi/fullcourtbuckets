@@ -32,13 +32,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-general-managers-2027/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-general-managers-2027/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "707ad0338d481de63f0a6b97a35323814daa57f64c8cc1f2367a02bcf433e121"
   },
   {
     "slug": "bendigo-96-82-win-stands",
@@ -63,7 +64,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "cca7db7644053db2f939837ff9fc91833357c6f03c57da4676cdabc39852b33d"
   },
   {
     "slug": "wnba-players-in-wnbl-weekly-stats",
@@ -102,7 +104,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-14T11:29:19+11:00"
+    "dateModified": "2026-12-14T11:29:19+11:00",
+    "imageSourceSha": "db7d1b304ea31fe66240ba2caf35f425d43da1c8370f30b9146e410189e4ab35"
   },
   {
     "slug": "lauren-betts-fenerbahce-stats-schedule",
@@ -129,7 +132,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "2eff3a273eaacd266fca9763c6f5db58cfa2eab3a100792c772b89a76d3b7f55"
   },
   {
     "slug": "anneli-maley-lauren-jackson-double-double-record",
@@ -159,7 +163,8 @@
     "imageWidth": 1200,
     "imageHeight": 675,
     "dateModified": "2026-12-13T15:00:00-08:00",
-    "statSource": "wnbl"
+    "statSource": "wnbl",
+    "imageSourceSha": "60073eb7d5184ea7c7f6d88521da2ae64332c2a8e9d7a9f323a0bb4df5228051"
   },
   {
     "slug": "wnba-2027-free-agency-by-team",
@@ -200,13 +205,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/gianna-kneepkens-tasmania-jewels-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/gianna-kneepkens-tasmania-jewels-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "785a856cfe40e038d35d27df9b716b96a2264c4c5629c10e400d8c0c52d212a4"
   },
   {
     "slug": "han-xu-geelong-venom-wnbl-stats",
@@ -229,13 +235,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/han-xu-geelong-venom-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/han-xu-geelong-venom-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "85f24cc5a086448060d0842bf484338079533769b44fe364f9ac415ffe38bc8f"
   },
   {
     "slug": "miela-sowah-townsville-fire-wnbl-stats",
@@ -256,13 +263,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/miela-sowah-townsville-fire-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/miela-sowah-townsville-fire-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "3f96f1ec24138f252cd71eee22fd05d9dd5ccb0c161fcb22391b10c39b139b04"
   },
   {
     "slug": "georgia-amoore-opals-point-guard-wnbl-stats",
@@ -283,13 +291,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/georgia-amoore-opals-point-guard-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/georgia-amoore-opals-point-guard-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "a1286dcebe2b25b5eacb2840fe7920061b90d3fc53d649d086ba3195ab750195"
   },
   {
     "slug": "wnba-dunkers-every-dunk-since-1997",
@@ -313,13 +322,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-dunkers-every-dunk-since-1997/hero-2x.webp",
-    "imageHero2xWidth": 2032,
-    "imageHero2xHeight": 1143,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-dunkers-every-dunk-since-1997/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "233e8b124b7164274d53a5963506731c5832a3394393571c3cfac4ce61f0b389"
   },
   {
     "slug": "atlanta-dream-buy-116000-square-foot-training-facility",
@@ -344,7 +354,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-03",
+    "imageSourceSha": "b275ca63f29067ab319d995243619da610fa9d2d99ec662fc387b9c94c663173"
   },
   {
     "slug": "wnba-2027-offseason-fiba-exposure",
@@ -363,13 +374,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-2027-offseason-fiba-exposure/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-2027-offseason-fiba-exposure/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "38bc341d5b33bf70257f71c8b07448b8f77e8efa8b45bf5ded22a531a4830224"
   },
   {
     "slug": "2027-wnba-draft-per40-comparison",
@@ -394,7 +406,8 @@
     "imageHeight": 675,
     "imageHero2x": "/images/articles/2027-wnba-draft-per40-comparison/hero-2x.webp",
     "imageHero2xWidth": 1664,
-    "imageHero2xHeight": 936
+    "imageHero2xHeight": 936,
+    "imageSourceSha": "08b041453f5f18497811efd12de8a5dd62d19105590599f57435f3bdae741182"
   },
   {
     "slug": "wnba-2027-free-agency-big-board",
@@ -435,7 +448,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "f70a4cdf590ced8cee23d752ae018606aafc462aca46df6bf9b3bfab94e6d4cf"
   },
   {
     "slug": "sandy-brondello-wnbl-wnba-prospects",
@@ -456,13 +470,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/sandy-brondello-wnbl-wnba-prospects/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/sandy-brondello-wnbl-wnba-prospects/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "ba2936f2dd2bb4f67ff31a3c62b59d148cf961e061e1804204749618c0f71e8e"
   },
   {
     "slug": "upshot-tampa-bay-treasure-name-coach-schedule",
@@ -481,13 +496,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/upshot-tampa-bay-treasure-name-coach-schedule/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/upshot-tampa-bay-treasure-name-coach-schedule/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "650c19032f0ebd009be0ce6007497ea7d52c555f432422a6adf8940c7b9d24c8"
   },
   {
     "slug": "madina-okot-isobel-borlase-wnbl-stats",
@@ -508,13 +524,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/madina-okot-isobel-borlase-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/madina-okot-isobel-borlase-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "e39af1b480ca66af717de549f7a2da5bf58d82e3700f3852e03035c04dd399da"
   },
   {
     "slug": "wnba-leadership-table",
@@ -534,13 +551,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-leadership-table/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-leadership-table/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "03a4016c3719afb40d3e568875a6e2360a42304dd4b828abee1d60676c640a15"
   },
   {
     "slug": "kate-martin-wnbl-bendigo-stats",
@@ -562,14 +580,15 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/kate-martin-wnbl-bendigo-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/kate-martin-wnbl-bendigo-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-04",
+    "imageSourceSha": "9f8c333a592aa50a1beec3f7b8f0df17d2d25ee624ec9121d848720705a32932"
   },
   {
     "slug": "wnba-2027-free-agents-max-salary",
@@ -585,8 +604,8 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-2027-free-agents-max-salary/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-2027-free-agents-max-salary/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
@@ -601,7 +620,8 @@
       "phoenix-mercury",
       "connecticut-sun",
       "golden-state-valkyries"
-    ]
+    ],
+    "imageSourceSha": "cf83b41f68c60ed5b1ae0c1188d1ce29dc8ef3d06ba21588e38f20b9538a5ef9"
   },
   {
     "slug": "juste-jocyte-does-not-want-to-return-valkyries",
@@ -622,13 +642,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/juste-jocyte-does-not-want-to-return-valkyries/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/juste-jocyte-does-not-want-to-return-valkyries/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "e81428227037474de32c9e7b8f5757ec3aa7d2b6e66b4992fab81f8755134e01"
   },
   {
     "slug": "sarah-strong-39-points-uconn-record",
@@ -653,7 +674,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "741399225f0910941f57b6ddfe1eda7a8afb89f26a0cf167c819798512c502c6"
   },
   {
     "slug": "kelsey-mitchell-2027-free-agency-cap",
@@ -684,7 +706,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-13T18:00:00-08:00"
+    "dateModified": "2026-12-13T18:00:00-08:00",
+    "imageSourceSha": "8180a94583f0559c0075824f9e7a542d30843eca5cf20bf45b0688f319f60aaa"
   },
   {
     "slug": "taurasi-wbhof-class-2027",
@@ -715,7 +738,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "0dc964158dfbe4e6eb72f16770c257bd791a7389272e97e0771ea132b9fd531d"
   },
   {
     "slug": "unrivaled-season-3-rosters",
@@ -757,7 +781,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-02",
+    "imageSourceSha": "03d94f55777f0ff071781eba8a080406c41ab6809176d444b2b5b0426dc301f3"
   },
   {
     "slug": "wnba-head-coaches-2027",
@@ -789,7 +814,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-09",
+    "imageSourceSha": "c738e85bbf05c9bc79778856de58de780cdbf802e1deb5eaed53c05bb397e5ac"
   },
   {
     "slug": "wnba-free-agents-2027",
@@ -811,13 +837,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-free-agents-2027/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-free-agents-2027/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "8c27373b7a303ae131d99f08731eb40ddbf903618e796912e8faf4ad93a6376a"
   },
   {
     "slug": "dream-valkyries-finals-game-7-recap",
@@ -840,13 +867,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/dream-valkyries-finals-game-7-recap/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/dream-valkyries-finals-game-7-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "bad26f1c29e061699f99dd651f8fd65b1bf1da66145d29d1b32acaee18232873"
   },
   {
     "slug": "finals-game-7-preview-dream-valkyries",
@@ -869,14 +897,15 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/finals-game-7-preview-dream-valkyries/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/finals-game-7-preview-dream-valkyries/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-10-31"
+    "dateModified": "2026-10-31",
+    "imageSourceSha": "f190152e3a0d6db4c9414c54e94abb4ca13f3e30270c92b9b11ae35fefbaf99b"
   },
   {
     "slug": "valkyries-dream-finals-game-6-recap",
@@ -899,13 +928,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/valkyries-dream-finals-game-6-recap/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/valkyries-dream-finals-game-6-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "cf0a3edf47116465743b00f2693551cfc3be6d445b1913d125ef631b48a7c5f4"
   },
   {
     "slug": "finals-game-6-preview-valkyries-dream",
@@ -927,13 +957,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/finals-game-6-preview-valkyries-dream/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/finals-game-6-preview-valkyries-dream/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "ede2d2ee17ee51cb1155589f8b5614107926d0d8b323033176ec5e3e7ea9677e"
   },
   {
     "slug": "valkyries-dream-finals-game-5-recap",
@@ -956,13 +987,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/valkyries-dream-finals-game-5-recap/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/valkyries-dream-finals-game-5-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "a4d1fb8482e8f1a5dc51950bb53f9e13fede2b93dc9dd2dc0684d15ef0d1da36"
   },
   {
     "slug": "valkyries-dream-finals-game-4-recap",
@@ -985,13 +1017,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/valkyries-dream-finals-game-4-recap/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/valkyries-dream-finals-game-4-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "730f9cd4462b22825fadcb20d400fe4425e41263f859fb03273f12a8bd61e52f"
   },
   {
     "slug": "valkyries-dream-finals-game-4-first-half",
@@ -1065,7 +1098,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "c7b5bee4364903c34af41f5199ccd553c86add24ac5d2897789c330935b3623d"
   },
   {
     "slug": "finals-game-3-preview-valkyries-dream",
@@ -1087,13 +1121,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/finals-game-3-preview-valkyries-dream/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/finals-game-3-preview-valkyries-dream/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "cc4ecbda490357060fa5e0ba0d68d28ea011dea9cf656645dc8a2208800bad05"
   },
   {
     "slug": "dream-valkyries-finals-game-2-recap",
@@ -1119,7 +1154,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1120,
-    "imageHeight": 630
+    "imageHeight": 630,
+    "imageSourceSha": "192782da3c78348c086121af47387baef1e40e19ab7b74c48c9cf3f5205d6abf"
   },
   {
     "slug": "finals-game-2-preview-dream-valkyries",
@@ -1145,7 +1181,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "previewGameId": "401918306"
+    "previewGameId": "401918306",
+    "imageSourceSha": "2dafe63ceeba5cafd64866c359704539f8fd0c8082df66483edaba1b3a3bf689"
   },
   {
     "slug": "wnba-players-famous-relatives",
@@ -1196,14 +1233,15 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-finals-bonus-2026-champions-60000/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-finals-bonus-2026-champions-60000/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-11-04",
+    "imageSourceSha": "f190152e3a0d6db4c9414c54e94abb4ca13f3e30270c92b9b11ae35fefbaf99b"
   },
   {
     "slug": "dream-valkyries-finals-game-1-recap",
@@ -1225,14 +1263,15 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/dream-valkyries-finals-game-1-recap/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/dream-valkyries-finals-game-1-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "gameId": "401918305"
+    "gameId": "401918305",
+    "imageSourceSha": "1f91413265da11bf7a046a9285a54fd87d14c8459fa3697d58318d4a6b1f00e1"
   },
   {
     "slug": "valkyries-wnba-finals-performers",
