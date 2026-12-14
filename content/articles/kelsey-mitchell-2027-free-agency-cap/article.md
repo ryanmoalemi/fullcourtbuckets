@@ -30,7 +30,7 @@ update_line: "Last updated Dec. 13, 2026."
 
 ## Indiana's 2026 points with no 2027 contract {#unsigned-points}
 
-**Key finding:** Mitchell scored 1,086 of these 1,774 points, 61.2%, in 1,430.0 of 3,599.4 minutes.
+Mitchell scored 1,086 of these 1,774 points, 61.2%, in 1,430.0 of 3,599.4 minutes.
 
 {#unsigned-table}
 

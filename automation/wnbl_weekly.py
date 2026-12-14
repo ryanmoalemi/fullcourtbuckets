@@ -264,7 +264,8 @@ def fetch_bundle(root: Path) -> dict:
         for row in rows:
             if str(row.get('period')) != '0':
                 continue
-            if row.get('participated') is False and minutes_seconds(row.get('minutes')) == 0:
+            # A did-not-play row can still say participated. Zero minutes is not a game.
+            if minutes_seconds(row.get('minutes')) == 0:
                 continue
             person = row.get('player') or {}
             first = str(person.get('first_name') or '').strip()

@@ -3007,12 +3007,34 @@ def _jsonld_day(text: str) -> str:
     return match.group(1) if match else ''
 
 
+_UPDATED_LABEL_RE = re.compile(r'Updated ([A-Z][a-z]+)\.?\s+(\d{1,2}),\s+(\d{4})')
+_UPDATED_MONTHS = {
+    'Jan': 1, 'Feb': 2, 'Mar': 3, 'Apr': 4, 'May': 5, 'Jun': 6,
+    'Jul': 7, 'Aug': 8, 'Sep': 9, 'Oct': 10, 'Nov': 11, 'Dec': 12,
+}
+
+
+def _latest_updated_label(text: str) -> str:
+    """Newest 'Updated Mon. D, YYYY' on a page, as YYYY-MM-DD."""
+    days = []
+    for month_name, day, year in _UPDATED_LABEL_RE.findall(text or ''):
+        month = _UPDATED_MONTHS.get(month_name[:3])
+        if not month:
+            continue
+        try:
+            days.append(dt.date(int(year), month, int(day)))
+        except ValueError:
+            continue
+    return max(days).isoformat() if days else ''
+
+
 def discover_indexable_pages(root: Path, files: dict, known: set, fallback: str) -> list:
     """Indexable pages whose canonical is themselves and that the static list has not named yet."""
     found = []
     for path in sorted(root.rglob('index.html')):
         relative = path.relative_to(root).as_posix()
-        if set(Path(relative).parts) & _SITEMAP_SKIP_DIRS:
+        # Skip the repo data/ tree, not a page that lives at /wnba/data/.
+        if Path(relative).parts[:1] and Path(relative).parts[0] in _SITEMAP_SKIP_DIRS:
             continue
         if not relative.endswith('/index.html') and relative != 'index.html':
             continue
@@ -3022,7 +3044,12 @@ def discover_indexable_pages(root: Path, files: dict, known: set, fallback: str)
         text = _stored_html(root, files, relative)
         if not page_indexable(text) or not self_canonical(text, loc):
             continue
-        found.append((loc, _jsonld_day(text) or fallback))
+        day = _jsonld_day(text)
+        if loc == '/wnba/data/':
+            # The hub has no dateModified. Its real last change is the newest
+            # "Updated" date printed on the cards.
+            day = day or _latest_updated_label(text)
+        found.append((loc, day or fallback))
     return found
 
 
@@ -3096,6 +3123,7 @@ def _sitemap_sections(root: Path, linking: dict, articles: list, player_rows: li
         ('/wnba/viewership-attendance/', 'WNBA viewership and attendance'),
         ('/wnba/team-revenue/', 'WNBA team revenue, ranked'),
         ('/wnba/draft-lottery-2027/', '2027 WNBA Draft Lottery'),
+        ('/wnba/data/', 'Data and research'),
     ])
     sections = []
     if main:
