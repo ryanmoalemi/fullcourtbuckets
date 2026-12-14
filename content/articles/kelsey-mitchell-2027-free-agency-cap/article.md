@@ -30,7 +30,7 @@ update_line: "Last updated Dec. 13, 2026."
 
 ## Indiana's 2026 points with no 2027 contract {#unsigned-points}
 
-**Key finding:** Mitchell scored 1,086 of these 1,774 points, 61.2%, in 1,430.0 of 3,599.4 minutes.
+Mitchell scored 1,086 of these 1,774 points, 61.2%, in 1,430.0 of 3,599.4 minutes.
 
 {#unsigned-table}
 
@@ -118,17 +118,17 @@ The signed agreement lets a team send qualifying offers from January 30 through 
 
 ## Why Mitchell changes the conversation
 
-Mitchell averaged 24.7 points in 2026 while shooting 50.9% from the field, 45.0% from three and 85.1% at the line. Her 1,086 regular-season points established a WNBA record ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html); [WNBA records](https://pr.nba.com/wnba-2026-season-records/)).
+Mitchell averaged 24.7 points in 2026 while shooting 50.9% from the field, 45.0% from three and 85.1% at the line. Those averages are Full Court Buckets' own 2026 game data. Her 1,086 regular-season points established a WNBA record ([WNBA records](https://pr.nba.com/wnba-2026-season-records/)).
 
 !photo: /images/articles/kelsey-mitchell-2027-free-agency-cap/kelsey-mitchell-defense-2024.jpg | Kelsey Mitchell in a red Indiana Fever jersey, number 0, in a defensive stance during a game | Kelsey Mitchell defends in the Fever's game against the Minnesota Lynx at Target Center on July 14, 2024. Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Kelsey_Mitchell_2024a.jpg | https://creativecommons.org/licenses/by-sa/2.0/ | center 30%
 
-Her scoring is not confined to one area. FCB's calculation from her season totals assigns 492 points to two-point baskets, 405 to threes and 189 to free throws. Her effective field-goal percentage was 60.0%, reflecting the additional value of her made threes ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html)).
+Her scoring is not confined to one area. Full Court Buckets' own 2026 game data assigns 492 points to two-point baskets, 405 to threes and 189 to free throws. Her effective field-goal percentage was 60.0%, reflecting the additional value of her made threes.
 
 For a contender, the practical appeal is having another player whose defender must stay engaged. Mitchell could attack space created by a teammate, occupy a defender away from the main action, or take responsibility when a possession runs short of time.
 
 An Indiana Fever release credits [Caitlin Clark](/wnba/caitlin-clark/) with 96 assists to Mitchell out of 333 total assists, or 28.8%. That describes where Clark's assists went. It does not tell us what percentage of Mitchell's scoring depends on Clark or what would disappear if she left ([Fever release](https://www.oursportscentral.com/services/releases/fevers-backcourt-duo-of-clark-mitchell-honored-for-historic-offensive-season/n-6424164)).
 
-Mitchell also shot 18-for-55 in Indiana's three-game playoff loss to Las Vegas. Three games cannot settle a player's postseason value, but they illustrate why a contender should preserve other ways to initiate offense ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html)).
+Mitchell also shot 18-for-55 in Indiana's three-game playoff loss to Las Vegas, in Full Court Buckets' own 2026 playoff file. Three games cannot settle a player's postseason value, but they illustrate why a contender should preserve other ways to initiate offense.
 
 The best fit would offer more than a second famous scorer. It would offer passing, screening, spacing and a defense that can keep the team competitive when her jumper is not falling.
 
@@ -242,7 +242,7 @@ Moving [Brionna Jones](/wnba/brionna-jones/) or [Naz Hillmon](/wnba/naz-hillmon/
 
 A proposed group of Mitchell, Gray, Howard, Reese and Jones would preserve more conventional size.
 
-It would also redistribute Canada's organizing responsibilities. Canada averaged 7.3 assists in 2026; Mitchell averaged 2.8. Those figures do not establish that Mitchell cannot create, but they show why adding her should not be treated as a direct replacement for Canada's role ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html); [team statistics](#sources)).
+It would also redistribute Canada's organizing responsibilities. Canada averaged 7.3 assists in 2026; Mitchell averaged 2.8. Those figures are Full Court Buckets' own 2026 game data. They do not establish that Mitchell cannot create, but they show why adding her should not be treated as a direct replacement for Canada's role.
 
 Atlanta would need a dependable answer for advancing the ball against pressure, beginning the first action and getting into a second action when the defense disrupts it.
 
@@ -264,7 +264,7 @@ Keeping the nine listed players also would not mean retaining every Finals contr
 
 [Rhyne Howard](/wnba/rhyne-howard/) played 37:37 in the 63-68 loss and scored 6 points on 3-for-14 shooting, including 0-for-7 from three. She also had 3 steals. [Jordin Canada](/wnba/jordin-canada/) scored 18 points with 5 assists, and [Allisha Gray](/wnba/allisha-gray/) scored 16 ([Game 7 box score](https://www.basketball-reference.com/wnba/boxscores/202610310GSV.html)). Atlanta shot 6-for-30 from three ([WNBA box score](https://www.wnba.com/game/atl-vs-gsv-1042600307/box-score)).
 
-Mitchell could be another perimeter scorer on a night Howard's shot is not there. She would not replace Canada's 5 assists, and Howard's 3 steals would still have to come from someone. Mitchell's own three-game series against Las Vegas was 18-for-55 ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html)). One closeout game does not mean Howard would shoot 3-for-14 again. Paying Mitchell the standard maximum may also mean moving Canada or a frontcourt player, which is the cap problem above.
+Mitchell could be another perimeter scorer on a night Howard's shot is not there. She would not replace Canada's 5 assists, and Howard's 3 steals would still have to come from someone. Mitchell's own three-game series against Las Vegas was 18-for-55, from the same Full Court Buckets playoff file. One closeout game does not mean Howard would shoot 3-for-14 again. Paying Mitchell the standard maximum may also mean moving Canada or a frontcourt player, which is the cap problem above.
 
 **FCB assessment:** Atlanta has a credible path only after a salary concession or a higher cap. The front office has to weigh Mitchell against the specific player that concession removes. At an unchanged $7 million cap, even trading Jones, Hillmon, or Canada for no salary does not clear the max.
 
@@ -329,7 +329,7 @@ For corrections to an input or calculation, [contact Full Court Buckets](/contac
 
 - [Signed 2026 WNBA-WNBPA Collective Bargaining Agreement](https://www.wnbpa.com/_files/ugd/8121a3_675911316ca142178932adc1e56519ac.pdf), hosted by the WNBPA. The rule-to-source table in the methodology gives the article and section for each cap rule used here.
 - [Golden State's salary cap sheet](https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/golden-state-valkyries-11efb2ba-e2c6-f520-8806-9a93b15b3fec/), [Las Vegas's salary cap sheet](https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/las-vegas-aces-11eaecc7-3575-e2fe-b611-2362f5011b0b/) and [Atlanta's salary cap sheet](https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/atlanta-dream-11eaecc7-356c-1364-b611-2362f5011b0b/), Her Hoop Stats. The 2027 columns supply the contract inputs; Wilson's contract-cell note identifies the floating salary.
-- [Mitchell's season and playoff statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html), Basketball-Reference; cross-checked against Her Hoop Stats' [regular-season](https://herhoopstats.com/stats/wnba/player/2026/reg/kelsey-mitchell-stats-11eaecc7-3f02-2418-b611-2362f5011b0b/) and [playoff](https://herhoopstats.com/stats/wnba/player/2026/pst/kelsey-mitchell-stats-11eaecc7-3f02-2418-b611-2362f5011b0b/) pages.
+- Season averages, the 492/405/189 point split, the 60.0% effective field-goal percentage, and the 18-for-55 playoff line are Full Court Buckets' own 2026 game data.
 - [WNBA's 30th-season record release](https://www.wnba.com/news/wnba-season-30-record-growth), October 14, 2026; also [NBA Communications' official version](https://pr.nba.com/wnba-2026-season-records/). Confirms Mitchell's 1,086-point record.
 - [2026 WNBA playoff bracket and format](https://www.wnba.com/playoffs/2026) and [Finals Game 7 recap](https://www.wnba.com/news/2026-finals-valkyries-dream-game-7-recap), WNBA. Series results, seeding, the 68-63 final, and the 30-24 halftime. [Game 7 box score](https://www.wnba.com/game/atl-vs-gsv-1042600307/box-score), WNBA, for team shooting. [Game 7 player lines](https://www.basketball-reference.com/wnba/boxscores/202610310GSV.html), Basketball-Reference.
 - [Semifinals Game 1 recap, Aces at Valkyries](https://www.wnba.com/news/2026-playoffs-aces-valkyries-game-1-recap), AP, published by WNBA.com. The 71-60 final, 33.9 percent shooting, the 52-25 rebounding margin, Hammon's boards quote, the season-low description, and Loyd's left leg injury. [Game 1 player lines](https://www.basketball-reference.com/wnba/boxscores/202610040GSV.html), Basketball-Reference.
