@@ -1,0 +1,28 @@
+Fever 2026 points and minutes from players with no 2027 contract
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Checked: 2026-12-13.
+
+Who is in the file
+  Players on the Indiana Fever rows of news/wnba-2027-free-agency-by-team/data/wnba-2027-free-agents-by-team.csv.
+  Unrestricted and reserved are both included. Restricted does not appear on the Fever list.
+  A player who is not on that list is left out, including Caitlin Clark and Aliyah Boston.
+
+Points and minutes
+  2026 regular season, season_type 2, Indiana Fever rows in data/wnba/seasons/2026.json.
+  Points are the per-game average times games, rounded half up to a whole point.
+  Minutes are the per-game average times games, rounded half up to one decimal.
+  The eight rows sum to 1,774 points and 3,599.4 minutes.
+  All Fever rows in the same file sum to 4,222 points and 8,900.9 minutes.
+  The WNBA's Oct. 14, 2026 record release says the Fever averaged 96.0 points per game.
+  Over 44 games that is 4,224. The 2-point gap is rounding. Shares use 4,222 so the rows add up.
+  Mitchell's 1,086 points match that same WNBA release.
+
+Shares
+  share_of_these_points_pct is the player's points divided by 1,774, shown to one decimal.
+  Those eight percentages sum to 100.0.
+  share_of_these_minutes_pct uses 3,599.4 minutes. One-decimal rounding can miss 100.0 by 0.1.
+  share_of_fever_points_pct uses 4,222.
+
+Not a league free-agent list
+  Statuses are the public list checked for the by-team page, re-read Dec. 13, 2026.
+  Qualifying offers are not out. A signing, a trade, or a skipped qualifying offer would move a row.
