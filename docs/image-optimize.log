@@ -1,4 +1,4 @@
-files rewritten: 6
+files rewritten: 12
 html files rewritten: 815
 images missing alt: 0
 
@@ -7,6 +7,12 @@ resized favicon-16.png to (16, 16) (925 bytes) + favicon-16.webp
 resized favicon-32.png to (32, 32) (2363 bytes) + favicon-32.webp
 resized icon-192.png to (192, 192) (23660 bytes) + icon-192.webp
 resized icon-512.png to (512, 512) (84970 bytes) + icon-512.webp
+resized images/articles/anneli-maley-lauren-jackson-double-double-record/photo.jpg to (1688, 950) (53166 bytes) + photo.webp
+fallback dropped images/articles/kelsey-mitchell-2027-free-agency-cap/aja-wilson-aces-2026.jpg; serving aja-wilson-aces-2026.webp (96976 bytes)
+fallback dropped images/articles/kelsey-mitchell-2027-free-agency-cap/gabby-williams-valkyries-2026.jpg; serving gabby-williams-valkyries-2026.webp (58250 bytes)
+fallback dropped images/articles/kelsey-mitchell-2027-free-agency-cap/kelsey-mitchell-defense-2024.jpg; serving kelsey-mitchell-defense-2024.webp (100388 bytes)
+fallback dropped images/articles/kelsey-mitchell-2027-free-agency-cap/photo.jpg; serving photo.webp (52120 bytes)
+resized images/articles/kelsey-mitchell-2027-free-agency-cap/unsigned-points.jpg to (1600, 900) (81561 bytes) + unsigned-points.webp
 KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
 KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
 KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
