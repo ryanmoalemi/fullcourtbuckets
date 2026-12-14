@@ -60,6 +60,10 @@ AMBIGUOUS_NICKNAMES = {
     'sun', 'sky', 'dream', 'fire', 'tempo', 'stars', 'east', 'west', 'usa',
     'tbd', 'coop', 'spoon', 'team',
 }
+# A WNBA nickname that is also another league's club. A story that says "Perth Lynx" (WNBL) uses
+# the bare "Lynx" for that club, so the bare nickname must not link to the Minnesota Lynx page.
+# The full name "Minnesota Lynx" still links.
+NICKNAME_CLASHES = {'Lynx': ('Perth Lynx',)}
 TAG = re.compile(r'(<[^>]+>)')
 REGION = re.compile(r'(<(?:p|li)\b[^>]*>)(.*?)(</(?:p|li)>)', re.I | re.S)
 ARTICLE = re.compile(r'(<article\b[^>]*>)(.*?)(</article>)', re.I | re.S)
@@ -279,6 +283,9 @@ def link_copy(html_text: str, compiled, scope: str = 'article') -> str:
     if not match:
         return html_text
     used: set[str] = set()
+    for nickname, markers in NICKNAME_CLASHES.items():
+        if any(marker in html_text for marker in markers):
+            compiled = [(url, found) for url, found in compiled if not found.fullmatch(nickname)]
     # Story prose keeps the new-tab pattern. Hub and terms copy stays in this tab.
     new_tab = scope == 'article'
 

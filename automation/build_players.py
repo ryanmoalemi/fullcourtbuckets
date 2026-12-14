@@ -3094,6 +3094,36 @@ def _sitemap_index() -> str:
     return '\n'.join(lines) + '\n'
 
 
+INTERNATIONAL_PREFIXES = ('/overseas/', '/national-teams/')
+
+
+def international_section_html(paths) -> str:
+    """The International block of the HTML site map, from the same XML sitemap paths.
+
+    fcb-intl.yml writes this block through intl_sync.ensure_html. The data refresh rebuilds
+    sitemap/index.html from scratch, so it has to write the block too; otherwise every refresh
+    dropped it and left the 25 links under "Also listed" (2026-12-14, commit d8e2be6e5).
+    Overseas pages come first, then national teams, each hub before its children.
+    """
+    wanted = sorted(
+        {path for path in paths if path.startswith(INTERNATIONAL_PREFIXES)},
+        key=lambda path: (
+            0 if path.startswith('/overseas/') else 1,
+            path.count('/') > 2,
+            path,
+        ),
+    )
+    if not wanted:
+        return ''
+    items = ''.join(
+        f'<li><a href="{esc(path)}">{esc(path.strip("/").replace("/", " / "))}</a></li>' for path in wanted
+    )
+    return (
+        '<section class="section" id="sitemap-international"><h2>International</h2>'
+        f'<ul class="sitemap-list">{items}</ul></section>'
+    )
+
+
 def _sitemap_sections(root: Path, linking: dict, articles: list, player_rows: list, page_rows: list, player_index: dict) -> str:
     """HTML sections in the approved order. Every XML loc is linked, with leftovers appended."""
     page_set = {path for path, _last in page_rows}
@@ -3276,6 +3306,10 @@ def _sitemap_sections(root: Path, linking: dict, articles: list, player_rows: li
         block = link_list(wnbl_pairs)
         if block:
             sections.append(f'<section class="section" id="sitemap-wnbl"><h2>WNBL players</h2>{block}</section>')
+
+    international = international_section_html([path for path, _last in page_rows])
+    if international:
+        sections.append(international)
 
     body = ''.join(sections)
     linked = set(re.findall(r'href="([^"]+)"', body))
