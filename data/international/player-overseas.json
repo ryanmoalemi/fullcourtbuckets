@@ -127,12 +127,12 @@
     "club_stats": [
       {
         "competition": "WNBL",
-        "gp": 5,
-        "min": 22.0,
-        "ppg": 13.4,
-        "rpg": 9.2,
-        "apg": 1.8,
-        "fg_pct": "63.3%",
+        "gp": 6,
+        "min": 23.0,
+        "ppg": 13.5,
+        "rpg": 10.8,
+        "apg": 1.5,
+        "fg_pct": "63.8%",
         "as_of": "Dec 7, 2026"
       }
     ],
@@ -161,12 +161,12 @@
     "club_stats": [
       {
         "competition": "WNBL",
-        "gp": 9,
-        "min": 28.7,
-        "ppg": 12.3,
-        "rpg": 3.4,
+        "gp": 10,
+        "min": 29.0,
+        "ppg": 12.7,
+        "rpg": 3.3,
         "apg": 2.4,
-        "fg_pct": "45.2%",
+        "fg_pct": "44.8%",
         "as_of": "Dec 7, 2026"
       }
     ],
