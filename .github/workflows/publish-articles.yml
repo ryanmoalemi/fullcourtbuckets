@@ -45,9 +45,7 @@ jobs:
       - name: Social share images and og/twitter tags
         env:
           PYTHONDONTWRITEBYTECODE: '1'
-        run: |
-          python automation/social_meta.py
-          python automation/search_index.py
+        run: python automation/social_meta.py
       - name: Editorial, image, lead, and team checks
         working-directory: automation
         env:
@@ -57,7 +55,7 @@ jobs:
         run: |
           # Stage only what this workflow generates. A blanket "git add -A" once
           # committed the whole tree's side effects and put full-size images back.
-          git add -- articles.json feed.xml search-index.json pages-sitemap.xml sitemap/index.html docs/image-optimize.log images news national-teams overseas search
+          git add -- articles.json feed.xml search-index.json pages-sitemap.xml sitemap/index.html docs/image-optimize.log images news
           python -c "import json, os; arts=json.load(open('articles.json')); print('\n'.join(['news/index.html']+[p for a in arts for p in ('news/'+a['slug']+'/index.html', a['slug']+'/index.html') if os.path.exists(p)]))" | xargs -d '\n' git add --
           if git diff --cached --quiet; then
             exit 0
