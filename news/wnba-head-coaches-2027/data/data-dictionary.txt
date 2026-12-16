@@ -8,7 +8,7 @@ seasons_with_team: WNBA regular seasons in the current uninterrupted stint. Whit
 regular_season_w / regular_season_l: Sum of that team's wins and losses on WNBA.com standings for the seasons in the stint. Blank when the job is vacant.
 win_pct: Wins divided by wins plus losses, three decimals.
 playoff_w_l_2026: 2026 playoff wins and losses only. Missed means the team played no 2026 playoff game. Blank when the job is vacant.
-status: In place, or vacant since the linked post or release.
+status: In place, or vacant since the linked post or release. Updated Dec. 16, 2026: the status also records the Liberty hire of James Wade on Dec. 10 and the Fever announcement on Dec. 14 that Stephanie White will not return. The other columns are still the Nov. 4 table.
 
 liberty-head-coaches.csv
 season: WNBA season.

@@ -39,7 +39,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "imageSourceSha": "707ad0338d481de63f0a6b97a35323814daa57f64c8cc1f2367a02bcf433e121"
+    "imageSourceSha": "707ad0338d481de63f0a6b97a35323814daa57f64c8cc1f2367a02bcf433e121",
+    "dateModified": "2026-12-16"
   },
   {
     "slug": "bendigo-96-82-win-stands",
@@ -536,8 +537,8 @@
   {
     "slug": "wnba-leadership-table",
     "url": "/news/wnba-leadership-table/",
-    "title": "Only 5 of the 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has",
-    "description": "Only 5 of 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has. The Fever named Becky Bonner general manager on Dec. 8, 2026.",
+    "title": "Only 4 of the 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has",
+    "description": "Only 4 of 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has. The Fever said on Dec. 14 that Stephanie White will not return.",
     "category": "news",
     "date": "2026-12-01",
     "image": "/images/articles/wnba-leadership-table/hero-1200.webp",
@@ -545,7 +546,7 @@
     "imageCredit": "Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons",
     "teams": [],
     "imageFocal": "center 30%",
-    "dateModified": "2026-12-09",
+    "dateModified": "2026-12-16",
     "imageSource": "/images/articles/wnba-leadership-table/photo.jpg",
     "imageHero": "/images/articles/wnba-leadership-table/hero-1200.webp",
     "imageHeroWidth": 1200,
@@ -814,7 +815,7 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-09",
+    "dateModified": "2026-12-16",
     "imageSourceSha": "c738e85bbf05c9bc79778856de58de780cdbf802e1deb5eaed53c05bb397e5ac"
   },
   {
