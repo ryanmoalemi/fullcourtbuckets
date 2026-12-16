@@ -1,5 +1,38 @@
 [
   {
+    "slug": "wnba-2027-schedule-weekend-home-games-back-to-backs",
+    "url": "/news/wnba-2027-schedule-weekend-home-games-back-to-backs/",
+    "title": "Fever get the most weekend home games on the 50-game 2027 WNBA schedule",
+    "description": "The Fever play 11 home games on Saturdays and Sundays in 2027, the most in the WNBA. Our 15-team table counts back-to-backs, homestands and miles.",
+    "category": "Analysis",
+    "date": "2026-12-16T11:00:00-08:00",
+    "imageAlt": "Caitlin Clark, in a white Indiana Fever No. 22 uniform, brings the ball up against the Minnesota Lynx at Target Center in Minneapolis on Sept. 24, 2026",
+    "imageCredit": "Caitlin Clark at Minnesota, Sept. 24, 2026. Photo: John Mac (John McClellan), CC BY-SA 4.0, via Wikimedia Commons",
+    "teams": [
+      "indiana-fever",
+      "new-york-liberty",
+      "toronto-tempo",
+      "golden-state-valkyries",
+      "minnesota-lynx",
+      "portland-fire"
+    ],
+    "imageFocal": "center 30%",
+    "imageSourceSha": "f5a1e95dd513e01251dcedcfc43cb7a5976c0b15af6d018ac88d8b5f70204079",
+    "image": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/hero-1200.webp",
+    "imageSource": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/photo.jpg",
+    "imageHero": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageHero2x": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/hero-2x.webp",
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
+    "imageOg": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageWidth": 1200,
+    "imageHeight": 675
+  },
+  {
     "slug": "wnba-general-managers-2027",
     "url": "/news/wnba-general-managers-2027/",
     "title": "Nikki Fargas has three WNBA titles in her Aces job, more than the other 14 basketball bosses combined",

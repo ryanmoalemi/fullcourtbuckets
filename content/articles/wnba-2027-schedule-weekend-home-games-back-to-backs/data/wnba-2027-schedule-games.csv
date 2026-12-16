@@ -1,0 +1,376 @@
+game_id,local_date,local_tip,tip_et,home,away,arena,city,commissioners_cup
+1022700001,2027-05-07,19:30,2027-05-07 19:30,Toronto Tempo,Washington Mystics,Coca-Cola Coliseum,Toronto,no
+1022700002,2027-05-07,18:30,2027-05-07 19:30,Houston Comets,New York Liberty,Toyota Center,Houston,no
+1022700003,2027-05-07,19:00,2027-05-07 22:00,Portland Fire,Phoenix Mercury,Moda Center,Portland,no
+1022700004,2027-05-08,13:00,2027-05-08 13:00,Atlanta Dream,Indiana Fever,State Farm Arena,Atlanta,no
+1022700005,2027-05-08,12:30,2027-05-08 15:30,Golden State Valkyries,Dallas Wings,Chase Center,San Francisco,no
+1022700006,2027-05-08,17:00,2027-05-08 20:00,Las Vegas Aces,Minnesota Lynx,Michelob ULTRA Arena,Las Vegas,no
+1022700007,2027-05-09,13:00,2027-05-09 13:00,New York Liberty,Toronto Tempo,Barclays Center,Brooklyn,no
+1022700008,2027-05-09,15:00,2027-05-09 15:00,Washington Mystics,Houston Comets,CareFirst Arena,Washington,no
+1022700009,2027-05-09,14:00,2027-05-09 17:00,Phoenix Mercury,Chicago Sky,Mortgage Matchup Center,Phoenix,no
+1022700010,2027-05-09,15:00,2027-05-09 18:00,Los Angeles Sparks,Seattle Storm,Crypto.com Arena,Los Angeles,no
+1022700011,2027-05-10,19:00,2027-05-10 22:00,Golden State Valkyries,Minnesota Lynx,Chase Center,San Francisco,no
+1022700012,2027-05-11,19:30,2027-05-11 19:30,Atlanta Dream,Houston Comets,State Farm Arena,Atlanta,no
+1022700013,2027-05-11,19:00,2027-05-11 22:00,Las Vegas Aces,Chicago Sky,Michelob ULTRA Arena,Las Vegas,no
+1022700014,2027-05-11,19:00,2027-05-11 22:00,Phoenix Mercury,Seattle Storm,Mortgage Matchup Center,Phoenix,no
+1022700015,2027-05-12,19:00,2027-05-12 19:00,Toronto Tempo,Golden State Valkyries,Coca-Cola Coliseum,Toronto,no
+1022700016,2027-05-12,20:00,2027-05-12 20:00,New York Liberty,Washington Mystics,Barclays Center,Brooklyn,no
+1022700017,2027-05-12,19:00,2027-05-12 22:00,Los Angeles Sparks,Chicago Sky,Crypto.com Arena,Los Angeles,no
+1022700018,2027-05-13,19:00,2027-05-13 20:00,Houston Comets,Portland Fire,Toyota Center,Houston,no
+1022700019,2027-05-13,19:00,2027-05-13 20:00,Minnesota Lynx,Seattle Storm,Target Center,Minneapolis,no
+1022700020,2027-05-13,19:00,2027-05-13 22:00,Phoenix Mercury,Dallas Wings,Mortgage Matchup Center,Phoenix,no
+1022700021,2027-05-14,19:30,2027-05-14 19:30,Atlanta Dream,Los Angeles Sparks,State Farm Arena,Atlanta,no
+1022700022,2027-05-14,19:30,2027-05-14 19:30,Washington Mystics,Golden State Valkyries,CareFirst Arena,Washington,no
+1022700023,2027-05-14,20:30,2027-05-14 21:30,Houston Comets,Toronto Tempo,Toyota Center,Houston,no
+1022700024,2027-05-15,12:00,2027-05-15 13:00,Minnesota Lynx,Chicago Sky,Target Center,Minneapolis,no
+1022700025,2027-05-15,15:30,2027-05-15 15:30,Indiana Fever,New York Liberty,Gainbridge Fieldhouse,Indianapolis,no
+1022700026,2027-05-15,19:00,2027-05-15 20:00,Dallas Wings,Las Vegas Aces,American Airlines Center,Dallas,no
+1022700027,2027-05-15,19:00,2027-05-15 22:00,Phoenix Mercury,Portland Fire,Mortgage Matchup Center,Phoenix,no
+1022700028,2027-05-16,12:30,2027-05-16 12:30,Atlanta Dream,Golden State Valkyries,State Farm Arena,Atlanta,no
+1022700029,2027-05-16,15:00,2027-05-16 18:00,Seattle Storm,Washington Mystics,Climate Pledge Arena,Seattle,no
+1022700030,2027-05-17,19:00,2027-05-17 19:00,New York Liberty,Golden State Valkyries,Barclays Center,Brooklyn,no
+1022700031,2027-05-17,19:00,2027-05-17 19:00,Toronto Tempo,Los Angeles Sparks,Coca-Cola Coliseum,Toronto,no
+1022700032,2027-05-17,19:00,2027-05-17 20:00,Dallas Wings,Phoenix Mercury,American Airlines Center,Dallas,no
+1022700033,2027-05-17,19:00,2027-05-17 20:00,Houston Comets,Las Vegas Aces,Toyota Center,Houston,no
+1022700034,2027-05-17,19:00,2027-05-17 22:00,Portland Fire,Washington Mystics,Moda Center,Portland,no
+1022700035,2027-05-17,19:00,2027-05-17 22:00,Seattle Storm,Indiana Fever,Climate Pledge Arena,Seattle,no
+1022700036,2027-05-19,19:00,2027-05-19 19:00,New York Liberty,Los Angeles Sparks,Barclays Center,Brooklyn,no
+1022700037,2027-05-19,19:00,2027-05-19 20:00,Minnesota Lynx,Dallas Wings,Target Center,Minneapolis,no
+1022700038,2027-05-19,19:00,2027-05-19 22:00,Golden State Valkyries,Washington Mystics,Chase Center,San Francisco,no
+1022700039,2027-05-19,19:00,2027-05-19 22:00,Las Vegas Aces,Seattle Storm,Michelob ULTRA Arena,Las Vegas,no
+1022700040,2027-05-19,19:00,2027-05-19 22:00,Portland Fire,Indiana Fever,Moda Center,Portland,no
+1022700041,2027-05-20,19:00,2027-05-20 19:00,Atlanta Dream,Dallas Wings,State Farm Arena,Atlanta,no
+1022700042,2027-05-20,19:00,2027-05-20 19:00,Toronto Tempo,Phoenix Mercury,Coca-Cola Coliseum,Toronto,no
+1022700043,2027-05-20,19:00,2027-05-20 20:00,Chicago Sky,Houston Comets,Wintrust Arena,Chicago,no
+1022700044,2027-05-21,19:30,2027-05-21 19:30,Washington Mystics,Los Angeles Sparks,CareFirst Arena,Washington,no
+1022700045,2027-05-21,19:00,2027-05-21 22:00,Golden State Valkyries,Indiana Fever,Chase Center,San Francisco,no
+1022700046,2027-05-21,19:00,2027-05-21 22:00,Portland Fire,Las Vegas Aces,Moda Center,Portland,no
+1022700047,2027-05-21,19:00,2027-05-21 22:00,Seattle Storm,Minnesota Lynx,Climate Pledge Arena,Seattle,no
+1022700048,2027-05-22,19:30,2027-05-22 19:30,Atlanta Dream,Phoenix Mercury,State Farm Arena,Atlanta,no
+1022700049,2027-05-22,19:00,2027-05-22 20:00,Dallas Wings,Houston Comets,American Airlines Center,Dallas,no
+1022700050,2027-05-23,15:00,2027-05-23 18:00,Las Vegas Aces,Minnesota Lynx,Michelob ULTRA Arena,Las Vegas,no
+1022700051,2027-05-23,15:00,2027-05-23 18:00,Seattle Storm,Toronto Tempo,Climate Pledge Arena,Seattle,no
+1022700052,2027-05-23,18:30,2027-05-23 18:30,Washington Mystics,Phoenix Mercury,CareFirst Arena,Washington,no
+1022700053,2027-05-24,19:00,2027-05-24 19:00,Indiana Fever,Los Angeles Sparks,Gainbridge Fieldhouse,Indianapolis,no
+1022700054,2027-05-24,19:00,2027-05-24 20:00,Dallas Wings,New York Liberty,American Airlines Center,Dallas,no
+1022700055,2027-05-24,19:00,2027-05-24 22:00,Portland Fire,Atlanta Dream,Moda Center,Portland,no
+1022700056,2027-05-25,19:00,2027-05-25 22:00,Portland Fire,Toronto Tempo,Moda Center,Portland,no
+1022700057,2027-05-26,19:00,2027-05-26 20:00,Chicago Sky,Dallas Wings,Wintrust Arena,Chicago,no
+1022700058,2027-05-26,20:00,2027-05-26 20:00,Indiana Fever,Phoenix Mercury,Gainbridge Fieldhouse,Indianapolis,no
+1022700059,2027-05-26,19:00,2027-05-26 22:00,Los Angeles Sparks,New York Liberty,Crypto.com Arena,Los Angeles,no
+1022700060,2027-05-26,19:00,2027-05-26 22:00,Seattle Storm,Atlanta Dream,Climate Pledge Arena,Seattle,no
+1022700061,2027-05-27,19:00,2027-05-27 20:00,Minnesota Lynx,Washington Mystics,Target Center,Minneapolis,no
+1022700062,2027-05-27,19:00,2027-05-27 22:00,Golden State Valkyries,Portland Fire,Chase Center,San Francisco,no
+1022700063,2027-05-27,19:00,2027-05-27 22:00,Las Vegas Aces,Toronto Tempo,Michelob ULTRA Arena,Las Vegas,no
+1022700064,2027-05-28,19:30,2027-05-28 19:30,Indiana Fever,Chicago Sky,Gainbridge Fieldhouse,Indianapolis,no
+1022700065,2027-05-28,18:30,2027-05-28 19:30,Dallas Wings,Seattle Storm,American Airlines Center,Dallas,no
+1022700066,2027-05-28,19:00,2027-05-28 22:00,Las Vegas Aces,Atlanta Dream,Michelob ULTRA Arena,Las Vegas,no
+1022700067,2027-05-28,19:00,2027-05-28 22:00,Phoenix Mercury,New York Liberty,Mortgage Matchup Center,Phoenix,no
+1022700068,2027-05-29,14:00,2027-05-29 17:00,Los Angeles Sparks,Portland Fire,Crypto.com Arena,Los Angeles,no
+1022700069,2027-05-29,17:30,2027-05-29 20:30,Golden State Valkyries,Toronto Tempo,Chase Center,San Francisco,no
+1022700070,2027-05-30,12:30,2027-05-30 15:30,Las Vegas Aces,New York Liberty,Michelob ULTRA Arena,Las Vegas,no
+1022700071,2027-05-30,17:00,2027-05-30 18:00,Chicago Sky,Washington Mystics,Wintrust Arena,Chicago,no
+1022700072,2027-05-30,15:00,2027-05-30 18:00,Phoenix Mercury,Atlanta Dream,Mortgage Matchup Center,Phoenix,no
+1022700073,2027-05-30,18:00,2027-05-30 19:00,Houston Comets,Seattle Storm,Toyota Center,Houston,no
+1022700074,2027-06-01,19:30,2027-06-01 19:30,Atlanta Dream,Chicago Sky,State Farm Arena,Atlanta,yes
+1022700075,2027-06-01,20:00,2027-06-01 20:00,Toronto Tempo,Indiana Fever,Coca-Cola Coliseum,Toronto,yes
+1022700076,2027-06-01,19:00,2027-06-01 22:00,Golden State Valkyries,Seattle Storm,Chase Center,San Francisco,yes
+1022700077,2027-06-01,19:00,2027-06-01 22:00,Los Angeles Sparks,Phoenix Mercury,Crypto.com Arena,Los Angeles,yes
+1022700078,2027-06-02,19:00,2027-06-02 19:00,Washington Mystics,New York Liberty,CareFirst Arena,Washington,yes
+1022700079,2027-06-02,20:00,2027-06-02 21:00,Minnesota Lynx,Las Vegas Aces,Target Center,Minneapolis,yes
+1022700080,2027-06-03,19:00,2027-06-03 20:00,Dallas Wings,Los Angeles Sparks,American Airlines Center,Dallas,yes
+1022700081,2027-06-03,19:00,2027-06-03 20:00,Houston Comets,Atlanta Dream,Toyota Center,Houston,yes
+1022700082,2027-06-03,19:00,2027-06-03 20:00,Chicago Sky,Indiana Fever,Wintrust Arena,Chicago,yes
+1022700083,2027-06-03,19:00,2027-06-03 22:00,Portland Fire,Golden State Valkyries,Moda Center,Portland,yes
+1022700084,2027-06-04,19:30,2027-06-04 19:30,Toronto Tempo,Washington Mystics,Coca-Cola Coliseum,Toronto,yes
+1022700085,2027-06-04,19:00,2027-06-04 22:00,Phoenix Mercury,Seattle Storm,Mortgage Matchup Center,Phoenix,yes
+1022700086,2027-06-05,12:00,2027-06-05 13:00,Dallas Wings,Golden State Valkyries,American Airlines Center,Dallas,yes
+1022700087,2027-06-05,19:00,2027-06-05 19:00,New York Liberty,Houston Comets,Barclays Center,Brooklyn,yes
+1022700088,2027-06-05,19:00,2027-06-05 20:00,Minnesota Lynx,Los Angeles Sparks,Target Center,Minneapolis,yes
+1022700089,2027-06-05,20:00,2027-06-05 20:00,Atlanta Dream,Indiana Fever,State Farm Arena,Atlanta,yes
+1022700090,2027-06-06,17:00,2027-06-06 18:00,Chicago Sky,Toronto Tempo,Wintrust Arena,Chicago,yes
+1022700091,2027-06-06,15:00,2027-06-06 18:00,Seattle Storm,Portland Fire,Climate Pledge Arena,Seattle,yes
+1022700092,2027-06-07,19:30,2027-06-07 19:30,Indiana Fever,Houston Comets,Gainbridge Fieldhouse,Indianapolis,yes
+1022700093,2027-06-07,19:00,2027-06-07 22:00,Golden State Valkyries,Las Vegas Aces,Chase Center,San Francisco,yes
+1022700094,2027-06-08,19:00,2027-06-08 20:00,Dallas Wings,Portland Fire,American Airlines Center,Dallas,yes
+1022700095,2027-06-08,19:00,2027-06-08 20:00,Minnesota Lynx,Phoenix Mercury,Target Center,Minneapolis,yes
+1022700096,2027-06-08,20:00,2027-06-08 20:00,Toronto Tempo,New York Liberty,Coca-Cola Coliseum,Toronto,yes
+1022700097,2027-06-09,20:00,2027-06-09 20:00,Washington Mystics,Houston Comets,CareFirst Arena,Washington,yes
+1022700098,2027-06-09,19:00,2027-06-09 22:00,Seattle Storm,Las Vegas Aces,Climate Pledge Arena,Seattle,yes
+1022700099,2027-06-10,19:00,2027-06-10 20:00,Dallas Wings,Minnesota Lynx,American Airlines Center,Dallas,yes
+1022700100,2027-06-10,19:00,2027-06-10 22:00,Portland Fire,Los Angeles Sparks,Moda Center,Portland,yes
+1022700101,2027-06-11,19:30,2027-06-11 19:30,New York Liberty,Chicago Sky,Barclays Center,Brooklyn,yes
+1022700102,2027-06-11,19:00,2027-06-11 22:00,Las Vegas Aces,Phoenix Mercury,Michelob ULTRA Arena,Las Vegas,yes
+1022700103,2027-06-12,12:00,2027-06-12 13:00,Houston Comets,Toronto Tempo,Toyota Center,Houston,yes
+1022700104,2027-06-12,15:00,2027-06-12 15:00,Indiana Fever,Washington Mystics,Gainbridge Fieldhouse,Indianapolis,yes
+1022700105,2027-06-12,17:00,2027-06-12 20:00,Golden State Valkyries,Minnesota Lynx,Chase Center,San Francisco,yes
+1022700106,2027-06-12,18:00,2027-06-12 21:00,Los Angeles Sparks,Seattle Storm,Crypto.com Arena,Los Angeles,yes
+1022700107,2027-06-13,12:30,2027-06-13 15:30,Las Vegas Aces,Dallas Wings,Michelob ULTRA Arena,Las Vegas,yes
+1022700108,2027-06-13,14:00,2027-06-13 17:00,Phoenix Mercury,Portland Fire,Mortgage Matchup Center,Phoenix,yes
+1022700109,2027-06-13,20:00,2027-06-13 20:00,New York Liberty,Atlanta Dream,Barclays Center,Brooklyn,yes
+1022700110,2027-06-14,19:00,2027-06-14 20:00,Chicago Sky,Washington Mystics,Wintrust Arena,Chicago,yes
+1022700111,2027-06-15,20:00,2027-06-15 20:00,Atlanta Dream,Toronto Tempo,State Farm Arena,Atlanta,yes
+1022700112,2027-06-15,19:00,2027-06-15 22:00,Las Vegas Aces,Portland Fire,Michelob ULTRA Arena,Las Vegas,yes
+1022700113,2027-06-15,19:00,2027-06-15 22:00,Los Angeles Sparks,Golden State Valkyries,Crypto.com Arena,Los Angeles,yes
+1022700114,2027-06-15,19:00,2027-06-15 22:00,Phoenix Mercury,Dallas Wings,Mortgage Matchup Center,Phoenix,yes
+1022700115,2027-06-15,19:00,2027-06-15 22:00,Seattle Storm,Minnesota Lynx,Climate Pledge Arena,Seattle,yes
+1022700116,2027-06-16,19:00,2027-06-16 19:00,Indiana Fever,New York Liberty,Gainbridge Fieldhouse,Indianapolis,yes
+1022700117,2027-06-16,20:00,2027-06-16 21:00,Houston Comets,Chicago Sky,Toyota Center,Houston,yes
+1022700118,2027-06-17,20:00,2027-06-17 20:00,Washington Mystics,Atlanta Dream,CareFirst Arena,Washington,yes
+1022700119,2027-06-17,19:00,2027-06-17 22:00,Las Vegas Aces,Los Angeles Sparks,Michelob ULTRA Arena,Las Vegas,yes
+1022700120,2027-06-17,19:00,2027-06-17 22:00,Phoenix Mercury,Golden State Valkyries,Mortgage Matchup Center,Phoenix,yes
+1022700121,2027-06-17,19:00,2027-06-17 22:00,Portland Fire,Minnesota Lynx,Moda Center,Portland,yes
+1022700122,2027-06-17,19:00,2027-06-17 22:00,Seattle Storm,Dallas Wings,Climate Pledge Arena,Seattle,yes
+1022700123,2027-06-19,14:00,2027-06-19 14:00,New York Liberty,Atlanta Dream,Barclays Center,Brooklyn,no
+1022700124,2027-06-19,19:30,2027-06-19 19:30,Washington Mystics,Toronto Tempo,CareFirst Arena,Washington,no
+1022700125,2027-06-19,20:00,2027-06-19 20:00,Indiana Fever,Minnesota Lynx,Gainbridge Fieldhouse,Indianapolis,no
+1022700126,2027-06-19,17:30,2027-06-19 20:30,Golden State Valkyries,Seattle Storm,Chase Center,San Francisco,no
+1022700127,2027-06-19,17:30,2027-06-19 20:30,Portland Fire,Phoenix Mercury,Moda Center,Portland,no
+1022700128,2027-06-20,13:00,2027-06-20 14:00,Dallas Wings,Las Vegas Aces,American Airlines Center,Dallas,no
+1022700129,2027-06-20,15:00,2027-06-20 16:00,Houston Comets,Los Angeles Sparks,Toyota Center,Houston,no
+1022700130,2027-06-21,19:30,2027-06-21 19:30,Washington Mystics,New York Liberty,CareFirst Arena,Washington,no
+1022700131,2027-06-21,18:30,2027-06-21 19:30,Chicago Sky,Atlanta Dream,Wintrust Arena,Chicago,no
+1022700132,2027-06-21,19:00,2027-06-21 22:00,Golden State Valkyries,Indiana Fever,Chase Center,San Francisco,no
+1022700133,2027-06-22,19:00,2027-06-22 22:00,Los Angeles Sparks,Dallas Wings,Crypto.com Arena,Los Angeles,no
+1022700134,2027-06-22,19:00,2027-06-22 22:00,Seattle Storm,Phoenix Mercury,Climate Pledge Arena,Seattle,no
+1022700135,2027-06-23,20:00,2027-06-23 20:00,Toronto Tempo,Atlanta Dream,Coca-Cola Coliseum,Toronto,no
+1022700136,2027-06-23,20:00,2027-06-23 20:00,Washington Mystics,Chicago Sky,CareFirst Arena,Washington,no
+1022700137,2027-06-23,19:00,2027-06-23 22:00,Golden State Valkyries,Houston Comets,Chase Center,San Francisco,no
+1022700138,2027-06-23,19:00,2027-06-23 22:00,Las Vegas Aces,Portland Fire,Michelob ULTRA Arena,Las Vegas,no
+1022700139,2027-06-24,19:00,2027-06-24 20:00,Dallas Wings,New York Liberty,American Airlines Center,Dallas,no
+1022700140,2027-06-24,19:00,2027-06-24 22:00,Seattle Storm,Indiana Fever,Climate Pledge Arena,Seattle,no
+1022700141,2027-06-25,19:30,2027-06-25 19:30,Toronto Tempo,Chicago Sky,Coca-Cola Coliseum,Toronto,no
+1022700142,2027-06-25,19:30,2027-06-25 19:30,Washington Mystics,Atlanta Dream,CareFirst Arena,Washington,no
+1022700143,2027-06-25,18:30,2027-06-25 19:30,Minnesota Lynx,Los Angeles Sparks,Target Center,Minneapolis,no
+1022700144,2027-06-25,19:00,2027-06-25 22:00,Golden State Valkyries,Portland Fire,Chase Center,San Francisco,no
+1022700145,2027-06-25,19:00,2027-06-25 22:00,Phoenix Mercury,Las Vegas Aces,Mortgage Matchup Center,Phoenix,no
+1022700146,2027-06-26,19:00,2027-06-26 20:00,Dallas Wings,Los Angeles Sparks,American Airlines Center,Dallas,no
+1022700147,2027-06-26,18:00,2027-06-26 21:00,Seattle Storm,Houston Comets,Climate Pledge Arena,Seattle,no
+1022700148,2027-06-27,13:00,2027-06-27 14:00,Chicago Sky,New York Liberty,United Center,Chicago,no
+1022700149,2027-06-27,13:00,2027-06-27 16:00,Las Vegas Aces,Golden State Valkyries,Michelob ULTRA Arena,Las Vegas,no
+1022700150,2027-06-27,17:00,2027-06-27 17:00,Indiana Fever,Toronto Tempo,Gainbridge Fieldhouse,Indianapolis,no
+1022700151,2027-06-27,16:00,2027-06-27 19:00,Portland Fire,Houston Comets,Moda Center,Portland,no
+1022700152,2027-06-27,19:30,2027-06-27 19:30,Atlanta Dream,Washington Mystics,State Farm Arena,Atlanta,no
+1022700153,2027-06-27,19:00,2027-06-27 20:00,Minnesota Lynx,Phoenix Mercury,Target Center,Minneapolis,no
+1022700154,2027-07-01,12:00,2027-07-01 13:00,Minnesota Lynx,Chicago Sky,Target Center,Minneapolis,no
+1022700155,2027-07-01,20:00,2027-07-01 20:00,Indiana Fever,Toronto Tempo,Gainbridge Fieldhouse,Indianapolis,no
+1022700156,2027-07-01,19:00,2027-07-01 22:00,Las Vegas Aces,Los Angeles Sparks,Michelob ULTRA Arena,Las Vegas,no
+1022700157,2027-07-02,18:30,2027-07-02 19:30,Dallas Wings,Washington Mystics,American Airlines Center,Dallas,no
+1022700158,2027-07-02,18:30,2027-07-02 19:30,Minnesota Lynx,Atlanta Dream,Target Center,Minneapolis,no
+1022700159,2027-07-02,19:00,2027-07-02 22:00,Seattle Storm,New York Liberty,Climate Pledge Arena,Seattle,no
+1022700160,2027-07-03,15:00,2027-07-03 15:00,Toronto Tempo,Houston Comets,Coca-Cola Coliseum,Toronto,no
+1022700161,2027-07-03,20:00,2027-07-03 20:00,Indiana Fever,Las Vegas Aces,Gainbridge Fieldhouse,Indianapolis,no
+1022700162,2027-07-03,17:30,2027-07-03 20:30,Portland Fire,Los Angeles Sparks,Moda Center,Portland,no
+1022700163,2027-07-04,12:00,2027-07-04 13:00,Dallas Wings,Golden State Valkyries,American Airlines Center,Dallas,no
+1022700164,2027-07-04,13:00,2027-07-04 16:00,Phoenix Mercury,Washington Mystics,Mortgage Matchup Center,Phoenix,no
+1022700165,2027-07-05,19:00,2027-07-05 22:00,Portland Fire,New York Liberty,Moda Center,Portland,no
+1022700166,2027-07-06,19:00,2027-07-06 19:00,Toronto Tempo,Chicago Sky,Coca-Cola Coliseum,Toronto,no
+1022700167,2027-07-06,20:00,2027-07-06 20:00,Atlanta Dream,Las Vegas Aces,State Farm Arena,Atlanta,no
+1022700168,2027-07-06,19:00,2027-07-06 22:00,Los Angeles Sparks,Washington Mystics,Crypto.com Arena,Los Angeles,no
+1022700169,2027-07-06,19:00,2027-07-06 22:00,Phoenix Mercury,Minnesota Lynx,Mortgage Matchup Center,Phoenix,no
+1022700170,2027-07-07,19:00,2027-07-07 19:00,Atlanta Dream,Portland Fire,State Farm Arena,Atlanta,no
+1022700171,2027-07-07,20:00,2027-07-07 21:00,Houston Comets,Indiana Fever,Toyota Center,Houston,no
+1022700172,2027-07-08,19:00,2027-07-08 19:00,Toronto Tempo,Seattle Storm,Coca-Cola Coliseum,Toronto,no
+1022700173,2027-07-08,19:00,2027-07-08 20:00,Chicago Sky,Phoenix Mercury,Wintrust Arena,Chicago,no
+1022700174,2027-07-08,20:00,2027-07-08 20:00,Washington Mystics,Las Vegas Aces,CareFirst Arena,Washington,no
+1022700175,2027-07-08,19:00,2027-07-08 22:00,Golden State Valkyries,New York Liberty,Chase Center,San Francisco,no
+1022700176,2027-07-09,19:30,2027-07-09 19:30,Indiana Fever,Portland Fire,Gainbridge Fieldhouse,Indianapolis,no
+1022700177,2027-07-09,18:30,2027-07-09 19:30,Houston Comets,Atlanta Dream,Toyota Center,Houston,no
+1022700178,2027-07-09,19:00,2027-07-09 22:00,Los Angeles Sparks,Minnesota Lynx,Crypto.com Arena,Los Angeles,no
+1022700179,2027-07-10,13:00,2027-07-10 13:00,New York Liberty,Las Vegas Aces,Barclays Center,Brooklyn,no
+1022700180,2027-07-10,13:00,2027-07-10 16:00,Golden State Valkyries,Dallas Wings,Chase Center,San Francisco,no
+1022700181,2027-07-10,19:30,2027-07-10 19:30,Washington Mystics,Seattle Storm,CareFirst Arena,Washington,no
+1022700182,2027-07-10,19:00,2027-07-10 20:00,Chicago Sky,Toronto Tempo,Wintrust Arena,Chicago,no
+1022700183,2027-07-11,19:00,2027-07-11 19:00,Indiana Fever,Atlanta Dream,Gainbridge Fieldhouse,Indianapolis,no
+1022700184,2027-07-11,18:00,2027-07-11 19:00,Houston Comets,Phoenix Mercury,Toyota Center,Houston,no
+1022700185,2027-07-11,18:00,2027-07-11 19:00,Minnesota Lynx,Portland Fire,Target Center,Minneapolis,no
+1022700186,2027-07-11,18:30,2027-07-11 21:30,Golden State Valkyries,Los Angeles Sparks,Chase Center,San Francisco,no
+1022700187,2027-07-12,19:30,2027-07-12 19:30,New York Liberty,Seattle Storm,Barclays Center,Brooklyn,no
+1022700188,2027-07-12,19:00,2027-07-12 20:00,Chicago Sky,Portland Fire,Wintrust Arena,Chicago,no
+1022700189,2027-07-12,19:00,2027-07-12 22:00,Las Vegas Aces,Dallas Wings,Michelob ULTRA Arena,Las Vegas,no
+1022700190,2027-07-13,19:00,2027-07-13 20:00,Houston Comets,Indiana Fever,Toyota Center,Houston,no
+1022700191,2027-07-14,11:00,2027-07-14 12:00,Chicago Sky,Seattle Storm,Wintrust Arena,Chicago,no
+1022700192,2027-07-14,12:30,2027-07-14 15:30,Phoenix Mercury,Toronto Tempo,Mortgage Matchup Center,Phoenix,no
+1022700193,2027-07-14,20:00,2027-07-14 20:00,Atlanta Dream,Minnesota Lynx,State Farm Arena,Atlanta,no
+1022700194,2027-07-14,19:00,2027-07-14 22:00,Portland Fire,Dallas Wings,Moda Center,Portland,no
+1022700195,2027-07-15,12:00,2027-07-15 15:00,Los Angeles Sparks,Houston Comets,Crypto.com Arena,Los Angeles,no
+1022700196,2027-07-15,19:00,2027-07-15 19:00,Washington Mystics,Indiana Fever,CareFirst Arena,Washington,no
+1022700197,2027-07-15,20:00,2027-07-15 21:00,Chicago Sky,Golden State Valkyries,Wintrust Arena,Chicago,no
+1022700198,2027-07-16,18:30,2027-07-16 19:30,Minnesota Lynx,Seattle Storm,Target Center,Minneapolis,no
+1022700199,2027-07-16,19:00,2027-07-16 22:00,Las Vegas Aces,Toronto Tempo,Michelob ULTRA Arena,Las Vegas,no
+1022700200,2027-07-16,19:00,2027-07-16 22:00,Los Angeles Sparks,Atlanta Dream,Crypto.com Arena,Los Angeles,no
+1022700201,2027-07-17,15:30,2027-07-17 15:30,New York Liberty,Indiana Fever,Barclays Center,Brooklyn,no
+1022700202,2027-07-17,19:00,2027-07-17 20:00,Dallas Wings,Chicago Sky,American Airlines Center,Dallas,no
+1022700203,2027-07-17,17:30,2027-07-17 20:30,Portland Fire,Washington Mystics,Moda Center,Portland,no
+1022700204,2027-07-17,19:00,2027-07-17 22:00,Phoenix Mercury,Houston Comets,Mortgage Matchup Center,Phoenix,no
+1022700205,2027-07-18,12:00,2027-07-18 13:00,Minnesota Lynx,Golden State Valkyries,Target Center,Minneapolis,no
+1022700206,2027-07-18,13:00,2027-07-18 16:00,Las Vegas Aces,Atlanta Dream,Michelob ULTRA Arena,Las Vegas,no
+1022700207,2027-07-18,18:00,2027-07-18 19:00,Dallas Wings,Toronto Tempo,American Airlines Center,Dallas,no
+1022700208,2027-07-19,19:30,2027-07-19 19:30,New York Liberty,Minnesota Lynx,Barclays Center,Brooklyn,no
+1022700209,2027-07-19,19:00,2027-07-19 22:00,Las Vegas Aces,Houston Comets,Michelob ULTRA Arena,Las Vegas,no
+1022700210,2027-07-19,19:00,2027-07-19 22:00,Phoenix Mercury,Chicago Sky,Mortgage Matchup Center,Phoenix,no
+1022700211,2027-07-19,19:00,2027-07-19 22:00,Seattle Storm,Washington Mystics,Climate Pledge Arena,Seattle,no
+1022700212,2027-07-20,19:00,2027-07-20 22:00,Los Angeles Sparks,Dallas Wings,Crypto.com Arena,Los Angeles,no
+1022700213,2027-07-21,12:00,2027-07-21 13:00,Houston Comets,Washington Mystics,Toyota Center,Houston,no
+1022700214,2027-07-21,20:00,2027-07-21 20:00,Toronto Tempo,Golden State Valkyries,Scotiabank Arena,Toronto,no
+1022700215,2027-07-21,19:00,2027-07-21 22:00,Las Vegas Aces,Chicago Sky,Michelob ULTRA Arena,Las Vegas,no
+1022700216,2027-07-21,19:00,2027-07-21 22:00,Phoenix Mercury,Atlanta Dream,Mortgage Matchup Center,Phoenix,no
+1022700217,2027-07-22,20:00,2027-07-22 20:00,New York Liberty,Indiana Fever,Barclays Center,Brooklyn,no
+1022700218,2027-07-22,19:00,2027-07-22 22:00,Portland Fire,Dallas Wings,Moda Center,Portland,no
+1022700219,2027-07-23,19:30,2027-07-23 19:30,Toronto Tempo,Minnesota Lynx,Bell Centre,Montreal,no
+1022700220,2027-07-23,19:00,2027-07-23 22:00,Los Angeles Sparks,Chicago Sky,Crypto.com Arena,Los Angeles,no
+1022700221,2027-07-24,13:00,2027-07-24 13:00,Indiana Fever,Golden State Valkyries,Gainbridge Fieldhouse,Indianapolis,no
+1022700222,2027-07-24,19:30,2027-07-24 19:30,Washington Mystics,Portland Fire,CareFirst Arena,Washington,no
+1022700223,2027-07-24,19:00,2027-07-24 20:00,Dallas Wings,Atlanta Dream,American Airlines Center,Dallas,no
+1022700224,2027-07-25,15:00,2027-07-25 15:00,Toronto Tempo,New York Liberty,Bell Centre,Montreal,no
+1022700225,2027-07-25,17:00,2027-07-25 18:00,Chicago Sky,Houston Comets,Wintrust Arena,Chicago,no
+1022700226,2027-07-25,15:00,2027-07-25 18:00,Seattle Storm,Phoenix Mercury,Climate Pledge Arena,Seattle,no
+1022700227,2027-07-25,19:00,2027-07-25 19:00,Indiana Fever,Minnesota Lynx,Gainbridge Fieldhouse,Indianapolis,no
+1022700228,2027-07-25,17:00,2027-07-25 20:00,Los Angeles Sparks,Las Vegas Aces,Crypto.com Arena,Los Angeles,no
+1022700229,2027-07-26,19:00,2027-07-26 19:00,New York Liberty,Portland Fire,Barclays Center,Brooklyn,no
+1022700230,2027-07-26,19:30,2027-07-26 19:30,Washington Mystics,Golden State Valkyries,CareFirst Arena,Washington,no
+1022700231,2027-07-27,12:00,2027-07-27 15:00,Seattle Storm,Los Angeles Sparks,Climate Pledge Arena,Seattle,no
+1022700232,2027-07-27,19:00,2027-07-27 19:00,Toronto Tempo,Houston Comets,Coca-Cola Coliseum,Toronto,no
+1022700233,2027-07-27,19:00,2027-07-27 20:00,Minnesota Lynx,Dallas Wings,Target Center,Minneapolis,no
+1022700234,2027-07-27,20:00,2027-07-27 20:00,Indiana Fever,Portland Fire,Gainbridge Fieldhouse,Indianapolis,no
+1022700235,2027-07-27,19:00,2027-07-27 22:00,Phoenix Mercury,Las Vegas Aces,Mortgage Matchup Center,Phoenix,no
+1022700236,2027-08-03,19:30,2027-08-03 19:30,Washington Mystics,Seattle Storm,CareFirst Arena,Washington,no
+1022700237,2027-08-03,19:00,2027-08-03 20:00,Houston Comets,Golden State Valkyries,Toyota Center,Houston,no
+1022700238,2027-08-03,19:00,2027-08-03 22:00,Los Angeles Sparks,Las Vegas Aces,Crypto.com Arena,Los Angeles,no
+1022700239,2027-08-03,19:00,2027-08-03 22:00,Phoenix Mercury,Indiana Fever,Mortgage Matchup Center,Phoenix,no
+1022700240,2027-08-04,19:00,2027-08-04 20:00,Dallas Wings,Minnesota Lynx,American Airlines Center,Dallas,no
+1022700241,2027-08-04,19:00,2027-08-04 22:00,Portland Fire,Chicago Sky,Moda Center,Portland,no
+1022700242,2027-08-05,19:00,2027-08-05 19:00,Toronto Tempo,Seattle Storm,Coca-Cola Coliseum,Toronto,no
+1022700243,2027-08-05,19:30,2027-08-05 19:30,Atlanta Dream,Houston Comets,State Farm Arena,Atlanta,no
+1022700244,2027-08-05,20:00,2027-08-05 20:00,New York Liberty,Phoenix Mercury,Barclays Center,Brooklyn,no
+1022700245,2027-08-05,19:00,2027-08-05 22:00,Las Vegas Aces,Indiana Fever,Michelob ULTRA Arena,Las Vegas,no
+1022700246,2027-08-05,19:00,2027-08-05 22:00,Los Angeles Sparks,Washington Mystics,Crypto.com Arena,Los Angeles,no
+1022700247,2027-08-06,19:30,2027-08-06 19:30,Toronto Tempo,Phoenix Mercury,Coca-Cola Coliseum,Toronto,no
+1022700248,2027-08-06,18:30,2027-08-06 19:30,Houston Comets,Minnesota Lynx,Toyota Center,Houston,no
+1022700249,2027-08-06,19:00,2027-08-06 22:00,Golden State Valkyries,Chicago Sky,Chase Center,San Francisco,no
+1022700250,2027-08-07,13:00,2027-08-07 13:00,New York Liberty,Los Angeles Sparks,Barclays Center,Brooklyn,no
+1022700251,2027-08-07,14:30,2027-08-07 15:30,Dallas Wings,Indiana Fever,American Airlines Center,Dallas,no
+1022700252,2027-08-07,17:00,2027-08-07 20:00,Golden State Valkyries,Las Vegas Aces,Chase Center,San Francisco,no
+1022700253,2027-08-07,18:00,2027-08-07 21:00,Seattle Storm,Portland Fire,Climate Pledge Arena,Seattle,no
+1022700254,2027-08-08,17:00,2027-08-08 18:00,Chicago Sky,Minnesota Lynx,Wintrust Arena,Chicago,no
+1022700255,2027-08-08,16:00,2027-08-08 19:00,Las Vegas Aces,Washington Mystics,Michelob ULTRA Arena,Las Vegas,no
+1022700256,2027-08-08,19:30,2027-08-08 19:30,Atlanta Dream,Phoenix Mercury,State Farm Arena,Atlanta,no
+1022700257,2027-08-09,19:00,2027-08-09 19:00,Toronto Tempo,Los Angeles Sparks,Coca-Cola Coliseum,Toronto,no
+1022700258,2027-08-09,19:30,2027-08-09 19:30,Indiana Fever,Chicago Sky,Gainbridge Fieldhouse,Indianapolis,no
+1022700259,2027-08-09,19:00,2027-08-09 22:00,Seattle Storm,Golden State Valkyries,Climate Pledge Arena,Seattle,no
+1022700260,2027-08-10,19:30,2027-08-10 19:30,Washington Mystics,Phoenix Mercury,CareFirst Arena,Washington,no
+1022700261,2027-08-10,19:00,2027-08-10 20:00,Minnesota Lynx,New York Liberty,Target Center,Minneapolis,no
+1022700262,2027-08-10,19:00,2027-08-10 22:00,Portland Fire,Houston Comets,Moda Center,Portland,no
+1022700263,2027-08-11,19:00,2027-08-11 19:00,Toronto Tempo,Indiana Fever,Scotiabank Arena,Toronto,no
+1022700264,2027-08-11,19:30,2027-08-11 19:30,Washington Mystics,Dallas Wings,CareFirst Arena,Washington,no
+1022700265,2027-08-11,20:00,2027-08-11 21:00,Chicago Sky,Los Angeles Sparks,Wintrust Arena,Chicago,no
+1022700266,2027-08-12,20:00,2027-08-12 20:00,Atlanta Dream,Minnesota Lynx,State Farm Arena,Atlanta,no
+1022700267,2027-08-12,19:00,2027-08-12 22:00,Golden State Valkyries,Houston Comets,Chase Center,San Francisco,no
+1022700268,2027-08-12,19:00,2027-08-12 22:00,Seattle Storm,Las Vegas Aces,Climate Pledge Arena,Seattle,no
+1022700269,2027-08-13,19:30,2027-08-13 19:30,New York Liberty,Dallas Wings,Barclays Center,Brooklyn,no
+1022700270,2027-08-13,18:30,2027-08-13 19:30,Chicago Sky,Indiana Fever,United Center,Chicago,no
+1022700271,2027-08-13,19:00,2027-08-13 22:00,Portland Fire,Toronto Tempo,Moda Center,Portland,no
+1022700272,2027-08-14,13:00,2027-08-14 14:00,Minnesota Lynx,Atlanta Dream,Target Center,Minneapolis,no
+1022700273,2027-08-14,17:00,2027-08-14 20:00,Phoenix Mercury,Golden State Valkyries,Mortgage Matchup Center,Phoenix,no
+1022700274,2027-08-15,12:30,2027-08-15 12:30,Indiana Fever,Dallas Wings,Gainbridge Fieldhouse,Indianapolis,no
+1022700275,2027-08-15,15:00,2027-08-15 15:00,New York Liberty,Las Vegas Aces,Barclays Center,Brooklyn,no
+1022700276,2027-08-15,15:00,2027-08-15 18:00,Seattle Storm,Los Angeles Sparks,Climate Pledge Arena,Seattle,no
+1022700277,2027-08-15,18:00,2027-08-15 19:00,Minnesota Lynx,Houston Comets,Target Center,Minneapolis,no
+1022700278,2027-08-16,19:30,2027-08-16 19:30,Atlanta Dream,Washington Mystics,State Farm Arena,Atlanta,no
+1022700279,2027-08-16,19:00,2027-08-16 22:00,Seattle Storm,Toronto Tempo,Climate Pledge Arena,Seattle,no
+1022700280,2027-08-17,20:00,2027-08-17 20:00,New York Liberty,Minnesota Lynx,Barclays Center,Brooklyn,no
+1022700281,2027-08-17,19:00,2027-08-17 22:00,Los Angeles Sparks,Phoenix Mercury,Crypto.com Arena,Los Angeles,no
+1022700282,2027-08-18,20:00,2027-08-18 20:00,Washington Mystics,Las Vegas Aces,CareFirst Arena,Washington,no
+1022700283,2027-08-18,19:00,2027-08-18 22:00,Golden State Valkyries,Toronto Tempo,Chase Center,San Francisco,no
+1022700284,2027-08-19,19:00,2027-08-19 19:00,Indiana Fever,Atlanta Dream,Gainbridge Fieldhouse,Indianapolis,no
+1022700285,2027-08-19,19:00,2027-08-19 20:00,Chicago Sky,New York Liberty,Wintrust Arena,Chicago,no
+1022700286,2027-08-19,20:00,2027-08-19 21:00,Houston Comets,Dallas Wings,Toyota Center,Houston,no
+1022700287,2027-08-19,19:00,2027-08-19 22:00,Los Angeles Sparks,Toronto Tempo,Crypto.com Arena,Los Angeles,no
+1022700288,2027-08-19,19:00,2027-08-19 22:00,Portland Fire,Seattle Storm,Moda Center,Portland,no
+1022700289,2027-08-20,19:30,2027-08-20 19:30,Indiana Fever,Las Vegas Aces,Gainbridge Fieldhouse,Indianapolis,no
+1022700290,2027-08-20,18:30,2027-08-20 19:30,Dallas Wings,Washington Mystics,American Airlines Center,Dallas,no
+1022700291,2027-08-20,19:00,2027-08-20 22:00,Los Angeles Sparks,Golden State Valkyries,Crypto.com Arena,Los Angeles,no
+1022700292,2027-08-21,14:00,2027-08-21 14:00,Atlanta Dream,New York Liberty,State Farm Arena,Atlanta,no
+1022700293,2027-08-21,14:00,2027-08-21 15:00,Chicago Sky,Phoenix Mercury,Wintrust Arena,Chicago,no
+1022700294,2027-08-21,19:00,2027-08-21 20:00,Houston Comets,Portland Fire,Toyota Center,Houston,no
+1022700295,2027-08-21,21:00,2027-08-21 21:00,Toronto Tempo,Minnesota Lynx,Rogers Place,Edmonton,no
+1022700296,2027-08-22,16:00,2027-08-22 16:00,Indiana Fever,Golden State Valkyries,Gainbridge Fieldhouse,Indianapolis,no
+1022700297,2027-08-23,19:00,2027-08-23 19:00,New York Liberty,Portland Fire,Barclays Center,Brooklyn,no
+1022700298,2027-08-23,19:00,2027-08-23 19:00,Toronto Tempo,Las Vegas Aces,Scotiabank Arena,Toronto,no
+1022700299,2027-08-23,19:30,2027-08-23 19:30,Atlanta Dream,Seattle Storm,State Farm Arena,Atlanta,no
+1022700300,2027-08-23,19:00,2027-08-23 20:00,Minnesota Lynx,Washington Mystics,Target Center,Minneapolis,no
+1022700301,2027-08-23,20:00,2027-08-23 21:00,Dallas Wings,Phoenix Mercury,American Airlines Center,Dallas,no
+1022700302,2027-08-23,19:00,2027-08-23 22:00,Los Angeles Sparks,Houston Comets,Crypto.com Arena,Los Angeles,no
+1022700303,2027-08-24,19:00,2027-08-24 19:00,Indiana Fever,Seattle Storm,Gainbridge Fieldhouse,Indianapolis,no
+1022700304,2027-08-24,19:00,2027-08-24 20:00,Chicago Sky,Golden State Valkyries,Wintrust Arena,Chicago,no
+1022700305,2027-08-25,19:00,2027-08-25 19:00,Toronto Tempo,Portland Fire,Scotiabank Arena,Toronto,no
+1022700306,2027-08-25,20:00,2027-08-25 20:00,Atlanta Dream,New York Liberty,State Farm Arena,Atlanta,no
+1022700307,2027-08-25,19:00,2027-08-25 22:00,Las Vegas Aces,Houston Comets,T-Mobile Arena,Las Vegas,no
+1022700308,2027-08-26,19:00,2027-08-26 20:00,Chicago Sky,Seattle Storm,Wintrust Arena,Chicago,no
+1022700309,2027-08-26,19:00,2027-08-26 20:00,Minnesota Lynx,Indiana Fever,Target Center,Minneapolis,no
+1022700310,2027-08-26,19:00,2027-08-26 22:00,Phoenix Mercury,Los Angeles Sparks,Mortgage Matchup Center,Phoenix,no
+1022700311,2027-08-27,19:30,2027-08-27 19:30,Washington Mystics,Dallas Wings,CareFirst Arena,Washington,no
+1022700312,2027-08-27,18:30,2027-08-27 19:30,Houston Comets,New York Liberty,Toyota Center,Houston,no
+1022700313,2027-08-27,19:00,2027-08-27 20:00,Minnesota Lynx,Toronto Tempo,Target Center,Minneapolis,no
+1022700314,2027-08-27,19:00,2027-08-27 22:00,Golden State Valkyries,Atlanta Dream,Chase Center,San Francisco,no
+1022700315,2027-08-28,14:00,2027-08-28 15:00,Chicago Sky,Portland Fire,Wintrust Arena,Chicago,no
+1022700316,2027-08-28,18:00,2027-08-28 21:00,Seattle Storm,Atlanta Dream,Climate Pledge Arena,Seattle,no
+1022700317,2027-08-29,15:00,2027-08-29 15:00,Toronto Tempo,Dallas Wings,Scotiabank Arena,Toronto,no
+1022700318,2027-08-29,15:00,2027-08-29 15:00,Washington Mystics,Minnesota Lynx,CareFirst Arena,Washington,no
+1022700319,2027-08-29,14:00,2027-08-29 17:00,Phoenix Mercury,New York Liberty,Mortgage Matchup Center,Phoenix,no
+1022700320,2027-08-29,17:30,2027-08-29 20:30,Golden State Valkyries,Los Angeles Sparks,Chase Center,San Francisco,no
+1022700321,2027-08-30,19:30,2027-08-30 19:30,Indiana Fever,Washington Mystics,Gainbridge Fieldhouse,Indianapolis,no
+1022700322,2027-08-30,19:00,2027-08-30 22:00,Portland Fire,Atlanta Dream,Moda Center,Portland,no
+1022700323,2027-08-30,19:00,2027-08-30 22:00,Seattle Storm,Chicago Sky,Climate Pledge Arena,Seattle,no
+1022700324,2027-08-31,19:00,2027-08-31 20:00,Houston Comets,Phoenix Mercury,Toyota Center,Houston,no
+1022700325,2027-08-31,19:00,2027-08-31 20:00,Minnesota Lynx,Las Vegas Aces,Target Center,Minneapolis,no
+1022700326,2027-08-31,19:00,2027-08-31 22:00,Los Angeles Sparks,New York Liberty,Crypto.com Arena,Los Angeles,no
+1022700327,2027-09-01,19:00,2027-09-01 19:00,Atlanta Dream,Golden State Valkyries,State Farm Arena,Atlanta,no
+1022700328,2027-09-01,20:00,2027-09-01 21:00,Dallas Wings,Indiana Fever,American Airlines Center,Dallas,no
+1022700329,2027-09-01,19:00,2027-09-01 22:00,Portland Fire,Chicago Sky,Moda Center,Portland,no
+1022700330,2027-09-02,19:00,2027-09-02 19:00,New York Liberty,Toronto Tempo,Barclays Center,Brooklyn,no
+1022700331,2027-09-02,20:00,2027-09-02 21:00,Houston Comets,Las Vegas Aces,Toyota Center,Houston,no
+1022700332,2027-09-03,19:30,2027-09-03 19:30,Atlanta Dream,Dallas Wings,State Farm Arena,Atlanta,no
+1022700333,2027-09-03,18:30,2027-09-03 19:30,Minnesota Lynx,Golden State Valkyries,Target Center,Minneapolis,no
+1022700334,2027-09-03,19:00,2027-09-03 20:00,Houston Comets,Washington Mystics,Toyota Center,Houston,no
+1022700335,2027-09-03,19:00,2027-09-03 22:00,Phoenix Mercury,Indiana Fever,Mortgage Matchup Center,Phoenix,no
+1022700336,2027-09-03,19:00,2027-09-03 22:00,Portland Fire,Seattle Storm,Moda Center,Portland,no
+1022700337,2027-09-04,19:00,2027-09-04 20:00,Chicago Sky,Las Vegas Aces,Wintrust Arena,Chicago,no
+1022700338,2027-09-05,14:30,2027-09-05 15:30,Houston Comets,Dallas Wings,Toyota Center,Houston,no
+1022700339,2027-09-05,18:00,2027-09-05 19:00,Minnesota Lynx,Portland Fire,Target Center,Minneapolis,no
+1022700340,2027-09-05,17:00,2027-09-05 20:00,Los Angeles Sparks,Indiana Fever,Crypto.com Arena,Los Angeles,no
+1022700341,2027-09-05,17:30,2027-09-05 20:30,Golden State Valkyries,Phoenix Mercury,Chase Center,San Francisco,no
+1022700342,2027-09-06,19:30,2027-09-06 19:30,Atlanta Dream,Chicago Sky,State Farm Arena,Atlanta,no
+1022700343,2027-09-06,19:00,2027-09-06 22:00,Golden State Valkyries,New York Liberty,Chase Center,San Francisco,no
+1022700344,2027-09-06,19:00,2027-09-06 22:00,Las Vegas Aces,Seattle Storm,Michelob ULTRA Arena,Las Vegas,no
+1022700345,2027-09-07,19:00,2027-09-07 20:00,Dallas Wings,Portland Fire,American Airlines Center,Dallas,no
+1022700346,2027-09-07,19:00,2027-09-07 22:00,Los Angeles Sparks,Minnesota Lynx,Crypto.com Arena,Los Angeles,no
+1022700347,2027-09-08,19:30,2027-09-08 19:30,Washington Mystics,Toronto Tempo,CareFirst Arena,Washington,no
+1022700348,2027-09-08,19:00,2027-09-08 20:00,Houston Comets,Chicago Sky,Toyota Center,Houston,no
+1022700349,2027-09-08,19:00,2027-09-08 22:00,Golden State Valkyries,Phoenix Mercury,Chase Center,San Francisco,no
+1022700350,2027-09-08,19:00,2027-09-08 22:00,Las Vegas Aces,Indiana Fever,T-Mobile Arena,Las Vegas,no
+1022700351,2027-09-09,20:00,2027-09-09 20:00,Atlanta Dream,Los Angeles Sparks,State Farm Arena,Atlanta,no
+1022700352,2027-09-09,19:00,2027-09-09 22:00,Seattle Storm,New York Liberty,Climate Pledge Arena,Seattle,no
+1022700353,2027-09-10,19:30,2027-09-10 19:30,Indiana Fever,Houston Comets,Gainbridge Fieldhouse,Indianapolis,no
+1022700354,2027-09-10,18:30,2027-09-10 19:30,Chicago Sky,Atlanta Dream,Wintrust Arena,Chicago,no
+1022700355,2027-09-10,18:30,2027-09-10 19:30,Dallas Wings,Toronto Tempo,American Airlines Center,Dallas,no
+1022700356,2027-09-10,19:00,2027-09-10 22:00,Phoenix Mercury,Minnesota Lynx,Mortgage Matchup Center,Phoenix,no
+1022700357,2027-09-10,19:00,2027-09-10 22:00,Portland Fire,Las Vegas Aces,Moda Center,Portland,no
+1022700358,2027-09-11,13:00,2027-09-11 13:00,New York Liberty,Washington Mystics,Barclays Center,Brooklyn,no
+1022700359,2027-09-11,18:00,2027-09-11 21:00,Seattle Storm,Golden State Valkyries,Climate Pledge Arena,Seattle,no
+1022700360,2027-09-12,17:00,2027-09-12 17:00,Indiana Fever,Los Angeles Sparks,Gainbridge Fieldhouse,Indianapolis,no
+1022700361,2027-09-12,17:00,2027-09-12 17:00,New York Liberty,Houston Comets,Barclays Center,Brooklyn,no
+1022700362,2027-09-12,17:00,2027-09-12 18:00,Chicago Sky,Dallas Wings,Wintrust Arena,Chicago,no
+1022700363,2027-09-12,19:30,2027-09-12 19:30,Atlanta Dream,Toronto Tempo,State Farm Arena,Atlanta,no
+1022700364,2027-09-13,19:00,2027-09-13 22:00,Portland Fire,Minnesota Lynx,Moda Center,Portland,no
+1022700365,2027-09-14,19:30,2027-09-14 19:30,Washington Mystics,Chicago Sky,CareFirst Arena,Washington,no
+1022700366,2027-09-14,19:00,2027-09-14 20:00,Houston Comets,Seattle Storm,Toyota Center,Houston,no
+1022700367,2027-09-14,20:00,2027-09-14 20:00,New York Liberty,Dallas Wings,Barclays Center,Brooklyn,no
+1022700368,2027-09-14,19:00,2027-09-14 22:00,Phoenix Mercury,Los Angeles Sparks,Mortgage Matchup Center,Phoenix,no
+1022700369,2027-09-15,20:00,2027-09-15 20:00,Toronto Tempo,Atlanta Dream,Coca-Cola Coliseum,Toronto,no
+1022700370,2027-09-15,19:00,2027-09-15 22:00,Las Vegas Aces,Golden State Valkyries,Michelob ULTRA Arena,Las Vegas,no
+1022700371,2027-09-16,19:00,2027-09-16 20:00,Dallas Wings,Seattle Storm,American Airlines Center,Dallas,no
+1022700372,2027-09-16,19:00,2027-09-16 20:00,Minnesota Lynx,Houston Comets,Target Center,Minneapolis,no
+1022700373,2027-09-16,20:00,2027-09-16 20:00,New York Liberty,Chicago Sky,Barclays Center,Brooklyn,no
+1022700374,2027-09-16,20:00,2027-09-16 20:00,Washington Mystics,Indiana Fever,CareFirst Arena,Washington,no
+1022700375,2027-09-16,19:00,2027-09-16 22:00,Los Angeles Sparks,Portland Fire,Crypto.com Arena,Los Angeles,no
