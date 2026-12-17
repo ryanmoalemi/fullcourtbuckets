@@ -18,6 +18,6 @@ Columns
 - ts_pct: true shooting percent, points / (2 * (FGA + 0.44 * FTA)), rounded half up to one decimal.
 
 Notes
-- 52 regular-season games through Dec. 13, 2026. Preseason is excluded.
+- 53 regular-season games through Dec. 15, 2026. Preseason is excluded.
 - Madison Ryan and Nyadiew Puoch absences in this round are not reported.
 - Georgia Amoore's latest line may be an injury-shortened game. The page cites AAP and the Perth Lynx.

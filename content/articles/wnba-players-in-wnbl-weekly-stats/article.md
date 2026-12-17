@@ -2,11 +2,11 @@
 title: "WNBA players in the WNBL, 2026-27"
 slug: wnba-players-in-wnbl-weekly-stats
 date: 2026-12-10T00:30:00-08:00
-updated: 2026-12-14T11:29:19+11:00
+updated: 2026-12-17T18:35:56+11:00
 category: news
 description: "Season lines through Round 9 for all 15 WNBA players in the WNBL: team, roster tag, minutes, points and each player's latest game."
 update_line: "Through Round 9."
-stats_hash: "f0236113f72feb4b"
+stats_hash: "3826fc78b3a2dbf8"
 tags:
   - wnbl
   - wnba
@@ -57,7 +57,7 @@ All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through
 | [Kate Martin](/wnba/kate-martin/) | Bendigo | LA / CHI | 7 | 23.9 | 13.7 | Roster bubble | [6 pts, 2 reb, 0 ast vs Geelong](https://www.wnbl.com.au/game?id=69f43fcf-7351-11f1-b73b-0b8369d93cc9), Dec. 12 (W 99-91) |
 | [Maddy Westbeld](/wnba/maddy-westbeld/) | Adelaide | PHX / CHI | 11 | 30.4 | 13.6 | Roster bubble | [18 pts, 10 reb, 0 ast at UC Capitals](https://www.wnbl.com.au/game?id=69f4e922-7351-11f1-94df-d37f1cdc791d), Dec. 11 (L 76-80) |
 | [Madina Okot](/wnba/madina-okot/) | Tasmania | ATL | 6 | 23.0 | 13.5 | Roster bubble | [14 pts, 19 reb, 0 ast at Perth](https://www.wnbl.com.au/game?id=69fb67c9-7351-11f1-a6a2-f7e8d8f93460), Dec. 13 (W 78-71) |
-| [Nyadiew Puoch](/wnba/nyadiew-puoch/) | UC Capitals | POR | 10 | 29.0 | 13.5 | Rotation | Did not play |
+| [Nyadiew Puoch](/wnba/nyadiew-puoch/) | UC Capitals | POR | 11 | 29.1 | 13.2 | Rotation | [10 pts, 5 reb, 2 ast vs Sydney](https://www.wnbl.com.au/game?id=69f72942-7351-11f1-81b9-4f200bd9f8a9), Dec. 15 (L 73-96) |
 | [Gianna Kneepkens](/wnba/gianna-kneepkens/) | Tasmania | CON | 10 | 29.0 | 12.7 | Roster bubble | [16 pts, 2 reb, 2 ast at Perth](https://www.wnbl.com.au/game?id=69fb67c9-7351-11f1-a6a2-f7e8d8f93460), Dec. 13 (W 78-71) |
 | [Stephanie Talbot](/wnba/stephanie-talbot/) | Adelaide | LV | 7 | 23.4 | 9.6 | Rotation | [9 pts, 3 reb, 6 ast at UC Capitals](https://www.wnbl.com.au/game?id=69f4e922-7351-11f1-94df-d37f1cdc791d), Dec. 11 (L 76-80) |
 | [Alex Wilson](/wnba/alex-wilson/) | Sydney | WSH | 3 | 17.4 | 6.3 | Roster bubble | Did not play |
@@ -66,7 +66,7 @@ All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through
 !card: Isobel Borlase | Bendigo, Dec. 12 | 29=PTS | 14=REB | 10=AST | 9-of-22 in the win over Geelong. |  | isobel-borlase
 !card: Kate Martin | Bendigo, 7 games | 50.0%=3P | 96=PTS | 7=G | 14-of-28 from three. 96 points in 7 games. |  | kate-martin
 !card: Anneli Maley | Perth, Dec. 13 | 5=PTS | 2-12=FG | 36:31=MIN | Dec. 8 tied Lauren Jackson at 17 straight double-doubles, from the official box scores. |  | anneli-maley
-!card: Jazmin Shelley | Sydney, this round | 24=PTS | 11=G | Draft stash=Tag | Not one of the 15. 176 points in 11 games. |  | 
+!card: Jazmin Shelley | Sydney, this round | 24=High | 17=Other | 12=G | Not one of the 15. 24 and 17 this round. |  | 
 !close:
 
 The same 15 are on the [WNBL hub](/wnbl/). This page is the one that moves each week.
@@ -90,7 +90,7 @@ Points per 40 and true shooting, WNBL season against the 2026 WNBA regular seaso
 | [Kate Martin](/wnba/kate-martin/) | 22.9 pts, 67.7% TS | 13.3 pts, 53.3% TS | Roster bubble. 19 games, 7.7 minutes a game in 2026. | not reported |
 | [Maddy Westbeld](/wnba/maddy-westbeld/) | 17.9 pts, 51.0% TS | 8.7 pts, 38.6% TS | Roster bubble. 10 games, 12.0 minutes a game in 2026. | not reported |
 | [Madina Okot](/wnba/madina-okot/) | 23.5 pts, 64.4% TS | 23.7 pts, 62.2% TS | Roster bubble. 42 games, 9.1 minutes a game in 2026. | not reported |
-| [Nyadiew Puoch](/wnba/nyadiew-puoch/) | 18.6 pts, 49.5% TS | 9.3 pts, 44.8% TS | Rotation. 42 games, 18.5 minutes a game in 2026. | not reported |
+| [Nyadiew Puoch](/wnba/nyadiew-puoch/) | 18.1 pts, 49.7% TS | 9.3 pts, 44.8% TS | Rotation. 42 games, 18.5 minutes a game in 2026. | not reported |
 | [Gianna Kneepkens](/wnba/gianna-kneepkens/) | 17.5 pts, 59.1% TS | 13.7 pts, 49.4% TS | Roster bubble. 36 games, 10.2 minutes a game in 2026. | not reported |
 | [Stephanie Talbot](/wnba/stephanie-talbot/) | 16.4 pts, 50.7% TS | 9.2 pts, 57.4% TS | Rotation. 44 games, 17.3 minutes a game in 2026. | not reported |
 | [Alex Wilson](/wnba/alex-wilson/) | 14.6 pts, 57.8% TS | 8.3 pts, 36.8% TS | Roster bubble. 4 games, 14.5 minutes a game in 2026. | not reported |
@@ -149,7 +149,7 @@ She scored 21 on 3-of-4 from three in 31 minutes against Tasmania. The [WNBL sig
 
 ## Where these numbers came from
 
-Every WNBL line on this page is the official game centre box score, the whole-game row, for the 52 regular-season games through Dec. 13, 2026. The league's public match feed is the same one wnbl.com.au uses. One preseason game is on the feed and is not in these totals. No later game had a final score when this page was built. Round 10 starts Dec. 17, 2026.
+Every WNBL line on this page is the official game centre box score, the whole-game row, for the 53 regular-season games through Dec. 15, 2026. The league's public match feed is the same one wnbl.com.au uses. One preseason game is on the feed and is not in these totals. No later game had a final score when this page was built. Round 10 starts Dec. 17, 2026.
 
 Averages are totals divided by games, rounded half up to one decimal. Points per 40, and field-goal attempts per 40, are the counting total divided by minutes, times 40. True shooting is points divided by two times (field-goal attempts plus 0.44 times free-throw attempts). Each Round column is that player's highest-scoring game in the round. If she played twice, the other game is in the [download](/news/wnba-players-in-wnbl-weekly-stats/data/wnba-players-in-wnbl-through-round-9.csv). The feed lists Maddy Westbeld as Madeline Westbeld.
 

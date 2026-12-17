@@ -3,6 +3,7 @@ title: "Nikki Fargas has three WNBA titles in her Aces job, more than the other 
 seo_title: "Fargas: three WNBA titles, ahead of 14"
 slug: wnba-general-managers-2027
 date: 2026-12-10T12:00:00-08:00
+updated: 2026-12-16
 category: news
 description: "Nikki Fargas's Aces bio credits three WNBA titles in this job, more than the other 14 bosses combined. Becky Bonner enters 2027 with zero seasons."
 tags:
@@ -69,7 +70,7 @@ Source: the team or league page linked on each hire date. Data through Dec. 10, 
 | [Caitlin Clark](/wnba/caitlin-clark/) | Named to the [2026 All-WNBA first team](https://www.wnba.com/watch/video/2026-all-wnba-first-team-highlights). The Fever's [Boston signing release](https://www.wnba.com/news/indiana-fever-re-sign-aliyah-boston) says EPIC lets an All-WNBA or MVP player in the first three seasons renegotiate the last year of a rookie contract and add years. No Fever release found here states that Clark's fourth-year option was exercised or that an extension is signed. |
 | [Aliyah Boston](/wnba/aliyah-boston/) | Signed a multiyear deal through 2029 on April 17, 2026, the first EPIC agreement. She was All-WNBA second team in 2025. The release does not state the dollars. |
 | [Kelsey Mitchell](/wnba/kelsey-mitchell/) | Unrestricted if the contract ends, with nine seasons, in the [2027 free-agent file](/news/wnba-free-agents-2027/). The cap paths are in [her free-agency piece](/news/kelsey-mitchell-2027-free-agency-cap/). |
-| Stephanie White | Still the Fever coach in the [Dec. 9 coaching table](/news/wnba-head-coaches-2027/). The Bonner release assigns coaching decisions to the new general manager and does not mention White. Open jobs are on the [coaching tracker](/wnba/coaching-tracker/). |
+| Stephanie White | On Dec. 14, 2026, the [Fever announced](https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach) that White will not return as head coach, and that the team will immediately begin a search. The same release says assistant coaches Briann January, Karima Christmas-Kelly and Austin Kelly will not return for 2027. The Bonner release, from Dec. 8, says the new general manager will lead coaching decisions. Open jobs are on the [coaching tracker](/wnba/coaching-tracker/). |
 
 Source: the linked Fever, WNBA.com and Full Court Buckets pages. Data through Dec. 10, 2026. Methods: a contract figure is included only when the team or league release states it. Reported dollar amounts for Boston's extension are not in the release, so they are not used. Mitchell's class is the result in the 2027 file if the contract ends, not a league free-agent list. Download (CC0): [Fever decisions (CSV)](/news/wnba-general-managers-2027/data/fever-bonner-decisions.csv).
 
