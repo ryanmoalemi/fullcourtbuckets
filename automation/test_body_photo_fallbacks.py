@@ -20,14 +20,25 @@ class BodyPhotoFallbacks(unittest.TestCase):
                 for url in URL_RE.findall(block):
                     self.assertTrue((ROOT / url.lstrip('/')).is_file(), f'{page}: {url} missing')
 
-    def test_missing_jpg_is_built_from_webp(self):
+    def test_missing_jpg_is_not_rebuilt_and_the_img_uses_the_webp(self):
         from PIL import Image
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'images').mkdir()
             Image.new('RGB', (16, 9)).save(root / 'images/x.webp', 'WEBP')
-            pa.ensure_body_photo_files('/images/x.jpg', '/images/x.webp', root)
-            self.assertTrue((root / 'images/x.jpg').is_file())
+            src = pa.ensure_body_photo_files('/images/x.jpg', '/images/x.webp', root)
+            self.assertEqual(src, '/images/x.webp')
+            self.assertFalse((root / 'images/x.jpg').exists())
+
+    def test_missing_webp_is_built_from_the_jpg(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'images').mkdir()
+            Image.new('RGB', (16, 9)).save(root / 'images/z.jpg', 'JPEG')
+            src = pa.ensure_body_photo_files('/images/z.jpg', '/images/z.webp', root)
+            self.assertEqual(src, '/images/z.jpg')
+            self.assertTrue((root / 'images/z.webp').is_file())
 
     def test_missing_both_fails(self):
         with tempfile.TemporaryDirectory() as tmp:

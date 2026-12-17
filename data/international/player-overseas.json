@@ -59,12 +59,12 @@
     "club_stats": [
       {
         "competition": "WNBL",
-        "gp": 5,
-        "min": 23.7,
-        "ppg": 13.6,
-        "rpg": 4.4,
+        "gp": 7,
+        "min": 24.0,
+        "ppg": 13.7,
+        "rpg": 4.0,
         "apg": 1.0,
-        "fg_pct": "54.5%",
+        "fg_pct": "52.4%",
         "as_of": "Dec 7, 2026"
       }
     ],
@@ -93,12 +93,12 @@
     "club_stats": [
       {
         "competition": "WNBL",
-        "gp": 10,
-        "min": 33.5,
-        "ppg": 22.5,
-        "rpg": 8.5,
-        "apg": 1.1,
-        "fg_pct": "52.4%",
+        "gp": 11,
+        "min": 33.7,
+        "ppg": 22.7,
+        "rpg": 8.4,
+        "apg": 1.4,
+        "fg_pct": "52.7%",
         "as_of": "Dec 7, 2026"
       }
     ],
@@ -127,12 +127,12 @@
     "club_stats": [
       {
         "competition": "WNBL",
-        "gp": 5,
-        "min": 22.0,
-        "ppg": 13.4,
-        "rpg": 9.2,
-        "apg": 1.8,
-        "fg_pct": "63.3%",
+        "gp": 6,
+        "min": 23.0,
+        "ppg": 13.5,
+        "rpg": 10.8,
+        "apg": 1.5,
+        "fg_pct": "63.8%",
         "as_of": "Dec 7, 2026"
       }
     ],
@@ -161,12 +161,12 @@
     "club_stats": [
       {
         "competition": "WNBL",
-        "gp": 9,
-        "min": 28.7,
-        "ppg": 12.3,
-        "rpg": 3.4,
+        "gp": 10,
+        "min": 29.0,
+        "ppg": 12.7,
+        "rpg": 3.3,
         "apg": 2.4,
-        "fg_pct": "45.2%",
+        "fg_pct": "44.8%",
         "as_of": "Dec 7, 2026"
       }
     ],

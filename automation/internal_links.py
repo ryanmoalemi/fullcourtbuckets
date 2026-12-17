@@ -60,6 +60,10 @@ AMBIGUOUS_NICKNAMES = {
     'sun', 'sky', 'dream', 'fire', 'tempo', 'stars', 'east', 'west', 'usa',
     'tbd', 'coop', 'spoon', 'team',
 }
+# A WNBA nickname that is also another league's club. A story that says "Perth Lynx" (WNBL) uses
+# the bare "Lynx" for that club, so the bare nickname must not link to the Minnesota Lynx page.
+# The full name "Minnesota Lynx" still links.
+NICKNAME_CLASHES = {'Lynx': ('Perth Lynx',)}
 TAG = re.compile(r'(<[^>]+>)')
 REGION = re.compile(r'(<(?:p|li)\b[^>]*>)(.*?)(</(?:p|li)>)', re.I | re.S)
 ARTICLE = re.compile(r'(<article\b[^>]*>)(.*?)(</article>)', re.I | re.S)
@@ -279,6 +283,9 @@ def link_copy(html_text: str, compiled, scope: str = 'article') -> str:
     if not match:
         return html_text
     used: set[str] = set()
+    for nickname, markers in NICKNAME_CLASHES.items():
+        if any(marker in html_text for marker in markers):
+            compiled = [(url, found) for url, found in compiled if not found.fullmatch(nickname)]
     # Story prose keeps the new-tab pattern. Hub and terms copy stays in this tab.
     new_tab = scope == 'article'
 
@@ -2627,13 +2634,19 @@ def how_made_sentence(html_text: str, article: dict | None) -> str:
     """Name sources only when this page links them above the disclosure."""
     disclosure = str((article or {}).get('editorialDisclosure') or '').strip()
     if disclosure:
-        return html.escape(disclosure)
-    linked = bool(outbound_source_links(html_text))
-    if (article or {}).get('authorWrote'):
-        return HOW_MADE_RYAN if linked else HOW_MADE_RYAN_UNLINKED
-    if story_uses_box_score(html_text, article):
-        return HOW_MADE_RECAP if linked else HOW_MADE_RECAP_BOX_ONLY
-    return HOW_MADE_OTHER if linked else HOW_MADE_OTHER_UNLINKED
+        sentence = html.escape(disclosure)
+    else:
+        linked = bool(outbound_source_links(html_text))
+        if (article or {}).get('authorWrote'):
+            sentence = HOW_MADE_RYAN if linked else HOW_MADE_RYAN_UNLINKED
+        elif story_uses_box_score(html_text, article):
+            sentence = HOW_MADE_RECAP if linked else HOW_MADE_RECAP_BOX_ONLY
+        else:
+            sentence = HOW_MADE_OTHER if linked else HOW_MADE_OTHER_UNLINKED
+    league = str((article or {}).get('statSource') or '').strip().lower()
+    if league == 'wnbl':
+        sentence = sentence.replace('official WNBA box scores', 'official WNBL box scores')
+    return sentence
 
 
 def assert_disclosure_matches_sources(html_text: str) -> None:

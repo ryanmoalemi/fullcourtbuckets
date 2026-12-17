@@ -591,7 +591,7 @@ def body(doc: dict, entries: list[dict], s: dict) -> str:
     total = s['relatives']
     by_e = {(e['player_slug'], e['relative_slug']): e for e in entries}
     lead = (
-        'Steph Curry is Cameron Brink\'s godbrother, Karl Malone is Cheryl Ford\'s father, Donovan McNabb is Kia Nurse\'s uncle by marriage, and JaVale McGee is '
+        'Steph Curry is Cameron Brink\'s godbrother. Karl Malone is Cheryl Ford\'s father, Donovan McNabb is Kia Nurse\'s uncle by marriage, and JaVale McGee is '
         'Imani McGee-Stafford\'s older half-brother. Angel Reese\'s younger brother, Julian, signed with the New Orleans Pelicans on Sept. 24, 2026. '
         f'Full Court Buckets has checked {total} famous relatives of {s["players"]} current and former WNBA players against team, league and school records. '
         f'The NBA accounts for {s["by_sport"]["NBA"]} of them, and {s["on_roster"]} of the players are on 2026 rosters.'

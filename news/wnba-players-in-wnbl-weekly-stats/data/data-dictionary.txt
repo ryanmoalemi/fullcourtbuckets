@@ -1,10 +1,10 @@
 WNBA players and notable draft prospects in the 2026-27 WNBL
-Through Round 8.
+Through Round 9.
 Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
 Corrections: ryan@fullcourtbuckets.com
 
 File
-- wnba-players-in-wnbl-through-round-8.csv: one row per player. group wnba is the 15 who played in the 2026 WNBA regular season. group prospect is the drafted players and the names Sandy Brondello gave on Nov. 30.
+- wnba-players-in-wnbl-through-round-9.csv: one row per player. group wnba is the 15 who played in the 2026 WNBA regular season. group prospect is the drafted players and the names Sandy Brondello gave on Nov. 30.
 
 Sources
 - Every WNBL counting stat is the official WNBL game centre box score, whole-game rows (period 0) from https://prod.rosetta.nbl.com.au/get/match/<external_id>. The game list is https://prod.rosetta.nbl.com.au/get/wnbl/matches/in/season/2026/all.
@@ -13,11 +13,11 @@ Sources
 Columns
 - wnba_2026_team: 2026 WNBA team abbreviations. A split season lists both.
 - tag: Rotation, Roster bubble, or Draft stash. Rotation is at least 20 games and 15.0 minutes a game in the 2026 WNBA regular season. Roster bubble is a 2026 player who missed one bar. Draft stash is no 2026 regular-season games.
-- latest_*: her highest-point game in Round 8. latest_note is the other game when she played twice, or a not-reported note when she did not play.
+- latest_*: her highest-point game in Round 9. latest_note is the other game when she played twice, or a not-reported note when she did not play.
 - pts_per_40 and fga_per_40: counting total divided by minutes, times 40, rounded half up to one decimal.
 - ts_pct: true shooting percent, points / (2 * (FGA + 0.44 * FTA)), rounded half up to one decimal.
 
 Notes
-- 47 regular-season games through Dec. 8, 2026. Preseason is excluded.
+- 53 regular-season games through Dec. 15, 2026. Preseason is excluded.
 - Madison Ryan and Nyadiew Puoch absences in this round are not reported.
 - Georgia Amoore's latest line may be an injury-shortened game. The page cites AAP and the Perth Lynx.

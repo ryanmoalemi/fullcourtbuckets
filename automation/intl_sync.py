@@ -62,8 +62,8 @@ def ensure_xml(urls: list[str], lastmod: str) -> int:
 
 def ensure_html(links: list[tuple[str, str]]) -> None:
     text = HTML_SITEMAP.read_text(encoding='utf-8')
-    items = ''.join(f'<li><a href="{href}">{label}</a></li>' for href, label in links)
-    section = f'<section class="section" id="sitemap-international"><h2>International</h2><ul class="sitemap-list">{items}</ul></section>'
+    import build_players  # the data refresh writes the same block; one builder keeps them identical
+    section = build_players.international_section_html([href for href, _label in links])
     if 'id="sitemap-international"' in text:
         text = re.sub(
             r'<section class="section" id="sitemap-international">.*?</section>',

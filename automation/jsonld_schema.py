@@ -83,27 +83,85 @@ def absolute_csv(page_url: str, href: str) -> str:
     return base + href
 
 
-def ensure_csv_dataset(html: str) -> str:
-    """Add Dataset JSON-LD when the page links a CSV and does not already have one."""
-    if has_dataset(html) or '</head>' not in html:
-        return html
+def _page_dataset_inputs(html: str):
+    """Title, description, canonical URL, and the CSV downloads the page currently links."""
+    if '</head>' not in html:
+        return None
     hrefs = []
     for href in CSV_RE.findall(html):
         if href not in hrefs:
             hrefs.append(href)
     if not hrefs:
-        return html
+        return None
     canon = CANON_RE.search(html)
     title = H1_RE.search(html)
     description = _description(html)
     if not canon or not title or not description:
-        return html
+        return None
     page_url = unescape(canon.group(1))
     name = _plain(title.group(1))
     if not name or not page_url.startswith(BASE):
+        return None
+    return name, description, page_url, [absolute_csv(page_url, href) for href in hrefs]
+
+
+def _distribution_urls(distribution) -> list[str]:
+    rows = distribution if isinstance(distribution, list) else [distribution]
+    return [str((row or {}).get('contentUrl') or '') for row in rows if isinstance(row, dict)]
+
+
+def _sync_stale_dataset(node, name: str, description: str, urls: list[str]) -> bool:
+    """Point a Dataset at the CSV the page links when its download URL is no longer on the page."""
+    if not isinstance(node, dict) or 'Dataset' not in _types(node):
+        return False
+    current = [url for url in _distribution_urls(node.get('distribution')) if url.endswith('.csv')]
+    if not current or all(url in urls for url in current):
+        return False
+    fresh = dataset_node(name, description, str(node.get('url') or ''), urls)
+    node['name'] = fresh['name']
+    node['description'] = fresh['description']
+    node['distribution'] = fresh['distribution']
+    return True
+
+
+def _rewrite_stale_datasets(html: str, name: str, description: str, urls: list[str]) -> str:
+    def sub(match: re.Match) -> str:
+        try:
+            data = json.loads(match.group(2))
+        except json.JSONDecodeError:
+            return match.group(0)
+        changed = False
+
+        def walk(node) -> None:
+            nonlocal changed
+            if isinstance(node, dict):
+                if _sync_stale_dataset(node, name, description, urls):
+                    changed = True
+                for value in node.values():
+                    walk(value)
+            elif isinstance(node, list):
+                for item in node:
+                    walk(item)
+
+        walk(data)
+        if not changed:
+            return match.group(0)
+        raw = json.dumps(data, ensure_ascii=False).replace('<', '\\u003c')
+        return match.group(1) + raw + match.group(3)
+
+    return JSONLD_RE.sub(sub, html)
+
+
+def ensure_csv_dataset(html: str) -> str:
+    """Add Dataset JSON-LD for a linked CSV, and replace a download URL the page no longer links."""
+    info = _page_dataset_inputs(html)
+    if not info:
         return html
-    script = dataset_script(name, description, page_url, [absolute_csv(page_url, href) for href in hrefs])
-    return html.replace('</head>', script + '</head>', 1)
+    name, description, page_url, urls = info
+    if not has_dataset(html):
+        script = dataset_script(name, description, page_url, urls)
+        return html.replace('</head>', script + '</head>', 1)
+    return _rewrite_stale_datasets(html, name, description, urls)
 
 
 def _types(node) -> list[str]:

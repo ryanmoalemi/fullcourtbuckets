@@ -1,9 +1,9 @@
 ---
-title: "Kelsey Mitchell's 2027 free agency: three teams, three paths to the Finals"
-seo_title: "Kelsey Mitchell 2027 free agency: Aces, Valkyries, Dream"
+title: "Kelsey Mitchell scored 1,086 points, 61.2% of the Fever scoring with no 2027 contract"
+seo_title: "Mitchell scored 61.2% of Fever's unsigned points"
 slug: kelsey-mitchell-2027-free-agency-cap
 date: 2026-11-07T22:05:38-08:00
-description: "How the Aces, Valkyries and Dream could sign Kelsey Mitchell in 2027 free agency, and how the cap math looks at $7 million and the $7.91 million ceiling."
+description: "Kelsey Mitchell scored 1,086 points in 2026, a WNBA record, and 61.2% of Indiana's points from players with no 2027 contract. She has not signed for 2027."
 category: Analysis
 tags:
   - free agency
@@ -14,21 +14,68 @@ teams:
   - las-vegas-aces
   - atlanta-dream
   - indiana-fever
-hero_alt: "Kelsey Mitchell in a red Indiana Fever jersey, number 0, dribbling during a game and looking to her right"
-photo_credit: "Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons"
-photo_credit_url: "https://commons.wikimedia.org/wiki/File:Kelsey_Mitchell_2024_(cropped).jpg"
-license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
-focal_y: "center 22%"
-ticker: "Three contenders, three roster choices: Kelsey Mitchell and the path to the Finals."
+hero_alt: "Kelsey Mitchell speaking into a microphone at the 2026 WNBA All-Star press conference in Chicago"
+photo_credit: "Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons"
+photo_credit_url: "https://commons.wikimedia.org/wiki/File:Kelsey_Mitchell_2026.jpg"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+focal_y: "center 42%"
+ticker: "Kelsey Mitchell scored 1,086 points, 61.2% of the Fever scoring with no 2027 contract."
 data_table_first: true
 table_headshots: true
-updated: "2026-11-07T23:50:00-08:00"
-editorial_disclosure: "AI assisted research and editing. Full Court Buckets is responsible for the published analysis. Sources and calculation methods are provided above."
+updated: "2026-12-13T18:00:00-08:00"
+update_line: "Last updated Dec. 13, 2026."
 ---
 
-**At an unchanged $7 million cap, Golden State could add [Kelsey Mitchell](/wnba/kelsey-mitchell/) and have $45,672 left after minimum roster charges. That cushion is $800,972 at the $7.91 million ceiling. Las Vegas fits her at a lower cap if Jackie Young leaves. Indiana's first-year supermax is $210,000 more than an outside team's standard maximum at $7 million, and $237,300 more at $7.91 million.**
+**[Kelsey Mitchell](/wnba/kelsey-mitchell/) scored 1,086 points for the [Indiana Fever](/wnba/teams/indiana-fever/) in 2026, a WNBA record, and 61.2% of the points from Fever players who have no 2027 contract.**
+
+## Indiana's 2026 points with no 2027 contract {#unsigned-points}
+
+Mitchell scored 1,086 of these 1,774 points, 61.2%, in 1,430.0 of 3,599.4 minutes.
+
+{#unsigned-table}
+
+| Player | Status | Games | Points | Minutes | Share of these points |
+| --- | --- | ---: | ---: | ---: | ---: |
+| **[Kelsey Mitchell](/wnba/kelsey-mitchell/)** | Unrestricted | 44 | **1,086** | 1,430.0 | **61.2%** |
+| [Sophie Cunningham](/wnba/sophie-cunningham/) | Unrestricted | 43 | 338 | 955.9 | 19.1% |
+| [Tyasha Harris](/wnba/tyasha-harris/) | Unrestricted | 39 | 158 | 532.0 | 8.9% |
+| [Myisha Hines-Allen](/wnba/myisha-hines-allen/) | Unrestricted | 38 | 144 | 527.1 | 8.1% |
+| [Grace VanSlooten](/wnba/grace-vanslooten/) | Reserved | 15 | 17 | 46.5 | 1.0% |
+| [Bree Hall](/wnba/bree-hall/) | Reserved | 5 | 16 | 27.0 | 0.9% |
+| [Mercedes Russell](/wnba/mercedes-russell/) | Unrestricted | 7 | 11 | 67.9 | 0.6% |
+| [Michelle Onyiah](/wnba/michelle-onyiah/) | Reserved | 2 | 4 | 13.0 | 0.2% |
+
+Source: Full Court Buckets 2026 regular-season file, matched to the [pending free-agent list](/news/wnba-2027-free-agency-by-team/). Data through December 13, 2026. Methods: points and minutes are each player's per-game average times her games, rounded half up. These eight rows are every Fever player on that list. They sum to 1,774 points and 3,599.4 minutes. All Fever rows in the same file sum to 4,222 points. The [WNBA record release](https://www.wnba.com/news/wnba-season-30-record-growth) says the Fever averaged 96.0 points, which is 4,224 over 44 games. The 2-point gap is rounding, so the shares use 4,222. Mitchell's 1,086 matches that release. Download (CC0): [Unsigned points CSV](/news/kelsey-mitchell-2027-free-agency-cap/data/fever-2026-points-no-2027-contract.csv)
+
+!chart: /images/articles/kelsey-mitchell-2027-free-agency-cap/unsigned-points.jpg | Bar chart of 2026 Indiana Fever points from eight players with no 2027 contract. Kelsey Mitchell's bar is 1,086 points. | Mitchell scored 1,086 of the 1,774 points, in 39.7% of those minutes. Free to use and republish (CC0).
+
+Among teams with at least 500 points from players on the same list, that 61.2% is the largest share from one player. [Jackie Young](/wnba/jackie-young/) scored 814 of the [Las Vegas Aces](/wnba/teams/las-vegas-aces/)' 1,886, which is 43.2%. [Betnijah Laney-Hamilton](/wnba/betnijah-laney-hamilton/) scored 55 of Washington's 72. That share is higher, on a total that is not a rotation. The team percentages, without this player split, are on the [2027 free-agency big board](/news/wnba-2027-free-agency-big-board/).
+
+She also scored 25.7% of Indiana's 4,222 points in 16.1% of the 8,900.9 minutes. The unrestricted rows alone are 1,737 points. Mitchell is 1,086 of those, 62.5%. The three reserved players add 37 points. [Caitlin Clark](/wnba/caitlin-clark/) (891) and [Aliyah Boston](/wnba/aliyah-boston/) (645) are not on the list. Boston's [April 17 release](https://www.wnba.com/news/indiana-fever-re-sign-aliyah-boston) runs through 2029 and does not state dollars. No Fever release states that Clark's fourth-year option was exercised.
+
+## What she said on Dec. 9, and who is making the offer
+
+On Dec. 9, at a girls' camp at the Irsay YMCA in downtown Indianapolis, Mitchell told [Indianapolis Star reporter Chloe Peterson](https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/09/wnba-free-agent-kelsey-mitchell-indiana-fever-new-gm-becky-bonner-lilly-kids-camp-irsay-ymca/93169272007/): "I love Indy with all my heart, there's never any question about that, they're making moves they deem necessary for the team and for the organization." She also said, "It's gonna be a fun process. I don't know what that looks like yet, but we're gonna find out together." Peterson's story is her own account of that conversation. A WNBA on CLNS clip posted Dec. 11 has Peterson summarizing the same Wednesday. This page uses Mitchell's words from the Star story. It does not quote the clip.
+
+The day before the camp, Pacers Sports & Entertainment named [Becky Bonner](/news/wnba-general-managers-2027/) general manager. The [Dec. 8 release](https://fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever) says she was expected to start Dec. 9, reports to president and CEO Mel Raines, and will handle roster construction, player personnel, coaching decisions and long-term strategy. She had been the Orlando Magic's director of pro personnel for two seasons, and the Magic's director of player development and basketball operations from 2017 to 2024. "I'm incredibly excited and honored to join the Indiana Fever," Bonner said in that release. The release does not mention Mitchell.
+
+## Has Kelsey Mitchell signed a new contract?
+
+For 2026, yes. For 2027, no release says she has.
+
+The [April 11 Fever release](https://fever.wnba.com/news/indiana-fever-re-sign-three-time-all-star-guard-kelsey-mitchell-press-release) says the two sides agreed to contract terms for her ninth season. It does not state the years or the salary. On April 10, [Chiney Ogwumike](/wnba/chiney-ogwumike/) reported a one-year, $1.4 million supermax ([ESPN, 3:31 p.m. ET](https://www.espn.com/wnba/story/_/id/48450282/source-kelsey-mitchell-sign-14m-supermax-deal-fever)), and wrote that the Fever would announce the signing the next day without disclosing terms. [Sports Illustrated](https://www.si.com/wnba/fever/news/contract-details-for-kelsey-mitchell-s-fever-return-emerge-01knwcegcq5b) reported the same day that multiple reports confirmed that one-year figure. No Fever or WNBA release since April 11 announces a 2027 contract or a multi-year extension.
+
+Her 2027 status on the [free-agent list](/news/wnba-free-agents-2027/) is unrestricted. [Article VI, Section 7(b)](https://www.wnbpa.com/_files/ugd/8121a3_675911316ca142178932adc1e56519ac.pdf) says that beginning with the 2027 season, only a player with six or fewer years of service may be designated as a core player. The example in that section is that a player may not be designated after the season in which she accrues a seventh year of service. The April 11 release calls 2026 her ninth season. Indiana cannot core her for 2027. Teams can send core designations and qualifying offers from Jan. 30 through Feb. 3. Negotiations open Feb. 4. The 2026 moratorium runs through Feb. 15, so a new contract can be signed starting Feb. 16. A Dec. 10 Athlon Sports story said negotiations open Feb. 3. Article V, Section 17 opens them on Feb. 4.
+
+## Who is the highest paid Fever player?
+
+The April 11 release does not say what Mitchell is paid. The reported $1.4 million is 20% of the 2026 cap. [Article VII, Section 1(a)](https://www.wnbpa.com/_files/ugd/8121a3_675911316ca142178932adc1e56519ac.pdf) sets that cap at $7,000,000. [Article V, Section 8(a)](https://www.wnbpa.com/_files/ugd/8121a3_675911316ca142178932adc1e56519ac.pdf) sets the supermax at 20% of the cap, which is $1,400,000 in 2026, and the standard maximum at 17%. Article V, Section 8(c) says no standard player contract shall provide a base salary above that contract's maximum. If the April 10 report is right, Mitchell's base salary is the 2026 supermax. Boston's April 17 release does not state dollars, so this page does not rank her salary against Mitchell's. The [max-salary table](/news/wnba-2027-free-agents-max-salary/) uses the same reported $1,400,000 for 2026 and the CBA ceilings for 2027.
+
+The 2027 cap is not set. The same section limits the 2027 move to 13% either way, so the permitted range is $6,090,000 to $7,910,000. At the $7.91 million ceiling, Indiana can offer a supermax of $1,582,000. Any other team is capped at the standard maximum, $1,344,700. The difference is $237,300 in the first year. At an unchanged $7 million cap the difference is $210,000. An agreed sign-and-trade cannot set a first-year salary above the standard maximum. Those are the figures in the cap table. They are not an announced 2027 cap.
 
 ## What each team could afford {#cap-comparison}
+
+At an unchanged $7 million cap, [Golden State](/wnba/teams/golden-state-valkyries/) could add Mitchell and have $45,672 left after minimum roster charges. That cushion is $800,972 at the $7.91 million ceiling. Las Vegas fits her at a lower cap if Young leaves. Indiana's first-year supermax is $210,000 more than an outside team's standard maximum at $7 million, and $237,300 more at $7.91 million.
 
 Here is what signing Mitchell would leave at three caps, after minimum charges to reach 12 players:
 
@@ -71,17 +118,17 @@ The signed agreement lets a team send qualifying offers from January 30 through 
 
 ## Why Mitchell changes the conversation
 
-Mitchell averaged 24.7 points in 2026 while shooting 50.9% from the field, 45.0% from three and 85.1% at the line. Her 1,086 regular-season points established a WNBA record ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html); [WNBA records](https://pr.nba.com/wnba-2026-season-records/)).
+Mitchell averaged 24.7 points in 2026 while shooting 50.9% from the field, 45.0% from three and 85.1% at the line. Those averages are Full Court Buckets' own 2026 game data. Her 1,086 regular-season points established a WNBA record ([WNBA records](https://pr.nba.com/wnba-2026-season-records/)).
 
 !photo: /images/articles/kelsey-mitchell-2027-free-agency-cap/kelsey-mitchell-defense-2024.jpg | Kelsey Mitchell in a red Indiana Fever jersey, number 0, in a defensive stance during a game | Kelsey Mitchell defends in the Fever's game against the Minnesota Lynx at Target Center on July 14, 2024. Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Kelsey_Mitchell_2024a.jpg | https://creativecommons.org/licenses/by-sa/2.0/ | center 30%
 
-Her scoring is not confined to one area. FCB's calculation from her season totals assigns 492 points to two-point baskets, 405 to threes and 189 to free throws. Her effective field-goal percentage was 60.0%, reflecting the additional value of her made threes ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html)).
+Her scoring is not confined to one area. Full Court Buckets' own 2026 game data assigns 492 points to two-point baskets, 405 to threes and 189 to free throws. Her effective field-goal percentage was 60.0%, reflecting the additional value of her made threes.
 
 For a contender, the practical appeal is having another player whose defender must stay engaged. Mitchell could attack space created by a teammate, occupy a defender away from the main action, or take responsibility when a possession runs short of time.
 
 An Indiana Fever release credits [Caitlin Clark](/wnba/caitlin-clark/) with 96 assists to Mitchell out of 333 total assists, or 28.8%. That describes where Clark's assists went. It does not tell us what percentage of Mitchell's scoring depends on Clark or what would disappear if she left ([Fever release](https://www.oursportscentral.com/services/releases/fevers-backcourt-duo-of-clark-mitchell-honored-for-historic-offensive-season/n-6424164)).
 
-Mitchell also shot 18-for-55 in Indiana's three-game playoff loss to Las Vegas. Three games cannot settle a player's postseason value, but they illustrate why a contender should preserve other ways to initiate offense ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html)).
+Mitchell also shot 18-for-55 in Indiana's three-game playoff loss to Las Vegas, in Full Court Buckets' own 2026 playoff file. Three games cannot settle a player's postseason value, but they illustrate why a contender should preserve other ways to initiate offense.
 
 The best fit would offer more than a second famous scorer. It would offer passing, screening, spacing and a defense that can keep the team competitive when her jumper is not falling.
 
@@ -195,7 +242,7 @@ Moving [Brionna Jones](/wnba/brionna-jones/) or [Naz Hillmon](/wnba/naz-hillmon/
 
 A proposed group of Mitchell, Gray, Howard, Reese and Jones would preserve more conventional size.
 
-It would also redistribute Canada's organizing responsibilities. Canada averaged 7.3 assists in 2026; Mitchell averaged 2.8. Those figures do not establish that Mitchell cannot create, but they show why adding her should not be treated as a direct replacement for Canada's role ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html); [team statistics](#sources)).
+It would also redistribute Canada's organizing responsibilities. Canada averaged 7.3 assists in 2026; Mitchell averaged 2.8. Those figures are Full Court Buckets' own 2026 game data. They do not establish that Mitchell cannot create, but they show why adding her should not be treated as a direct replacement for Canada's role.
 
 Atlanta would need a dependable answer for advancing the ball against pressure, beginning the first action and getting into a second action when the defense disrupts it.
 
@@ -217,7 +264,7 @@ Keeping the nine listed players also would not mean retaining every Finals contr
 
 [Rhyne Howard](/wnba/rhyne-howard/) played 37:37 in the 63-68 loss and scored 6 points on 3-for-14 shooting, including 0-for-7 from three. She also had 3 steals. [Jordin Canada](/wnba/jordin-canada/) scored 18 points with 5 assists, and [Allisha Gray](/wnba/allisha-gray/) scored 16 ([Game 7 box score](https://www.basketball-reference.com/wnba/boxscores/202610310GSV.html)). Atlanta shot 6-for-30 from three ([WNBA box score](https://www.wnba.com/game/atl-vs-gsv-1042600307/box-score)).
 
-Mitchell could be another perimeter scorer on a night Howard's shot is not there. She would not replace Canada's 5 assists, and Howard's 3 steals would still have to come from someone. Mitchell's own three-game series against Las Vegas was 18-for-55 ([Mitchell statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html)). One closeout game does not mean Howard would shoot 3-for-14 again. Paying Mitchell the standard maximum may also mean moving Canada or a frontcourt player, which is the cap problem above.
+Mitchell could be another perimeter scorer on a night Howard's shot is not there. She would not replace Canada's 5 assists, and Howard's 3 steals would still have to come from someone. Mitchell's own three-game series against Las Vegas was 18-for-55, from the same Full Court Buckets playoff file. One closeout game does not mean Howard would shoot 3-for-14 again. Paying Mitchell the standard maximum may also mean moving Canada or a frontcourt player, which is the cap problem above.
 
 **FCB assessment:** Atlanta has a credible path only after a salary concession or a higher cap. The front office has to weigh Mitchell against the specific player that concession removes. At an unchanged $7 million cap, even trading Jones, Hillmon, or Canada for no salary does not clear the max.
 
@@ -282,7 +329,7 @@ For corrections to an input or calculation, [contact Full Court Buckets](/contac
 
 - [Signed 2026 WNBA-WNBPA Collective Bargaining Agreement](https://www.wnbpa.com/_files/ugd/8121a3_675911316ca142178932adc1e56519ac.pdf), hosted by the WNBPA. The rule-to-source table in the methodology gives the article and section for each cap rule used here.
 - [Golden State's salary cap sheet](https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/golden-state-valkyries-11efb2ba-e2c6-f520-8806-9a93b15b3fec/), [Las Vegas's salary cap sheet](https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/las-vegas-aces-11eaecc7-3575-e2fe-b611-2362f5011b0b/) and [Atlanta's salary cap sheet](https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/atlanta-dream-11eaecc7-356c-1364-b611-2362f5011b0b/), Her Hoop Stats. The 2027 columns supply the contract inputs; Wilson's contract-cell note identifies the floating salary.
-- [Mitchell's season and playoff statistics](https://www.basketball-reference.com/wnba/players/m/mitchke01w.html), Basketball-Reference; cross-checked against Her Hoop Stats' [regular-season](https://herhoopstats.com/stats/wnba/player/2026/reg/kelsey-mitchell-stats-11eaecc7-3f02-2418-b611-2362f5011b0b/) and [playoff](https://herhoopstats.com/stats/wnba/player/2026/pst/kelsey-mitchell-stats-11eaecc7-3f02-2418-b611-2362f5011b0b/) pages.
+- Season averages, the 492/405/189 point split, the 60.0% effective field-goal percentage, and the 18-for-55 playoff line are Full Court Buckets' own 2026 game data.
 - [WNBA's 30th-season record release](https://www.wnba.com/news/wnba-season-30-record-growth), October 14, 2026; also [NBA Communications' official version](https://pr.nba.com/wnba-2026-season-records/). Confirms Mitchell's 1,086-point record.
 - [2026 WNBA playoff bracket and format](https://www.wnba.com/playoffs/2026) and [Finals Game 7 recap](https://www.wnba.com/news/2026-finals-valkyries-dream-game-7-recap), WNBA. Series results, seeding, the 68-63 final, and the 30-24 halftime. [Game 7 box score](https://www.wnba.com/game/atl-vs-gsv-1042600307/box-score), WNBA, for team shooting. [Game 7 player lines](https://www.basketball-reference.com/wnba/boxscores/202610310GSV.html), Basketball-Reference.
 - [Semifinals Game 1 recap, Aces at Valkyries](https://www.wnba.com/news/2026-playoffs-aces-valkyries-game-1-recap), AP, published by WNBA.com. The 71-60 final, 33.9 percent shooting, the 52-25 rebounding margin, Hammon's boards quote, the season-low description, and Loyd's left leg injury. [Game 1 player lines](https://www.basketball-reference.com/wnba/boxscores/202610040GSV.html), Basketball-Reference.
@@ -292,6 +339,14 @@ For corrections to an input or calculation, [contact Full Court Buckets](/contac
 - [Atlanta acquires Reese](https://dream.wnba.com/news/two-time-wnba-all-star-angel-reese-joins-atlanta-dream), Dream team release, April 6, 2026. Draft consideration in the Chicago trade.
 - [Kelly Krauskopf to step down as Indiana Fever team president](https://fever.wnba.com/news/kelly-krauskopf-to-step-down-as-indiana-fever-team-president), Pacers Sports & Entertainment release, October 23, 2026.
 - [Pacers Sports & Entertainment announces departure of Amber Cox](https://fever.wnba.com/news/pacers-sports-entertainment-announces-departure-of-amber-cox-indiana-fever-coo-and-gm), Fever team release, October 23, 2026.
+- [Pacers Sports & Entertainment names Becky Bonner general manager](https://fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever), Fever release, December 8, 2026.
+- [Kelsey Mitchell at a girls' camp, Dec. 9, 2026](https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/09/wnba-free-agent-kelsey-mitchell-indiana-fever-new-gm-becky-bonner-lilly-kids-camp-irsay-ymca/93169272007/), Chloe Peterson, Indianapolis Star. Mitchell's quoted words from that conversation.
+- [Indiana Fever re-sign Kelsey Mitchell](https://fever.wnba.com/news/indiana-fever-re-sign-three-time-all-star-guard-kelsey-mitchell-press-release), Fever release, April 11, 2026. Confirms the return for a ninth season and does not state years or salary.
+- [Source: Kelsey Mitchell signs $1.4M supermax deal with Fever](https://www.espn.com/wnba/story/_/id/48450282/source-kelsey-mitchell-sign-14m-supermax-deal-fever), Chiney Ogwumike, ESPN, April 10, 2026, 3:31 p.m. ET. The one-year, $1.4 million report. Not a stats source.
+- [Aliyah Boston signs through 2029](https://www.wnba.com/news/indiana-fever-re-sign-aliyah-boston), Fever release on WNBA.com, April 17, 2026. No dollar figure.
+- [Kelsey Mitchell, 2026 WNBA All-Star press conference](https://commons.wikimedia.org/wiki/File:Kelsey_Mitchell_2026.jpg), John Mac, July 25, 2026, CC BY-SA 4.0.
+
+**Update, December 13, 2026:** Added the share of 2026 points and minutes from Fever players with no 2027 contract, Mitchell's Dec. 9 comments to the Indianapolis Star, and Becky Bonner's Dec. 8 hiring. The cap tables are unchanged. The 2027 cap has not been announced.
 
 **Update, November 7, 2026, 10:34 p.m. PT:** Added the unchanged $7 million cap, moved the break-even caps above the team sections, and replaced the open Aces lineup spots and the generic playoff paths with contracted players and sourced 2026 games. Wilson's salary is still 20 percent of the cap.
 
