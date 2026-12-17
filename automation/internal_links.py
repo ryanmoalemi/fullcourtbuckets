@@ -60,6 +60,10 @@ AMBIGUOUS_NICKNAMES = {
     'sun', 'sky', 'dream', 'fire', 'tempo', 'stars', 'east', 'west', 'usa',
     'tbd', 'coop', 'spoon', 'team',
 }
+# A WNBA nickname that is also another league's club. A story that says "Perth Lynx" (WNBL) uses
+# the bare "Lynx" for that club, so the bare nickname must not link to the Minnesota Lynx page.
+# The full name "Minnesota Lynx" still links.
+NICKNAME_CLASHES = {'Lynx': ('Perth Lynx',)}
 TAG = re.compile(r'(<[^>]+>)')
 REGION = re.compile(r'(<(?:p|li)\b[^>]*>)(.*?)(</(?:p|li)>)', re.I | re.S)
 ARTICLE = re.compile(r'(<article\b[^>]*>)(.*?)(</article>)', re.I | re.S)
@@ -279,6 +283,9 @@ def link_copy(html_text: str, compiled, scope: str = 'article') -> str:
     if not match:
         return html_text
     used: set[str] = set()
+    for nickname, markers in NICKNAME_CLASHES.items():
+        if any(marker in html_text for marker in markers):
+            compiled = [(url, found) for url, found in compiled if not found.fullmatch(nickname)]
     # Story prose keeps the new-tab pattern. Hub and terms copy stays in this tab.
     new_tab = scope == 'article'
 
@@ -334,9 +341,24 @@ def _format_date(iso: str) -> str:
     if 'T' in raw:
         when = dt.date.fromisoformat(published_iso(raw)[:10])
     else:
-        year, month, day = (int(part) for part in raw.split('-')[:3])
+        year, month, day = (int(part) for part in raw[:10].split('-')[:3])
         when = dt.date(year, month, day)
     return f'{when.strftime("%B")} {when.day}, {when.year}'
+
+
+# Homepage cards re-read articles.json in the browser. A full timestamp such as
+# 2026-12-10T12:00:00-08:00 must use the YYYY-MM-DD calendar day. Splitting the
+# whole string makes the day "10T12:00:00", which Date.UTC turns into NaN.
+_CARD_DATE_SPLIT = re.compile(
+    r'(function formatDate\(iso\) \{\s*var p = String\(iso\))'
+    r'(?:\.slice\(0,\s*10\))?'
+    r'(\.split\("-"\);)'
+)
+
+
+def repair_card_date_script(text: str) -> str:
+    """Keep the homepage date formatter on the first 10 characters of the date."""
+    return _CARD_DATE_SPLIT.sub(r'\1.slice(0, 10)\2', text, count=1)
 
 
 def _image_dims(article: dict) -> str:
@@ -386,16 +408,25 @@ def glue_headline_scores(html: str) -> str:
     )
 
 
-def _story_card(article: dict, compact: bool = False) -> str:
+def category_label(value) -> str:
+    """Visible category. The catalog stores news in lowercase."""
+    text = str(value or '').strip()
+    if text.casefold() == 'news':
+        return 'News'
+    return text
+
+
+def _story_card(article: dict, compact: bool = False, eager: bool = False) -> str:
     title = article['title']
     image = article.get('image') or ''
     alt = article.get('imageAlt') or title
     klass = 'article-card is-compact' if compact else 'article-card'
+    loading = ' decoding="async" fetchpriority="high"' if eager else ' decoding="async" loading="lazy"'
     return (
         f'<a class="{klass}" href="{esc(article_href(article))}">'
         f'<div class="article-visual"><img src="{esc(image)}" alt="{esc(alt)}"{_image_dims(article)}'
-        f' decoding="async" loading="lazy"{focal_style(article)}></div>'
-        f'<div class="article-copy"><div class="cat">{esc(article.get("category") or "")}</div>'
+        f'{loading}{focal_style(article)}></div>'
+        f'<div class="article-copy"><div class="cat">{esc(category_label(article.get("category") or ""))}</div>'
         f'<h3>{glue_scores(esc(title))}</h3><p>{esc(article.get("description") or "")}</p>'
         f'<div class="date">{esc(_format_date(article["date"]))}</div></div></a>'
     )
@@ -418,16 +449,29 @@ def _replace_marker(text: str, name: str, inner: str) -> str:
     return text
 
 
-HUBS = (
-    '<!-- fcb-hubs:start --><section class="section" id="site-hubs">'
-    '<div class="section-head"><h2 class="section-title">Players and standings</h2></div>'
-    '<div class="coverage-grid">'
-    '<a class="coverage-card" href="/standings/"><b>Standings</b>'
-    '<p>Current WNBA standings and where each team sits in the playoff race.</p></a>'
-    '<a class="coverage-card" href="/wnba/"><b>Players</b>'
-    '<p>Season statistics and profiles for WNBA players, past and present.</p></a>'
-    '</div></section><!-- fcb-hubs:end -->'
-)
+def standings_blurb(day: dt.date | None = None) -> str:
+    """Playoff-race wording only while the WNBA season is on the calendar."""
+    day = day or dt.datetime.now(PT).date()
+    if homepage_rail.wnba_in_season(day):
+        return 'Current WNBA standings and where each team sits in the playoff race.'
+    year = day.year if day.month >= 5 else day.year - 1
+    return f'{year} WNBA standings. The season is over, and the next one opens in {year + 1}.'
+
+
+def hubs_html(day: dt.date | None = None) -> str:
+    return (
+        '<!-- fcb-hubs:start --><section class="section" id="site-hubs">'
+        '<div class="section-head"><h2 class="section-title">Players and standings</h2></div>'
+        '<div class="coverage-grid">'
+        '<a class="coverage-card" href="/standings/"><b>Standings</b>'
+        f'<p>{esc(standings_blurb(day))}</p></a>'
+        '<a class="coverage-card" href="/wnba/"><b>Players</b>'
+        '<p>Season statistics and profiles for WNBA players, past and present.</p></a>'
+        '</div></section><!-- fcb-hubs:end -->'
+    )
+
+
+HUBS = hubs_html(dt.date(2026, 10, 2))
 
 
 MATCHUP_IMAGE = '/images/articles/2026-wnba-finals-ratings-tracker/matchup-1200.webp'
@@ -474,8 +518,8 @@ def _featured_credit(article: dict) -> str:
 
 
 def _homepage_feature_card(article: dict) -> str:
-    """Homepage lead. Same post card the other stories use. No credit on the card."""
-    card = _story_card(_featured_source(article))
+    """Homepage lead. Same post card the other stories use. The photo loads first."""
+    card = _story_card(_featured_source(article), eager=True)
     return card.replace('<a class="article-card"', '<a class="article-card" id="featured-story"', 1)
 
 
@@ -496,11 +540,12 @@ def _place_hubs(text: str) -> str:
     """Players and standings sits above the story list, not after it."""
     text = re.sub(r'<!-- fcb-hubs:start -->.*?<!-- fcb-hubs:end -->', '', text, count=1, flags=re.S)
     needle = '<section class="section" id="more-stories">'
+    block = hubs_html()
     if needle in text:
-        return text.replace(needle, HUBS + needle, 1)
+        return text.replace(needle, block + needle, 1)
     fallback = '<section class="section"><div class="section-head"><h2 class="section-title">What We Cover</h2>'
     if fallback in text:
-        return text.replace(fallback, HUBS + fallback, 1)
+        return text.replace(fallback, block + fallback, 1)
     return text
 
 
@@ -807,16 +852,21 @@ def apply_ticker(html: str, articles: list, now: dt.datetime | None = None) -> s
 
 def apply_homepage(text: str, articles: list, rail_html: str | None = None, pin: dict | None = None) -> str:
     """Crawlable story and hub links. Leaves the small test homepage untouched."""
+    text = repair_card_date_script(text)
     text = ensure_site_organization_same_as(text)
     if 'id="latest"' not in text or 'id="older-stories"' not in text:
         return text
     text = ensure_footer_hubs(text)
     text = _place_hubs(text)
     text = _ensure_all_news(text)
-    ordered = sorted(articles, key=lambda article: article.get('date') or '', reverse=True)
-    if pin:
-        pin_url = str(pin.get('url') or article_href(pin)).rstrip('/') + '/'
-        ordered = [pin] + [article for article in ordered if article_href(article).rstrip('/') + '/' != pin_url]
+    # The lead is always the newest story. A New-bar pin does not replace it,
+    # and the same story is left out of More Stories.
+    del pin
+    ordered = sorted(
+        articles,
+        key=lambda article: _publish_moment(article.get('date')) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),
+        reverse=True,
+    )
     if ordered:
         featured = ordered[0]
         text = re.sub(
@@ -2584,13 +2634,19 @@ def how_made_sentence(html_text: str, article: dict | None) -> str:
     """Name sources only when this page links them above the disclosure."""
     disclosure = str((article or {}).get('editorialDisclosure') or '').strip()
     if disclosure:
-        return html.escape(disclosure)
-    linked = bool(outbound_source_links(html_text))
-    if (article or {}).get('authorWrote'):
-        return HOW_MADE_RYAN if linked else HOW_MADE_RYAN_UNLINKED
-    if story_uses_box_score(html_text, article):
-        return HOW_MADE_RECAP if linked else HOW_MADE_RECAP_BOX_ONLY
-    return HOW_MADE_OTHER if linked else HOW_MADE_OTHER_UNLINKED
+        sentence = html.escape(disclosure)
+    else:
+        linked = bool(outbound_source_links(html_text))
+        if (article or {}).get('authorWrote'):
+            sentence = HOW_MADE_RYAN if linked else HOW_MADE_RYAN_UNLINKED
+        elif story_uses_box_score(html_text, article):
+            sentence = HOW_MADE_RECAP if linked else HOW_MADE_RECAP_BOX_ONLY
+        else:
+            sentence = HOW_MADE_OTHER if linked else HOW_MADE_OTHER_UNLINKED
+    league = str((article or {}).get('statSource') or '').strip().lower()
+    if league == 'wnbl':
+        sentence = sentence.replace('official WNBA box scores', 'official WNBL box scores')
+    return sentence
 
 
 def assert_disclosure_matches_sources(html_text: str) -> None:

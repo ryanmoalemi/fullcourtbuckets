@@ -63,6 +63,19 @@ class NewsArticleTests(unittest.TestCase):
         updated = jsonld_schema.fill_newsarticle_dates(html)
         self.assertIn('"dateModified": "2026-10-21"', updated)
 
+    def test_stale_dataset_download_follows_the_csv_the_page_links(self):
+        html = '''<html><head>
+        <title>Sample</title>
+        <meta name="description" content="Season lines through Round 9.">
+        <link rel="canonical" href="https://fullcourtbuckets.com/news/sample/">
+        <script type="application/ld+json">{"@type": "Dataset", "name": "Round 8 line", "description": "Through Round 8.", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://fullcourtbuckets.com/news/sample/data/through-round-8.csv"}}</script>
+        </head><body><h1>Sample</h1><a href="/news/sample/data/through-round-9.csv">CSV</a></body></html>'''
+        updated = jsonld_schema.ensure_csv_dataset(html)
+        self.assertNotIn('through-round-8.csv', updated)
+        self.assertIn('through-round-9.csv', updated)
+        self.assertIn('Season lines through Round 9.', updated)
+        self.assertNotIn('Through Round 8.', updated)
+
 
 class DatasetTests(unittest.TestCase):
     def test_csv_pages_publish_dataset_downloads(self):

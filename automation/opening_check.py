@@ -54,6 +54,12 @@ def intro_text(html: str) -> str:
     h2 = H2.search(html)
     head = html[:h2.start()] if h2 else html
     photo = re.search(r'<figure class="lead-photo">.*?</figure>', head, re.S)
+    if not photo and '<figure class="lead-photo">' in html:
+        # Data-first pages put the table and then the photo below the first section, so the
+        # lead paragraph is the opening. Reading the whole head would pick up site-header text.
+        lead = LEAD_P.search(html)
+        if lead:
+            return _plain(lead.group(1))
     body = head[photo.end():] if photo else head
     paras = [_plain(p) for p in re.findall(r'<p\b[^>]*>(.*?)</p>', body, re.S)]
     skip = ('updated ', 'citations ', 'how this story', 'fast facts', 'sources:', 'on this page')

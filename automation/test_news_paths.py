@@ -117,7 +117,7 @@ class NewsPathTests(unittest.TestCase):
         shown_image = str(shown.get('image') or '')
         shown_alt = str(shown.get('imageAlt') or '')
         self.assertTrue((ROOT / shown_image.lstrip('/')).is_file(), shown_image)
-        standard = links._story_card(shown)
+        standard = links._story_card(shown, eager=True)
         inner = standard.split('>', 1)[1].removesuffix('</a>')
         self.assertIn('class="article-visual"', hero)
         self.assertIn('class="article-copy"', hero)

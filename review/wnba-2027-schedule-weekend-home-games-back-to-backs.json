@@ -1,0 +1,119 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Fever get the most weekend home games on the 50-game 2027 WNBA schedule",
+  "url_path": "/news/wnba-2027-schedule-weekend-home-games-back-to-backs/",
+  "files": [
+    "content/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/article.md",
+    "content/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/photo.jpg",
+    "content/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/data/wnba-2027-schedule-by-team.csv",
+    "content/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/data/wnba-2027-schedule-games.csv",
+    "content/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/data/data-dictionary.txt",
+    "news/wnba-2027-schedule-weekend-home-games-back-to-backs/index.html",
+    "images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/back-to-backs-2026-vs-2027.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "The Fever have 11 Saturday-Sunday home games (15 with Fridays), the most of any team, and only two back-to-backs, both at home",
+      "The 15 teams have 44 back-to-backs in 2027, up from 25 in 2026, and no team gets more than an 11-day break",
+      "Toronto plays 8 of its 25 home games away from Coca-Cola Coliseum, in Montreal, Edmonton and at Scotiabank Arena"
+    ],
+    "chosen": "The Fever have 11 Saturday-Sunday home games (15 with Fridays), the most of any team, and only two back-to-backs, both at home"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Every count is computed from the official WNBA 2027 schedule data (375 games, pulled Dec. 16) and the official 2026 schedule already in the repo. Cross-checks: CBS's back-to-back counts (Fever, Mercury, Tempo, Liberty at 2; Lynx, Valkyries, Comets at 4) and the Fever release's Aug. 15-24 five-game homestand both match. Cup, All-Star and playoff dates match the Dec. 14 league release. Not 10 because miles are a modeled straight-line estimate with approximate arena coordinates, which the page says plainly."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "No top result has weekend home-game counts for all 15 teams, 2026-vs-2027 back-to-backs per team, the longest-break comparison (17-20 days in 2026 vs. 11 max in 2027), two travel models, Toronto's eight home games away from its arena, or a downloadable 375-game CSV. One small X account posted the same Portland/Indiana mileage gap, so miles alone are not unique."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Own 15-team dataset and per-game CSV built from raw schedule data, a second-season comparison, a sensitivity test on travel, and a custom chart."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "Leads with a ticket-buyer angle (weekend home games) no outlet used, and takes a position on what the travel numbers can and cannot say."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline linked to Ryan Moalemi's author page; schedule analysis does not need special credentials but there is no first-hand reporting."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "H1 matches the result. The 15-team table sits right under the two-paragraph intro, the chart sits with the back-to-back section, and sources and the made-by note close the page."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods note under the table, data dictionary, CC0 downloads, sources list, photo credit with license, and the standard How this story was made note."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain sentences, concrete dates and opponents, no em dashes, real subheads."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A Fever fan or ticket buyer gets weekend dates, back-to-backs and the homestand, and every other fan base gets its row. The TV line is honest that the TV schedule is not out yet."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Specific, opinionated where the data allows (travel depends on routing), no stock AI phrasing after edits."
+      }
+    ],
+    "info_gain": "Weekend home games, back-to-backs vs. 2026, rest gaps, two travel models and Toronto's out-of-arena home games for all 15 teams, with a 375-game CSV no outlet published.",
+    "ai_flags": [
+      "\"the league added almost no extra calendar to fit them\" (vague, rewritten with the Sept. 16 vs. Sept. 24 end date and 121 vs. 111 game days)"
+    ]
+  },
+  "photos": [
+    {
+      "file": "File:Caitlin_Clark_September_2026.jpg",
+      "author": "John McClellan (John Mac)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Caitlin_Clark_September_2026.jpg",
+      "note": "Clark at Target Center, Sept. 24, 2026 (Lynx vs. Fever regular-season game in the official 2026 schedule). Full-width 16:9 crop from y=110, saved 1600x900, about 139 KB. Not used on the site before."
+    }
+  ],
+  "unique": [
+    "Weekend home-game counts (Sat-Sun and Fri-Sun) for all 15 teams; Indiana leads with 11 and 15.",
+    "Back-to-backs per team in 2026 vs. 2027: 44 league-wide, up from 25; only Indiana and New York go down.",
+    "Longest break: 17 to 20 days for every team in 2026 (World Cup stop) vs. an 11-day maximum in 2027.",
+    "Travel under two routing models, with the full 375-game CSV so anyone can rerun it; Toronto's 8 home games away from Coca-Cola Coliseum."
+  ],
+  "unverified": [
+    "Straight-line miles are a model, not flight records, and use approximate arena coordinates.",
+    "National TV and streaming windows are not released yet, so the page has no channel lines.",
+    "CBS counts 12 Liberty matinees; our local-time count gives 13 tips before 5 p.m., so matinees were left out rather than publish a number that may not match their definition.",
+    "CBS says the Fever's opener is May 9; the official schedule and league release say Saturday, May 8, which is what the page uses."
+  ]
+}

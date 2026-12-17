@@ -1,0 +1,114 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Isobel Borlase records the first triple-double of the WNBL season as Bendigo comes back to beat Geelong 99-91",
+  "url_path": "/news/isobel-borlase-triple-double-bendigo-comeback/",
+  "files": [
+    "news/isobel-borlase-triple-double-bendigo-comeback/index.html",
+    "news/isobel-borlase-triple-double-bendigo-comeback/data/bendigo-geelong-dec-12-2026.csv",
+    "news/isobel-borlase-triple-double-bendigo-comeback/data/bendigo-geelong-dec-12-2026-lines.csv",
+    "images/articles/isobel-borlase-triple-double-bendigo-comeback/quarter-scores.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Isobel Borlase had the first triple-double of WNBL27, 29 points, 14 rebounds and 10 assists, in a 99-91 comeback",
+      "Bendigo trailed 66-82 with 7:13 left and won the fourth quarter 37-19",
+      "She scored 15 of her 29 points in the last 5:30"
+    ],
+    "chosen": "Isobel Borlase had the first triple-double of WNBL27, 29 points, 14 rebounds and 10 assists, in a 99-91 comeback"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The official box score is Bendigo Spirit 99, Geelong Venom 91. Quarters are 17, 26, 19, 37 and 23, 20, 29, 19. Borlase is 29 points, 14 rebounds, 10 assists, 9-of-22, 3-of-5, 8-of-8, 37:43, +17. Han Xu is 25, 7 and 4. The play-by-play has 66-82 at 7:13 on Shyla Heal's free throws, 15 Borlase points from 5:24 to 0:46, her three at 1:29 making it 92-85, and her 10th assist on Georgia Booth's layup at 1:09. A scan of all 50 completed WNBL27 regular-season box scores finds no other triple-double. Adelaide is 4-7, not the 4-8 in the AAP report. Not 10 because the coach's 'a couple of and-ones' is his wording, and the log shows three fourth-quarter and-ones."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The AAP recap has the triple-double, the 82-66 hole and the 1:29 three. It does not split her 29 into 12 points through three quarters and 17 in the fourth, list the eight makes that add to 15, or note that Pollerd's three at 2:36 was the first fourth-quarter lead and that Booth was +31. The only-triple-double check is the 50-game scan."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The Dec. 12 box score and play-by-play were read, and all 50 completed regular-season box scores were checked for another triple-double. The page has a quarter chart, two CSVs and a data dictionary. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is that the triple-double was a fourth-quarter burst, 15 points from 5:24 on, not a wire-to-wire 29."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes Borlase, Han Xu, the WNBL hub and the Dec. 8 Bendigo score story. No WNBL beat reporting from the arena."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Borlase, one-line opening, then the quarter table. The fourth-quarter shot log, the comparison lines with headshots, where to watch and the notes follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 12 read, CC0 downloads, the Zafer CC BY-SA 4.0 credit, and a left-off list for the 4-8 record, Han Xu's five-game claim, and the X post. The how-made note is on the page."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The 12-plus-17 split is spelled out once. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader who wants the result gets the triple-double and the 99-91 comeback in the first two sentences, then the 37-19 quarter. Friday's tip time and where to watch are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The read is specific: 29 points sounded like she controlled the night, and the quarters say she had 12 through three quarters and 17 in the fourth. Booth's +31 is left on the page instead of being smoothed into her line."
+      }
+    ],
+    "info_gain": "Borlase had 12 points through three quarters and 17 in the fourth, 15 of them from 5:24 to 0:46. Pollerd's three at 2:36 made it 86-85. Borlase's three at 1:29 made it 92-85. Her 10th assist was Booth's layup at 1:09. She is the only triple-double in 50 WNBL27 box scores. Adelaide is 4-7.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Isobel_Borlase_20_Australia_20260906_(4).JPG",
+      "author": "Zafer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Isobel_Borlase_20_Australia_20260906_(4).JPG",
+      "note": "Isobel Borlase in Australia No. 20, Sept. 6, 2026. 16:9 crop from y=400, photo.jpg 1600x900, about 148 KB. Focal point center 38%."
+    }
+  ],
+  "unique": [
+    "Her 29 points split as 4, 8, 0 and 17 by quarter, with the 15 fourth-quarter points from 5:24 through 0:46 listed shot by shot from the play-by-play.",
+    "The lead changed on Olivia Pollerd's three at 2:36 (86-85). Borlase's three at 1:29 made it 92-85. The 10th assist is Georgia Booth's layup at 1:09.",
+    "A scan of all 50 completed WNBL27 regular-season box scores finds this as the only triple-double.",
+    "Booth was +31 and Pollerd +26, both ahead of Borlase at +17, from the same official box."
+  ],
+  "unverified": [
+    "The AAP line that Han Xu had never lost to Bendigo in five earlier meetings. Older seasons were not rebuilt, so that claim is not used.",
+    "The AAP record for Adelaide is 4-8. The 50 completed games through Dec. 12 put Adelaide at 4-7, which is the figure used.",
+    "The league post on X was not used for any number.",
+    "Why Alexandra Sharp left after 1:48 and why Maddison Rocci has no minutes are taken from the AAP report (injury concern, personal reasons) and are not in the box score."
+  ]
+}

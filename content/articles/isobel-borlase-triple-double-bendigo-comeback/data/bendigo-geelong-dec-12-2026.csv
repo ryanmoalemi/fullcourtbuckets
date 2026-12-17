@@ -1,0 +1,26 @@
+record_type,team,period,clock,shot,points,bendigo,geelong,in_last_5_30
+quarter,Bendigo Spirit,1,,,17,,,
+quarter,Bendigo Spirit,2,,,26,,,
+quarter,Bendigo Spirit,3,,,19,,,
+quarter,Bendigo Spirit,4,,,37,,,
+quarter,Geelong Venom,1,,,23,,,
+quarter,Geelong Venom,2,,,20,,,
+quarter,Geelong Venom,3,,,29,,,
+quarter,Geelong Venom,4,,,19,,,
+borlase_make,Bendigo Spirit,1,3:07,free throw,1,14,17,no
+borlase_make,Bendigo Spirit,1,3:07,free throw,1,15,17,no
+borlase_make,Bendigo Spirit,1,0:28,fadeaway,2,17,21,no
+borlase_make,Bendigo Spirit,2,8:10,driving layup,2,21,25,no
+borlase_make,Bendigo Spirit,2,8:10,free throw,1,22,25,no
+borlase_make,Bendigo Spirit,2,2:53,three,3,32,37,no
+borlase_make,Bendigo Spirit,2,2:30,free throw,1,33,37,no
+borlase_make,Bendigo Spirit,2,2:30,free throw,1,34,37,no
+borlase_make,Bendigo Spirit,4,8:31,layup,2,64,76,no
+borlase_make,Bendigo Spirit,4,5:24,layup,2,71,84,yes
+borlase_make,Bendigo Spirit,4,5:24,free throw,1,72,84,yes
+borlase_make,Bendigo Spirit,4,3:41,layup,2,77,84,yes
+borlase_make,Bendigo Spirit,4,3:41,free throw,1,78,84,yes
+borlase_make,Bendigo Spirit,4,3:10,three,3,81,85,yes
+borlase_make,Bendigo Spirit,4,1:29,three,3,92,85,yes
+borlase_make,Bendigo Spirit,4,0:46,layup,2,96,88,yes
+borlase_make,Bendigo Spirit,4,0:46,free throw,1,97,88,yes

@@ -1,0 +1,31 @@
+name: Homepage freshness
+on:
+  schedule:
+    - cron: '15 8 * * *'
+      timezone: America/Los_Angeles
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  actions: read
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the live homepage and file one issue
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          FRESHNESS_FILE_ISSUE: '1'
+        run: python automation/homepage_freshness.py
+      - name: Stay green so a miss does not email
+        if: always()
+        run: echo 'A failed check is recorded on the Homepage freshness issue. This job stays green so it does not email.'

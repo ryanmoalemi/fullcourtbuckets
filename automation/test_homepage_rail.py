@@ -314,50 +314,19 @@ class HomepageRailTests(unittest.TestCase):
             self.assertNotIn(slogan, home)
         self.assertNotIn('rail-card', home)
         self.assertNotIn('\u2014', rail_html)
-        self.assertIn('>Playoff series<', rail_html)
-        self.assertIn('>Latest scores<', rail_html)
-        # Completed series roll off the 14-day scoreboard window, so check the form
-        # of the finished-series lines instead of one fixed first-round result.
-        statuses = re.findall(r'<p class="rail-status">([^<]*)</p>', rail_html)
-        self.assertTrue(statuses)
-        for status in statuses:
-            self.assertRegex(status, r'^[A-Z][A-Za-z ]+ (beat|lead) [A-Z][A-Za-z ]+ \d-\d$|^[A-Z][A-Za-z ]+ and [A-Z][A-Za-z ]+ tied \d-\d$|^[A-Z][A-Za-z ]+ at [A-Z][A-Za-z ]+$')
-        scores = rail_html.split('id="latest-scores"', 1)[1].split('</section>', 1)[0]
-        score_rows = scores.count('<li>')
-        self.assertGreater(score_rows, 0)
-        self.assertLessEqual(score_rows, rail.LATEST_LIMIT)
-        articles = json.loads((ROOT / 'articles.json').read_text(encoding='utf-8'))
-        self.assertTrue(articles)
-        # Newest game recap per ESPN id, same tie-break as homepage_rail._recaps.
-        # A fixed older story falls off the rail once newer finals take the slots.
-        newest = _newest_game_recaps(articles, rail.LATEST_LIMIT)
-        self.assertGreaterEqual(len(newest), 1)
-        self.assertLessEqual(len(newest), rail.LATEST_LIMIT)
-        # Rows for games with no recap yet link to our play-by-play page and take a slot.
-        recap_rows = scores.count('href="/news/')
-        for href, slug in newest[:recap_rows]:
-            self.assertIn(f'href="{href}"', scores, slug)
-            self.assertNotIn(f'href="{href}" target="_blank"', rail_html, slug)
-        # Score rows link to FCB recaps or game pages, never an outside stats site.
+        self.assertIn('id="wnbl-ladder"', rail_html)
+        self.assertIn('id="unrivaled-preview"', rail_html)
+        self.assertIn('Townsville Fire 10-2', rail_html)
+        self.assertIn('href="/wnbl/#ladder"', rail_html)
+        self.assertNotIn('>Playoff series<', rail_html)
+        self.assertNotIn('>Final standings<', rail_html)
+        self.assertIn('Season 3 opens', rail_html)
         self.assertNotIn('espn.com', rail_html)
-        newest_recap = max(
-            (article for article in articles if article.get('gameId') or article.get('espnGameId')),
-            key=lambda article: article['date'],
-        )
-        recap_day = dt.date.fromisoformat(newest_recap['date'])
-        self.assertIn(f'{recap_day.strftime("%b")} {recap_day.day}', scores)
-        # The tracker rows in citation.py are hand-kept and stay 'Scheduled' after a game is
-        # played, so check the rail against itself: the next tip is after the newest final.
-        series = rail_html.split('id="playoff-series"', 1)[1].split('</section>', 1)[0]
-        self.assertIn('Next: ', series)
-        next_match = re.search(r'Next: [A-Z][a-z]{2}, ([A-Z][a-z]{2}) (\d{1,2})', series)
-        self.assertIsNotNone(next_match)
-        year = recap_day.year
-        next_day = dt.datetime.strptime(f'{next_match.group(1)} {next_match.group(2)} {year}', '%b %d %Y').date()
-        score_days = [dt.datetime.strptime(f'{m} {d} {year}', '%b %d %Y').date()
-                      for m, d in re.findall(r'<p class="rail-meta">([A-Z][a-z]{2}) (\d{1,2})</p>', scores)]
-        self.assertTrue(score_days)
-        self.assertGreater(next_day, max(score_days))
-        # Where-to-watch on the next game lists streaming alongside TV.
-        if 'TV: ' in series:
-            self.assertIn('Streaming: ', series)
+        articles = json.loads((ROOT / 'articles.json').read_text(encoding='utf-8'))
+        newest = max(articles, key=lambda article: links._publish_moment(article.get('date')))
+        lead = home.split('id="featured-story"', 1)[1].split('</a>', 1)[0]
+        self.assertIn(links.article_href(newest), lead)
+        older = home.split('id="older-stories"', 1)[1].split('<!-- fcb-stories:end -->', 1)[0]
+        self.assertNotIn(f'href="{links.article_href(newest)}"', older)
+        self.assertIn('fetchpriority="high"', lead)
+        self.assertNotIn('loading="lazy"', lead)

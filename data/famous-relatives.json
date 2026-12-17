@@ -1,7 +1,7 @@
 {
  "title": "Famous relatives of WNBA players",
  "page": "/news/wnba-players-famous-relatives/",
- "updated": "2026-12-08",
+ "updated": "2026-12-16",
  "corrections": "hello@fullcourtbuckets.com",
  "notes": "One row per WNBA player and relative pair. Team comes from FCB player data at build time. Every row links its sources; kind=report marks a news report used where no primary record exists.",
  "entries": [
@@ -834,7 +834,7 @@
    "relation": "Older brother",
    "relation_type": "sibling",
    "sport": "NFL",
-   "known_for": "NFL running back from Wisconsin. The Houston Texans signed him off the Las Vegas Raiders practice squad on Sept. 29, 2026. They waived him on Nov. 13, signed him back to their practice squad the next day, released him on Nov. 25 and re-signed him to the practice squad on Dec. 2.",
+   "known_for": "NFL running back from Wisconsin. The Houston Texans signed him off the Las Vegas Raiders practice squad on Sept. 29, 2026. They waived him on Nov. 13, signed him back to their practice squad the next day, released him on Nov. 25 and re-signed him to the practice squad on Dec. 2. The Texans released him on Dec. 16, 2026.",
    "extra": null,
    "sources": [
     {
@@ -865,6 +865,11 @@
     {
      "label": "Houston Texans transactions, Dec. 2, 2026",
      "url": "https://www.houstontexans.com/news/houston-texans-transactions-12-02-2026",
+     "kind": "primary"
+    },
+    {
+     "label": "Houston Texans transactions, Dec. 16, 2026",
+     "url": "https://www.houstontexans.com/news/houston-texans-transactions-12-16-2026",
      "kind": "primary"
     }
    ],
@@ -3786,6 +3791,89 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Veronica_Burton_Valkyries.jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 98,
+   "player": "Isabelle Harrison",
+   "player_slug": "isabelle-harrison",
+   "relative": "Dennis Harrison",
+   "relative_slug": "dennis-harrison",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "NFL",
+   "known_for": "Defensive end who played 10 NFL seasons and was named to the Pro Bowl in 1982. He played in Super Bowl XV in 1981 and recorded double-digit sacks in three straight seasons with the Philadelphia Eagles, from 1982 to 1984.",
+   "extra": "Vanderbilt says two of his children were first-round picks in pro basketball, his son David in the NBA and Isabelle in the WNBA. WNBA.com lists Isabelle as the No. 12 pick of the 2015 draft.",
+   "sources": [
+    {
+     "label": "Tennessee Athletics game notes, Feb. 28, 2015 (Isabelle Harrison bio)",
+     "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utsports.com/documents/2015/2/28/release_20150228aaa.pdf",
+     "kind": "primary"
+    },
+    {
+     "label": "Vanderbilt Athletics Hall of Fame: Dennis Harrison (Class of 2023)",
+     "url": "https://vucommodores.com/hof-class-of-2023-dennis-harrison/",
+     "kind": "primary"
+    },
+    {
+     "label": "WNBA.com player page: Isabelle Harrison (2015 draft, 1st round, 12th pick)",
+     "url": "https://www.wnba.com/player/204330/isabelle-harrison",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-16",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/isabelle-harrison.webp",
+    "author": "Lorie Shaull",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2_Isabelle_Harrison.jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 99,
+   "player": "Isabelle Harrison",
+   "player_slug": "isabelle-harrison",
+   "relative": "David Harrison",
+   "relative_slug": "david-harrison",
+   "relation": "Older brother",
+   "relation_type": "sibling",
+   "sport": "NBA",
+   "known_for": "Center from Colorado whom the Indiana Pacers took 29th overall, in the first round, of the 2004 NBA draft.",
+   "extra": "Colorado's bio lists him as one of 12 children and names Isabelle among his siblings. He was born Aug. 15, 1982, and she was born Sept. 27, 1993.",
+   "sources": [
+    {
+     "label": "Colorado Athletics bio: David Harrison",
+     "url": "https://cubuffs.com/sports/mens-basketball/roster/david-harrison/443",
+     "kind": "primary"
+    },
+    {
+     "label": "Vanderbilt Athletics Hall of Fame: Dennis Harrison (Class of 2023)",
+     "url": "https://vucommodores.com/hof-class-of-2023-dennis-harrison/",
+     "kind": "primary"
+    },
+    {
+     "label": "NBA.com player page: David Harrison (2004 draft, R1, pick 29)",
+     "url": "https://www.nba.com/player/2758/david-harrison",
+     "kind": "primary"
+    },
+    {
+     "label": "WNBA.com player page: Isabelle Harrison (born Sept. 27, 1993)",
+     "url": "https://www.wnba.com/player/204330/isabelle-harrison",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-16",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/isabelle-harrison.webp",
+    "author": "Lorie Shaull",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2_Isabelle_Harrison.jpg"
    },
    "photo_relative": null
   }
