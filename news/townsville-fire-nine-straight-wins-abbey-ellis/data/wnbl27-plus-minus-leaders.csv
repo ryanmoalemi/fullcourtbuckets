@@ -1,0 +1,117 @@
+rank,player,team,games,minutes,plus_minus,per40
+1,Courtney Woods,Townsville Fire,13,418.0,154,14.7
+2,Alexandra Fowler,Townsville Fire,13,448.0,147,13.1
+3,Abbey Ellis,Townsville Fire,13,438.9,147,13.4
+4,Isobel Borlase,Bendigo Spirit,7,223.8,121,21.6
+5,Miela Sowah,Townsville Fire,7,190.8,103,21.6
+6,Alicia Froling,Townsville Fire,13,384.6,97,10.1
+7,Lauren Jensen,Townsville Fire,13,381.7,96,10.1
+8,Marie Gülich,Townsville Fire,10,207.0,92,17.8
+9,Agnes Emma-Nnopu,Sydney Flames,12,293.6,84,11.4
+10,Jazmin Shelley,Sydney Flames,12,393.7,75,7.6
+11,Teonni Key,Perth Lynx,11,293.8,75,10.2
+12,Lauren Nicholson,Sydney Flames,12,365.0,74,8.1
+13,Jade Melbourne,Bendigo Spirit,12,399.6,62,6.2
+14,Kate Martin,Bendigo Spirit,7,167.6,61,14.6
+15,Alex Ciabattoni,Perth Lynx,11,283.5,60,8.5
+16,Charlise Dunn,Sydney Flames,12,156.9,45,11.5
+17,Madina Okot,Tasmania Jewels,6,138.1,45,13.0
+18,Georgia Booth,Bendigo Spirit,9,126.3,45,14.3
+19,Anneli Maley,Perth Lynx,10,330.9,43,5.2
+20,Darcy Rees,Sydney Flames,11,105.8,38,14.4
+21,Olivia Pollerd,Bendigo Spirit,12,278.6,37,5.3
+22,Isabelle Bourne,Sydney Flames,12,367.0,33,3.6
+23,Haley Peters,Perth Lynx,11,323.2,25,3.1
+24,Chloe Hodges,Perth Lynx,11,168.7,25,5.9
+25,Alex Wilson,Sydney Flames,3,52.1,21,16.1
+26,Wanglai Zhang,Geelong Venom,7,63.6,19,11.9
+27,Stephanie Reid,Tasmania Jewels,10,312.2,18,2.3
+28,Kelsey Griffin,Bendigo Spirit,12,297.4,18,2.4
+29,Keely Froling,Tasmania Jewels,7,177.0,18,4.1
+30,Sakima Walker,Southside Melbourne Flyers,3,57.7,18,12.5
+31,Stephanie Talbot,Adelaide Lightning,7,163.6,17,4.2
+32,Samantha Ashby,Perth Lynx,11,121.5,16,5.3
+33,Stephanie Gorman,Perth Lynx,11,208.9,12,2.3
+34,Georgia Amoore,Perth Lynx,10,307.2,11,1.4
+35,Sara-Rose Smith,Geelong Venom,8,90.5,10,4.4
+36,Casey Samuels,Bendigo Spirit,12,261.4,9,1.4
+37,Antoniette Emma-Nnopu,Townsville Fire,3,13.1,7,21.4
+38,Cheyenne Bobongie,Townsville Fire,2,2.3,7,121.7
+39,Marianna Tolo,Bendigo Spirit,10,233.5,6,1.0
+40,Kelsey Rees,Bendigo Spirit,3,52.2,6,4.6
+41,Chloe Broomhall,Tasmania Jewels,3,22.5,6,10.7
+42,Bree Stephens,Townsville Fire,11,70.0,4,2.3
+43,Caitlyn Jones,UC Capitals,9,37.9,4,4.2
+44,Kiara Waite,Adelaide Lightning,11,86.4,3,1.4
+45,Zara Funnell,UC Capitals,3,5.9,3,20.3
+46,Mikaela Ruef,Tasmania Jewels,3,16.5,2,4.8
+47,Maya Dodson,Sydney Flames,12,283.2,1,0.1
+48,Madeline Westbeld,Adelaide Lightning,11,334.3,0,0.0
+49,Lara Edmanson,Southside Melbourne Flyers,12,224.9,0,0.0
+50,Mia Jacobs,Tasmania Jewels,9,116.2,0,0.0
+51,Saffron Shiels,Southside Melbourne Flyers,3,75.3,-1,-0.5
+52,Zoey Miller,Sydney Flames,4,4.5,-2,-17.8
+53,Abbey Jones,Adelaide Lightning,2,2.2,-2,-36.4
+54,Coco Hodges,Adelaide Lightning,1,2.1,-2,-38.1
+55,Macey Boyle,Southside Melbourne Flyers,6,11.7,-3,-10.3
+56,Jasmyn Boutzos,UC Capitals,1,2.7,-3,-44.4
+57,Georgia Taylor,Tasmania Jewels,2,6.7,-4,-23.9
+58,Holly Griffiths,Southside Melbourne Flyers,3,3.0,-4,-53.3
+59,Brooke Malone,Perth Lynx,2,2.7,-4,-59.3
+60,Gianna Kneepkens,Tasmania Jewels,10,289.5,-6,-0.8
+61,Isabelle Morgan,Sydney Flames,12,132.2,-6,-1.8
+62,Taylor Mole,Tasmania Jewels,3,20.5,-6,-11.7
+63,Catelyn Van Es,Townsville Fire,7,15.2,-6,-15.8
+64,Aspen Crase,Adelaide Lightning,7,30.3,-7,-9.2
+65,Reece Anticevic,Perth Lynx,5,25.5,-7,-11.0
+66,Mia Harvey,Bendigo Spirit,5,9.5,-7,-29.5
+67,Sienna Lehmann,Adelaide Lightning,3,17.8,-8,-18.0
+68,Brooke Basham,Tasmania Jewels,10,290.4,-9,-1.2
+69,Kyana Weir,Perth Lynx,4,21.3,-9,-16.9
+70,Millie McCarthy,Geelong Venom,1,2.6,-9,-138.5
+71,Emma Clarke,Townsville Fire,1,5.8,-10,-69.0
+72,Lil Dart,Southside Melbourne Flyers,1,18.4,-11,-23.9
+73,Dakota Crichton,Geelong Venom,12,245.6,-13,-2.1
+74,Olivia Olechnowicz,Bendigo Spirit,9,52.5,-13,-9.9
+75,Chloe Forster,Townsville Fire,8,49.5,-13,-10.5
+76,Tayla Brazel,Adelaide Lightning,11,340.4,-14,-1.6
+77,Ella Tofaeono,Tasmania Jewels,9,135.4,-14,-4.1
+78,Darcee Garbin,Tasmania Jewels,10,266.3,-16,-2.4
+79,Shyla Heal,Geelong Venom,4,115.5,-16,-5.5
+80,Ava McDonald,Tasmania Jewels,2,7.6,-16,-84.2
+81,Han Xu,Geelong Venom,11,370.0,-19,-2.1
+82,Lilly Rotunno,Geelong Venom,12,327.1,-19,-2.3
+83,Jessica McDowell-White,Adelaide Lightning,11,251.0,-19,-3.0
+84,Zitina Aokuso,Adelaide Lightning,11,372.1,-21,-2.3
+85,Teige Morrell,Perth Lynx,11,112.9,-22,-7.8
+86,Bec Cole,Geelong Venom,5,134.0,-26,-7.8
+87,Gemma Potter,Adelaide Lightning,5,126.3,-28,-8.9
+88,Shay Ciezki,Adelaide Lightning,11,334.6,-29,-3.5
+89,Isabella Brancatisano,UC Capitals,13,166.6,-33,-7.9
+90,Wang Siyu,Southside Melbourne Flyers,12,309.3,-34,-4.4
+91,Unique Thompson,Southside Melbourne Flyers,8,114.6,-34,-11.9
+92,Marianela Fakalata,Southside Melbourne Flyers,7,64.0,-34,-21.3
+93,Yang Shuyu,Sydney Flames,12,269.3,-35,-5.2
+94,Katie Deeble,Tasmania Jewels,10,201.1,-36,-7.2
+95,Abbey Wehrung,Bendigo Spirit,4,116.4,-36,-12.4
+96,Alexandra Sharp,Geelong Venom,12,340.2,-40,-4.7
+97,Elissa Brett,Adelaide Lightning,11,139.0,-40,-11.5
+98,Indiah Bowyer,Geelong Venom,12,249.7,-43,-6.9
+99,Isobelle Wightman,Southside Melbourne Flyers,11,85.9,-46,-21.4
+100,Madison Ryan,Southside Melbourne Flyers,7,193.1,-47,-9.7
+101,Lucy Cochrane,Southside Melbourne Flyers,12,280.4,-50,-7.1
+102,Kelly Wilson,Bendigo Spirit,11,179.1,-52,-11.6
+103,Tess Heal,Southside Melbourne Flyers,7,232.1,-57,-9.8
+104,Manuela Puoch,UC Capitals,13,328.4,-59,-7.2
+105,Hannah Hank,Southside Melbourne Flyers,12,315.8,-60,-7.6
+106,Charlotte Whittaker,UC Capitals,13,169.8,-63,-14.8
+107,Nicole Munger,UC Capitals,13,267.0,-64,-9.6
+108,Maddison Rocci,Geelong Venom,8,235.7,-64,-10.9
+109,Megan McConnell,UC Capitals,13,432.6,-67,-6.2
+110,Carley Ernst,Southside Melbourne Flyers,10,116.3,-73,-25.1
+111,Amy Atwell,UC Capitals,13,411.9,-76,-7.4
+112,Mackenzie Clinch Hoycard,Geelong Venom,12,225.6,-80,-14.2
+113,Nyadiew Puoch,UC Capitals,11,320.2,-84,-10.5
+114,Haylee Andrews,Southside Melbourne Flyers,12,297.8,-89,-12.0
+115,Isabel Palmer,UC Capitals,13,154.6,-95,-24.6
+116,Sharne Robati,UC Capitals,13,284.9,-105,-14.7
