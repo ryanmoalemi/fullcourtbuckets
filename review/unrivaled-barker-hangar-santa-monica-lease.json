@@ -1,0 +1,123 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Santa Monica buys Barker Hangar and leases it to Unrivaled for at least $28.3 million",
+  "url_path": "/news/unrivaled-barker-hangar-santa-monica-lease/",
+  "files": [
+    "content/articles/unrivaled-barker-hangar-santa-monica-lease/article.md",
+    "content/articles/unrivaled-barker-hangar-santa-monica-lease/photo.jpg",
+    "content/articles/unrivaled-barker-hangar-santa-monica-lease/data/rent-schedule.csv",
+    "content/articles/unrivaled-barker-hangar-santa-monica-lease/data/lease-parameters.csv",
+    "content/articles/unrivaled-barker-hangar-santa-monica-lease/data/growth-rates.csv",
+    "content/articles/unrivaled-barker-hangar-santa-monica-lease/data/business-timeline.csv",
+    "content/articles/unrivaled-barker-hangar-santa-monica-lease/data/data-dictionary.txt",
+    "news/unrivaled-barker-hangar-santa-monica-lease/index.html",
+    "images/articles/unrivaled-barker-hangar-santa-monica-lease/rent-schedule.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Unrivaled is moving from Miami to Barker Hangar in Santa Monica on a 7-0 vote, and the minimum rent covers the $5.4 million purchase after $87,820 of year-4 rent",
+      "Fifteen full years of the minimum rent total $29,857,157, above the staff report's $28.3 million floor",
+      "The city is buying a building it already sits on, and the league's winter season leaves the hangar free the rest of the year"
+    ],
+    "chosen": "Unrivaled is moving from Miami to Barker Hangar in Santa Monica on a 7-0 vote, and the minimum rent covers the $5.4 million purchase after $87,820 of year-4 rent"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Purchase cap, rent, dates, capacity, parking, and the no-revenue-share reading come from the Dec. 15, 2026 staff report (item 11.A) and the same night's slides. Season 2 revenue, the 67/204/130 rates, the 7-0 vote, founders, and the quotes come from the Dec. 16 joint release. Opening-night TV and the Intuit Dome date come from the Oct. 1 and Sept. 8 league releases. The rent table is arithmetic on the report's minimums, shown in the methods. Not 10 because the $28.3 million match is a reconstruction from the dates, labeled as such, and the meeting video was not transcribed."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "No outlet published the year-by-year minimum, the $87,820 year-4 crossing, rent as 3.9 percent of the $45 million, rent per game at 25 games, or the 14-year-and-4-month reading that lands on $28.3 million. The page also puts the release's 67/130 rates next to the staff report's 55/54 rates and separates ticket revenue from ticket sales. The 8,000 figure is identified as current outdoor event capacity, and the parameters have no revenue share."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The 15-page staff report and the slides were read, the joint release and two earlier league releases were read, and eight outlets were compared. The page ships four CSVs, a data dictionary, and a cumulative chart. No council-chamber reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The story is the city's own term sheet turned into a dataset, plus the gap between $29,857,157 and the $28.3 million floor. Coverage elsewhere led with the move and the headline rent."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes the Unrivaled hub, the Season 3 schedule, and the Collier and Stewart pages. No Santa Monica beat reporting."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 hangar photo, one-paragraph opening, then the rent table and the cumulative chart. Lease terms, the growth mismatch, founder lines with circle headshots, where to watch, and the left-off list follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods show the multiplication, the rounding, and the 4/12 partial year. CC0 downloads, the SXLA credit, the date conflict on the photo file, and a left-off list for Frieze, the reopener, triple net, Sephora's size, and the meeting video. The how-made note is on the page."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The $87,820 and the two growth tables are each said once. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader who wants the news gets the move, the 7-0 vote, and the payback in the first paragraph, then the year-by-year rent. Season 3 TV and streaming are on the page, including the Inglewood night."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The read is specific: 15 full years were added and came to $29,857,157, and the city's $28.3 million floor matches a shorter window the dates allow. The growth rates are left side by side instead of being smoothed into one percent."
+      }
+    ],
+    "info_gain": "Fifteen full years of minimum rent total $29,857,157 and cross $5.4 million after $87,820 of year 4. A Jan. 1, 2028 through April 30, 2042 window totals $28,340,188, the city's $28.3 million floor. The Dec. 16 release and the Dec. 15 staff report disagree on Season 2 revenue growth (67% vs 55%) and merchandise sales (130% vs 54%).",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:!PLA2019_BarkerHangerInterior_SergioXimenez.jpg",
+      "author": "SXLA",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:!PLA2019_BarkerHangerInterior_SergioXimenez.jpg",
+      "note": "Barker Hangar interior during Photo L.A. Full-width 16:9 crop from the top so the arched truss stays in frame. photo.jpg 1600x900, about 238 KB. Focal point center 28%. The file date is Feb. 1, 2019 and the description says Photo L.A. 2020. Both are in the credit. Not used on the site before."
+    }
+  ],
+  "unique": [
+    "Year-by-year minimum rent: years 1 and 2 at $1,759,000, then 2% compounded, rounded to the dollar. Fifteen full years total $29,857,157.",
+    "The $5.4 million purchase cap is still $87,820 short after year 3 and is covered that far into year 4.",
+    "If rent runs Jan. 1, 2028 through April 30, 2042, the same rates total $28,340,188, which rounds to the staff report's $28.3 million. The report does not print that worksheet.",
+    "Starting rent is 3.9% of the release's $45 million Season 2 revenue, and $70,360 a game if the season is 25 games. The report says more than 25.",
+    "The Dec. 16 release (67% revenue, 130% merchandise) and the Dec. 15 staff report (55% and 54%) do not match on those two measures. Ticket revenue and ticket sales are kept as different measures.",
+    "The 8,000-guest figure is current capacity with outdoor space. Indoors the report says 1,500 to 3,500. The lease parameters have no revenue share. The $10 million build-out is Unrivaled's estimate, not a lease floor."
+  ],
+  "unverified": [
+    "Frieze Los Angeles in 2027 and a contractual reopener after the airport closes. Reported from the meeting by the Santa Monica Daily Press and, for Frieze, by Santa Monica Next. Not in the staff report or the release. The meeting video was not transcribed, so both are left off.",
+    "Triple net, and taxes as a tenant cost. The Daily Press attributed that to the city manager. The staff report lists improvements, operations, utilities, and insurance, and does not say taxes.",
+    "Sephora Arena's size, a 3x comparison, a 1,000-seat Miami arena, a 3,000 indoor hangar figure, and a 2,500 to 4,000 seat target. Not in the staff report or the Dec. 16 release.",
+    "Council-meeting quotes from Chi, Hall, Negrete, Zernitskaya, Torosis, and Cooper. Only release quotes are used.",
+    "The Athletic and Sportico: no story turned up in the Dec. 17 search, so they are not mined.",
+    "The earlier valuation the staff report calls 'nearly double' $650 million. The report does not print the number."
+  ]
+}
