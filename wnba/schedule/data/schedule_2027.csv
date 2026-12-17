@@ -1,0 +1,376 @@
+date,visitor,home,network,time_et,note,game_id,arena,visitor_city,home_city
+2027-05-07,Washington Mystics,Toronto Tempo,TBD,7:30 PM ET,,1022700001,Coca-Cola Coliseum,Washington,Toronto
+2027-05-07,New York Liberty,Houston Comets,TBD,7:30 PM ET,,1022700002,Toyota Center,New York,Houston
+2027-05-07,Phoenix Mercury,Portland Fire,TBD,10:00 PM ET,,1022700003,Moda Center,Phoenix,Portland
+2027-05-08,Indiana Fever,Atlanta Dream,TBD,1:00 PM ET,,1022700004,State Farm Arena,Indiana,Atlanta
+2027-05-08,Dallas Wings,Golden State Valkyries,TBD,3:30 PM ET,,1022700005,Chase Center (San Francisco),Dallas,Golden State
+2027-05-08,Minnesota Lynx,Las Vegas Aces,TBD,8:00 PM ET,,1022700006,Michelob ULTRA Arena,Minnesota,Las Vegas
+2027-05-09,Toronto Tempo,New York Liberty,TBD,1:00 PM ET,,1022700007,Barclays Center (Brooklyn),Toronto,New York
+2027-05-09,Houston Comets,Washington Mystics,TBD,3:00 PM ET,,1022700008,CareFirst Arena,Houston,Washington
+2027-05-09,Chicago Sky,Phoenix Mercury,TBD,5:00 PM ET,,1022700009,Mortgage Matchup Center,Chicago,Phoenix
+2027-05-09,Seattle Storm,Los Angeles Sparks,TBD,6:00 PM ET,,1022700010,Crypto.com Arena,Seattle,Los Angeles
+2027-05-10,Minnesota Lynx,Golden State Valkyries,TBD,10:00 PM ET,,1022700011,Chase Center (San Francisco),Minnesota,Golden State
+2027-05-11,Houston Comets,Atlanta Dream,TBD,7:30 PM ET,,1022700012,State Farm Arena,Houston,Atlanta
+2027-05-11,Chicago Sky,Las Vegas Aces,TBD,10:00 PM ET,,1022700013,Michelob ULTRA Arena,Chicago,Las Vegas
+2027-05-11,Seattle Storm,Phoenix Mercury,TBD,10:00 PM ET,,1022700014,Mortgage Matchup Center,Seattle,Phoenix
+2027-05-12,Golden State Valkyries,Toronto Tempo,TBD,7:00 PM ET,,1022700015,Coca-Cola Coliseum,Golden State,Toronto
+2027-05-12,Washington Mystics,New York Liberty,TBD,8:00 PM ET,,1022700016,Barclays Center (Brooklyn),Washington,New York
+2027-05-12,Chicago Sky,Los Angeles Sparks,TBD,10:00 PM ET,,1022700017,Crypto.com Arena,Chicago,Los Angeles
+2027-05-13,Portland Fire,Houston Comets,TBD,8:00 PM ET,,1022700018,Toyota Center,Portland,Houston
+2027-05-13,Seattle Storm,Minnesota Lynx,TBD,8:00 PM ET,,1022700019,Target Center (Minneapolis),Seattle,Minnesota
+2027-05-13,Dallas Wings,Phoenix Mercury,TBD,10:00 PM ET,,1022700020,Mortgage Matchup Center,Dallas,Phoenix
+2027-05-14,Los Angeles Sparks,Atlanta Dream,TBD,7:30 PM ET,,1022700021,State Farm Arena,Los Angeles,Atlanta
+2027-05-14,Golden State Valkyries,Washington Mystics,TBD,7:30 PM ET,,1022700022,CareFirst Arena,Golden State,Washington
+2027-05-14,Toronto Tempo,Houston Comets,TBD,9:30 PM ET,,1022700023,Toyota Center,Toronto,Houston
+2027-05-15,Chicago Sky,Minnesota Lynx,TBD,1:00 PM ET,,1022700024,Target Center (Minneapolis),Chicago,Minnesota
+2027-05-15,New York Liberty,Indiana Fever,TBD,3:30 PM ET,,1022700025,Gainbridge Fieldhouse (Indianapolis),New York,Indiana
+2027-05-15,Las Vegas Aces,Dallas Wings,TBD,8:00 PM ET,,1022700026,American Airlines Center,Las Vegas,Dallas
+2027-05-15,Portland Fire,Phoenix Mercury,TBD,10:00 PM ET,,1022700027,Mortgage Matchup Center,Portland,Phoenix
+2027-05-16,Golden State Valkyries,Atlanta Dream,TBD,12:30 PM ET,,1022700028,State Farm Arena,Golden State,Atlanta
+2027-05-16,Washington Mystics,Seattle Storm,TBD,6:00 PM ET,,1022700029,Climate Pledge Arena,Washington,Seattle
+2027-05-17,Golden State Valkyries,New York Liberty,TBD,7:00 PM ET,,1022700030,Barclays Center (Brooklyn),Golden State,New York
+2027-05-17,Los Angeles Sparks,Toronto Tempo,TBD,7:00 PM ET,,1022700031,Coca-Cola Coliseum,Los Angeles,Toronto
+2027-05-17,Phoenix Mercury,Dallas Wings,TBD,8:00 PM ET,,1022700032,American Airlines Center,Phoenix,Dallas
+2027-05-17,Las Vegas Aces,Houston Comets,TBD,8:00 PM ET,,1022700033,Toyota Center,Las Vegas,Houston
+2027-05-17,Washington Mystics,Portland Fire,TBD,10:00 PM ET,,1022700034,Moda Center,Washington,Portland
+2027-05-17,Indiana Fever,Seattle Storm,TBD,10:00 PM ET,,1022700035,Climate Pledge Arena,Indiana,Seattle
+2027-05-19,Los Angeles Sparks,New York Liberty,TBD,7:00 PM ET,,1022700036,Barclays Center (Brooklyn),Los Angeles,New York
+2027-05-19,Dallas Wings,Minnesota Lynx,TBD,8:00 PM ET,,1022700037,Target Center (Minneapolis),Dallas,Minnesota
+2027-05-19,Washington Mystics,Golden State Valkyries,TBD,10:00 PM ET,,1022700038,Chase Center (San Francisco),Washington,Golden State
+2027-05-19,Seattle Storm,Las Vegas Aces,TBD,10:00 PM ET,,1022700039,Michelob ULTRA Arena,Seattle,Las Vegas
+2027-05-19,Indiana Fever,Portland Fire,TBD,10:00 PM ET,,1022700040,Moda Center,Indiana,Portland
+2027-05-20,Dallas Wings,Atlanta Dream,TBD,7:00 PM ET,,1022700041,State Farm Arena,Dallas,Atlanta
+2027-05-20,Phoenix Mercury,Toronto Tempo,TBD,7:00 PM ET,,1022700042,Coca-Cola Coliseum,Phoenix,Toronto
+2027-05-20,Houston Comets,Chicago Sky,TBD,8:00 PM ET,,1022700043,Wintrust Arena,Houston,Chicago
+2027-05-21,Los Angeles Sparks,Washington Mystics,TBD,7:30 PM ET,,1022700044,CareFirst Arena,Los Angeles,Washington
+2027-05-21,Indiana Fever,Golden State Valkyries,TBD,10:00 PM ET,,1022700045,Chase Center (San Francisco),Indiana,Golden State
+2027-05-21,Las Vegas Aces,Portland Fire,TBD,10:00 PM ET,,1022700046,Moda Center,Las Vegas,Portland
+2027-05-21,Minnesota Lynx,Seattle Storm,TBD,10:00 PM ET,,1022700047,Climate Pledge Arena,Minnesota,Seattle
+2027-05-22,Phoenix Mercury,Atlanta Dream,TBD,7:30 PM ET,,1022700048,State Farm Arena,Phoenix,Atlanta
+2027-05-22,Houston Comets,Dallas Wings,TBD,8:00 PM ET,,1022700049,American Airlines Center,Houston,Dallas
+2027-05-23,Minnesota Lynx,Las Vegas Aces,TBD,6:00 PM ET,,1022700050,Michelob ULTRA Arena,Minnesota,Las Vegas
+2027-05-23,Toronto Tempo,Seattle Storm,TBD,6:00 PM ET,,1022700051,Climate Pledge Arena,Toronto,Seattle
+2027-05-23,Phoenix Mercury,Washington Mystics,TBD,6:30 PM ET,,1022700052,CareFirst Arena,Phoenix,Washington
+2027-05-24,Los Angeles Sparks,Indiana Fever,TBD,7:00 PM ET,,1022700053,Gainbridge Fieldhouse (Indianapolis),Los Angeles,Indiana
+2027-05-24,New York Liberty,Dallas Wings,TBD,8:00 PM ET,,1022700054,American Airlines Center,New York,Dallas
+2027-05-24,Atlanta Dream,Portland Fire,TBD,10:00 PM ET,,1022700055,Moda Center,Atlanta,Portland
+2027-05-25,Toronto Tempo,Portland Fire,TBD,10:00 PM ET,,1022700056,Moda Center,Toronto,Portland
+2027-05-26,Dallas Wings,Chicago Sky,TBD,8:00 PM ET,,1022700057,Wintrust Arena,Dallas,Chicago
+2027-05-26,Phoenix Mercury,Indiana Fever,TBD,8:00 PM ET,,1022700058,Gainbridge Fieldhouse (Indianapolis),Phoenix,Indiana
+2027-05-26,New York Liberty,Los Angeles Sparks,TBD,10:00 PM ET,,1022700059,Crypto.com Arena,New York,Los Angeles
+2027-05-26,Atlanta Dream,Seattle Storm,TBD,10:00 PM ET,,1022700060,Climate Pledge Arena,Atlanta,Seattle
+2027-05-27,Washington Mystics,Minnesota Lynx,TBD,8:00 PM ET,,1022700061,Target Center (Minneapolis),Washington,Minnesota
+2027-05-27,Portland Fire,Golden State Valkyries,TBD,10:00 PM ET,,1022700062,Chase Center (San Francisco),Portland,Golden State
+2027-05-27,Toronto Tempo,Las Vegas Aces,TBD,10:00 PM ET,,1022700063,Michelob ULTRA Arena,Toronto,Las Vegas
+2027-05-28,Chicago Sky,Indiana Fever,TBD,7:30 PM ET,,1022700064,Gainbridge Fieldhouse (Indianapolis),Chicago,Indiana
+2027-05-28,Seattle Storm,Dallas Wings,TBD,7:30 PM ET,,1022700065,American Airlines Center,Seattle,Dallas
+2027-05-28,Atlanta Dream,Las Vegas Aces,TBD,10:00 PM ET,,1022700066,Michelob ULTRA Arena,Atlanta,Las Vegas
+2027-05-28,New York Liberty,Phoenix Mercury,TBD,10:00 PM ET,,1022700067,Mortgage Matchup Center,New York,Phoenix
+2027-05-29,Portland Fire,Los Angeles Sparks,TBD,5:00 PM ET,,1022700068,Crypto.com Arena,Portland,Los Angeles
+2027-05-29,Toronto Tempo,Golden State Valkyries,TBD,8:30 PM ET,,1022700069,Chase Center (San Francisco),Toronto,Golden State
+2027-05-30,New York Liberty,Las Vegas Aces,TBD,3:30 PM ET,,1022700070,Michelob ULTRA Arena,New York,Las Vegas
+2027-05-30,Washington Mystics,Chicago Sky,TBD,6:00 PM ET,,1022700071,Wintrust Arena,Washington,Chicago
+2027-05-30,Atlanta Dream,Phoenix Mercury,TBD,6:00 PM ET,,1022700072,Mortgage Matchup Center,Atlanta,Phoenix
+2027-05-30,Seattle Storm,Houston Comets,TBD,7:00 PM ET,,1022700073,Toyota Center,Seattle,Houston
+2027-06-01,Chicago Sky,Atlanta Dream,TBD,7:30 PM ET,Commissioner's Cup,1022700074,State Farm Arena,Chicago,Atlanta
+2027-06-01,Indiana Fever,Toronto Tempo,TBD,8:00 PM ET,Commissioner's Cup,1022700075,Coca-Cola Coliseum,Indiana,Toronto
+2027-06-01,Seattle Storm,Golden State Valkyries,TBD,10:00 PM ET,Commissioner's Cup,1022700076,Chase Center (San Francisco),Seattle,Golden State
+2027-06-01,Phoenix Mercury,Los Angeles Sparks,TBD,10:00 PM ET,Commissioner's Cup,1022700077,Crypto.com Arena,Phoenix,Los Angeles
+2027-06-02,New York Liberty,Washington Mystics,TBD,7:00 PM ET,Commissioner's Cup,1022700078,CareFirst Arena,New York,Washington
+2027-06-02,Las Vegas Aces,Minnesota Lynx,TBD,9:00 PM ET,Commissioner's Cup,1022700079,Target Center (Minneapolis),Las Vegas,Minnesota
+2027-06-03,Los Angeles Sparks,Dallas Wings,TBD,8:00 PM ET,Commissioner's Cup,1022700080,American Airlines Center,Los Angeles,Dallas
+2027-06-03,Atlanta Dream,Houston Comets,TBD,8:00 PM ET,Commissioner's Cup,1022700081,Toyota Center,Atlanta,Houston
+2027-06-03,Indiana Fever,Chicago Sky,TBD,8:00 PM ET,Commissioner's Cup,1022700082,Wintrust Arena,Indiana,Chicago
+2027-06-03,Golden State Valkyries,Portland Fire,TBD,10:00 PM ET,Commissioner's Cup,1022700083,Moda Center,Golden State,Portland
+2027-06-04,Washington Mystics,Toronto Tempo,TBD,7:30 PM ET,Commissioner's Cup,1022700084,Coca-Cola Coliseum,Washington,Toronto
+2027-06-04,Seattle Storm,Phoenix Mercury,TBD,10:00 PM ET,Commissioner's Cup,1022700085,Mortgage Matchup Center,Seattle,Phoenix
+2027-06-05,Golden State Valkyries,Dallas Wings,TBD,1:00 PM ET,Commissioner's Cup,1022700086,American Airlines Center,Golden State,Dallas
+2027-06-05,Houston Comets,New York Liberty,TBD,7:00 PM ET,Commissioner's Cup,1022700087,Barclays Center (Brooklyn),Houston,New York
+2027-06-05,Los Angeles Sparks,Minnesota Lynx,TBD,8:00 PM ET,Commissioner's Cup,1022700088,Target Center (Minneapolis),Los Angeles,Minnesota
+2027-06-05,Indiana Fever,Atlanta Dream,TBD,8:00 PM ET,Commissioner's Cup,1022700089,State Farm Arena,Indiana,Atlanta
+2027-06-06,Toronto Tempo,Chicago Sky,TBD,6:00 PM ET,Commissioner's Cup,1022700090,Wintrust Arena,Toronto,Chicago
+2027-06-06,Portland Fire,Seattle Storm,TBD,6:00 PM ET,Commissioner's Cup,1022700091,Climate Pledge Arena,Portland,Seattle
+2027-06-07,Houston Comets,Indiana Fever,TBD,7:30 PM ET,Commissioner's Cup,1022700092,Gainbridge Fieldhouse (Indianapolis),Houston,Indiana
+2027-06-07,Las Vegas Aces,Golden State Valkyries,TBD,10:00 PM ET,Commissioner's Cup,1022700093,Chase Center (San Francisco),Las Vegas,Golden State
+2027-06-08,Portland Fire,Dallas Wings,TBD,8:00 PM ET,Commissioner's Cup,1022700094,American Airlines Center,Portland,Dallas
+2027-06-08,Phoenix Mercury,Minnesota Lynx,TBD,8:00 PM ET,Commissioner's Cup,1022700095,Target Center (Minneapolis),Phoenix,Minnesota
+2027-06-08,New York Liberty,Toronto Tempo,TBD,8:00 PM ET,Commissioner's Cup,1022700096,Coca-Cola Coliseum,New York,Toronto
+2027-06-09,Houston Comets,Washington Mystics,TBD,8:00 PM ET,Commissioner's Cup,1022700097,CareFirst Arena,Houston,Washington
+2027-06-09,Las Vegas Aces,Seattle Storm,TBD,10:00 PM ET,Commissioner's Cup,1022700098,Climate Pledge Arena,Las Vegas,Seattle
+2027-06-10,Minnesota Lynx,Dallas Wings,TBD,8:00 PM ET,Commissioner's Cup,1022700099,American Airlines Center,Minnesota,Dallas
+2027-06-10,Los Angeles Sparks,Portland Fire,TBD,10:00 PM ET,Commissioner's Cup,1022700100,Moda Center,Los Angeles,Portland
+2027-06-11,Chicago Sky,New York Liberty,TBD,7:30 PM ET,Commissioner's Cup,1022700101,Barclays Center (Brooklyn),Chicago,New York
+2027-06-11,Phoenix Mercury,Las Vegas Aces,TBD,10:00 PM ET,Commissioner's Cup,1022700102,Michelob ULTRA Arena,Phoenix,Las Vegas
+2027-06-12,Toronto Tempo,Houston Comets,TBD,1:00 PM ET,Commissioner's Cup,1022700103,Toyota Center,Toronto,Houston
+2027-06-12,Washington Mystics,Indiana Fever,TBD,3:00 PM ET,Commissioner's Cup,1022700104,Gainbridge Fieldhouse (Indianapolis),Washington,Indiana
+2027-06-12,Minnesota Lynx,Golden State Valkyries,TBD,8:00 PM ET,Commissioner's Cup,1022700105,Chase Center (San Francisco),Minnesota,Golden State
+2027-06-12,Seattle Storm,Los Angeles Sparks,TBD,9:00 PM ET,Commissioner's Cup,1022700106,Crypto.com Arena,Seattle,Los Angeles
+2027-06-13,Dallas Wings,Las Vegas Aces,TBD,3:30 PM ET,Commissioner's Cup,1022700107,Michelob ULTRA Arena,Dallas,Las Vegas
+2027-06-13,Portland Fire,Phoenix Mercury,TBD,5:00 PM ET,Commissioner's Cup,1022700108,Mortgage Matchup Center,Portland,Phoenix
+2027-06-13,Atlanta Dream,New York Liberty,TBD,8:00 PM ET,Commissioner's Cup,1022700109,Barclays Center (Brooklyn),Atlanta,New York
+2027-06-14,Washington Mystics,Chicago Sky,TBD,8:00 PM ET,Commissioner's Cup,1022700110,Wintrust Arena,Washington,Chicago
+2027-06-15,Toronto Tempo,Atlanta Dream,TBD,8:00 PM ET,Commissioner's Cup,1022700111,State Farm Arena,Toronto,Atlanta
+2027-06-15,Portland Fire,Las Vegas Aces,TBD,10:00 PM ET,Commissioner's Cup,1022700112,Michelob ULTRA Arena,Portland,Las Vegas
+2027-06-15,Golden State Valkyries,Los Angeles Sparks,TBD,10:00 PM ET,Commissioner's Cup,1022700113,Crypto.com Arena,Golden State,Los Angeles
+2027-06-15,Dallas Wings,Phoenix Mercury,TBD,10:00 PM ET,Commissioner's Cup,1022700114,Mortgage Matchup Center,Dallas,Phoenix
+2027-06-15,Minnesota Lynx,Seattle Storm,TBD,10:00 PM ET,Commissioner's Cup,1022700115,Climate Pledge Arena,Minnesota,Seattle
+2027-06-16,New York Liberty,Indiana Fever,TBD,7:00 PM ET,Commissioner's Cup,1022700116,Gainbridge Fieldhouse (Indianapolis),New York,Indiana
+2027-06-16,Chicago Sky,Houston Comets,TBD,9:00 PM ET,Commissioner's Cup,1022700117,Toyota Center,Chicago,Houston
+2027-06-17,Atlanta Dream,Washington Mystics,TBD,8:00 PM ET,Commissioner's Cup,1022700118,CareFirst Arena,Atlanta,Washington
+2027-06-17,Los Angeles Sparks,Las Vegas Aces,TBD,10:00 PM ET,Commissioner's Cup,1022700119,Michelob ULTRA Arena,Los Angeles,Las Vegas
+2027-06-17,Golden State Valkyries,Phoenix Mercury,TBD,10:00 PM ET,Commissioner's Cup,1022700120,Mortgage Matchup Center,Golden State,Phoenix
+2027-06-17,Minnesota Lynx,Portland Fire,TBD,10:00 PM ET,Commissioner's Cup,1022700121,Moda Center,Minnesota,Portland
+2027-06-17,Dallas Wings,Seattle Storm,TBD,10:00 PM ET,Commissioner's Cup,1022700122,Climate Pledge Arena,Dallas,Seattle
+2027-06-19,Atlanta Dream,New York Liberty,TBD,2:00 PM ET,,1022700123,Barclays Center (Brooklyn),Atlanta,New York
+2027-06-19,Toronto Tempo,Washington Mystics,TBD,7:30 PM ET,,1022700124,CareFirst Arena,Toronto,Washington
+2027-06-19,Minnesota Lynx,Indiana Fever,TBD,8:00 PM ET,,1022700125,Gainbridge Fieldhouse (Indianapolis),Minnesota,Indiana
+2027-06-19,Seattle Storm,Golden State Valkyries,TBD,8:30 PM ET,,1022700126,Chase Center (San Francisco),Seattle,Golden State
+2027-06-19,Phoenix Mercury,Portland Fire,TBD,8:30 PM ET,,1022700127,Moda Center,Phoenix,Portland
+2027-06-20,Las Vegas Aces,Dallas Wings,TBD,2:00 PM ET,,1022700128,American Airlines Center,Las Vegas,Dallas
+2027-06-20,Los Angeles Sparks,Houston Comets,TBD,4:00 PM ET,,1022700129,Toyota Center,Los Angeles,Houston
+2027-06-21,New York Liberty,Washington Mystics,TBD,7:30 PM ET,,1022700130,CareFirst Arena,New York,Washington
+2027-06-21,Atlanta Dream,Chicago Sky,TBD,7:30 PM ET,,1022700131,Wintrust Arena,Atlanta,Chicago
+2027-06-21,Indiana Fever,Golden State Valkyries,TBD,10:00 PM ET,,1022700132,Chase Center (San Francisco),Indiana,Golden State
+2027-06-22,Dallas Wings,Los Angeles Sparks,TBD,10:00 PM ET,,1022700133,Crypto.com Arena,Dallas,Los Angeles
+2027-06-22,Phoenix Mercury,Seattle Storm,TBD,10:00 PM ET,,1022700134,Climate Pledge Arena,Phoenix,Seattle
+2027-06-23,Atlanta Dream,Toronto Tempo,TBD,8:00 PM ET,,1022700135,Coca-Cola Coliseum,Atlanta,Toronto
+2027-06-23,Chicago Sky,Washington Mystics,TBD,8:00 PM ET,,1022700136,CareFirst Arena,Chicago,Washington
+2027-06-23,Houston Comets,Golden State Valkyries,TBD,10:00 PM ET,,1022700137,Chase Center (San Francisco),Houston,Golden State
+2027-06-23,Portland Fire,Las Vegas Aces,TBD,10:00 PM ET,,1022700138,Michelob ULTRA Arena,Portland,Las Vegas
+2027-06-24,New York Liberty,Dallas Wings,TBD,8:00 PM ET,,1022700139,American Airlines Center,New York,Dallas
+2027-06-24,Indiana Fever,Seattle Storm,TBD,10:00 PM ET,,1022700140,Climate Pledge Arena,Indiana,Seattle
+2027-06-25,Chicago Sky,Toronto Tempo,TBD,7:30 PM ET,,1022700141,Coca-Cola Coliseum,Chicago,Toronto
+2027-06-25,Atlanta Dream,Washington Mystics,TBD,7:30 PM ET,,1022700142,CareFirst Arena,Atlanta,Washington
+2027-06-25,Los Angeles Sparks,Minnesota Lynx,TBD,7:30 PM ET,,1022700143,Target Center (Minneapolis),Los Angeles,Minnesota
+2027-06-25,Portland Fire,Golden State Valkyries,TBD,10:00 PM ET,,1022700144,Chase Center (San Francisco),Portland,Golden State
+2027-06-25,Las Vegas Aces,Phoenix Mercury,TBD,10:00 PM ET,,1022700145,Mortgage Matchup Center,Las Vegas,Phoenix
+2027-06-26,Los Angeles Sparks,Dallas Wings,TBD,8:00 PM ET,,1022700146,American Airlines Center,Los Angeles,Dallas
+2027-06-26,Houston Comets,Seattle Storm,TBD,9:00 PM ET,,1022700147,Climate Pledge Arena,Houston,Seattle
+2027-06-27,New York Liberty,Chicago Sky,TBD,2:00 PM ET,,1022700148,United Center,New York,Chicago
+2027-06-27,Golden State Valkyries,Las Vegas Aces,TBD,4:00 PM ET,,1022700149,Michelob ULTRA Arena,Golden State,Las Vegas
+2027-06-27,Toronto Tempo,Indiana Fever,TBD,5:00 PM ET,,1022700150,Gainbridge Fieldhouse (Indianapolis),Toronto,Indiana
+2027-06-27,Houston Comets,Portland Fire,TBD,7:00 PM ET,,1022700151,Moda Center,Houston,Portland
+2027-06-27,Washington Mystics,Atlanta Dream,TBD,7:30 PM ET,,1022700152,State Farm Arena,Washington,Atlanta
+2027-06-27,Phoenix Mercury,Minnesota Lynx,TBD,8:00 PM ET,,1022700153,Target Center (Minneapolis),Phoenix,Minnesota
+2027-07-01,Chicago Sky,Minnesota Lynx,TBD,1:00 PM ET,,1022700154,Target Center (Minneapolis),Chicago,Minnesota
+2027-07-01,Toronto Tempo,Indiana Fever,TBD,8:00 PM ET,,1022700155,Gainbridge Fieldhouse (Indianapolis),Toronto,Indiana
+2027-07-01,Los Angeles Sparks,Las Vegas Aces,TBD,10:00 PM ET,,1022700156,Michelob ULTRA Arena,Los Angeles,Las Vegas
+2027-07-02,Washington Mystics,Dallas Wings,TBD,7:30 PM ET,,1022700157,American Airlines Center,Washington,Dallas
+2027-07-02,Atlanta Dream,Minnesota Lynx,TBD,7:30 PM ET,,1022700158,Target Center (Minneapolis),Atlanta,Minnesota
+2027-07-02,New York Liberty,Seattle Storm,TBD,10:00 PM ET,,1022700159,Climate Pledge Arena,New York,Seattle
+2027-07-03,Houston Comets,Toronto Tempo,TBD,3:00 PM ET,,1022700160,Coca-Cola Coliseum,Houston,Toronto
+2027-07-03,Las Vegas Aces,Indiana Fever,TBD,8:00 PM ET,,1022700161,Gainbridge Fieldhouse (Indianapolis),Las Vegas,Indiana
+2027-07-03,Los Angeles Sparks,Portland Fire,TBD,8:30 PM ET,,1022700162,Moda Center,Los Angeles,Portland
+2027-07-04,Golden State Valkyries,Dallas Wings,TBD,1:00 PM ET,,1022700163,American Airlines Center,Golden State,Dallas
+2027-07-04,Washington Mystics,Phoenix Mercury,TBD,4:00 PM ET,,1022700164,Mortgage Matchup Center,Washington,Phoenix
+2027-07-05,New York Liberty,Portland Fire,TBD,10:00 PM ET,,1022700165,Moda Center,New York,Portland
+2027-07-06,Chicago Sky,Toronto Tempo,TBD,7:00 PM ET,,1022700166,Coca-Cola Coliseum,Chicago,Toronto
+2027-07-06,Las Vegas Aces,Atlanta Dream,TBD,8:00 PM ET,,1022700167,State Farm Arena,Las Vegas,Atlanta
+2027-07-06,Washington Mystics,Los Angeles Sparks,TBD,10:00 PM ET,,1022700168,Crypto.com Arena,Washington,Los Angeles
+2027-07-06,Minnesota Lynx,Phoenix Mercury,TBD,10:00 PM ET,,1022700169,Mortgage Matchup Center,Minnesota,Phoenix
+2027-07-07,Portland Fire,Atlanta Dream,TBD,7:00 PM ET,,1022700170,State Farm Arena,Portland,Atlanta
+2027-07-07,Indiana Fever,Houston Comets,TBD,9:00 PM ET,,1022700171,Toyota Center,Indiana,Houston
+2027-07-08,Seattle Storm,Toronto Tempo,TBD,7:00 PM ET,,1022700172,Coca-Cola Coliseum,Seattle,Toronto
+2027-07-08,Phoenix Mercury,Chicago Sky,TBD,8:00 PM ET,,1022700173,Wintrust Arena,Phoenix,Chicago
+2027-07-08,Las Vegas Aces,Washington Mystics,TBD,8:00 PM ET,,1022700174,CareFirst Arena,Las Vegas,Washington
+2027-07-08,New York Liberty,Golden State Valkyries,TBD,10:00 PM ET,,1022700175,Chase Center (San Francisco),New York,Golden State
+2027-07-09,Portland Fire,Indiana Fever,TBD,7:30 PM ET,,1022700176,Gainbridge Fieldhouse (Indianapolis),Portland,Indiana
+2027-07-09,Atlanta Dream,Houston Comets,TBD,7:30 PM ET,,1022700177,Toyota Center,Atlanta,Houston
+2027-07-09,Minnesota Lynx,Los Angeles Sparks,TBD,10:00 PM ET,,1022700178,Crypto.com Arena,Minnesota,Los Angeles
+2027-07-10,Las Vegas Aces,New York Liberty,TBD,1:00 PM ET,,1022700179,Barclays Center (Brooklyn),Las Vegas,New York
+2027-07-10,Dallas Wings,Golden State Valkyries,TBD,4:00 PM ET,,1022700180,Chase Center (San Francisco),Dallas,Golden State
+2027-07-10,Seattle Storm,Washington Mystics,TBD,7:30 PM ET,,1022700181,CareFirst Arena,Seattle,Washington
+2027-07-10,Toronto Tempo,Chicago Sky,TBD,8:00 PM ET,,1022700182,Wintrust Arena,Toronto,Chicago
+2027-07-11,Atlanta Dream,Indiana Fever,TBD,7:00 PM ET,,1022700183,Gainbridge Fieldhouse (Indianapolis),Atlanta,Indiana
+2027-07-11,Phoenix Mercury,Houston Comets,TBD,7:00 PM ET,,1022700184,Toyota Center,Phoenix,Houston
+2027-07-11,Portland Fire,Minnesota Lynx,TBD,7:00 PM ET,,1022700185,Target Center (Minneapolis),Portland,Minnesota
+2027-07-11,Los Angeles Sparks,Golden State Valkyries,TBD,9:30 PM ET,,1022700186,Chase Center (San Francisco),Los Angeles,Golden State
+2027-07-12,Seattle Storm,New York Liberty,TBD,7:30 PM ET,,1022700187,Barclays Center (Brooklyn),Seattle,New York
+2027-07-12,Portland Fire,Chicago Sky,TBD,8:00 PM ET,,1022700188,Wintrust Arena,Portland,Chicago
+2027-07-12,Dallas Wings,Las Vegas Aces,TBD,10:00 PM ET,,1022700189,Michelob ULTRA Arena,Dallas,Las Vegas
+2027-07-13,Indiana Fever,Houston Comets,TBD,8:00 PM ET,,1022700190,Toyota Center,Indiana,Houston
+2027-07-14,Seattle Storm,Chicago Sky,TBD,12:00 PM ET,,1022700191,Wintrust Arena,Seattle,Chicago
+2027-07-14,Toronto Tempo,Phoenix Mercury,TBD,3:30 PM ET,,1022700192,Mortgage Matchup Center,Toronto,Phoenix
+2027-07-14,Minnesota Lynx,Atlanta Dream,TBD,8:00 PM ET,,1022700193,State Farm Arena,Minnesota,Atlanta
+2027-07-14,Dallas Wings,Portland Fire,TBD,10:00 PM ET,,1022700194,Moda Center,Dallas,Portland
+2027-07-15,Houston Comets,Los Angeles Sparks,TBD,3:00 PM ET,,1022700195,Crypto.com Arena,Houston,Los Angeles
+2027-07-15,Indiana Fever,Washington Mystics,TBD,7:00 PM ET,,1022700196,CareFirst Arena,Indiana,Washington
+2027-07-15,Golden State Valkyries,Chicago Sky,TBD,9:00 PM ET,,1022700197,Wintrust Arena,Golden State,Chicago
+2027-07-16,Seattle Storm,Minnesota Lynx,TBD,7:30 PM ET,,1022700198,Target Center (Minneapolis),Seattle,Minnesota
+2027-07-16,Toronto Tempo,Las Vegas Aces,TBD,10:00 PM ET,,1022700199,Michelob ULTRA Arena,Toronto,Las Vegas
+2027-07-16,Atlanta Dream,Los Angeles Sparks,TBD,10:00 PM ET,,1022700200,Crypto.com Arena,Atlanta,Los Angeles
+2027-07-17,Indiana Fever,New York Liberty,TBD,3:30 PM ET,,1022700201,Barclays Center (Brooklyn),Indiana,New York
+2027-07-17,Chicago Sky,Dallas Wings,TBD,8:00 PM ET,,1022700202,American Airlines Center,Chicago,Dallas
+2027-07-17,Washington Mystics,Portland Fire,TBD,8:30 PM ET,,1022700203,Moda Center,Washington,Portland
+2027-07-17,Houston Comets,Phoenix Mercury,TBD,10:00 PM ET,,1022700204,Mortgage Matchup Center,Houston,Phoenix
+2027-07-18,Golden State Valkyries,Minnesota Lynx,TBD,1:00 PM ET,,1022700205,Target Center (Minneapolis),Golden State,Minnesota
+2027-07-18,Atlanta Dream,Las Vegas Aces,TBD,4:00 PM ET,,1022700206,Michelob ULTRA Arena,Atlanta,Las Vegas
+2027-07-18,Toronto Tempo,Dallas Wings,TBD,7:00 PM ET,,1022700207,American Airlines Center,Toronto,Dallas
+2027-07-19,Minnesota Lynx,New York Liberty,TBD,7:30 PM ET,,1022700208,Barclays Center (Brooklyn),Minnesota,New York
+2027-07-19,Houston Comets,Las Vegas Aces,TBD,10:00 PM ET,,1022700209,Michelob ULTRA Arena,Houston,Las Vegas
+2027-07-19,Chicago Sky,Phoenix Mercury,TBD,10:00 PM ET,,1022700210,Mortgage Matchup Center,Chicago,Phoenix
+2027-07-19,Washington Mystics,Seattle Storm,TBD,10:00 PM ET,,1022700211,Climate Pledge Arena,Washington,Seattle
+2027-07-20,Dallas Wings,Los Angeles Sparks,TBD,10:00 PM ET,,1022700212,Crypto.com Arena,Dallas,Los Angeles
+2027-07-21,Washington Mystics,Houston Comets,TBD,1:00 PM ET,,1022700213,Toyota Center,Washington,Houston
+2027-07-21,Golden State Valkyries,Toronto Tempo,TBD,8:00 PM ET,,1022700214,Scotiabank Arena,Golden State,Toronto
+2027-07-21,Chicago Sky,Las Vegas Aces,TBD,10:00 PM ET,,1022700215,Michelob ULTRA Arena,Chicago,Las Vegas
+2027-07-21,Atlanta Dream,Phoenix Mercury,TBD,10:00 PM ET,,1022700216,Mortgage Matchup Center,Atlanta,Phoenix
+2027-07-22,Indiana Fever,New York Liberty,TBD,8:00 PM ET,,1022700217,Barclays Center (Brooklyn),Indiana,New York
+2027-07-22,Dallas Wings,Portland Fire,TBD,10:00 PM ET,,1022700218,Moda Center,Dallas,Portland
+2027-07-23,Minnesota Lynx,Toronto Tempo,TBD,7:30 PM ET,,1022700219,Bell Centre (Montreal),Minnesota,Toronto
+2027-07-23,Chicago Sky,Los Angeles Sparks,TBD,10:00 PM ET,,1022700220,Crypto.com Arena,Chicago,Los Angeles
+2027-07-24,Golden State Valkyries,Indiana Fever,TBD,1:00 PM ET,,1022700221,Gainbridge Fieldhouse (Indianapolis),Golden State,Indiana
+2027-07-24,Portland Fire,Washington Mystics,TBD,7:30 PM ET,,1022700222,CareFirst Arena,Portland,Washington
+2027-07-24,Atlanta Dream,Dallas Wings,TBD,8:00 PM ET,,1022700223,American Airlines Center,Atlanta,Dallas
+2027-07-25,New York Liberty,Toronto Tempo,TBD,3:00 PM ET,,1022700224,Bell Centre (Montreal),New York,Toronto
+2027-07-25,Houston Comets,Chicago Sky,TBD,6:00 PM ET,,1022700225,Wintrust Arena,Houston,Chicago
+2027-07-25,Phoenix Mercury,Seattle Storm,TBD,6:00 PM ET,,1022700226,Climate Pledge Arena,Phoenix,Seattle
+2027-07-25,Minnesota Lynx,Indiana Fever,TBD,7:00 PM ET,,1022700227,Gainbridge Fieldhouse (Indianapolis),Minnesota,Indiana
+2027-07-25,Las Vegas Aces,Los Angeles Sparks,TBD,8:00 PM ET,,1022700228,Crypto.com Arena,Las Vegas,Los Angeles
+2027-07-26,Portland Fire,New York Liberty,TBD,7:00 PM ET,,1022700229,Barclays Center (Brooklyn),Portland,New York
+2027-07-26,Golden State Valkyries,Washington Mystics,TBD,7:30 PM ET,,1022700230,CareFirst Arena,Golden State,Washington
+2027-07-27,Los Angeles Sparks,Seattle Storm,TBD,3:00 PM ET,,1022700231,Climate Pledge Arena,Los Angeles,Seattle
+2027-07-27,Houston Comets,Toronto Tempo,TBD,7:00 PM ET,,1022700232,Coca-Cola Coliseum,Houston,Toronto
+2027-07-27,Dallas Wings,Minnesota Lynx,TBD,8:00 PM ET,,1022700233,Target Center (Minneapolis),Dallas,Minnesota
+2027-07-27,Portland Fire,Indiana Fever,TBD,8:00 PM ET,,1022700234,Gainbridge Fieldhouse (Indianapolis),Portland,Indiana
+2027-07-27,Las Vegas Aces,Phoenix Mercury,TBD,10:00 PM ET,,1022700235,Mortgage Matchup Center,Las Vegas,Phoenix
+2027-08-03,Seattle Storm,Washington Mystics,TBD,7:30 PM ET,,1022700236,CareFirst Arena,Seattle,Washington
+2027-08-03,Golden State Valkyries,Houston Comets,TBD,8:00 PM ET,,1022700237,Toyota Center,Golden State,Houston
+2027-08-03,Las Vegas Aces,Los Angeles Sparks,TBD,10:00 PM ET,,1022700238,Crypto.com Arena,Las Vegas,Los Angeles
+2027-08-03,Indiana Fever,Phoenix Mercury,TBD,10:00 PM ET,,1022700239,Mortgage Matchup Center,Indiana,Phoenix
+2027-08-04,Minnesota Lynx,Dallas Wings,TBD,8:00 PM ET,,1022700240,American Airlines Center,Minnesota,Dallas
+2027-08-04,Chicago Sky,Portland Fire,TBD,10:00 PM ET,,1022700241,Moda Center,Chicago,Portland
+2027-08-05,Seattle Storm,Toronto Tempo,TBD,7:00 PM ET,,1022700242,Coca-Cola Coliseum,Seattle,Toronto
+2027-08-05,Houston Comets,Atlanta Dream,TBD,7:30 PM ET,,1022700243,State Farm Arena,Houston,Atlanta
+2027-08-05,Phoenix Mercury,New York Liberty,TBD,8:00 PM ET,,1022700244,Barclays Center (Brooklyn),Phoenix,New York
+2027-08-05,Indiana Fever,Las Vegas Aces,TBD,10:00 PM ET,,1022700245,Michelob ULTRA Arena,Indiana,Las Vegas
+2027-08-05,Washington Mystics,Los Angeles Sparks,TBD,10:00 PM ET,,1022700246,Crypto.com Arena,Washington,Los Angeles
+2027-08-06,Phoenix Mercury,Toronto Tempo,TBD,7:30 PM ET,,1022700247,Coca-Cola Coliseum,Phoenix,Toronto
+2027-08-06,Minnesota Lynx,Houston Comets,TBD,7:30 PM ET,,1022700248,Toyota Center,Minnesota,Houston
+2027-08-06,Chicago Sky,Golden State Valkyries,TBD,10:00 PM ET,,1022700249,Chase Center (San Francisco),Chicago,Golden State
+2027-08-07,Los Angeles Sparks,New York Liberty,TBD,1:00 PM ET,,1022700250,Barclays Center (Brooklyn),Los Angeles,New York
+2027-08-07,Indiana Fever,Dallas Wings,TBD,3:30 PM ET,,1022700251,American Airlines Center,Indiana,Dallas
+2027-08-07,Las Vegas Aces,Golden State Valkyries,TBD,8:00 PM ET,,1022700252,Chase Center (San Francisco),Las Vegas,Golden State
+2027-08-07,Portland Fire,Seattle Storm,TBD,9:00 PM ET,,1022700253,Climate Pledge Arena,Portland,Seattle
+2027-08-08,Minnesota Lynx,Chicago Sky,TBD,6:00 PM ET,,1022700254,Wintrust Arena,Minnesota,Chicago
+2027-08-08,Washington Mystics,Las Vegas Aces,TBD,7:00 PM ET,,1022700255,Michelob ULTRA Arena,Washington,Las Vegas
+2027-08-08,Phoenix Mercury,Atlanta Dream,TBD,7:30 PM ET,,1022700256,State Farm Arena,Phoenix,Atlanta
+2027-08-09,Los Angeles Sparks,Toronto Tempo,TBD,7:00 PM ET,,1022700257,Coca-Cola Coliseum,Los Angeles,Toronto
+2027-08-09,Chicago Sky,Indiana Fever,TBD,7:30 PM ET,,1022700258,Gainbridge Fieldhouse (Indianapolis),Chicago,Indiana
+2027-08-09,Golden State Valkyries,Seattle Storm,TBD,10:00 PM ET,,1022700259,Climate Pledge Arena,Golden State,Seattle
+2027-08-10,Phoenix Mercury,Washington Mystics,TBD,7:30 PM ET,,1022700260,CareFirst Arena,Phoenix,Washington
+2027-08-10,New York Liberty,Minnesota Lynx,TBD,8:00 PM ET,,1022700261,Target Center (Minneapolis),New York,Minnesota
+2027-08-10,Houston Comets,Portland Fire,TBD,10:00 PM ET,,1022700262,Moda Center,Houston,Portland
+2027-08-11,Indiana Fever,Toronto Tempo,TBD,7:00 PM ET,,1022700263,Scotiabank Arena,Indiana,Toronto
+2027-08-11,Dallas Wings,Washington Mystics,TBD,7:30 PM ET,,1022700264,CareFirst Arena,Dallas,Washington
+2027-08-11,Los Angeles Sparks,Chicago Sky,TBD,9:00 PM ET,,1022700265,Wintrust Arena,Los Angeles,Chicago
+2027-08-12,Minnesota Lynx,Atlanta Dream,TBD,8:00 PM ET,,1022700266,State Farm Arena,Minnesota,Atlanta
+2027-08-12,Houston Comets,Golden State Valkyries,TBD,10:00 PM ET,,1022700267,Chase Center (San Francisco),Houston,Golden State
+2027-08-12,Las Vegas Aces,Seattle Storm,TBD,10:00 PM ET,,1022700268,Climate Pledge Arena,Las Vegas,Seattle
+2027-08-13,Dallas Wings,New York Liberty,TBD,7:30 PM ET,,1022700269,Barclays Center (Brooklyn),Dallas,New York
+2027-08-13,Indiana Fever,Chicago Sky,TBD,7:30 PM ET,,1022700270,United Center,Indiana,Chicago
+2027-08-13,Toronto Tempo,Portland Fire,TBD,10:00 PM ET,,1022700271,Moda Center,Toronto,Portland
+2027-08-14,Atlanta Dream,Minnesota Lynx,TBD,2:00 PM ET,,1022700272,Target Center (Minneapolis),Atlanta,Minnesota
+2027-08-14,Golden State Valkyries,Phoenix Mercury,TBD,8:00 PM ET,,1022700273,Mortgage Matchup Center,Golden State,Phoenix
+2027-08-15,Dallas Wings,Indiana Fever,TBD,12:30 PM ET,,1022700274,Gainbridge Fieldhouse (Indianapolis),Dallas,Indiana
+2027-08-15,Las Vegas Aces,New York Liberty,TBD,3:00 PM ET,,1022700275,Barclays Center (Brooklyn),Las Vegas,New York
+2027-08-15,Los Angeles Sparks,Seattle Storm,TBD,6:00 PM ET,,1022700276,Climate Pledge Arena,Los Angeles,Seattle
+2027-08-15,Houston Comets,Minnesota Lynx,TBD,7:00 PM ET,,1022700277,Target Center (Minneapolis),Houston,Minnesota
+2027-08-16,Washington Mystics,Atlanta Dream,TBD,7:30 PM ET,,1022700278,State Farm Arena,Washington,Atlanta
+2027-08-16,Toronto Tempo,Seattle Storm,TBD,10:00 PM ET,,1022700279,Climate Pledge Arena,Toronto,Seattle
+2027-08-17,Minnesota Lynx,New York Liberty,TBD,8:00 PM ET,,1022700280,Barclays Center (Brooklyn),Minnesota,New York
+2027-08-17,Phoenix Mercury,Los Angeles Sparks,TBD,10:00 PM ET,,1022700281,Crypto.com Arena,Phoenix,Los Angeles
+2027-08-18,Las Vegas Aces,Washington Mystics,TBD,8:00 PM ET,,1022700282,CareFirst Arena,Las Vegas,Washington
+2027-08-18,Toronto Tempo,Golden State Valkyries,TBD,10:00 PM ET,,1022700283,Chase Center (San Francisco),Toronto,Golden State
+2027-08-19,Atlanta Dream,Indiana Fever,TBD,7:00 PM ET,,1022700284,Gainbridge Fieldhouse (Indianapolis),Atlanta,Indiana
+2027-08-19,New York Liberty,Chicago Sky,TBD,8:00 PM ET,,1022700285,Wintrust Arena,New York,Chicago
+2027-08-19,Dallas Wings,Houston Comets,TBD,9:00 PM ET,,1022700286,Toyota Center,Dallas,Houston
+2027-08-19,Toronto Tempo,Los Angeles Sparks,TBD,10:00 PM ET,,1022700287,Crypto.com Arena,Toronto,Los Angeles
+2027-08-19,Seattle Storm,Portland Fire,TBD,10:00 PM ET,,1022700288,Moda Center,Seattle,Portland
+2027-08-20,Las Vegas Aces,Indiana Fever,TBD,7:30 PM ET,,1022700289,Gainbridge Fieldhouse (Indianapolis),Las Vegas,Indiana
+2027-08-20,Washington Mystics,Dallas Wings,TBD,7:30 PM ET,,1022700290,American Airlines Center,Washington,Dallas
+2027-08-20,Golden State Valkyries,Los Angeles Sparks,TBD,10:00 PM ET,,1022700291,Crypto.com Arena,Golden State,Los Angeles
+2027-08-21,New York Liberty,Atlanta Dream,TBD,2:00 PM ET,,1022700292,State Farm Arena,New York,Atlanta
+2027-08-21,Phoenix Mercury,Chicago Sky,TBD,3:00 PM ET,,1022700293,Wintrust Arena,Phoenix,Chicago
+2027-08-21,Portland Fire,Houston Comets,TBD,8:00 PM ET,,1022700294,Toyota Center,Portland,Houston
+2027-08-21,Minnesota Lynx,Toronto Tempo,TBD,9:00 PM ET,,1022700295,Rogers Place (Edmonton),Minnesota,Toronto
+2027-08-22,Golden State Valkyries,Indiana Fever,TBD,4:00 PM ET,,1022700296,Gainbridge Fieldhouse (Indianapolis),Golden State,Indiana
+2027-08-23,Portland Fire,New York Liberty,TBD,7:00 PM ET,,1022700297,Barclays Center (Brooklyn),Portland,New York
+2027-08-23,Las Vegas Aces,Toronto Tempo,TBD,7:00 PM ET,,1022700298,Scotiabank Arena,Las Vegas,Toronto
+2027-08-23,Seattle Storm,Atlanta Dream,TBD,7:30 PM ET,,1022700299,State Farm Arena,Seattle,Atlanta
+2027-08-23,Washington Mystics,Minnesota Lynx,TBD,8:00 PM ET,,1022700300,Target Center (Minneapolis),Washington,Minnesota
+2027-08-23,Phoenix Mercury,Dallas Wings,TBD,9:00 PM ET,,1022700301,American Airlines Center,Phoenix,Dallas
+2027-08-23,Houston Comets,Los Angeles Sparks,TBD,10:00 PM ET,,1022700302,Crypto.com Arena,Houston,Los Angeles
+2027-08-24,Seattle Storm,Indiana Fever,TBD,7:00 PM ET,,1022700303,Gainbridge Fieldhouse (Indianapolis),Seattle,Indiana
+2027-08-24,Golden State Valkyries,Chicago Sky,TBD,8:00 PM ET,,1022700304,Wintrust Arena,Golden State,Chicago
+2027-08-25,Portland Fire,Toronto Tempo,TBD,7:00 PM ET,,1022700305,Scotiabank Arena,Portland,Toronto
+2027-08-25,New York Liberty,Atlanta Dream,TBD,8:00 PM ET,,1022700306,State Farm Arena,New York,Atlanta
+2027-08-25,Houston Comets,Las Vegas Aces,TBD,10:00 PM ET,,1022700307,T-Mobile Arena,Houston,Las Vegas
+2027-08-26,Seattle Storm,Chicago Sky,TBD,8:00 PM ET,,1022700308,Wintrust Arena,Seattle,Chicago
+2027-08-26,Indiana Fever,Minnesota Lynx,TBD,8:00 PM ET,,1022700309,Target Center (Minneapolis),Indiana,Minnesota
+2027-08-26,Los Angeles Sparks,Phoenix Mercury,TBD,10:00 PM ET,,1022700310,Mortgage Matchup Center,Los Angeles,Phoenix
+2027-08-27,Dallas Wings,Washington Mystics,TBD,7:30 PM ET,,1022700311,CareFirst Arena,Dallas,Washington
+2027-08-27,New York Liberty,Houston Comets,TBD,7:30 PM ET,,1022700312,Toyota Center,New York,Houston
+2027-08-27,Toronto Tempo,Minnesota Lynx,TBD,8:00 PM ET,,1022700313,Target Center (Minneapolis),Toronto,Minnesota
+2027-08-27,Atlanta Dream,Golden State Valkyries,TBD,10:00 PM ET,,1022700314,Chase Center (San Francisco),Atlanta,Golden State
+2027-08-28,Portland Fire,Chicago Sky,TBD,3:00 PM ET,,1022700315,Wintrust Arena,Portland,Chicago
+2027-08-28,Atlanta Dream,Seattle Storm,TBD,9:00 PM ET,,1022700316,Climate Pledge Arena,Atlanta,Seattle
+2027-08-29,Dallas Wings,Toronto Tempo,TBD,3:00 PM ET,,1022700317,Scotiabank Arena,Dallas,Toronto
+2027-08-29,Minnesota Lynx,Washington Mystics,TBD,3:00 PM ET,,1022700318,CareFirst Arena,Minnesota,Washington
+2027-08-29,New York Liberty,Phoenix Mercury,TBD,5:00 PM ET,,1022700319,Mortgage Matchup Center,New York,Phoenix
+2027-08-29,Los Angeles Sparks,Golden State Valkyries,TBD,8:30 PM ET,,1022700320,Chase Center (San Francisco),Los Angeles,Golden State
+2027-08-30,Washington Mystics,Indiana Fever,TBD,7:30 PM ET,,1022700321,Gainbridge Fieldhouse (Indianapolis),Washington,Indiana
+2027-08-30,Atlanta Dream,Portland Fire,TBD,10:00 PM ET,,1022700322,Moda Center,Atlanta,Portland
+2027-08-30,Chicago Sky,Seattle Storm,TBD,10:00 PM ET,,1022700323,Climate Pledge Arena,Chicago,Seattle
+2027-08-31,Phoenix Mercury,Houston Comets,TBD,8:00 PM ET,,1022700324,Toyota Center,Phoenix,Houston
+2027-08-31,Las Vegas Aces,Minnesota Lynx,TBD,8:00 PM ET,,1022700325,Target Center (Minneapolis),Las Vegas,Minnesota
+2027-08-31,New York Liberty,Los Angeles Sparks,TBD,10:00 PM ET,,1022700326,Crypto.com Arena,New York,Los Angeles
+2027-09-01,Golden State Valkyries,Atlanta Dream,TBD,7:00 PM ET,,1022700327,State Farm Arena,Golden State,Atlanta
+2027-09-01,Indiana Fever,Dallas Wings,TBD,9:00 PM ET,,1022700328,American Airlines Center,Indiana,Dallas
+2027-09-01,Chicago Sky,Portland Fire,TBD,10:00 PM ET,,1022700329,Moda Center,Chicago,Portland
+2027-09-02,Toronto Tempo,New York Liberty,TBD,7:00 PM ET,,1022700330,Barclays Center (Brooklyn),Toronto,New York
+2027-09-02,Las Vegas Aces,Houston Comets,TBD,9:00 PM ET,,1022700331,Toyota Center,Las Vegas,Houston
+2027-09-03,Dallas Wings,Atlanta Dream,TBD,7:30 PM ET,,1022700332,State Farm Arena,Dallas,Atlanta
+2027-09-03,Golden State Valkyries,Minnesota Lynx,TBD,7:30 PM ET,,1022700333,Target Center (Minneapolis),Golden State,Minnesota
+2027-09-03,Washington Mystics,Houston Comets,TBD,8:00 PM ET,,1022700334,Toyota Center,Washington,Houston
+2027-09-03,Indiana Fever,Phoenix Mercury,TBD,10:00 PM ET,,1022700335,Mortgage Matchup Center,Indiana,Phoenix
+2027-09-03,Seattle Storm,Portland Fire,TBD,10:00 PM ET,,1022700336,Moda Center,Seattle,Portland
+2027-09-04,Las Vegas Aces,Chicago Sky,TBD,8:00 PM ET,,1022700337,Wintrust Arena,Las Vegas,Chicago
+2027-09-05,Dallas Wings,Houston Comets,TBD,3:30 PM ET,,1022700338,Toyota Center,Dallas,Houston
+2027-09-05,Portland Fire,Minnesota Lynx,TBD,7:00 PM ET,,1022700339,Target Center (Minneapolis),Portland,Minnesota
+2027-09-05,Indiana Fever,Los Angeles Sparks,TBD,8:00 PM ET,,1022700340,Crypto.com Arena,Indiana,Los Angeles
+2027-09-05,Phoenix Mercury,Golden State Valkyries,TBD,8:30 PM ET,,1022700341,Chase Center (San Francisco),Phoenix,Golden State
+2027-09-06,Chicago Sky,Atlanta Dream,TBD,7:30 PM ET,,1022700342,State Farm Arena,Chicago,Atlanta
+2027-09-06,New York Liberty,Golden State Valkyries,TBD,10:00 PM ET,,1022700343,Chase Center (San Francisco),New York,Golden State
+2027-09-06,Seattle Storm,Las Vegas Aces,TBD,10:00 PM ET,,1022700344,Michelob ULTRA Arena,Seattle,Las Vegas
+2027-09-07,Portland Fire,Dallas Wings,TBD,8:00 PM ET,,1022700345,American Airlines Center,Portland,Dallas
+2027-09-07,Minnesota Lynx,Los Angeles Sparks,TBD,10:00 PM ET,,1022700346,Crypto.com Arena,Minnesota,Los Angeles
+2027-09-08,Toronto Tempo,Washington Mystics,TBD,7:30 PM ET,,1022700347,CareFirst Arena,Toronto,Washington
+2027-09-08,Chicago Sky,Houston Comets,TBD,8:00 PM ET,,1022700348,Toyota Center,Chicago,Houston
+2027-09-08,Phoenix Mercury,Golden State Valkyries,TBD,10:00 PM ET,,1022700349,Chase Center (San Francisco),Phoenix,Golden State
+2027-09-08,Indiana Fever,Las Vegas Aces,TBD,10:00 PM ET,,1022700350,T-Mobile Arena,Indiana,Las Vegas
+2027-09-09,Los Angeles Sparks,Atlanta Dream,TBD,8:00 PM ET,,1022700351,State Farm Arena,Los Angeles,Atlanta
+2027-09-09,New York Liberty,Seattle Storm,TBD,10:00 PM ET,,1022700352,Climate Pledge Arena,New York,Seattle
+2027-09-10,Houston Comets,Indiana Fever,TBD,7:30 PM ET,,1022700353,Gainbridge Fieldhouse (Indianapolis),Houston,Indiana
+2027-09-10,Atlanta Dream,Chicago Sky,TBD,7:30 PM ET,,1022700354,Wintrust Arena,Atlanta,Chicago
+2027-09-10,Toronto Tempo,Dallas Wings,TBD,7:30 PM ET,,1022700355,American Airlines Center,Toronto,Dallas
+2027-09-10,Minnesota Lynx,Phoenix Mercury,TBD,10:00 PM ET,,1022700356,Mortgage Matchup Center,Minnesota,Phoenix
+2027-09-10,Las Vegas Aces,Portland Fire,TBD,10:00 PM ET,,1022700357,Moda Center,Las Vegas,Portland
+2027-09-11,Washington Mystics,New York Liberty,TBD,1:00 PM ET,,1022700358,Barclays Center (Brooklyn),Washington,New York
+2027-09-11,Golden State Valkyries,Seattle Storm,TBD,9:00 PM ET,,1022700359,Climate Pledge Arena,Golden State,Seattle
+2027-09-12,Los Angeles Sparks,Indiana Fever,TBD,5:00 PM ET,,1022700360,Gainbridge Fieldhouse (Indianapolis),Los Angeles,Indiana
+2027-09-12,Houston Comets,New York Liberty,TBD,5:00 PM ET,,1022700361,Barclays Center (Brooklyn),Houston,New York
+2027-09-12,Dallas Wings,Chicago Sky,TBD,6:00 PM ET,,1022700362,Wintrust Arena,Dallas,Chicago
+2027-09-12,Toronto Tempo,Atlanta Dream,TBD,7:30 PM ET,,1022700363,State Farm Arena,Toronto,Atlanta
+2027-09-13,Minnesota Lynx,Portland Fire,TBD,10:00 PM ET,,1022700364,Moda Center,Minnesota,Portland
+2027-09-14,Chicago Sky,Washington Mystics,TBD,7:30 PM ET,,1022700365,CareFirst Arena,Chicago,Washington
+2027-09-14,Seattle Storm,Houston Comets,TBD,8:00 PM ET,,1022700366,Toyota Center,Seattle,Houston
+2027-09-14,Dallas Wings,New York Liberty,TBD,8:00 PM ET,,1022700367,Barclays Center (Brooklyn),Dallas,New York
+2027-09-14,Los Angeles Sparks,Phoenix Mercury,TBD,10:00 PM ET,,1022700368,Mortgage Matchup Center,Los Angeles,Phoenix
+2027-09-15,Atlanta Dream,Toronto Tempo,TBD,8:00 PM ET,,1022700369,Coca-Cola Coliseum,Atlanta,Toronto
+2027-09-15,Golden State Valkyries,Las Vegas Aces,TBD,10:00 PM ET,,1022700370,Michelob ULTRA Arena,Golden State,Las Vegas
+2027-09-16,Seattle Storm,Dallas Wings,TBD,8:00 PM ET,,1022700371,American Airlines Center,Seattle,Dallas
+2027-09-16,Houston Comets,Minnesota Lynx,TBD,8:00 PM ET,,1022700372,Target Center (Minneapolis),Houston,Minnesota
+2027-09-16,Chicago Sky,New York Liberty,TBD,8:00 PM ET,,1022700373,Barclays Center (Brooklyn),Chicago,New York
+2027-09-16,Indiana Fever,Washington Mystics,TBD,8:00 PM ET,,1022700374,CareFirst Arena,Indiana,Washington
+2027-09-16,Portland Fire,Los Angeles Sparks,TBD,10:00 PM ET,,1022700375,Crypto.com Arena,Portland,Los Angeles

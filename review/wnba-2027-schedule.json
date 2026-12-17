@@ -1,0 +1,109 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "WNBA teams have 44 back-to-backs in 2027, up from 25 in 2026, but the Fever and Liberty have fewer",
+  "meta_description": "The 2027 WNBA schedule has 44 back-to-backs, up from 25 in 2026. Back-to-backs, road trips and home stands for all 15 teams, plus key dates.",
+  "url_path": "/wnba/schedule/",
+  "files": [
+    "wnba/schedule/index.html",
+    "wnba/schedule/data/schedule_2027.csv",
+    "wnba/schedule/data/b2b_2026_vs_2027_by_team.csv",
+    "wnba/schedule/data/season_lengths.csv",
+    "wnba/schedule/data/data-dictionary.txt"
+  ],
+  "hero_image": "/images/wnba/schedule/og-1200.jpg",
+  "hero_image_alt": "Indiana Fever and New York Liberty logos beside \"44 back-to-backs in 2027, up from 25 in 2026\"",
+  "hero_image_credit": "Full Court Buckets graphic. Team logos on team-color backgrounds, no league photos. Used as the share image only; the data-page rule keeps images from sitting above the first table.",
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 10,
+        "max": 10,
+        "reason": "All 375 games in the 2027 file match the official WNBA schedule feed on date, teams and ET start time. The 2026 total of 25 and the team counts match the official 2026 schedule by ET date, and 2022-2026 season totals match Basketball-Reference. Wings 2026 is 1 (home games July 19 and 20, both played). The built tables were re-checked against the CSVs: totals 25, 44, +19, 21 road-game back-to-backs, 20 and 51 three-in-four."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "Team-by-team back-to-back counts for 2026 vs 2027, which the league release does not break out, plus the home-home, road-road and split split, shortest gap between starts (22 hours) against the CBA 20-hour wording, longest road trips and home stands, three-in-four counts, a 2022-2027 season series, and a team picker for all 375 games with CC0 CSV downloads."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Own recount of two seasons of schedules, four tables, an original chart, a schedule browser, three CSVs and a data dictionary."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is rest: the league adds games but the Fever and Liberty get fewer back-to-backs, and most new back-to-backs are at home."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 8,
+        "max": 10,
+        "reason": "Byline linked to Ryan Moalemi's author page, with methods and checks stated."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "One-line key-fact intro, then the back-to-back table and chart right under it. Notes, methods, sources and disclosure at the bottom. Sticky left table of contents on desktop, jump menu on mobile. Tables fit the desktop column and stack into cards on phones."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Data-through date, methods, definitions, the Wings 2026 note, sources, CC0 license, corrections email and How this story was made."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case headline, plain sentences, no em dashes, in-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A fan can see every team's back-to-backs, travel stretches, key dates and full schedule, and download the data."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Specific dates, opponents and arenas, plain wording, no stock AI phrases or tidy summary ending."
+      }
+    ],
+    "info_gain": "Back-to-backs by team, 2026 vs 2027: 44 total, up from 25, and only the Fever and Liberty have fewer (3 to 2 each). Home-home back-to-backs rise from 8 to 23. Shortest gap between starts is 22 hours. Season series 2022-2027: 12, 9, 25, 30, 25, 44.",
+    "ai_flags": []
+  },
+  "unique": [
+    "Back-to-backs for all 15 teams, 2026 vs 2027, with the two teams that have fewer in bold",
+    "Home-home back-to-backs 8 to 23, road-road 13 to 13, split 4 to 8",
+    "Shortest gap between scheduled starts on a 2027 back-to-back is 22 hours (Valkyries Aug. 6-7, Comets June 26-27), against the CBA's 20-hour effort",
+    "Longest road trips (Liberty and Valkyries, six games), longest home stand (Tempo, eight games), three games in four days 20 to 51",
+    "Team picker showing all 50 games for any team with back-to-backs marked, plus CC0 CSV downloads"
+  ],
+  "unverified": [
+    "Dates and start times could still change before the season; the page says so under key dates",
+    "Commissioner's Cup game flags in the schedule browser come from the source CSV"
+  ],
+  "opening_check": {
+    "hook": "pass",
+    "hook_test": "pass",
+    "photo_match": "pass",
+    "unseen_refs": "pass",
+    "lead_candidates": [
+      "44 back-to-backs in 2027, up from 25 in 2026, with only the Fever and Liberty having fewer",
+      "Chicago Sky go from no back-to-backs in 2026 to 3 in 2027",
+      "Home-home back-to-backs rise from 8 to 23"
+    ],
+    "chosen": "44 back-to-backs in 2027, up from 25 in 2026, and only the Fever and Liberty have fewer than last year"
+  }
+}
