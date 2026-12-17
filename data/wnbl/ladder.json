@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:45:27+11:00",
+  "updated": "2026-12-17T18:33:11+11:00",
   "source": "https://prod.rosetta.nbl.com.au/get/wnbl/season/current",
   "season": "WNBL27",
   "teams": [
@@ -14,21 +14,21 @@
     },
     {
       "rank": 2,
+      "name": "Sydney Flames",
+      "wins": 8,
+      "losses": 4,
+      "point_diff": 66,
+      "slug": "sydney-flames",
+      "href": "/wnbl/#sydney-flames"
+    },
+    {
+      "rank": 3,
       "name": "Perth Lynx",
       "wins": 7,
       "losses": 4,
       "point_diff": 45,
       "slug": "perth-lynx",
       "href": "/wnbl/#perth-lynx"
-    },
-    {
-      "rank": 3,
-      "name": "Sydney Flames",
-      "wins": 7,
-      "losses": 4,
-      "point_diff": 43,
-      "slug": "sydney-flames",
-      "href": "/wnbl/#sydney-flames"
     },
     {
       "rank": 4,
@@ -70,8 +70,8 @@
       "rank": 8,
       "name": "UC Capitals",
       "wins": 4,
-      "losses": 8,
-      "point_diff": -105,
+      "losses": 9,
+      "point_diff": -128,
       "slug": "uc-capitals",
       "href": "/wnbl/#uc-capitals"
     },
