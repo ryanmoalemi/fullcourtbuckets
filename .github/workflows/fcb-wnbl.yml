@@ -57,7 +57,7 @@ jobs:
         run: |
           git config user.name 'Full Court Buckets updater'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- data/wnbl wnbl images/wnbl images/search-thumbs search-index.json pages-sitemap.xml sitemap/index.html
+          git add -- data/wnbl wnbl images/wnbl images/search-thumbs search-index.json pages-sitemap.xml sitemap/index.html index.html
           git add -- content/articles/wnba-players-in-wnbl-weekly-stats news/wnba-players-in-wnbl-weekly-stats/data
           git add -- wnba/georgia-amoore/index.html wnba/gianna-kneepkens/index.html wnba/madina-okot/index.html wnba/maddy-westbeld/index.html wnba/isobel-borlase/index.html wnba/jade-melbourne/index.html wnba/miela-sowah/index.html wnba/stephanie-talbot/index.html wnba/anneli-maley/index.html wnba/shay-ciezki/index.html wnba/teonni-key/index.html wnba/nyadiew-puoch/index.html wnba/kate-martin/index.html wnba/han-xu/index.html wnba/alex-wilson/index.html
           git add -u -- '*.html'

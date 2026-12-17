@@ -1,0 +1,13 @@
+2027 WNBA schedule by team, built by Full Court Buckets from the official WNBA 2027 schedule (released Dec. 14, 2026; pulled Dec. 16, 2026).
+Free to use and republish (CC0 1.0): https://creativecommons.org/publicdomain/zero/1.0/
+
+wnba-2027-schedule-games.csv: all 375 regular-season games.
+  game_id, local_date (date at the arena), local_tip (24-hour local time), tip_et (Eastern time), home, away, arena, city, commissioners_cup (yes for the 49 Cup games).
+
+wnba-2027-schedule-by-team.csv: one row per team.
+  sat_sun_home / fri_sun_home: home games on those days, by local date at the arena.
+  back_to_backs: pairs of games on consecutive days in 2027. b2b_2026: same count from the official 2026 schedule (blank for Houston, new in 2027). b2b_detail lists each pair, H = home, A = away.
+  longest_homestand / longest_road: most games in a row at home or away, whatever the days between them, with first and last dates.
+  most_days_between_games: longest run of days without a game.
+  straight_line_miles: great-circle miles arena to arena in game order, starting and ending at the main home arena, assuming no trip home between games. Arena coordinates are approximate (to about 0.1 mile). miles_2026: same method on the 2026 schedule. Not flight miles.
+  home_games_outside_main_arena: home games at a second arena (Toronto, Chicago and Las Vegas).

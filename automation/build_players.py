@@ -3007,12 +3007,34 @@ def _jsonld_day(text: str) -> str:
     return match.group(1) if match else ''
 
 
+_UPDATED_LABEL_RE = re.compile(r'Updated ([A-Z][a-z]+)\.?\s+(\d{1,2}),\s+(\d{4})')
+_UPDATED_MONTHS = {
+    'Jan': 1, 'Feb': 2, 'Mar': 3, 'Apr': 4, 'May': 5, 'Jun': 6,
+    'Jul': 7, 'Aug': 8, 'Sep': 9, 'Oct': 10, 'Nov': 11, 'Dec': 12,
+}
+
+
+def _latest_updated_label(text: str) -> str:
+    """Newest 'Updated Mon. D, YYYY' on a page, as YYYY-MM-DD."""
+    days = []
+    for month_name, day, year in _UPDATED_LABEL_RE.findall(text or ''):
+        month = _UPDATED_MONTHS.get(month_name[:3])
+        if not month:
+            continue
+        try:
+            days.append(dt.date(int(year), month, int(day)))
+        except ValueError:
+            continue
+    return max(days).isoformat() if days else ''
+
+
 def discover_indexable_pages(root: Path, files: dict, known: set, fallback: str) -> list:
     """Indexable pages whose canonical is themselves and that the static list has not named yet."""
     found = []
     for path in sorted(root.rglob('index.html')):
         relative = path.relative_to(root).as_posix()
-        if set(Path(relative).parts) & _SITEMAP_SKIP_DIRS:
+        # Skip the repo data/ tree, not a page that lives at /wnba/data/.
+        if Path(relative).parts[:1] and Path(relative).parts[0] in _SITEMAP_SKIP_DIRS:
             continue
         if not relative.endswith('/index.html') and relative != 'index.html':
             continue
@@ -3022,7 +3044,12 @@ def discover_indexable_pages(root: Path, files: dict, known: set, fallback: str)
         text = _stored_html(root, files, relative)
         if not page_indexable(text) or not self_canonical(text, loc):
             continue
-        found.append((loc, _jsonld_day(text) or fallback))
+        day = _jsonld_day(text)
+        if loc == '/wnba/data/':
+            # The hub has no dateModified. Its real last change is the newest
+            # "Updated" date printed on the cards.
+            day = day or _latest_updated_label(text)
+        found.append((loc, day or fallback))
     return found
 
 
@@ -3067,6 +3094,36 @@ def _sitemap_index() -> str:
     return '\n'.join(lines) + '\n'
 
 
+INTERNATIONAL_PREFIXES = ('/overseas/', '/national-teams/')
+
+
+def international_section_html(paths) -> str:
+    """The International block of the HTML site map, from the same XML sitemap paths.
+
+    fcb-intl.yml writes this block through intl_sync.ensure_html. The data refresh rebuilds
+    sitemap/index.html from scratch, so it has to write the block too; otherwise every refresh
+    dropped it and left the 25 links under "Also listed" (2026-12-14, commit d8e2be6e5).
+    Overseas pages come first, then national teams, each hub before its children.
+    """
+    wanted = sorted(
+        {path for path in paths if path.startswith(INTERNATIONAL_PREFIXES)},
+        key=lambda path: (
+            0 if path.startswith('/overseas/') else 1,
+            path.count('/') > 2,
+            path,
+        ),
+    )
+    if not wanted:
+        return ''
+    items = ''.join(
+        f'<li><a href="{esc(path)}">{esc(path.strip("/").replace("/", " / "))}</a></li>' for path in wanted
+    )
+    return (
+        '<section class="section" id="sitemap-international"><h2>International</h2>'
+        f'<ul class="sitemap-list">{items}</ul></section>'
+    )
+
+
 def _sitemap_sections(root: Path, linking: dict, articles: list, player_rows: list, page_rows: list, player_index: dict) -> str:
     """HTML sections in the approved order. Every XML loc is linked, with leftovers appended."""
     page_set = {path for path, _last in page_rows}
@@ -3096,6 +3153,7 @@ def _sitemap_sections(root: Path, linking: dict, articles: list, player_rows: li
         ('/wnba/viewership-attendance/', 'WNBA viewership and attendance'),
         ('/wnba/team-revenue/', 'WNBA team revenue, ranked'),
         ('/wnba/draft-lottery-2027/', '2027 WNBA Draft Lottery'),
+        ('/wnba/data/', 'Data and research'),
     ])
     sections = []
     if main:
@@ -3248,6 +3306,10 @@ def _sitemap_sections(root: Path, linking: dict, articles: list, player_rows: li
         block = link_list(wnbl_pairs)
         if block:
             sections.append(f'<section class="section" id="sitemap-wnbl"><h2>WNBL players</h2>{block}</section>')
+
+    international = international_section_html([path for path, _last in page_rows])
+    if international:
+        sections.append(international)
 
     body = ''.join(sections)
     linked = set(re.findall(r'href="([^"]+)"', body))

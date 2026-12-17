@@ -6,6 +6,7 @@ Curated overviews in data/wnbl/players-curated.json are never rewritten.
 from __future__ import annotations
 
 import html
+import json
 import re
 import sys
 from datetime import datetime
@@ -201,11 +202,21 @@ def build_pages(root: Path, players: list[dict], profiles: dict, photos: dict, l
 
 def sync(root: Path = ROOT, force: bool = False) -> int:
     season = data.fetch_season()
+    ladder = data.fetch_ladder()
+    ladder_path = root / 'data' / 'wnbl' / 'ladder.json'
+    ladder_path.parent.mkdir(parents=True, exist_ok=True)
+    ladder_path.write_text(json.dumps(ladder, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(f"Wrote {ladder_path} ({len(ladder['teams'])} teams).")
     if not data.in_season(season, force=force):
         print(f"Outside the WNBL season window ({season['start_date']} to {season['end_date']}). No update.")
         return 0
     import wnbl_weekly
-    wnbl_weekly.refresh(root)
+    try:
+        wnbl_weekly.refresh(root)
+    except RuntimeError as exc:
+        # The weekly article refuses a hero that does not show its lead.
+        # The ladder and the rest of the official pages still publish.
+        print(f'Weekly article left as it is: {exc}')
     rows = data.fetch_leaders(season['id'])
     players = data.normalize_leaders(rows, root)
     try:

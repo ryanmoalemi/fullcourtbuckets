@@ -9,11 +9,13 @@ menu item, and never put it in player or stats navigation.
 """
 from __future__ import annotations
 
+import datetime as dt
 import html
 import json
 from pathlib import Path
 import re
 
+import homepage_rail
 import internal_links as links
 import rss_feed
 from link_graph import file_for_url, iter_html, page_url
@@ -150,8 +152,11 @@ def latest_playoffs_href(root: Path) -> str:
     return playoffs[-1][1]
 
 
-def build_menu(root: Path, planned: set[str] | None = None) -> list[dict]:
-    """Top-level menu. A link is included only when the target page exists."""
+def build_menu(root: Path, planned: set[str] | None = None, today: dt.date | None = None) -> list[dict]:
+    """Top-level menu. A link is included only when the target page exists.
+
+    Playoffs stays in the menu only during the WNBA postseason.
+    """
     def exists(url: str) -> bool:
         return _exists(root, url, planned)
 
@@ -164,8 +169,9 @@ def build_menu(root: Path, planned: set[str] | None = None) -> list[dict]:
     if exists('/news/'):
         items.append({'label': 'News', 'href': '/news/'})
 
+    day = today or dt.datetime.now(homepage_rail.PT).date()
     playoffs = latest_playoffs_href(root)
-    if playoffs and exists(playoffs):
+    if homepage_rail.wnba_postseason(day) and playoffs and exists(playoffs):
         items.append({'label': 'Playoffs', 'href': playoffs, 'highlight': True})
 
     if exists('/wnba/'):
@@ -628,27 +634,48 @@ def load_now() -> dict:
     return now_item()
 
 
+def _within_week(item: dict | None, now=None) -> bool:
+    """The New bar never names a story older than seven days."""
+    if not item or not item.get('url'):
+        return False
+    moment = item.get('moment') or links._publish_moment(item.get('date'))
+    if moment is None:
+        return False
+    clock = now or dt.datetime.now(homepage_rail.PT)
+    if clock.tzinfo is None:
+        clock = clock.replace(tzinfo=homepage_rail.PT)
+    age = (clock.astimezone(homepage_rail.PT).date() - moment.astimezone(homepage_rail.PT).date()).days
+    return age <= 7
+
+
 def now_item(now=None) -> dict:
-    """Pinned story, or the newest published article if no pin is set."""
-    del now
-    token = _catalog_token()
-    if _BAR_CACHE['token'] == token and _BAR_CACHE['item'] is not None:
+    """Newest published article from the last seven days. A fresh pin wins."""
+    token = _catalog_token() if now is None else None
+    if now is None and _BAR_CACHE['token'] == token and _BAR_CACHE['item'] is not None:
         return _BAR_CACHE['item']
     path = _REPO / 'articles.json'
+    articles = links.load_articles(_REPO) if path.is_file() else []
     pin = links.load_new_bar_pin(_REPO)
-    if pin:
-        item = links.ticker_item_from_article(pin)
+    item = links.ticker_item_from_article(pin) if pin else None
+    if not _within_week(item, now):
+        item = links.latest_published_article(articles, _REPO)
+    if not _within_week(item, now):
+        item = dict(links.EMPTY_TICKER)
+        bar = ''
     else:
-        articles = links.load_articles(_REPO) if path.is_file() else []
-        item = links.latest_published_article(articles, _REPO) or links.EMPTY_TICKER
-    _BAR_CACHE['token'] = token
-    _BAR_CACHE['item'] = item
-    _BAR_CACHE['html'] = links.ticker_bar_html(item)
+        bar = links.ticker_bar_html(item)
+    if now is None:
+        _BAR_CACHE['token'] = token
+        _BAR_CACHE['item'] = item
+        _BAR_CACHE['html'] = bar
     return item
 
 
 def now_bar_html(now=None) -> str:
-    now_item(now)
+    if now is not None:
+        item = now_item(now)
+        return links.ticker_bar_html(item) if item.get('url') else ''
+    now_item()
     return _BAR_CACHE['html']
 
 

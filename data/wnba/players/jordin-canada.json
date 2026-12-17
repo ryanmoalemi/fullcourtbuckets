@@ -2,8 +2,8 @@
   "schema_version": 1,
   "provider": "Full Court Buckets",
   "source": "Full Court Buckets gathers its own game data and verifies it.",
-  "checked_at": "2026-12-06T12:34:19+00:00",
-  "stats_updated_at": "2026-12-06T12:34:19+00:00",
+  "checked_at": "2026-12-13T12:41:11+00:00",
+  "stats_updated_at": "2026-12-13T12:41:11+00:00",
   "coverage_start": 2008,
   "career_totals_complete": false,
   "player": {
@@ -307,24 +307,25 @@
         "conference": "Western Conference"
       },
       "games_played": 29,
-      "min": 18.69,
-      "fgm": 1.93,
-      "fga": 4.97,
+      "min": 18.7,
+      "fgm": 1.9,
+      "fga": 5,
       "fg_pct": 38.9,
       "fg3m": 0.1,
-      "fg3a": 0.48,
+      "fg3a": 0.5,
       "fg3_pct": 21.4,
-      "ftm": 1.83,
-      "fta": 2.17,
+      "ftm": 1.8,
+      "fta": 2.2,
       "ft_pct": 84.1,
-      "oreb": null,
-      "dreb": null,
-      "reb": 2.31,
-      "ast": 3.03,
-      "stl": 0.72,
-      "blk": 0.14,
+      "oreb": 0.6,
+      "dreb": 1.8,
+      "reb": 2.3,
+      "ast": 3,
+      "stl": 0.7,
+      "blk": 0.1,
       "turnover": 1.1,
-      "pts": 5.79
+      "pts": 5.8,
+      "gap_fill": true
     },
     {
       "player_id": 547,
@@ -339,24 +340,25 @@
         "conference": "Western Conference"
       },
       "games_played": 1,
-      "min": 10.0,
-      "fgm": 0.0,
-      "fga": 3.0,
-      "fg_pct": 0.0,
-      "fg3m": 0.0,
-      "fg3a": 0.0,
-      "fg3_pct": 0.0,
-      "ftm": 6.0,
-      "fta": 6.0,
-      "ft_pct": 100.0,
-      "oreb": null,
-      "dreb": null,
-      "reb": 0.0,
-      "ast": 2.0,
-      "stl": 1.0,
-      "blk": 0.0,
-      "turnover": 3.0,
-      "pts": 6.0
+      "min": 10,
+      "fgm": 0,
+      "fga": 3,
+      "fg_pct": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "fg3_pct": 0,
+      "ftm": 6,
+      "fta": 6,
+      "ft_pct": 100,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "turnover": 3,
+      "pts": 6,
+      "gap_fill": true
     },
     {
       "player_id": 547,
@@ -561,7 +563,7 @@
     {
       "game_id": 1392731,
       "player_id": 547,
-      "date": "2026-11-01T00:00:00.000Z",
+      "date": "2026-10-31T19:00:00.000Z",
       "season": 2026,
       "postseason": true,
       "team": {
@@ -576,9 +578,9 @@
         "id": 13,
         "full_name": "Golden State Valkyries",
         "abbreviation": "GS",
-        "city": "Golden State",
+        "city": null,
         "name": "Valkyries",
-        "conference": "Western Conference"
+        "conference": null
       },
       "visitor_team": {
         "id": 4,
@@ -624,9 +626,9 @@
         "id": 13,
         "full_name": "Golden State Valkyries",
         "abbreviation": "GS",
-        "city": "Golden State",
+        "city": null,
         "name": "Valkyries",
-        "conference": "Western Conference"
+        "conference": null
       },
       "home_score": 80,
       "away_score": 69,
@@ -656,9 +658,9 @@
         "id": 13,
         "full_name": "Golden State Valkyries",
         "abbreviation": "GS",
-        "city": "Golden State",
+        "city": null,
         "name": "Valkyries",
-        "conference": "Western Conference"
+        "conference": null
       },
       "visitor_team": {
         "id": 4,
@@ -704,9 +706,9 @@
         "id": 13,
         "full_name": "Golden State Valkyries",
         "abbreviation": "GS",
-        "city": "Golden State",
+        "city": null,
         "name": "Valkyries",
-        "conference": "Western Conference"
+        "conference": null
       },
       "home_score": 62,
       "away_score": 67,
@@ -744,9 +746,9 @@
         "id": 13,
         "full_name": "Golden State Valkyries",
         "abbreviation": "GS",
-        "city": "Golden State",
+        "city": null,
         "name": "Valkyries",
-        "conference": "Western Conference"
+        "conference": null
       },
       "home_score": 97,
       "away_score": 71,
@@ -776,9 +778,9 @@
         "id": 13,
         "full_name": "Golden State Valkyries",
         "abbreviation": "GS",
-        "city": "Golden State",
+        "city": null,
         "name": "Valkyries",
-        "conference": "Western Conference"
+        "conference": null
       },
       "visitor_team": {
         "id": 4,
@@ -816,9 +818,9 @@
         "id": 13,
         "full_name": "Golden State Valkyries",
         "abbreviation": "GS",
-        "city": "Golden State",
+        "city": null,
         "name": "Valkyries",
-        "conference": "Western Conference"
+        "conference": null
       },
       "visitor_team": {
         "id": 4,
@@ -1039,7 +1041,7 @@
       "turnover": 3.0
     }
   ],
-  "game_log_window_start": "2026-11-01",
+  "game_log_window_start": "2026-11-08",
   "notes": [
     "Statistics from 2008 onward; not complete all-time career totals.",
     "Season figures are provider per-game averages; shooting percentages are on a 0-100 scale.",

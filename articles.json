@@ -1,29 +1,32 @@
 [
   {
-    "slug": "james-wade-liberty-head-coach",
-    "url": "/news/james-wade-liberty-head-coach/",
-    "title": "James Wade, coach of the only No. 6 seed to win a WNBA title, takes the Liberty job",
-    "description": "James Wade is the New York Liberty head coach. His 2021 Sky won the title from a No. 6 seed after a 16-16 season. Playoff games add to 13-8.",
-    "category": "news",
-    "date": "2026-12-11T12:00:00-08:00",
-    "imageAlt": "James Wade in a navy suit, white shirt and floral tie, standing on the sideline with the crowd behind him during a Chicago Sky game",
-    "imageCredit": "Photo: Lorie Shaull, CC BY-SA 4.0, via Wikimedia Commons",
+    "slug": "wnba-2027-schedule-weekend-home-games-back-to-backs",
+    "url": "/news/wnba-2027-schedule-weekend-home-games-back-to-backs/",
+    "title": "Fever get the most weekend home games on the 50-game 2027 WNBA schedule",
+    "description": "The Fever play 11 home games on Saturdays and Sundays in 2027, the most in the WNBA. Our 15-team table counts back-to-backs, homestands and miles.",
+    "category": "Analysis",
+    "date": "2026-12-16T11:00:00-08:00",
+    "imageAlt": "Caitlin Clark, in a white Indiana Fever No. 22 uniform, brings the ball up against the Minnesota Lynx at Target Center in Minneapolis on Sept. 24, 2026",
+    "imageCredit": "Caitlin Clark at Minnesota, Sept. 24, 2026. Photo: John Mac (John McClellan), CC BY-SA 4.0, via Wikimedia Commons",
     "teams": [
-      "new-york-liberty",
-      "chicago-sky",
       "indiana-fever",
-      "los-angeles-sparks"
+      "new-york-liberty",
+      "toronto-tempo",
+      "golden-state-valkyries",
+      "minnesota-lynx",
+      "portland-fire"
     ],
-    "imageFocal": "center 22%",
-    "image": "/images/articles/james-wade-liberty-head-coach/hero-1200.webp",
-    "imageSource": "/images/articles/james-wade-liberty-head-coach/photo.jpg",
-    "imageHero": "/images/articles/james-wade-liberty-head-coach/hero-1200.webp",
+    "imageFocal": "center 30%",
+    "imageSourceSha": "f5a1e95dd513e01251dcedcfc43cb7a5976c0b15af6d018ac88d8b5f70204079",
+    "image": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/hero-1200.webp",
+    "imageSource": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/photo.jpg",
+    "imageHero": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
-    "imageHero2x": "/images/articles/james-wade-liberty-head-coach/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
-    "imageOg": "/images/articles/james-wade-liberty-head-coach/og-1200.jpg",
+    "imageHero2x": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/hero-2x.webp",
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
+    "imageOg": "/images/articles/wnba-2027-schedule-weekend-home-games-back-to-backs/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
@@ -33,9 +36,10 @@
     "slug": "wnba-general-managers-2027",
     "url": "/news/wnba-general-managers-2027/",
     "title": "Nikki Fargas has three WNBA titles in her Aces job, more than the other 14 basketball bosses combined",
-    "description": "Nikki Fargas's Aces bio credits three WNBA titles in her current job, more than the other 14 basketball bosses combined. Becky Bonner, hired Dec. 8, has zero seasons entering 2027.",
+    "description": "Nikki Fargas's Aces bio credits three WNBA titles in this job, more than the other 14 bosses combined. Becky Bonner enters 2027 with zero seasons.",
     "category": "news",
     "date": "2026-12-10T12:00:00-08:00",
+    "image": "/images/articles/wnba-general-managers-2027/hero-1200.webp",
     "imageAlt": "Nikki Fargas, president and general manager of the Las Vegas Aces, speaking into a microphone at CES 2026, in a black blazer and glasses",
     "imageCredit": "Photo: Xuthoria, CC BY-SA 4.0, via Wikimedia Commons",
     "teams": [
@@ -56,19 +60,20 @@
       "washington-mystics"
     ],
     "imageFocal": "center 32%",
-    "image": "/images/articles/wnba-general-managers-2027/hero-1200.webp",
     "imageSource": "/images/articles/wnba-general-managers-2027/photo.jpg",
     "imageHero": "/images/articles/wnba-general-managers-2027/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-general-managers-2027/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-general-managers-2027/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "707ad0338d481de63f0a6b97a35323814daa57f64c8cc1f2367a02bcf433e121",
+    "dateModified": "2026-12-16"
   },
   {
     "slug": "bendigo-96-82-win-stands",
@@ -77,12 +82,12 @@
     "description": "Isobel Borlase scored 33 as Bendigo won 96-82 for a fourth straight win. The WNBL says it should have been 95-82. The official box score still adds up to 96.",
     "category": "news",
     "date": "2026-12-10T10:00:00-08:00",
+    "image": "/images/articles/bendigo-96-82-win-stands/hero-1200.webp",
     "imageAlt": "Isobel Borlase in a green Australia number 20 jersey, March 15, 2026",
     "imageCredit": "Isobel Borlase in a green Australia number 20 jersey, March 15, 2026. Photo: Zafer, CC BY 4.0, via Wikimedia Commons",
     "teams": [],
     "imageFocal": "center 38%",
-    "image": "/images/articles/bendigo-96-82-win-stands/hero-1200.webp",
-    "imageSource": "/images/articles/bendigo-96-82-win-stands/photo.jpg",
+    "imageSource": "/images/articles/bendigo-96-82-win-stands/photo.webp",
     "imageHero": "/images/articles/bendigo-96-82-win-stands/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
@@ -93,15 +98,17 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "cca7db7644053db2f939837ff9fc91833357c6f03c57da4676cdabc39852b33d"
   },
   {
     "slug": "wnba-players-in-wnbl-weekly-stats",
     "url": "/news/wnba-players-in-wnbl-weekly-stats/",
     "title": "WNBA players in the WNBL, 2026-27",
-    "description": "Season lines through Round 8 for all 15 WNBA players in the WNBL: team, roster tag, minutes, points and each player's latest game.",
+    "description": "Season lines through Round 9 for all 15 WNBA players in the WNBL: team, roster tag, minutes, points and each player's latest game.",
     "category": "news",
     "date": "2026-12-10T00:30:00-08:00",
+    "image": "/images/articles/wnba-players-in-wnbl-weekly-stats/hero-1200.webp",
     "imageAlt": "Isobel Borlase in a green Australia number 20 jersey, March 11, 2026",
     "imageCredit": "Photo: Zafer, CC BY 4.0, via Wikimedia Commons",
     "teams": [
@@ -119,8 +126,7 @@
       "chicago-sky"
     ],
     "imageFocal": "40% 38%",
-    "image": "/images/articles/wnba-players-in-wnbl-weekly-stats/hero-1200.webp",
-    "imageSource": "/images/articles/wnba-players-in-wnbl-weekly-stats/photo.jpg",
+    "imageSource": "/images/articles/wnba-players-in-wnbl-weekly-stats/photo.webp",
     "imageHero": "/images/articles/wnba-players-in-wnbl-weekly-stats/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
@@ -132,7 +138,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-10T20:59:18+11:00"
+    "dateModified": "2026-12-17T18:35:56+11:00",
+    "imageSourceSha": "db7d1b304ea31fe66240ba2caf35f425d43da1c8370f30b9146e410189e4ab35"
   },
   {
     "slug": "lauren-betts-fenerbahce-stats-schedule",
@@ -141,14 +148,14 @@
     "description": "Lauren Betts is with Fenerbahçe this winter. Her EuroLeague Women line is 13.2 points and 7.7 rebounds in six games, and the Cup final added six points.",
     "category": "news",
     "date": "2026-12-10",
+    "image": "/images/articles/lauren-betts-fenerbahce-stats-schedule/hero-1200.webp",
     "imageAlt": "Lauren Betts in a yellow and navy Fenerbahçe jersey, arms crossed, looking toward the camera during a Turkish league game",
     "imageCredit": "Photo: Zafer, CC BY-SA 4.0, via Wikimedia Commons",
     "teams": [
       "washington-mystics"
     ],
     "imageFocal": "center 35%",
-    "image": "/images/articles/lauren-betts-fenerbahce-stats-schedule/hero-1200.webp",
-    "imageSource": "/images/articles/lauren-betts-fenerbahce-stats-schedule/photo.jpg",
+    "imageSource": "/images/articles/lauren-betts-fenerbahce-stats-schedule/photo.webp",
     "imageHero": "/images/articles/lauren-betts-fenerbahce-stats-schedule/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
@@ -159,15 +166,17 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "2eff3a273eaacd266fca9763c6f5db58cfa2eab3a100792c772b89a76d3b7f55"
   },
   {
     "slug": "anneli-maley-lauren-jackson-double-double-record",
     "url": "/news/anneli-maley-lauren-jackson-double-double-record/",
-    "title": "Anneli Maley ties Lauren Jackson at 17 straight WNBL double-doubles, with both runs rebuilt game by game",
-    "description": "Anneli Maley's 11 and 12 at Bendigo tied Lauren Jackson's WNBL record of 17 straight double-doubles. We rebuilt both runs from official box scores, game by game.",
+    "title": "Anneli Maley finishes level with Lauren Jackson at 17 straight WNBL double-doubles as Tasmania wins 78-71",
+    "description": "Anneli Maley had 5 points and 9 rebounds on Sunday, so her WNBL double-double run ends at 17, tied with Lauren Jackson. Tasmania beat Perth 78-71.",
     "category": "news",
     "date": "2026-12-09T11:00:00-08:00",
+    "image": "/images/articles/anneli-maley-lauren-jackson-double-double-record/hero-1200.webp",
     "imageAlt": "Anneli Maley, in a black New York Liberty warm-up shirt, smiles as she slaps hands with a teammate before a WNBA playoff game in Minneapolis on Sept. 27, 2026",
     "imageCredit": "Anneli Maley with the New York Liberty before playoff Game 1 at Minnesota, Sept. 27, 2026. Photo: John Mac (John McClellan), CC BY-SA 4.0, via Wikimedia Commons",
     "teams": [
@@ -175,19 +184,40 @@
       "seattle-storm"
     ],
     "imageFocal": "60% 40%",
-    "image": "/images/articles/anneli-maley-lauren-jackson-double-double-record/hero-1200.webp",
     "imageSource": "/images/articles/anneli-maley-lauren-jackson-double-double-record/photo.jpg",
     "imageHero": "/images/articles/anneli-maley-lauren-jackson-double-double-record/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/anneli-maley-lauren-jackson-double-double-record/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/anneli-maley-lauren-jackson-double-double-record/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "dateModified": "2026-12-13T15:00:00-08:00",
+    "statSource": "wnbl",
+    "imageSourceSha": "60073eb7d5184ea7c7f6d88521da2ae64332c2a8e9d7a9f323a0bb4df5228051"
+  },
+  {
+    "slug": "wnba-2027-free-agency-by-team",
+    "url": "/news/wnba-2027-free-agency-by-team/",
+    "title": "2027 WNBA free agents by team: who is pending, and what cap room is left",
+    "description": "Pending 2027 WNBA free agents for all 15 teams, with status, 2026 salary when a source reports it, and each club's committed 2027 salary and cap room.",
+    "category": "news",
+    "date": "2026-12-09",
+    "image": "/images/articles/wnba-2027-free-agency-by-team/hero-1200.webp",
+    "imageAlt": "Kelsey Mitchell smiling in a navy Indiana Fever jacket, her face clear in the foreground",
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "imageHero": "/images/articles/wnba-2027-free-agency-by-team/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageOg": "/images/articles/wnba-2027-free-agency-by-team/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageFocal": "center 28%"
   },
   {
     "slug": "gianna-kneepkens-tasmania-jewels-wnbl-stats",
@@ -209,13 +239,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/gianna-kneepkens-tasmania-jewels-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/gianna-kneepkens-tasmania-jewels-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "785a856cfe40e038d35d27df9b716b96a2264c4c5629c10e400d8c0c52d212a4"
   },
   {
     "slug": "han-xu-geelong-venom-wnbl-stats",
@@ -238,13 +269,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/han-xu-geelong-venom-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/han-xu-geelong-venom-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "85f24cc5a086448060d0842bf484338079533769b44fe364f9ac415ffe38bc8f"
   },
   {
     "slug": "miela-sowah-townsville-fire-wnbl-stats",
@@ -265,13 +297,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/miela-sowah-townsville-fire-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/miela-sowah-townsville-fire-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "3f96f1ec24138f252cd71eee22fd05d9dd5ccb0c161fcb22391b10c39b139b04"
   },
   {
     "slug": "georgia-amoore-opals-point-guard-wnbl-stats",
@@ -292,13 +325,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/georgia-amoore-opals-point-guard-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/georgia-amoore-opals-point-guard-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "a1286dcebe2b25b5eacb2840fe7920061b90d3fc53d649d086ba3195ab750195"
   },
   {
     "slug": "wnba-dunkers-every-dunk-since-1997",
@@ -322,13 +356,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-dunkers-every-dunk-since-1997/hero-2x.webp",
-    "imageHero2xWidth": 2032,
-    "imageHero2xHeight": 1143,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-dunkers-every-dunk-since-1997/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "233e8b124b7164274d53a5963506731c5832a3394393571c3cfac4ce61f0b389"
   },
   {
     "slug": "atlanta-dream-buy-116000-square-foot-training-facility",
@@ -353,7 +388,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-03",
+    "imageSourceSha": "b275ca63f29067ab319d995243619da610fa9d2d99ec662fc387b9c94c663173"
   },
   {
     "slug": "wnba-2027-offseason-fiba-exposure",
@@ -372,13 +408,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-2027-offseason-fiba-exposure/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-2027-offseason-fiba-exposure/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "38bc341d5b33bf70257f71c8b07448b8f77e8efa8b45bf5ded22a531a4830224"
   },
   {
     "slug": "2027-wnba-draft-per40-comparison",
@@ -403,7 +440,8 @@
     "imageHeight": 675,
     "imageHero2x": "/images/articles/2027-wnba-draft-per40-comparison/hero-2x.webp",
     "imageHero2xWidth": 1664,
-    "imageHero2xHeight": 936
+    "imageHero2xHeight": 936,
+    "imageSourceSha": "08b041453f5f18497811efd12de8a5dd62d19105590599f57435f3bdae741182"
   },
   {
     "slug": "wnba-2027-free-agency-big-board",
@@ -444,7 +482,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "f70a4cdf590ced8cee23d752ae018606aafc462aca46df6bf9b3bfab94e6d4cf"
   },
   {
     "slug": "sandy-brondello-wnbl-wnba-prospects",
@@ -465,13 +504,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/sandy-brondello-wnbl-wnba-prospects/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/sandy-brondello-wnbl-wnba-prospects/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "ba2936f2dd2bb4f67ff31a3c62b59d148cf961e061e1804204749618c0f71e8e"
   },
   {
     "slug": "upshot-tampa-bay-treasure-name-coach-schedule",
@@ -490,13 +530,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/upshot-tampa-bay-treasure-name-coach-schedule/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/upshot-tampa-bay-treasure-name-coach-schedule/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "650c19032f0ebd009be0ce6007497ea7d52c555f432422a6adf8940c7b9d24c8"
   },
   {
     "slug": "madina-okot-isobel-borlase-wnbl-stats",
@@ -517,19 +558,20 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/madina-okot-isobel-borlase-wnbl-stats/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/madina-okot-isobel-borlase-wnbl-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "e39af1b480ca66af717de549f7a2da5bf58d82e3700f3852e03035c04dd399da"
   },
   {
     "slug": "wnba-leadership-table",
     "url": "/news/wnba-leadership-table/",
-    "title": "Only 5 of the 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has",
-    "description": "Only 5 of 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has. The Fever named Becky Bonner general manager on Dec. 8, 2026.",
+    "title": "Only 4 of the 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has",
+    "description": "Only 4 of 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has. The Fever said on Dec. 14 that Stephanie White will not return.",
     "category": "news",
     "date": "2026-12-01",
     "image": "/images/articles/wnba-leadership-table/hero-1200.webp",
@@ -537,19 +579,20 @@
     "imageCredit": "Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons",
     "teams": [],
     "imageFocal": "center 30%",
-    "dateModified": "2026-12-09",
+    "dateModified": "2026-12-16",
     "imageSource": "/images/articles/wnba-leadership-table/photo.jpg",
     "imageHero": "/images/articles/wnba-leadership-table/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-leadership-table/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-leadership-table/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "03a4016c3719afb40d3e568875a6e2360a42304dd4b828abee1d60676c640a15"
   },
   {
     "slug": "kate-martin-wnbl-bendigo-stats",
@@ -571,14 +614,15 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/kate-martin-wnbl-bendigo-stats/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/kate-martin-wnbl-bendigo-stats/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-04",
+    "imageSourceSha": "9f8c333a592aa50a1beec3f7b8f0df17d2d25ee624ec9121d848720705a32932"
   },
   {
     "slug": "wnba-2027-free-agents-max-salary",
@@ -594,8 +638,8 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-2027-free-agents-max-salary/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-2027-free-agents-max-salary/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
@@ -610,7 +654,8 @@
       "phoenix-mercury",
       "connecticut-sun",
       "golden-state-valkyries"
-    ]
+    ],
+    "imageSourceSha": "cf83b41f68c60ed5b1ae0c1188d1ce29dc8ef3d06ba21588e38f20b9538a5ef9"
   },
   {
     "slug": "juste-jocyte-does-not-want-to-return-valkyries",
@@ -631,13 +676,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/juste-jocyte-does-not-want-to-return-valkyries/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/juste-jocyte-does-not-want-to-return-valkyries/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "e81428227037474de32c9e7b8f5757ec3aa7d2b6e66b4992fab81f8755134e01"
   },
   {
     "slug": "sarah-strong-39-points-uconn-record",
@@ -662,39 +708,40 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "741399225f0910941f57b6ddfe1eda7a8afb89f26a0cf167c819798512c502c6"
   },
   {
     "slug": "kelsey-mitchell-2027-free-agency-cap",
     "url": "/news/kelsey-mitchell-2027-free-agency-cap/",
-    "title": "Kelsey Mitchell's 2027 free agency: three teams, three paths to the Finals",
-    "description": "How the Aces, Valkyries and Dream could sign Kelsey Mitchell in 2027 free agency, and how the cap math looks at $7 million and the $7.91 million ceiling.",
+    "title": "Kelsey Mitchell scored 1,086 points, 61.2% of the Fever scoring with no 2027 contract",
+    "description": "Kelsey Mitchell scored 1,086 points in 2026, a WNBA record, and 61.2% of Indiana's points from players with no 2027 contract. She has not signed for 2027.",
     "category": "Analysis",
     "date": "2026-11-07T22:05:38-08:00",
     "image": "/images/articles/kelsey-mitchell-2027-free-agency-cap/hero-1200.webp",
-    "imageAlt": "Kelsey Mitchell in a red Indiana Fever jersey, number 0, dribbling during a game and looking to her right",
-    "imageCredit": "Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons",
+    "imageAlt": "Kelsey Mitchell speaking into a microphone at the 2026 WNBA All-Star press conference in Chicago",
+    "imageCredit": "Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons",
     "teams": [
       "golden-state-valkyries",
       "las-vegas-aces",
       "atlanta-dream",
       "indiana-fever"
     ],
-    "imageFocal": "center 22%",
-    "imageSource": "/images/articles/kelsey-mitchell-2027-free-agency-cap/photo.jpg",
+    "imageFocal": "center 42%",
+    "imageSource": "/images/articles/kelsey-mitchell-2027-free-agency-cap/photo.webp",
     "imageHero": "/images/articles/kelsey-mitchell-2027-free-agency-cap/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/kelsey-mitchell-2027-free-agency-cap/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/kelsey-mitchell-2027-free-agency-cap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-11-07T23:50:00-08:00",
-    "editorialDisclosure": "AI assisted research and editing. Full Court Buckets is responsible for the published analysis. Sources and calculation methods are provided above."
+    "dateModified": "2026-12-13T18:00:00-08:00",
+    "imageSourceSha": "8180a94583f0559c0075824f9e7a542d30843eca5cf20bf45b0688f319f60aaa"
   },
   {
     "slug": "taurasi-wbhof-class-2027",
@@ -725,7 +772,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "0dc964158dfbe4e6eb72f16770c257bd791a7389272e97e0771ea132b9fd531d"
   },
   {
     "slug": "unrivaled-season-3-rosters",
@@ -767,7 +815,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-02",
+    "imageSourceSha": "03d94f55777f0ff071781eba8a080406c41ab6809176d444b2b5b0426dc301f3"
   },
   {
     "slug": "wnba-head-coaches-2027",
@@ -799,7 +848,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-11"
+    "dateModified": "2026-12-16",
+    "imageSourceSha": "c738e85bbf05c9bc79778856de58de780cdbf802e1deb5eaed53c05bb397e5ac"
   },
   {
     "slug": "wnba-free-agents-2027",
@@ -821,13 +871,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-free-agents-2027/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-free-agents-2027/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "8c27373b7a303ae131d99f08731eb40ddbf903618e796912e8faf4ad93a6376a"
   },
   {
     "slug": "dream-valkyries-finals-game-7-recap",
@@ -850,13 +901,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/dream-valkyries-finals-game-7-recap/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/dream-valkyries-finals-game-7-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "bad26f1c29e061699f99dd651f8fd65b1bf1da66145d29d1b32acaee18232873"
   },
   {
     "slug": "finals-game-7-preview-dream-valkyries",
@@ -879,14 +931,15 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/finals-game-7-preview-dream-valkyries/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/finals-game-7-preview-dream-valkyries/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-10-31"
+    "dateModified": "2026-10-31",
+    "imageSourceSha": "f190152e3a0d6db4c9414c54e94abb4ca13f3e30270c92b9b11ae35fefbaf99b"
   },
   {
     "slug": "valkyries-dream-finals-game-6-recap",
@@ -909,13 +962,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/valkyries-dream-finals-game-6-recap/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/valkyries-dream-finals-game-6-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "cf0a3edf47116465743b00f2693551cfc3be6d445b1913d125ef631b48a7c5f4"
   },
   {
     "slug": "finals-game-6-preview-valkyries-dream",
@@ -937,13 +991,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/finals-game-6-preview-valkyries-dream/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/finals-game-6-preview-valkyries-dream/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "ede2d2ee17ee51cb1155589f8b5614107926d0d8b323033176ec5e3e7ea9677e"
   },
   {
     "slug": "valkyries-dream-finals-game-5-recap",
@@ -966,13 +1021,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/valkyries-dream-finals-game-5-recap/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/valkyries-dream-finals-game-5-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "a4d1fb8482e8f1a5dc51950bb53f9e13fede2b93dc9dd2dc0684d15ef0d1da36"
   },
   {
     "slug": "valkyries-dream-finals-game-4-recap",
@@ -995,13 +1051,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/valkyries-dream-finals-game-4-recap/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/valkyries-dream-finals-game-4-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "730f9cd4462b22825fadcb20d400fe4425e41263f859fb03273f12a8bd61e52f"
   },
   {
     "slug": "valkyries-dream-finals-game-4-first-half",
@@ -1075,7 +1132,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "c7b5bee4364903c34af41f5199ccd553c86add24ac5d2897789c330935b3623d"
   },
   {
     "slug": "finals-game-3-preview-valkyries-dream",
@@ -1097,13 +1155,14 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/finals-game-3-preview-valkyries-dream/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/finals-game-3-preview-valkyries-dream/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "imageSourceSha": "cc4ecbda490357060fa5e0ba0d68d28ea011dea9cf656645dc8a2208800bad05"
   },
   {
     "slug": "dream-valkyries-finals-game-2-recap",
@@ -1129,7 +1188,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1120,
-    "imageHeight": 630
+    "imageHeight": 630,
+    "imageSourceSha": "192782da3c78348c086121af47387baef1e40e19ab7b74c48c9cf3f5205d6abf"
   },
   {
     "slug": "finals-game-2-preview-dream-valkyries",
@@ -1155,13 +1215,14 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "previewGameId": "401918306"
+    "previewGameId": "401918306",
+    "imageSourceSha": "2dafe63ceeba5cafd64866c359704539f8fd0c8082df66483edaba1b3a3bf689"
   },
   {
     "slug": "wnba-players-famous-relatives",
     "url": "/news/wnba-players-famous-relatives/",
-    "title": "Steph Curry, Karl Malone and Donovan McNabb top our list of 97 WNBA players' famous relatives",
-    "description": "Steph Curry, Karl Malone, Donovan McNabb and Angel Reese's NBA brother lead 97 famous relatives of 76 WNBA players, each checked against official records. Updated December 8, 2026.",
+    "title": "Steph Curry, Karl Malone and Donovan McNabb top our list of 99 WNBA players' famous relatives",
+    "description": "Steph Curry, Karl Malone, Donovan McNabb and Angel Reese's NBA brother lead 99 famous relatives of 77 WNBA players, each checked against official records. Updated December 16, 2026.",
     "category": "WNBA",
     "date": "2026-10-19",
     "image": "/images/articles/wnba-players-famous-relatives/hero-1200.webp",
@@ -1184,7 +1245,7 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-16"
   },
   {
     "slug": "wnba-finals-bonus-2026-champions-60000",
@@ -1206,14 +1267,15 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/wnba-finals-bonus-2026-champions-60000/hero-2x.webp",
-    "imageHero2xWidth": 2400,
-    "imageHero2xHeight": 1350,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/wnba-finals-bonus-2026-champions-60000/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-11-04",
+    "imageSourceSha": "f190152e3a0d6db4c9414c54e94abb4ca13f3e30270c92b9b11ae35fefbaf99b"
   },
   {
     "slug": "dream-valkyries-finals-game-1-recap",
@@ -1235,14 +1297,15 @@
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/dream-valkyries-finals-game-1-recap/hero-2x.webp",
-    "imageHero2xWidth": 1920,
-    "imageHero2xHeight": 1080,
+    "imageHero2xWidth": 1680,
+    "imageHero2xHeight": 945,
     "imageOg": "/images/articles/dream-valkyries-finals-game-1-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "gameId": "401918305"
+    "gameId": "401918305",
+    "imageSourceSha": "1f91413265da11bf7a046a9285a54fd87d14c8459fa3697d58318d4a6b1f00e1"
   },
   {
     "slug": "valkyries-wnba-finals-performers",
@@ -1259,15 +1322,15 @@
       "atlanta-dream"
     ],
     "imageFocal": "center 18%",
-    "imageSource": "/images/articles/valkyries-wnba-finals-performers/alanis-morissette-2013.jpg",
+    "imageSource": "/images/articles/valkyries-wnba-finals-performers/alanis-morissette-2013.webp",
     "imageWidth": 1200,
     "imageHeight": 675,
     "imageHero": "/images/articles/valkyries-wnba-finals-performers/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/valkyries-wnba-finals-performers/hero-2x.webp",
-    "imageHero2xWidth": 1680,
-    "imageHero2xHeight": 945,
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
     "imageOg": "/images/articles/valkyries-wnba-finals-performers/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
@@ -1741,16 +1804,18 @@
     ],
     "imageWidth": 1200,
     "imageHeight": 675,
-    "imageSource": "/images/articles/liberty-dream-semis-game-1-recap/jordin-canada-2023.jpg",
+    "imageSource": "/images/articles/liberty-dream-semis-game-1-recap/jordin-canada-2023.webp",
     "imageHero": "/images/articles/liberty-dream-semis-game-1-recap/hero-1200.webp",
-    "imageHeroWidth": 1120,
-    "imageHeroHeight": 630,
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
     "imageFocal": "center 12%",
     "imageOg": "/images/articles/liberty-dream-semis-game-1-recap/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "dateModified": "2026-10-09",
-    "imageHero2x": "/images/articles/liberty-dream-semis-game-1-recap/hero-2x.webp"
+    "imageHero2x": "/images/articles/liberty-dream-semis-game-1-recap/hero-2x.webp",
+    "imageHero2xWidth": 1504,
+    "imageHero2xHeight": 846
   },
   {
     "slug": "wings-valkyries-game-3-recap",

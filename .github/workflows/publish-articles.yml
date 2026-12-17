@@ -18,13 +18,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install Pillow
-        run: python -m pip install --disable-pip-version-check Pillow
+      - name: Install Pillow and OpenCV
+        run: python -m pip install --disable-pip-version-check 'pillow>=11.3,<13' 'opencv-python-headless>=4.10,<5'
       - name: Generate pages from content/articles
         env:
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
           python automation/publish_articles.py
+          # The data refresh normalizes every news page with these three steps (lead
+          # photo placement, byline, player links). Run them here too so the two
+          # workflows write the same markup and stop flipping pages back and forth.
+          python automation/build_players.py
+          python automation/apply_portraits.py
+          python automation/rollout_player_design.py
+          # Same image step as the data refresh. publish_articles.py writes each
+          # photo once (compressed, real WebP); this adds the face thumbs, WebP
+          # chart versions, <picture> wrappers, and dimensions so the pages match
+          # what the refresh produces and the two workflows stop undoing each other.
+          python automation/optimize_images.py
           python automation/build_data_hub.py
           python automation/seo_meta.py
           # Same guard as the data refresh: do not stamp a stale where-to-watch title.
@@ -39,10 +50,13 @@ jobs:
         working-directory: automation
         env:
           PYTHONDONTWRITEBYTECODE: '1'
-        run: python -m unittest test_article_data_notes test_editorial_style test_image_focal test_news_lead test_team_coverage test_publish_tables test_seo_meta test_where_to_watch_count test_article_rules test_seo_completeness test_dynamic_sections test_bref_newsfeed test_now_bar test_opening_check -q
+        run: python -m unittest test_article_data_notes test_editorial_style test_image_focal test_news_lead test_team_coverage test_publish_tables test_seo_meta test_where_to_watch_count test_article_rules test_seo_completeness test_dynamic_sections test_bref_newsfeed test_now_bar test_opening_check test_publish_keeps_optimized_images test_sitemap_international test_body_photo_fallbacks -q
       - name: Commit generated pages
         run: |
-          git add -A -- . ':!**/__pycache__'
+          # Stage only what this workflow generates. A blanket "git add -A" once
+          # committed the whole tree's side effects and put full-size images back.
+          git add -- articles.json feed.xml search-index.json pages-sitemap.xml sitemap/index.html docs/image-optimize.log images news
+          python -c "import json, os; arts=json.load(open('articles.json')); print('\n'.join(['news/index.html']+[p for a in arts for p in ('news/'+a['slug']+'/index.html', a['slug']+'/index.html') if os.path.exists(p)]))" | xargs -d '\n' git add --
           if git diff --cached --quiet; then
             exit 0
           fi
