@@ -55,11 +55,11 @@ Source: hire dates are the dateline or publish date on the linked team or WNBA.c
 
 ## Checked again on Dec. 16, 2026
 
-Two jobs are open. The [Indiana Fever](/wnba/teams/indiana-fever/) announced on Dec. 14 that Stephanie White will not return as head coach, and the [Los Angeles Sparks](/wnba/teams/los-angeles-sparks/) have not named a coach. The [New York Liberty](/wnba/teams/new-york-liberty/) hired James Wade on Dec. 10. The Nov. 4 table above is unchanged.
+Two jobs are open. The [Indiana Fever](/wnba/teams/indiana-fever/) announced on Dec. 14 that Stephanie White will not return as head coach, and the [Los Angeles Sparks](/wnba/teams/los-angeles-sparks/) have not named a coach. The [New York Liberty](/wnba/teams/new-york-liberty/) hired [James Wade](/news/james-wade-liberty-head-coach/) on Dec. 10. The Nov. 4 table above is unchanged.
 
 | Team | Head coach on Dec. 16, 2026 | Date | Days |
 | --- | --- | --- | --- |
-| [New York Liberty](/wnba/teams/new-york-liberty/) | [James Wade](https://liberty.wnba.com/news/james-wade-named-head-coach-of-new-york-liberty) | Hired Dec. 10, 2026 | 37, from Nov. 3 to the hire |
+| [New York Liberty](/wnba/teams/new-york-liberty/) | [James Wade](/news/james-wade-liberty-head-coach/) | Hired Dec. 10, 2026 | 37, from Nov. 3 to the hire |
 | [Indiana Fever](/wnba/teams/indiana-fever/) | Vacant | [Dec. 14, 2026](https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach) | 2, open since Dec. 14 |
 | [Los Angeles Sparks](/wnba/teams/los-angeles-sparks/) | Vacant | [Sept. 25, 2026](https://sparks.wnba.com/news/los-angeles-sparks-part-ways-with-head-coach-lynne-roberts) | 82, open since Sept. 25 |
 
@@ -73,7 +73,7 @@ The median stint among the 13 coaches still in a job is 2 seasons.
 
 ## Liberty head coaches, 2022 through 2026
 
-Sandy Brondello coached 2025 and Chris DeMarco coached 2026, so James Wade, hired Dec. 10, 2026, is the third Liberty coach in three seasons. Brondello coached the team from 2022 through 2025, the [Toronto Tempo release](https://tempo.wnba.com/news/toronto-tempo-name-sandy-brondello-as-inaugural-head-coach) says, and that release calls her a 2024 WNBA champion.
+Sandy Brondello coached 2025 and Chris DeMarco coached 2026, so [James Wade](/news/james-wade-liberty-head-coach/), hired Dec. 10, 2026, is the third Liberty coach in three seasons. Brondello coached the team from 2022 through 2025, the [Toronto Tempo release](https://tempo.wnba.com/news/toronto-tempo-name-sandy-brondello-as-inaugural-head-coach) says, and that release calls her a 2024 WNBA champion.
 
 | Season | Coach | Regular season | Seed | Playoff result |
 | --- | --- | --- | --- | --- |
