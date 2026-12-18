@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:33:11+11:00",
+  "updated": "2026-12-18T18:33:51+11:00",
   "source": "https://prod.rosetta.nbl.com.au/get/wnbl/season/current",
   "season": "WNBL27",
   "teams": [
@@ -25,8 +25,8 @@
       "rank": 3,
       "name": "Perth Lynx",
       "wins": 7,
-      "losses": 4,
-      "point_diff": 45,
+      "losses": 5,
+      "point_diff": 36,
       "slug": "perth-lynx",
       "href": "/wnbl/#perth-lynx"
     },
@@ -78,9 +78,9 @@
     {
       "rank": 9,
       "name": "Southside Melbourne Flyers",
-      "wins": 2,
+      "wins": 3,
       "losses": 10,
-      "point_diff": -105,
+      "point_diff": -96,
       "slug": "southside-melbourne-flyers",
       "href": "/wnbl/#southside-melbourne-flyers"
     }
