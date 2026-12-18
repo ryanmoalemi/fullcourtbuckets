@@ -1,0 +1,7 @@
+season,teams,games_per_team,league_regular_season_games,first_regular_season_date,last_regular_season_date,back_to_backs_league_total,back_to_backs_per_team,source,status
+2022,12,36,216,2022-05-06,2022-08-14,12,1.00,https://www.basketball-reference.com/wnba/years/2022_games.html,FCB count from listed dates
+2023,12,40,240,2023-05-19,2023-09-10,9,0.75,https://www.basketball-reference.com/wnba/years/2023_games.html,FCB count from listed dates
+2024,12,40,240,2024-05-14,2024-09-19,25,2.08,https://www.basketball-reference.com/wnba/years/2024_games.html,FCB count from listed dates
+2025,13,44,286,2025-05-16,2025-09-11,30,2.31,https://www.basketball-reference.com/wnba/years/2025_games.html,FCB count from listed dates
+2026,15,44,330,2026-05-08,2026-09-24,25,1.67,https://www.basketball-reference.com/wnba/years/2026_games.html,FCB count from listed dates
+2027,15,50,375,2027-05-07,2027-09-16,44,2.93,https://www.wnba.com/schedule (schedule feed: https://content-api-prod.nba.com/public/1/leagues/wnba/schedule?addEvents=true&seasonYear=2027),"FCB count from official WNBA schedule dates, checked 2026-12-16"
