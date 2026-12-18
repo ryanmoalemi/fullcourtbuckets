@@ -1,0 +1,55 @@
+Saffron Shiels triple-double, Southside Melbourne Flyers 90, Perth Lynx 81
+Dec. 17, 2026, Perth High Performance Centre
+Round 10, WNBL27
+Attendance 1,254
+Data through Dec. 17, 2026
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- perth-southside-dec-17-2026.csv: quarter scores, three-point splits, the 19-0 run, Shiels' makes, Key's second-quarter makes, and Shiels' 10 assists.
+- perth-southside-dec-17-2026-lines.csv: every player on the official whole-game box, including rows with 0:00.
+- shiels-wnbl27-log-and-triple-doubles.csv: Shiels' four WNBL27 games and every triple-double in the completed regular-season box scores through Dec. 17.
+
+Sources
+- Official WNBL game centre box score and play-by-play: https://www.wnbl.com.au/game?id=69fc9255-7351-11f1-8f4f-7df5d7b1deac
+- The feed is get/match/69fc9255-7351-11f1-8f4f-7df5d7b1deac on prod.rosetta.nbl.com.au, requested with Origin https://www.wnbl.com.au. The game list is get/wnbl/matches/in/season/2026/all.
+- Whole-game player lines are period 0 of player_match_statistics. Quarter team points and threes are team_match_statistics, periods 1 to 4.
+- A make is a play-by-play row whose score changes. score_1 is Perth (home). score_2 is Southside (away). The final row is 81 and 90.
+- The triple-double scan is every completed WNBL27 regular-season game with a numeric round and a Sydney date on or before Dec. 17, 2026. That is 54 games. One preseason game on the list is left out. A line counts only when the player has minutes. A triple-double here is 10 or more in at least three of points, rebounds, assists, steals and blocks. The only two lines are Borlase on Dec. 12 (points, rebounds, assists) and Shiels on Dec. 17 (points, rebounds, assists).
+- Quotes are the AAP report on wnbl.com.au, the Perth Lynx match report, and the basketball.com.au match report. The X and Instagram posts are not sources for any number.
+- Birth date is the FIBA player page and the Basketball Australia profile, both Jan. 18, 2006. Draft order is the Sportsnet draft-night report.
+- Next games and broadcasters are the same match list. Perth at Sydney is 2026-12-20 02:00 UTC, primary broadcaster WNBL 9Go, secondary ESPN on Disney. Geelong at Southside is 2026-12-21 08:00 UTC, primary WNBL 9Now, secondary ESPN on Disney.
+
+Columns in perth-southside-dec-17-2026.csv
+record_type: quarter, threes, run, shiels_make, key_q2_make, or shiels_assist.
+team: Southside Melbourne Flyers or Perth Lynx.
+period: 1 to 4, or H1 or H2 on a threes row.
+clock: time remaining in the quarter. Blank on quarter and threes rows.
+player: the scorer. On a shiels_assist row this is the player who scored, not Shiels.
+shot: on a run, make, or assist row, the shot family and the feed's sub_type.
+points: quarter points, threes made, points on that make, or the assist number (1 to 10).
+southside, perth: the score after a make or assist. Southside is the away team. Perth is the home team.
+fg3_made, fg3_attempted: filled on quarter rows and threes rows.
+
+Quarter points add to 90 and 81. Southside threes are 4-of-18 in the first half (2-of-6 and 2-of-12) and 12-of-20 in the second (7-of-11 and 5-of-9). The run rows add to 19. Perth's score stays 63 on those rows. Shiels' makes add to 13. Key's second-quarter makes add to 16. The assist numbers run from 1 to 10. The 10th is Lara Edmanson's three, Southside 85, Perth 69, at 5:02 of the fourth quarter.
+
+Columns in perth-southside-dec-17-2026-lines.csv
+player, team, starter, points, rebounds, offensive_rebounds, defensive_rebounds, assists, steals, blocks, turnovers, personal_fouls, plus_minus, minutes, fgm, fga, fg3m, fg3a, ftm, fta.
+minutes are the official clock, written M:SS. plus_minus is the official whole-game figure. A 0:00 row is on the sheet and did not play. Madison Ryan and Brooke Malone are the 0:00 rows. Anneli Maley and Wang Siyu are not on the sheet.
+
+Columns in shiels-wnbl27-log-and-triple-doubles.csv
+record_type: shiels_game or triple_double.
+date is the Australia/Sydney date of the tip.
+home is yes when Southside was the home team, on a shiels_game row.
+team_score is her team's points. opp_score is the opponent's points.
+categories, on a triple_double row, names each stat that was 10 or more.
+game_id is the WNBL external id. The game centre URL is https://www.wnbl.com.au/game?id= plus that id.
+
+Her four games add to 65 points, 19 rebounds and 19 assists.
+
+Notes
+- 59-45 with 6:19 left in the third is Perth 59, Southside 45, after Haley Peters' turnaround jumper. That is the largest Southside deficit, 14 points. The score was also 57-45 at 8:01, a 12-point deficit, before it reached 14.
+- The 19-0 run starts with Carley Ernst's three at 3:04 of the third (63-56) and ends with Lucy Cochrane's second free throw at 8:50 of the fourth (63-72). The score before the run was 63-53, after Samantha Ashby's jumper at 3:13. Perth's next point is Teonni Key's free throw at 8:30 of the fourth (64-72).
+- Southside's 16 made threes and 29 assists are the high in the team's 13 completed games through Dec. 17. The next assist total is 22.
+- Adelaide's record through Dec. 17 is 4-7. Perth is 7-5. Southside is 3-10. The count is the 54 finals, not a later game.
