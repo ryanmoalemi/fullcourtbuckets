@@ -1,0 +1,122 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Golden State Valkyries win 2026 WNBA Team of the Year after another 22-game home sellout",
+  "url_path": "/news/valkyries-win-2026-wnba-team-of-the-year/",
+  "files": [
+    "content/articles/valkyries-win-2026-wnba-team-of-the-year/article.md",
+    "content/articles/valkyries-win-2026-wnba-team-of-the-year/photo.jpg",
+    "content/articles/valkyries-win-2026-wnba-team-of-the-year/home-average-vs-league.png",
+    "content/articles/valkyries-win-2026-wnba-team-of-the-year/data/wnba-2026-team-business-awards.csv",
+    "content/articles/valkyries-win-2026-wnba-team-of-the-year/data/wnba-2026-home-attendance-verified-rows.csv",
+    "content/articles/valkyries-win-2026-wnba-team-of-the-year/data/data-dictionary.txt",
+    "news/valkyries-win-2026-wnba-team-of-the-year/index.html",
+    "images/articles/valkyries-win-2026-wnba-team-of-the-year/home-average-vs-league.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Valkyries win 2026 WNBA Team of the Year after a second straight 22-game Chase Center sellout, averaging 18,064 with a WNBA record of more than 12,000 season ticket holders",
+      "18,064 is 6,590 higher than the published 2026 league average of 11,474, and those 22 home games are exactly 1 in 15 regular-season games",
+      "Jess Smith won the 2025 executive award and the franchise won 2026 Team of the Year, while the executive vote moved from a league-office committee to team presidents"
+    ],
+    "chosen": "Valkyries win 2026 WNBA Team of the Year after a second straight 22-game Chase Center sellout, averaging 18,064 with a WNBA record of more than 12,000 season ticket holders"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Award facts were checked against the Dec. 17, 2026 WNBA release, the Oct. 28, 2026 Rizzotti release, the Oct. 22, 2025 Smith release, and the Dec. 17 Valkyries release. Attendance rows are the figures already in the FCB viewership file. 18,064 times 22 is 397,408. The gap is 18,064 minus 11,474. Not 10 because the 3.79 million league total is rounded, so the 10.5 percent share uses a rounded input, and Connecticut's 'over 8,700' is a floor that is described and not converted into an exact average."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The Dec. 17 release prints Golden State's 18,064 and 397,408 and does not set them against the league average or say how many of the 15 teams have a published home total in this file. This page adds the 6,590 gap, the exact 1-in-15 game share, the 10.5 percent share of the rounded league total, the 2025-to-2026 voter change, and an explicit blank for Minnesota and Connecticut."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Two CC0 CSVs, a data dictionary, and a shareable chart built only from rows that are already in the FCB attendance file or in the award releases opened for this story. The 11,484.85 quotient is shown so a reader can see why it was not used."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The comparison is the three 2026 business-award winners next to the one verified 2026 home total, plus the 2025 executive winner and who voted each year. Teams without a home total are left blank instead of estimated."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "The byline is Ryan Moalemi. The piece is document work from league and team releases and the site's attendance file. There is no first-hand reporting."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "The H1 is the result. The parade photo is the hero. The winners table and the 18,064-versus-11,474 chart sit under the opening. Methods, the data-through date, and the CC0 downloads sit with the tables."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Every computed field has a formula. The file's missing rows are named, including the Fever road average and the Mystics percent change that were left out. Photo credit is Cooper Lee / WikiPortraits, CC BY-SA 4.0. FCB data is labeled CC0."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case headline, short sentences, quotes kept to the releases, no em dashes."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader can see who won, what the league counted, and why Minnesota and Connecticut are not on the attendance bars. The May 8, 2027 opener is dated and the missing TV and streaming assignment is stated as both unreleased."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The piece takes a position on what can be compared: the printed 11,474, not a recalculated league average, and no bar for a floor of over 8,700."
+      }
+    ],
+    "info_gain": "6,590 gap versus the published 11,474 average, exact 1-in-15 game share, 10.5 percent of the rounded 3.79 million, 2025 versus 2026 voters, and a blank instead of an invented home total for the Lynx and the Sun.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Fan_holds_up_Golden_State_Valkyries_2026_WNBA_Champions_towel_at_Golden_State_Valkyries_Championship_Parade.jpg",
+      "author": "Cooper Lee / WikiPortraits",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fan_holds_up_Golden_State_Valkyries_2026_WNBA_Champions_towel_at_Golden_State_Valkyries_Championship_Parade.jpg",
+      "note": "Parade towel photo. Cropped to 1280x720 (16:9) from y=90 so the hands, the champions towel, and the lower sponsor mark stay in frame. Hero and social crops are generated from that file."
+    }
+  ],
+  "unique": [
+    "Golden State's 18,064 home average is 6,590 higher than the published 2026 league average of 11,474 (57.4 percent).",
+    "22 home games are exactly 1 in 15 of the 330 regular-season games. 397,408 is 10.5 percent of the rounded 3.79 million.",
+    "3,790,000 divided by 330 is 11,484.85, which is not the printed average, so the gap uses 11,474.",
+    "2025 executive award was voted by a league-office committee led by Colie Edison. The 2026 executive award was voted by team presidents.",
+    "The FCB file has a full 2026 regular-season home total for 1 of 15 teams. Lynx and Sun home totals are not filled in."
+  ],
+  "unverified": [
+    "No full 2026 home total is in the FCB file for Minnesota, Connecticut, or the other 12 teams, so no 15-team ranking is published.",
+    "Connecticut's 'over 8,700 fans per game' is a floor from the Oct. 28, 2026 release. It is not labeled home-only and is not plotted.",
+    "The 10.5 percent share uses the rounded league total of 3,790,000.",
+    "'50 percent more sellouts' and 'more than 12,000 season ticket holders' are left as the releases printed them. No game count or ticket count was inferred.",
+    "44 regular-season home sellouts is 22 plus 22 from the two seasons in the file. The Dec. 17 release says each season was a 22-game sellout. It does not print the number 44.",
+    "The Dec. 17 release names two of the five Lynx grant recipients and not the other three.",
+    "National TV and streaming for the May 8, 2027 opener are not in the schedule file or the team release."
+  ]
+}
