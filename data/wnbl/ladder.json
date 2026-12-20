@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:33:51+11:00",
+  "updated": "2026-12-20T18:33:01+11:00",
   "source": "https://prod.rosetta.nbl.com.au/get/wnbl/season/current",
   "season": "WNBL27",
   "teams": [
@@ -15,63 +15,63 @@
     {
       "rank": 2,
       "name": "Sydney Flames",
-      "wins": 8,
-      "losses": 4,
-      "point_diff": 66,
+      "wins": 9,
+      "losses": 5,
+      "point_diff": 62,
       "slug": "sydney-flames",
       "href": "/wnbl/#sydney-flames"
     },
     {
       "rank": 3,
-      "name": "Perth Lynx",
-      "wins": 7,
-      "losses": 5,
-      "point_diff": 36,
-      "slug": "perth-lynx",
-      "href": "/wnbl/#perth-lynx"
-    },
-    {
-      "rank": 4,
-      "name": "Tasmania Jewels",
-      "wins": 6,
-      "losses": 4,
-      "point_diff": -4,
-      "slug": "tasmania-jewels",
-      "href": "/wnbl/#tasmania-jewels"
-    },
-    {
-      "rank": 5,
       "name": "Bendigo Spirit",
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
-      "point_diff": 51,
+      "point_diff": 56,
       "slug": "bendigo-spirit",
       "href": "/wnbl/#bendigo-spirit"
     },
     {
-      "rank": 6,
-      "name": "Geelong Venom",
-      "wins": 5,
-      "losses": 7,
-      "point_diff": -60,
-      "slug": "geelong-venom",
-      "href": "/wnbl/#geelong-venom"
+      "rank": 4,
+      "name": "Perth Lynx",
+      "wins": 7,
+      "losses": 6,
+      "point_diff": 35,
+      "slug": "perth-lynx",
+      "href": "/wnbl/#perth-lynx"
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "name": "Tasmania Jewels",
+      "wins": 6,
+      "losses": 5,
+      "point_diff": -8,
+      "slug": "tasmania-jewels",
+      "href": "/wnbl/#tasmania-jewels"
+    },
+    {
+      "rank": 6,
       "name": "Adelaide Lightning",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
-      "point_diff": -30,
+      "point_diff": -26,
       "slug": "adelaide-lightning",
       "href": "/wnbl/#adelaide-lightning"
     },
     {
+      "rank": 7,
+      "name": "Geelong Venom",
+      "wins": 5,
+      "losses": 8,
+      "point_diff": -64,
+      "slug": "geelong-venom",
+      "href": "/wnbl/#geelong-venom"
+    },
+    {
       "rank": 8,
       "name": "UC Capitals",
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
-      "point_diff": -128,
+      "point_diff": -124,
       "slug": "uc-capitals",
       "href": "/wnbl/#uc-capitals"
     },
