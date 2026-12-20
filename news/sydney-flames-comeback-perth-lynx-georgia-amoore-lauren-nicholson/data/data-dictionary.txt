@@ -1,0 +1,61 @@
+Sydney Flames 95, Perth Lynx 94
+Dec. 20, 2026, Quaycentre, Sydney
+Round 10, WNBL27
+Attendance 1,836
+Data through Dec. 20, 2026
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Key finding
+Sydney came from 16 down to beat Perth 95-94, the first one-point game in 58 completed WNBL27 regular-season games. The 16-point comeback ties Bendigo's Dec. 12 win over Geelong for the largest winning comeback in those 58 games. Perth opened 7-1, then lost five straight.
+
+Files
+- sydney-perth-dec-20-2026.csv: quarter scores, whole-game shooting, and the fourth-quarter sequence from 3:23, including Sydney's 0 of 0 free throws in the fourth.
+- sydney-perth-dec-20-2026-lines.csv: every player on the official whole-game box, including rows that did not play.
+- perth-lynx-wnbl27-split.csv: all 13 Perth Lynx WNBL27 games, marked first_8 or last_5.
+
+Sources
+- Official WNBL game centre box score and play-by-play: https://www.wnbl.com.au/game?id=6a203524-7351-11f1-a309-5fd3a6c01734
+- The feed is get/match/6a203524-7351-11f1-a309-5fd3a6c01734 on prod.rosetta.nbl.com.au, requested with Origin https://www.wnbl.com.au. The game list is get/wnbl/matches/in/season/2026/all.
+- Whole-game player lines are period 0 of player_match_statistics. Quarter team points and shooting are team_match_statistics, periods 1 to 4. Period 0 is the whole game.
+- A make is a play-by-play row with success true. score_1 is Sydney (home). score_2 is Perth (away). The final row is 95 and 94.
+- The one-point, comeback and Perth-split checks use every completed WNBL27 regular-season game with a numeric round and a Sydney date on or before Dec. 20, 2026. That is 58 games. One preseason game on the list is left out.
+- Largest deficit is the biggest lead the eventual winner trailed by, from that game's play-by-play, walking scores in file order. Sydney's 16-point hole was first Sydney 27, Perth 43, with 4:51 left in the second. The same 16-point margin was there again at 30-46.
+- Quotes are the AAP report on wnbl.com.au, the basketball.com.au match report, and the Xinhua report. The X posts are not sources for any number.
+- Next games and broadcasters are the same match list. Tasmania at Sydney is 2026-12-29 06:00 UTC, primary WNBL 9Now, secondary ESPN on Disney. Geelong at Perth is 2026-12-30 10:00 UTC, primary WNBL 9Now, secondary ESPN on Disney. This Dec. 20 game record lists WNBL 9Go and ESPN on Disney. Australia, US and rest-of-world platforms are the WNBL how-to-watch page.
+
+Columns in sydney-perth-dec-20-2026.csv
+record_type: quarter, game, or close.
+team: Sydney Flames or Perth Lynx.
+period: 1 to 4, or game.
+clock: time remaining in the quarter on a close row.
+player: the player on a close row. Blank when the feed names only the team.
+play: the readable play-by-play action on a close row.
+points: quarter or game points.
+sydney, perth: the score after a close row.
+fgm, fga, fg3m, fg3a, ftm, fta, oreb, reb: filled on quarter and game rows.
+note: a short label. Blank when none.
+
+Quarter points add to 95 and 94. Sydney fourth-quarter free throws are 0 of 0. Perth fourth-quarter free throws are 3 of 5. The close rows start at Key's layup for 91-83 and end at Perth's jump ball at 0:01.
+
+Columns in sydney-perth-dec-20-2026-lines.csv
+player, team, starter, participated, minutes, points, rebounds, offensive_rebounds, defensive_rebounds, assists, steals, blocks, turnovers, personal_fouls, plus_minus, fgm, fga, fg3m, fg3a, ftm, fta.
+minutes are the official clock, written M:SS. plus_minus is the official whole-game figure. A 0:00 row is on the sheet and did not play. Alexandria Oliver, Peggy Schell, Zoey Miller, Kyana Weir and Reece Anticevic are the 0:00 rows. Anneli Maley is not on the sheet.
+
+Columns in perth-lynx-wnbl27-split.csv
+game_number: 1 to 13, in date order.
+date: the Australia/Sydney date of the tip.
+location: home or away for Perth.
+perth_points, opponent_points, margin: Perth's score, the opponent's score, and Perth minus opponent.
+split: first_8 for games 1 to 8, last_5 for games 9 to 13.
+game_id: the WNBL external id. The game centre URL is https://www.wnbl.com.au/game?id= plus that id.
+
+First eight games: 7-1, 786 points for, 696 against. Last five: 0-5, 409 for, 464 against. Averages rounded half up to one decimal are 98.3 and 87.0, then 81.8 and 92.8. Average margins are +11.3 and -11.0. The swing is 22.3. Unrounded, those figures are 98.25, +11.25 and 22.25.
+
+Notes
+- Sydney's first lead was 56-55, on Agnes Emma-Nnopu's layup with 7:01 left in the third.
+- After Amoore's three at 0:55, Sydney grabbed three straight offensive rebounds: Maya Dodson at 0:32, Lauren Nicholson at 0:19, Jazmin Shelley at 0:07.
+- The 5-second violation row does not name a player. Nicholson's bad-pass turnover, Haley Peters' steal and Perth's jump ball all sit at 0:01.
+- Amoore finished with 24 points, 9 assists, 4 rebounds and 1 turnover. She was one assist short of a double-double.
+- The four double-doubles are Teonni Key, Haley Peters, Isabelle Bourne and Jazmin Shelley.
+- Records add the 58 finals. Sydney is 9-5. Perth is 7-6. Townsville is 11-2.
