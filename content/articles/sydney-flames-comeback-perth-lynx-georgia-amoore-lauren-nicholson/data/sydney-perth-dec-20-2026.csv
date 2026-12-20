@@ -1,0 +1,37 @@
+record_type,team,period,clock,player,play,points,sydney,perth,fgm,fga,fg3m,fg3a,ftm,fta,oreb,reb,note
+quarter,Sydney Flames,1,,,,15,,,6,16,1,4,2,4,2,10,
+quarter,Sydney Flames,2,,,,29,,,10,17,5,11,4,6,3,10,
+quarter,Sydney Flames,3,,,,28,,,12,21,3,6,1,1,4,11,
+quarter,Sydney Flames,4,,,,23,,,10,17,3,6,0,0,3,10,
+game,Sydney Flames,game,,,,95,,,38,71,12,27,7,11,12,41,Sydney fourth-quarter free throws are 0 of 0
+quarter,Perth Lynx,1,,,,28,,,10,24,3,8,5,6,7,15,
+quarter,Perth Lynx,2,,,,25,,,10,21,4,6,1,2,4,9,
+quarter,Perth Lynx,3,,,,22,,,8,17,2,7,4,6,3,7,
+quarter,Perth Lynx,4,,,,19,,,7,17,2,4,3,5,4,8,
+game,Perth Lynx,game,,,,94,,,35,79,11,25,13,19,18,39,Perth fourth-quarter free throws are 3 of 5
+close,Perth Lynx,4,3:23,Teonni Key,2-Point Shot - Layup,,83,91,,,,,,,,,Perth led 91-83
+close,Sydney Flames,4,3:23,,Timeout - Full Timeout,,83,91,,,,,,,,,
+close,Sydney Flames,4,3:07,Lauren Nicholson,2-Point Shot - Driving Layup,,85,91,,,,,,,,,
+close,Perth Lynx,4,2:45,Teonni Key,Rebound - Offensive Rebound,,85,91,,,,,,,,,
+close,Perth Lynx,4,2:39,Teonni Key,Turnover - Bad Pass,,85,91,,,,,,,,,
+close,Sydney Flames,4,2:39,Lauren Nicholson,Steal,,85,91,,,,,,,,,
+close,Sydney Flames,4,2:20,Jazmin Shelley,3-Point Shot - Jump Shot,,88,91,,,,,,,,,
+close,Sydney Flames,4,1:49,Isabelle Bourne,3-Point Shot - Jump Shot,,91,91,,,,,,,,,
+close,Sydney Flames,4,1:10,Maya Dodson,2-Point Shot - Layup,,93,91,,,,,,,,,
+close,Perth Lynx,4,1:10,,Timeout - Full Timeout,,93,91,,,,,,,,,
+close,Perth Lynx,4,0:55,Georgia Amoore,3-Point Shot - Jump Shot,,93,94,,,,,,,,,"go-ahead three, Perth 94-93"
+close,Sydney Flames,4,0:32,Jazmin Shelley,3-Point Shot - Jump Shot,,93,94,,,,,,,,,
+close,Sydney Flames,4,0:32,Maya Dodson,Rebound - Offensive Rebound,,93,94,,,,,,,,,first of three straight Sydney offensive rebounds
+close,Sydney Flames,4,0:19,Lauren Nicholson,2-Point Shot - Pull-Up Jump Shot,,93,94,,,,,,,,,
+close,Sydney Flames,4,0:19,,Jump Ball - Won,,93,94,,,,,,,,,Sydney won the jump ball after Nicholson miss
+close,Sydney Flames,4,0:19,Lauren Nicholson,Rebound - Offensive Rebound,,93,94,,,,,,,,,second straight Sydney offensive rebound
+close,Sydney Flames,4,0:19,,Timeout - Full Timeout,,93,94,,,,,,,,,
+close,Sydney Flames,4,0:07,Isabelle Bourne,3-Point Shot - Jump Shot,,93,94,,,,,,,,,
+close,Sydney Flames,4,0:07,Jazmin Shelley,Rebound - Offensive Rebound,,93,94,,,,,,,,,third straight Sydney offensive rebound
+close,Sydney Flames,4,0:03,Lauren Nicholson,2-Point Shot - Floating Jump Shot,,95,94,,,,,,,,,"winner, Sydney 95-94"
+close,Perth Lynx,4,0:03,,Timeout - Full Timeout,,95,94,,,,,,,,,
+close,Perth Lynx,4,0:03,,Turnover - 5-Second Violation,,95,94,,,,,,,,,play-by-play does not name the inbounder
+close,Sydney Flames,4,0:03,,Timeout - Full Timeout,,95,94,,,,,,,,,
+close,Sydney Flames,4,0:01,Lauren Nicholson,Turnover - Bad Pass,,95,94,,,,,,,,,after the 5-second violation and Sydney timeout
+close,Perth Lynx,4,0:01,Haley Peters,Steal,,95,94,,,,,,,,,
+close,Perth Lynx,4,0:01,,Jump Ball - Won,,95,94,,,,,,,,,no shot after this; horn at 0:00
