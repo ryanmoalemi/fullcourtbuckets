@@ -255,7 +255,7 @@ def source_note(label: str, updated: str) -> str:
         '<p class="wnbl-note">Stats are the official WNBL regular-season feed for '
         f'{esc(label)} (WNBL27), updated {esc(updated)}. '
         '<a href="https://www.wnbl.com.au/stats" target="_blank" rel="noopener">WNBL stats</a>. '
-        'Full Court Buckets rounds averages to one decimal and does not fill in missing fields.</p>'
+        'Full Court Buckets rounds averages half up to one decimal and does not fill in missing fields.</p>'
     )
 
 
