@@ -22,6 +22,16 @@ class WnblDataTests(unittest.TestCase):
         self.assertEqual(data.country_name('DEU'), 'Germany')
         self.assertIsNone(data.country_name('ZZZ'))
 
+    def test_half_up_rounding_for_x5_averages(self):
+        # Python round() is half-to-even: 6.25 -> 6.2 and 16.25 -> 16.2.
+        self.assertEqual(data.one(6.25), 6.3)
+        self.assertEqual(data.one(16.25), 16.3)
+        self.assertEqual(data.one(31.75), 31.8)
+        self.assertEqual(data.average_from_total(50, 8), 6.3)
+        self.assertEqual(data.average_from_total(65, 4), 16.3)
+        self.assertEqual(data.pct_from_counts(61, 80), 76.3)
+        self.assertEqual(data.rate_pct(0.7625), 76.3)
+
     def test_rank_puts_the_high_value_first(self):
         ranks = data.rank_map([('a', 10), ('b', 30), ('c', 10)])
         self.assertEqual(ranks['b']['rank'], 1)
