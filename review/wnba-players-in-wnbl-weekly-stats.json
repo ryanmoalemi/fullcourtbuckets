@@ -2,16 +2,16 @@
   "site": "fullcourtbuckets.com",
   "title": "WNBA players in the WNBL, 2026-27",
   "url_path": "/news/wnba-players-in-wnbl-weekly-stats/",
-  "through": "Round 8",
+  "through": "Round 10",
   "opening_check": {
     "hook": true,
     "hook_test": true,
     "photo_match": true,
     "unseen_refs": true,
     "lead_candidates": [
-      "Anneli Maley, 17 straight double-doubles tying Lauren Jackson, but 11 points on 4-of-21 in a loss and no unused one-face licensed hero",
-      "Isobel Borlase, 33 points, 8 rebounds, 6 assists, 11-of-19, Bendigo beat Perth 96-82, and the hero is her",
-      "Kate Martin, 22 points and 50 percent from three, a smaller night than 33"
+      "Saffron Shiels and Steph Talbot triple-doubles, but no licensed Shiels hero and the current hero is Borlase",
+      "Isobel Borlase, 20 points in Bendigo's sixth straight win, tied for the scoring lead at 23.0, and the hero is her",
+      "Han Xu, 26 points and 10 rebounds, a loss, and no hero on this page"
     ],
     "chosen": "Isobel Borlase"
   },
