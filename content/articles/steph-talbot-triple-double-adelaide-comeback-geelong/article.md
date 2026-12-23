@@ -125,17 +125,17 @@ Adelaide is 5-7 and sixth on a wins sort of the 57 finals. This win ended a two-
 
 The same Saturday, UC Capitals beat Tasmania 88-84. That game is in the 57.
 
-## Monday in Melbourne, Tuesday in Adelaide
+## Geelong and Bendigo won the next two
 
-Southside hosts Geelong on Monday, Dec. 21, at 7 p.m. AEDT at John Cain Arena. In the US that is 12 a.m. PT and 3 a.m. ET, still Monday, Dec. 21. [Game centre](https://www.wnbl.com.au/game?id=69fff071-7351-11f1-bdea-47bec49b504a). The [WNBL story of Dec. 1](https://www.wnbl.com.au/news/southside-melbourne-flyers-and-geelong-venom-to-battle-in-historic-wnbl-open-air-game) calls it the league's first Open Air Game.
+Geelong beat Southside [92-70](https://www.wnbl.com.au/game?id=69fff071-7351-11f1-bdea-47bec49b504a) on Monday, Dec. 21, at John Cain Arena. The [WNBL story of Dec. 1](https://www.wnbl.com.au/news/southside-melbourne-flyers-and-geelong-venom-to-battle-in-historic-wnbl-open-air-game) called that game the league's first Open Air Game.
 
-Adelaide hosts Bendigo on Tuesday, Dec. 22, at 7 p.m. AEDT at the SA State Basketball Centre. In the US that is 12 a.m. PT and 3 a.m. ET, still Tuesday, Dec. 22. [Game centre](https://www.wnbl.com.au/game?id=6a019c97-7351-11f1-92fc-4fa8bfc86789).
+Bendigo beat Adelaide [93-63](https://www.wnbl.com.au/game?id=6a019c97-7351-11f1-92fc-4fa8bfc86789) on Tuesday, Dec. 22, at the SA State Basketball Centre.
 
 TV: none listed on either game record. Stream: in Australia, live and free on 9Now, WNBL.com.au and the WNBL App, and live on ESPN via Disney+. Select games are on 9Go!. In the US, All Women's Sports Network. In every other country, the WNBL YouTube channel. Both game records list 9Now and ESPN on Disney. [How to watch the WNBL](https://www.wnbl.com.au/pages/how-to-watch).
 
 ## Left off this page
 
-The basketball.com.au report says Adelaide hosts Bendigo on Dec. 23. The official match list has Tuesday, Dec. 22, at 7 p.m. AEDT, so Dec. 23 is not used.
+The basketball.com.au report says Adelaide hosts Bendigo on Dec. 23. The official game record has Tuesday, Dec. 22, and the final is Bendigo 93, Adelaide 63, so Dec. 23 is not used.
 
 A count of 56 games leaves out UC Capitals 88, Tasmania 84, played later on Dec. 19. The completed regular-season count through Saturday is 57.
 
