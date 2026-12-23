@@ -18,6 +18,6 @@ Columns
 - ts_pct: true shooting percent, points / (2 * (FGA + 0.44 * FTA)), rounded half up to one decimal.
 
 Notes
-- 58 regular-season games through Dec. 20, 2026. Preseason is excluded.
+- 60 regular-season games through Dec. 22, 2026. Preseason is excluded.
 - Madison Ryan, Maddison Rocci, Miela Sowah and Alex Wilson absences in this round are not reported.
 - Anneli Maley missed Dec. 17 and Dec. 20. AAP reported illness, then COVID.
