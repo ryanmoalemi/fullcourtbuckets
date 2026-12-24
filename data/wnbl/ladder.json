@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-23T18:33:06+11:00",
+  "updated": "2026-12-24T18:33:07+11:00",
   "source": "https://prod.rosetta.nbl.com.au/get/wnbl/season/current",
   "season": "WNBL27",
   "teams": [
     {
       "rank": 1,
       "name": "Townsville Fire",
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
-      "point_diff": 165,
+      "point_diff": 183,
       "slug": "townsville-fire",
       "href": "/wnbl/#townsville-fire"
     },
@@ -43,8 +43,8 @@
       "rank": 5,
       "name": "Tasmania Jewels",
       "wins": 6,
-      "losses": 5,
-      "point_diff": -8,
+      "losses": 6,
+      "point_diff": -26,
       "slug": "tasmania-jewels",
       "href": "/wnbl/#tasmania-jewels"
     },
