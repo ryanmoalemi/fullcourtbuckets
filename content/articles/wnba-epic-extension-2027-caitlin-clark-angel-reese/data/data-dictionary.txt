@@ -1,0 +1,45 @@
+Full Court Buckets: WNBA EPIC extension ledger, 2026 to 2029
+Data through Dec. 24, 2026. Free to use and republish (CC0). https://creativecommons.org/publicdomain/zero/1.0/
+Page: https://fullcourtbuckets.com/news/wnba-epic-extension-2027-caitlin-clark-angel-reese/
+
+FILE: wnba-epic-extensions-2026-2029.csv (one row per player who has unlocked the EPIC provision, 5 rows)
+player: player name.
+player_page: Full Court Buckets player page.
+team: 2026 team.
+team_page: Full Court Buckets team page.
+draft: draft year and pick.
+status: Signed, Eligible now, or Unlocked for a later Year 4.
+qualifying_honor: All-WNBA First or Second Team that opened EPIC. None of these five has won MVP.
+salary_2026 through salary_2029: listed cap hits in US dollars from the Her Hoop Stats WNBA Salary Cap Database. Blank = not yet a listed Year 4 or later figure used here.
+year4_season: the season that is Year 4 of the rookie-scale deal, or 2026 for Boston's renegotiated Year 4.
+year4_scheduled: listed Year 4 salary before an EPIC raise, or Boston's signed 2026 figure.
+epic_year4_ceiling: most she can earn in that Year 4 under EPIC at the applicable cap. 2026 uses the $7,000,000 cap. 2027 uses the $7,910,000 ceiling.
+max_year4_raise: epic_year4_ceiling minus year4_scheduled, for Clark and Reese only.
+raise_pct: max_year4_raise divided by year4_scheduled, times 100, one decimal.
+raise_multiple: epic_year4_ceiling divided by year4_scheduled, two decimals.
+gap_below_supermax_2027: $1,582,000 minus $1,344,700 = $237,300. Applies to Clark and Reese because neither has won MVP.
+notes: extra contract detail.
+source_honor: WNBA.com All-WNBA page or the Fever EPIC release.
+source_salary: Her Hoop Stats team cap sheet.
+
+FILE: wnba-epic-2027-cap-squeeze.csv (Fever and Dream 2027 scenarios at the $7,910,000 ceiling)
+team, scenario, players, listed_salary, added_salary, minimum_slots, minimum_charge, modeled_payroll, cap_ceiling, balance, notes.
+A negative balance is a shortfall. Open slots use the 2027 0-YOS minimum of $280,800. The 2027 cap is not announced; every ceiling figure uses $7,910,000, the highest 2027 cap the CBA allows (13 percent above $7,000,000).
+
+CAP MATH
+2026 cap $7,000,000. Regular max 17 percent = $1,190,000. Supermax 20 percent = $1,400,000.
+2027 ceiling $7,910,000. Regular max 17 percent = $1,344,700. Supermax 20 percent = $1,582,000. Gap $237,300.
+2027 standard minimum (0 YOS) $280,800. Roster size 12.
+
+SOURCES
+Her Hoop Stats WNBA Salary Cap Database, team sheets checked Dec. 24, 2026:
+https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/indiana-fever-11eaecc7-3565-c004-b611-2362f5011b0b/
+https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/atlanta-dream-11eaecc7-356c-1364-b611-2362f5011b0b/
+https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/dallas-wings-11eaecc7-3583-13fc-b611-2362f5011b0b/
+https://herhoopstats.com/salary-cap-sheet/wnba/team/2026/minnesota-lynx-11eaecc7-357c-772c-b611-2362f5011b0b/
+Indiana Fever / WNBA.com, Aliyah Boston EPIC signing, Apr. 17, 2026: https://www.wnba.com/news/indiana-fever-re-sign-aliyah-boston
+WNBA.com 2026 All-WNBA First Team, Oct. 24, 2026: https://www.wnba.com/watch/video/2026-all-wnba-first-team-highlights
+WNBA.com 2026 All-WNBA Second Team, Oct. 24, 2026: https://www.wnba.com/watch/video/2026-all-wnba-second-team-highlights
+WNBA.com All-WNBA history (Clark 2024 First Team): https://www.wnba.com/history-all-wnba
+Front Office Sports CBA term sheet, Mar. 20, 2026: https://frontofficesports.com/article/wnba-wnbpa-sign-term-sheet-for-7-year-cba/
+AP News CBA term sheet, Mar. 20, 2026: https://apnews.com/article/wnba-cba-4d48f3d0e31e99d443079a953ab5b397
