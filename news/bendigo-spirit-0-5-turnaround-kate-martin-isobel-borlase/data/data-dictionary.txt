@@ -1,0 +1,60 @@
+Bendigo Spirit 0-5 start vs. 8-1 surge, WNBL27
+Data through Dec. 24, 2026 (Australian dates). Bendigo's last completed game is Dec. 22, 2026.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Key finding
+Bendigo scored 79.4 points a game and allowed 90.6 in the first five games, all losses. In the nine games since Nov. 14 they have scored 90.9 and allowed 75.1, an 8-1 record. The season point differential moved from -56 after game 5 to +86 after game 14.
+
+Files
+- bendigo-spirit-wnbl27-games.csv: one row per Bendigo Spirit regular-season game, games 1 to 14.
+- bendigo-spirit-0-5-vs-8-1-split.csv: the two stretches, plus the 14-game total.
+- bendigo-wnba-trio-wnbl27-games.csv: one row per game for Isobel Borlase, Kate Martin and Jade Melbourne.
+- wnba-crossover-trio-bendigo.csv: WNBL27 season lines next to 2026 WNBA regular-season lines.
+
+Sources
+- Official WNBL game centre box score for each game, linked in the source column. The game list is the WNBL27 regular-season match list. Whole-game team and player rows are period 0.
+- 2026 WNBA regular-season figures are Full Court Buckets player-page averages, shown on each player's page.
+- The historical 0-5 claim is basketball.com.au's, not a Full Court Buckets rebuild of earlier WNBL seasons.
+
+bendigo-spirit-wnbl27-games.csv columns
+game: 1 to 14, in date order.
+date_aedt, tip_aedt: date and tip time in Australian Eastern Daylight Time.
+round: WNBL round.
+opponent, location, venue: opponent, home or away, and arena.
+bendigo_pts, opp_pts, margin: final points and Bendigo minus opponent.
+result: Bendigo result, Bendigo points first.
+q1_ben through q4_opp: quarter points.
+fgm, fga, fg3m, fg3a, ftm, fta, oreb, reb, ast, stl, tov: Bendigo whole-game totals.
+opp_fgm, opp_fga, opp_fg3m, opp_fg3a, opp_oreb, opp_reb, opp_tov, opp_fta: opponent whole-game totals.
+poss: possessions, averaged across both teams. Possessions = field goal attempts - offensive rebounds + turnovers + 0.44 x free throw attempts.
+attendance: official attendance when the game record lists one. Blank for Dec. 22, where the record has no attendance.
+split: games_1_5 or games_6_14.
+cumulative_diff: season point differential after that game.
+match_id, source: WNBL game centre id and URL.
+
+bendigo-spirit-0-5-vs-8-1-split.csv columns
+split, games, record, points_for, points_against, point_diff.
+ppg, opp_ppg, diff_per_game: totals divided by games, half up to one decimal.
+fg_pct, fg3_pct, opp_fg3_pct: makes divided by attempts.
+opp_fg3: opponent three-pointers made and attempted.
+ortg, drtg, net_rtg: points scored or allowed per 100 possessions, using the possession formula above, half up to one decimal.
+opp_tov_per_game, ast_per_game: per game, half up to one decimal.
+possessions: sum of the per-game possession estimates.
+
+bendigo-wnba-trio-wnbl27-games.csv columns
+player, slug, game, date_aedt, opponent, result, started, minutes, pts, reb, ast, stl, blk, tov, fgm, fga, fg3m, fg3a, ftm, fta, plus_minus, match_id, source.
+minutes are the official clock. plus_minus is the official whole-game figure.
+Borlase has a did-not-play row on Nov. 10. That row is left out of this file. She and Martin first appear on Nov. 14.
+
+wnba-crossover-trio-bendigo.csv columns
+WNBL columns are rebuilt from the game file. wnbl_mpg uses minutes summed in seconds, half up to one decimal.
+WNBA columns are the 2026 regular-season averages on the Full Court Buckets player pages.
+Kate Martin's 2026 line combines two stints: Los Angeles Sparks, 17 games, 7.1 minutes, 2.3 points; Chicago Sky, 2 games, 13.0 minutes, 5.0 points. Combined, that is 19 games, 7.7 minutes and 2.6 points, half up. Points per 40 uses the unrounded combined totals: 49.1 points in 146.7 minutes, times 40, which is 13.4.
+Jade Melbourne's 2026 WNBA team on her player page is the Seattle Storm. Her 2025 team was the Washington Mystics.
+Isobel Borlase's 2026 WNBA team is the Atlanta Dream. Playoff games are not in the regular-season row.
+
+Methods notes
+Games 1-5 are Oct. 17 to Nov. 10. Games 6-14 are Nov. 14 to Dec. 22.
+The Dec. 8 official box score is Bendigo 96, Perth 82. That official final is the one used here.
+Averages are half up to one decimal.

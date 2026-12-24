@@ -1,0 +1,124 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Bendigo beat Adelaide 93-63 for a seventh straight win and move to 8-6 and third",
+  "url_path": "/news/bendigo-spirit-0-5-turnaround-kate-martin-isobel-borlase/",
+  "files": [
+    "news/bendigo-spirit-0-5-turnaround-kate-martin-isobel-borlase/index.html",
+    "news/bendigo-spirit-0-5-turnaround-kate-martin-isobel-borlase/data/bendigo-spirit-wnbl27-games.csv",
+    "news/bendigo-spirit-0-5-turnaround-kate-martin-isobel-borlase/data/bendigo-spirit-0-5-vs-8-1-split.csv",
+    "news/bendigo-spirit-0-5-turnaround-kate-martin-isobel-borlase/data/bendigo-wnba-trio-wnbl27-games.csv",
+    "news/bendigo-spirit-0-5-turnaround-kate-martin-isobel-borlase/data/wnba-crossover-trio-bendigo.csv",
+    "images/articles/bendigo-spirit-0-5-turnaround-kate-martin-isobel-borlase/bendigo-14-game-turnaround.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Bendigo are 8-1 since Nov. 14 and have won seven straight, the last a 93-63 win at Adelaide, and sit 8-6 and third after an 0-5 start",
+      "The season point differential moved from -56 after the fifth loss to +86 after the Adelaide win",
+      "Isobel Borlase is averaging 22.3 points in nine WNBL games, against 4.8 in 44 WNBA games"
+    ],
+    "chosen": "Isobel Borlase and Bendigo are 8-1 since Nov. 14 and have won seven straight, the last a 93-63 win at Adelaide. The hero is Borlase in Australia No. 20."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "All 14 Bendigo finals, quarters, team totals and the Borlase, Martin and Melbourne lines were rebuilt from the official WNBL game centre box scores on Dec. 24, 2026. The 93-63 score, 30-20, 23-16, 25-8 and 15-19 quarters, Samuels' appearance, and the 8-6 record match those boxes. Ladder records add all 61 completed regular-season games: Townsville 12-2, Sydney 9-5, Bendigo 8-6. After Nov. 10, Bendigo was the only winless team. The Dec. 8 official final used is 96-82. WNBA lines are the 2026 regular-season averages on the Full Court Buckets player pages. Not 10 because the 46-season 0-5 history is attributed to basketball.com.au and was not rebuilt from older seasons."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The page has the 14-game cumulative differential, which moves from -56 after game 5 to +86 after game 14 and first turns positive at +29 on Dec. 4. It also has the seven-win margin total of +135, Melbourne's plus-minus swing from -50 to +144, and the WNBA-to-WNBL comparison for the three players. basketball.com.au already published a games 1-5 versus games 6-14 scoring split, so the scoring averages themselves are not unique. The game-by-game differential chart and the WNBA comparison are."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Fourteen official box scores were totaled, the 61-game ladder was rebuilt, and the page has a chart, four CSVs and a data dictionary. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the season point differential path: -56 after the 0-5, still negative through the Townsville loss, and +86 after seven straight wins, set next to the three players' WNBA lines."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes Borlase, Martin, Melbourne, the WNBL hub and the earlier Bendigo stories. No WNBL beat reporting from the arena."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Borlase, one-line opening, then the split table and the source note. The chart, Tuesday's game, the trio table, the 14-game log, where to watch and the notes follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 24 read, CC0 downloads, the Zafer CC BY-SA 4.0 credit, and a left-off list for the unrebuilt 46-season history, the Dec. 23 Townsville record, missing Dec. 22 attendance, the conflicting Samuels debut date, X counts, and the 2026 WNBA team mix-up."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The split, the differential path and the Melbourne plus-minus swing are each stated once. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the 93-63 result, the seven-game streak and the 8-6 third-place record in the headline and the first sentences. Sunday's tip time, TV and streaming, and the US clock are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The read is specific: the scoring jump was expected, and the defence moved further. Melbourne's scoring dipped while her plus-minus flipped from -50 to +144."
+      }
+    ],
+    "info_gain": "Bendigo's season point differential was -56 after the 0-5 and is +86 after 14 games. It first turned positive at +29 after the 113-68 win on Dec. 4. The seven straight wins add to +135. Games 1-5: 79.4 points for, 90.6 against, defensive rating 119.7. Games 6-14: 90.9 for, 75.1 against, defensive rating 96.8. Melbourne was -50 in the first five games and +144 in the nine since.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Isobel_Borlase_20_Australia_20260906_(4).JPG",
+      "author": "Zafer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Isobel_Borlase_20_Australia_20260906_(4).JPG",
+      "note": "Existing licensed FCB asset already used on the Dec. 12 Borlase story. Isobel Borlase in Australia No. 20, Sept. 6, 2026. 16:9 hero. Focal point center 38%. Table headshots use the existing face thumbs."
+    }
+  ],
+  "unique": [
+    "Fourteen-game cumulative point differential from official box scores: -2, -25, -32, -46, -56, -29, -49, -28, -16, +29, +43, +51, +56, +86.",
+    "Games 1-5 versus games 6-14 split rebuilt from the 14 box scores: 0-5 and 8-1; 79.4 and 90.9 points for; 90.6 and 75.1 against; opponent threes 37.7 percent and 29.3 percent; defensive rating 119.7 and 96.8.",
+    "Seven-win streak margins of 21, 12, 45, 14, 8, 5 and 30, combined +135, with opponents at 73.4 points a game.",
+    "WNBA crossover table for Borlase, Melbourne and Martin, with WNBL lines from the box scores and 2026 WNBA lines from the Full Court Buckets player pages.",
+    "Melbourne averaged 19.0 points and 8.8 assists and was -50 in the 0-5, then 15.0 points and 6.0 assists and +144 in the nine games since."
+  ],
+  "unverified": [
+    "basketball.com.au's count that no club in 46 WNBL seasons started 0-5 and finished at or above .500, and that only Melbourne in 1999-2000 got back to .500. Older seasons were not rebuilt, so the claim is attributed.",
+    "X engagement counts for the basketball.com.au post were not checked and are not used.",
+    "The official Dec. 22 game record has no attendance, so no crowd figure is used.",
+    "The WNBL preview says Casey Samuels debuted on January 7, 2001, and also says she joined the AIS in 2010. The debut date is not used.",
+    "A Dec. 23 basketball.com.au note listed Townsville at 11-2. Completed results through Dec. 24 have Townsville at 12-2."
+  ],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. Scores, quarters, player lines, the 14-game log and the ladder are the official WNBL game centre box scores and match list. Quotes are the AAP report on wnbl.com.au and the basketball.com.au match report. Where to watch is the WNBL27 broadcast guide and the WNBL how-to-watch page.",
+    "sounds_like_one_obsessive_human": "pass. The page keeps the official 96-82 Dec. 8 final, the -56 to +86 differential path, and Melbourne's scoring dip next to her plus-minus swing.",
+    "plain_beats_polished": "pass. Sentences stay on the score, the split and the player lines. No filler lead-in.",
+    "built_to_be_cited": "pass. Methods, data-through date, CC0 CSVs and a data dictionary sit with the tables. The data is free to use."
+  }
+}

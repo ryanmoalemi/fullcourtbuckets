@@ -1,0 +1,4 @@
+split,games,record,points_for,points_against,point_diff,ppg,opp_ppg,diff_per_game,fg_pct,fg3_pct,opp_fg3_pct,opp_fg3,ortg,drtg,net_rtg,opp_tov_per_game,ast_per_game,possessions
+"Games 1-5, Oct. 17 to Nov. 10",5,0-5,397,453,-56,79.4,90.6,-11.2,44.2,35.1,37.7,61-162,104.9,119.7,-14.8,7.0,19.2,378.4
+"Games 6-14, Nov. 14 to Dec. 22",9,8-1,818,676,142,90.9,75.1,15.8,46.4,38.7,29.3,65-222,117.2,96.8,20.3,14.0,20.9,698.14
+All 14 games,14,8-6,1215,1129,86,86.8,80.6,6.1,45.6,37.3,32.8,126-384,112.9,104.9,8.0,11.5,20.3,1076.54
