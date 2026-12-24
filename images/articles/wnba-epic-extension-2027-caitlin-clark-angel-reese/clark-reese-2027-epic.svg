@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d">
+  <title id="t">Clark and Reese, 2027 pay paths</title>
+  <desc id="d">Bar chart comparing Caitlin Clark and Angel Reese 2027 rookie options with the EPIC regular max of 1344700 and the supermax of 1582000.</desc>
+  <rect width="1600" height="900" fill="#fffdf8"/>
+  <text x="56" y="78" font-family="Barlow Condensed, Arial, sans-serif" font-size="54" font-weight="800" fill="#2a1458">Clark and Reese, 2027 pay paths</text>
+  <text x="56" y="122" font-family="Inter, Arial, sans-serif" font-size="26" fill="#5b22c9">Year 4 rookie option vs EPIC regular max vs supermax. Cap ceiling $7,910,000.</text>
+  <text x="56" y="230" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#151413">Caitlin Clark</text>
+  <text x="56" y="258" font-family="Inter, Arial, sans-serif" font-size="20" fill="#6b665e">Fever option $597,596</text>
+  <rect x="280" y="188" width="421.8" height="36" rx="8" fill="#8b7bb8"/>
+  <text x="713.8" y="214" font-family="Inter, Arial, sans-serif" font-size="20" fill="#151413">$597,596</text>
+  <rect x="280" y="234" width="949.2" height="36" rx="8" fill="#5b22c9"/>
+  <text x="1241.2" y="260" font-family="Inter, Arial, sans-serif" font-size="20" fill="#151413">$1,344,700</text>
+  <rect x="280" y="280" width="1116.7" height="36" rx="8" fill="#d7c7f5"/>
+  <text x="1408.7" y="306" font-family="Inter, Arial, sans-serif" font-size="20" fill="#151413">$1,582,000</text>
+  <text x="56" y="400" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#151413">Angel Reese</text>
+  <text x="56" y="428" font-family="Inter, Arial, sans-serif" font-size="20" fill="#6b665e">Dream option $396,282</text>
+  <rect x="280" y="358" width="279.7" height="36" rx="8" fill="#8b7bb8"/>
+  <text x="571.7" y="384" font-family="Inter, Arial, sans-serif" font-size="20" fill="#151413">$396,282</text>
+  <rect x="280" y="404" width="949.2" height="36" rx="8" fill="#5b22c9"/>
+  <text x="1241.2" y="430" font-family="Inter, Arial, sans-serif" font-size="20" fill="#151413">$1,344,700</text>
+  <rect x="280" y="450" width="1116.7" height="36" rx="8" fill="#d7c7f5"/>
+  <text x="1408.7" y="476" font-family="Inter, Arial, sans-serif" font-size="20" fill="#151413">$1,582,000</text>
+  <rect x="56" y="700" width="704" height="120" rx="12" fill="#f6f1ff"/>
+  <text x="76" y="736" font-family="Inter, Arial, sans-serif" font-size="20" fill="#5a554e">Fever remaining room after mins</text>
+  <text x="76" y="772" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#2a1458">Full EPIC + Mitchell supermax + 4 mins: $107,698 over</text>
+  <rect x="800" y="700" width="744" height="120" rx="12" fill="#f6f1ff"/>
+  <text x="820" y="736" font-family="Inter, Arial, sans-serif" font-size="20" fill="#5a554e">Dream remaining room after mins</text>
+  <text x="820" y="772" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#2a1458">$886,770 effective space; Reese EPIC leaves $61,648 short</text>
+  <text x="56" y="868" font-family="Inter, Arial, sans-serif" font-size="18" fill="#6b665e">Full Court Buckets. Data through Dec. 24, 2026. Free to use and republish (CC0).</text>
+</svg>

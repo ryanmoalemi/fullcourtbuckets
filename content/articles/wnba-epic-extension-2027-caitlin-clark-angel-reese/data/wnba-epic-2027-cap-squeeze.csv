@@ -1,0 +1,10 @@
+team,scenario,players,listed_salary,added_salary,minimum_slots,minimum_charge,modeled_payroll,cap_ceiling,balance,notes
+Indiana Fever,Listed 2027 contracts,7,4565394,0,0,0,4565394,7910000,3344606,Boston 1470000; Hull 803250; Billings 800000; Clark 597596; Timpson 305250; Johnson 300698; Dantas 288600
+Indiana Fever,Clark EPIC raise to regular max,7,4565394,747104,0,0,5312498,7910000,2597502,Clark from 597596 to 1344700
+Indiana Fever,Clark EPIC plus Mitchell supermax,8,5312498,1582000,0,0,6894498,7910000,1015502,Mitchell at 20 percent of 7910000
+Indiana Fever,Clark EPIC plus Mitchell plus 4 minimums,12,6894498,0,4,1123200,8017698,7910000,-107698,Four open slots at 280800 0-YOS minimum
+Indiana Fever,Release Billings replace at minimum,12,8017698,-519200,0,0,7498498,7910000,411502,Net save 800000 minus 280800
+Indiana Fever,Clark takes Boston-style 190000 discount,12,8017698,-190000,0,0,7827698,7910000,82302,Year 4 at 1154700 instead of 1344700
+Atlanta Dream,Listed 2027 contracts,9,6180830,0,0,0,6180830,7910000,1729170,Nine listed 2027 contracts
+Atlanta Dream,Fill 3 slots at 0-YOS minimum,12,6180830,0,3,842400,7023230,7910000,886770,Effective room after minimum charges
+Atlanta Dream,Reese EPIC raise to regular max,12,7023230,948418,0,0,7971648,7910000,-61648,Reese from 396282 to 1344700
