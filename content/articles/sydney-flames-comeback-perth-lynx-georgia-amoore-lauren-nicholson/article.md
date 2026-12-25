@@ -128,7 +128,7 @@ Sydney hosts Tasmania on Tuesday, Dec. 29, at 5 p.m. AEDT at Afterpay Arena. In 
 
 Perth hosts Geelong on Wednesday, Dec. 30, at 9 p.m. AEDT at Perth High Performance Centre. In the US that is 2 a.m. PT and 5 a.m. ET, still Wednesday, Dec. 30. [Game centre](https://www.wnbl.com.au/game?id=69fdab6c-7351-11f1-8280-41ccd118dd05).
 
-TV: 9Go! for select games, including this Sunday game. Streaming: in Australia, live and free on 9Now, WNBL.com.au and the WNBL App, and live on ESPN via Disney+. In the US, All Women's Sports Network. In every other country, the WNBL YouTube channel. Both next-game records list 9Now and ESPN on Disney. [How to watch the WNBL](https://www.wnbl.com.au/pages/how-to-watch).
+TV: 9Go! for select games, including this Sunday game. Stream: in Australia, live and free on 9Now, WNBL.com.au and the WNBL App, and live on ESPN via Disney+. In the US, All Women's Sports Network. In every other country, the WNBL YouTube channel. Both next-game records list 9Now and ESPN on Disney. [How to watch the WNBL](https://www.wnbl.com.au/pages/how-to-watch).
 
 ## Left off this page
 
