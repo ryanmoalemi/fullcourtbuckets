@@ -1,6 +1,6 @@
 ---
 title: "Golden State Valkyries win 2026 WNBA Team of the Year after another 22-game home sellout"
-seo_title: "Valkyries win 2026 WNBA Team of the Year after another home sellout"
+seo_title: "Valkyries win 2026 WNBA Team of the Year after a home sellout"
 slug: valkyries-win-2026-wnba-team-of-the-year
 date: 2026-12-18T10:00:00-08:00
 category: news
