@@ -1,0 +1,116 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Bec Allen rules out a WNBL playing return after a career-best 56.2% eFG season and eyes commentary",
+  "url_path": "/news/bec-allen-rules-out-wnbl-playing-return-commentary/",
+  "files": [
+    "news/bec-allen-rules-out-wnbl-playing-return-commentary/index.html",
+    "news/bec-allen-rules-out-wnbl-playing-return-commentary/data/rebecca-allen-wnba-career-2015-2026.csv",
+    "news/bec-allen-rules-out-wnbl-playing-return-commentary/data/rebecca-allen-global-stints-2009-2026.csv",
+    "news/bec-allen-rules-out-wnbl-playing-return-commentary/data/data-dictionary.txt",
+    "images/articles/bec-allen-rules-out-wnbl-playing-return-commentary/rebecca-allen-wnba-efficiency-career.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Rebecca Allen finished her 11th WNBA season at a career-best 56.2% eFG and 40.6% from three",
+      "Fenerbahce won the 2025-26 EuroLeague Women title after Allen played five games and left in November 2025",
+      "On Dec. 23 Allen ruled out a WNBL playing return and pointed to commentary"
+    ],
+    "chosen": "Rebecca Allen finished her 11th WNBA season at a career-best 56.2% eFG and 40.6% from three. The hero is Allen in a Chicago Sky No. 9 jersey. The Dec. 23 WNBL decision is the second sentence."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Dec. 23 quotes match the WNBL.com.au write-up of The Loop. Nov. 3 quotes match the AAP story on WNBL.com.au. Regular-season totals, 2026 56.2% eFG and 40.6% from three, and the Oct. 7 final game match Basketball-Reference. Career 289 games and 1,682 points match the season rows. Fenerbahce title is attributed to the club; Allen left on Nov. 6, 2025. Not 10 because Europe weighted averages are calculated from published FIBA campaign rows, and the Paris injury clock differs across reports."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The WNBL.com.au story has the quotes. It does not have the 11-season 3P% and eFG% table, the career-best 56.2% eFG chart, the 16-stint file, or the games-weighted 60-game Europe line of 12.3 points, 4.5 rebounds and 1.3 assists."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Season rows, franchise totals, club stints, FIBA campaign weights and the chart were rebuilt and checked against Basketball-Reference, WNBA.com, FIBA and Unrivaled. Two CSVs and a data dictionary are downloadable. No new interview."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the exit at a career-best 56.2% eFG, set against 16 club stints and the Nov. 3 door that Dec. 23 closed. The chart and CSVs are Full Court Buckets files."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes Rebecca Allen's WNBA page, the WNBL hub, Unrivaled and the Australia national-team hub. No courtside reporting from The Loop taping."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Allen, opening, then the season table and chart. Quotes, career totals, 16 stints, Opals, where to watch, left-off notes and methods follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Sources, Dec. 25 data-through date, CC0 downloads, John Mac CC BY-SA 2.0 credit, and a left-off list for the Dandenong year, the SEQ SEABL label, the ESPN credit, the Paris injury clock, the Fenerbahce final, and the Dec. 21 episode date."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. Quotes are the published wording. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the result in the headline and the first sentences: career-best 56.2% eFG, then the WNBL playing return ruled out, with commentary named as the next step. Where to watch WNBL27 is on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The judgment is specific: 2016's 56.7% from three came on 30 attempts, and 2026's 40.6% on 96 is the season that explains how she left. The page says plainly where Fenerbahce's title and Allen's November exit do not overlap."
+      }
+    ],
+    "info_gain": "Allen's 2026 season is her career-best 56.2% eFG and 40.6% from three on 96 attempts. The 11-season table, the 16 club stints, and the 60-game Europe line of 12.3 points, 4.5 rebounds and 1.3 assists are Full Court Buckets files. Fenerbahce won the 2025-26 EuroLeague Women title after Allen left on Nov. 6, 2025.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Rebecca Allen 2025.jpg",
+      "author": "John Mac",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rebecca_Allen_2025.jpg",
+      "note": "Rebecca Allen in a Chicago Sky No. 9 jersey at Target Center, May 10, 2025. Source 4098x6144. 16:9 crop keeps the face and upper body. photo.jpg is 1600x900. Focal point center 32%."
+    }
+  ],
+  "unique": [
+    "Season-by-season WNBA 3P% and eFG% table and chart, with 2026 highlighted at 56.2% eFG and 40.6% from three (CSV).",
+    "Sixteen club stints from 2009 to 2026 across the WNBL, WNBA, Europe and Unrivaled (CSV).",
+    "Games-weighted Europe line from eight FIBA campaigns and 60 games: 12.3 PPG, 4.5 RPG, 1.3 APG.",
+    "The Nov. 3 open door set against the Dec. 23 commentary line, with the Fenerbahce title separated from Allen's November exit."
+  ],
+  "unverified": [
+    "A Dec. 25 @WNBL clip was not opened as a separate source. Quotes are the Dec. 23 WNBL.com.au text.",
+    "The Loop episode listing is dated Dec. 21. The date used is the Dec. 23 WNBL.com.au story.",
+    "Paris 2024 injury timing differs between Olympics.com and Basketball.com.au. The Olympics.com sequence is used.",
+    "ASVEL 2017-18 has no FIBA European club competition row in the sources used, so no ASVEL averages are printed."
+  ],
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items: primary quotes, named sources, original dataset, photo license, and a Ready grade with Accuracy 9, Information gain 8 and Human voice 8."
+}
