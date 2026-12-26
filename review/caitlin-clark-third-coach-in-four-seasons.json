@@ -1,0 +1,121 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Caitlin Clark enters 2027 on her third coach in four seasons",
+  "url_path": "/news/caitlin-clark-third-coach-in-four-seasons/",
+  "files": [
+    "news/caitlin-clark-third-coach-in-four-seasons/index.html",
+    "news/caitlin-clark-third-coach-in-four-seasons/data/no1_picks_coaching_turnover_2000_2026.csv",
+    "news/caitlin-clark-third-coach-in-four-seasons/data/winning_coach_firings_wnba.csv",
+    "news/caitlin-clark-third-coach-in-four-seasons/data/winning_coach_departures_excluded.csv",
+    "news/caitlin-clark-third-coach-in-four-seasons/data/data-dictionary.txt",
+    "images/articles/caitlin-clark-third-coach-in-four-seasons/no1-picks-coaches-chart.png",
+    "images/articles/caitlin-clark-third-coach-in-four-seasons/winning-coach-year1-chart.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Caitlin Clark enters 2027 on her third head coach in four seasons",
+      "Eight of 23 No. 1 picks from 2000 to 2023 had three or more coaches in their first four seasons",
+      "In nine earlier cases where a team removed a coach after a winning season, the team won 9.3 fewer games the next year"
+    ],
+    "chosen": "Caitlin Clark enters 2027 on her third head coach in four seasons. The hero is Clark in a white Fever No. 22 uniform. The 8 of 23 count is the third sentence."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The Dec. 14 Fever release says White will not return and that Indiana set a franchise record with 28 regular-season wins in 2026. Basketball-Reference lists that season as 28-16 under White, and 2025 as 24-20, so the two seasons are 52-36. The Fever news list on Dec. 26 still had no hire. CSV recomputation matches 8 of 23, mean 2.26, median 2, and Year 1 wins down in 8 of 9 with a mean change of -9.33. Liberty 2025 is 27-17, Liberty 2026 is 26-18, Storm 2025 is 23-21 and Storm 2026 is 8-36. Not 10 because the package raw HTML folder was not in the store, so the Basketball-Reference cross-check script could not be rerun here."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "CBS already noted Clark's third coach in four seasons. This page adds the pick-by-pick coach count for every No. 1 pick since 2000, with interim coaches separated, and the list of coaches removed after a winning season with Year 1 wins and playoff results."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The counts were rebuilt from the three CSVs, current Fever, Liberty and Storm records were checked against team pages and Basketball-Reference, and the Dec. 26 search status was checked on the Fever news list. Three CC0 CSVs, two charts and a data dictionary are on the page. Not a hand log of every historical transaction."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is Clark's projected third coach set against 23 completed No. 1 windows and 9 completed Year 1 cases after a winning coach was removed. The tables and charts are Full Court Buckets files."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Ryan Moalemi byline linked to his author page. No interview. The Fever release, AP firing report, Liberty coaching update and CSV source pages are linked from the story."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Headline, byline, 16:9 Clark photo, one-line lead, then the No. 1 pick table and chart. The Year 1 table and chart follow. Methods and labels sit after the findings. No placeholders."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "House how-this-story-was-made note, CC0 downloads, John Mac CC BY-SA 4.0 photo credit, data-through date of Dec. 26, 2026, and a plain line that the Year 1 rows show what happened, not proof the coaching change caused the drop."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case headline, plain sentences, no em dashes. In-article links open in a new tab. The methods note is long because the counting rules have to sit with the tables."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets Clark's third-coach count, the 8 of 23 comparison, both tables, the 9.3 win drop, and the Dec. 26 status that Indiana still has not named a coach."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Specific dates, records and labels. The page keeps the Fever wording 'will not return' next to AP's firing report, and it says the small samples cannot prove cause. No stock phrases."
+      }
+    ],
+    "info_gain": [
+      "Pick-by-pick head-coach counts for all 27 No. 1 overall picks from 2000 to 2026, with interim coaches marked.",
+      "8 of 23 completed windows from 2000 to 2023 had three or more coaches. The median was 2. Without interims, only McCarville and Augustus had three or more.",
+      "11 cases since 1998 in which a team removed a coach after a winning season. In the 9 completed Year 1 seasons, wins fell 8 times, stayed the same once, and rose 0 times. Average change: 9.3 fewer wins.",
+      "Clark has 2 coaches so far and a projected 3 in 2027. The Fever news list on Dec. 26 still had no hire."
+    ],
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Caitlin Clark September 2026.jpg",
+      "author": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Caitlin_Clark_September_2026.jpg",
+      "note": "Caitlin Clark in a white Fever No. 22 uniform at Target Center, Sept. 24, 2026. Source 2808x1872. 16:9 crop keeps the face, ball and jersey. photo.jpg is 1600x900. Focal point center 30%."
+    }
+  ],
+  "unique": [
+    "Coach counts for every WNBA No. 1 pick from 2000 to 2026 in the first four seasons, with interim coaches separated.",
+    "Every coach removed after a winning regular season since 1998, with Year 1 record, win change and playoff result.",
+    "Clark's projected third coach in four seasons, checked against the Fever news list on Dec. 26, 2026."
+  ],
+  "unverified": [
+    "The package raw Basketball-Reference HTML folder was not in the store, so verify_raw_sources.py could not be rerun. Current Fever, Liberty and Storm records were checked against team pages and Basketball-Reference season pages.",
+    "Fan-account posts naming a Fever hire were not treated as a hire. No team release or news report named a successor as of Dec. 26, 2026.",
+    "Year 1 results mix roster changes, season lengths and the 2010 Shock move to Tulsa. The page does not claim the coaching change caused the win drop."
+  ],
+  "standards": "Scores use the google-quality-scorecard categories. Ready requires Overall 8+, Accuracy 9+, Information gain 6+ and Human voice 7+."
+}

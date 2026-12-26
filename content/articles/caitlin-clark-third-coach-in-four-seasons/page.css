@@ -1,0 +1,15 @@
+@media (max-width: 900px) {
+  .article figure.lead-photo img {
+    max-height: 210px;
+    object-fit: cover;
+  }
+  .article figure.chart.no-crop {
+    overflow-x: auto;
+  }
+  .article figure.chart.no-crop img {
+    min-width: 860px;
+    width: 860px;
+    max-width: none;
+  }
+}
+.article .table-wrap { overflow-x: auto; }
