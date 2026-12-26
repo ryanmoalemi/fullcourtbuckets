@@ -1,0 +1,49 @@
+Gabby Williams and L'Equipe's French Champion of Champions, 1946-2026
+Data through Dec. 26, 2026.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- lequipe_women_france_winners_1946_2026.csv: every female winner of L'Equipe's French Champion of Champions award, including the 1964 joint award and the 2026 basketball win.
+- lequipe_2026_voting_comparison.csv: 2026 women's top 3 and men's top 3, with the margin versus Gabby Williams.
+- gabby_williams_2026_triple_front.csv: verified 2026 club, national-team and WNBA lines and honors.
+
+Sources
+- Award structure, the 1946 start, the 2012 split, and the 2025 ranking: L'Equipe palmares pages, including the Dec. 26, 2025 France ranking that listed Pauline Ferrand-Prevot at 1,174 points.
+- Historical female winners through 2025: the published France palmares, cross-checked against the year-by-year list used for this file. 1964 is a joint award to Marielle Goitschel and Christine Goitschel.
+- 2026 winners: franceinfo / ICI, Dec. 26, 2026, which reported that 216 L'Equipe journalists voted and named Gabby Williams and Paul Seixas.
+- 2026 point totals: the published L'Equipe ranking as reported on Dec. 26, 2026. The L'Equipe ranking page itself was not fully readable in this pass.
+- EuroLeague Women honors and rates: FIBA.basketball.
+- World Cup box score, Best Defensive Player and All-Star Five: FIBA.basketball.
+- WNBA regular-season and playoff rates: Full Court Buckets player file for Gabby Williams, checked against the WNBA.com player page (14.4 PPG, 3.3 RPG, 2.2 APG).
+- Finals MVP, 19.6 PPG, 2.6 SPG, Game 7 30 points and 28 second-half points: WNBA.com.
+- All-Star starter: WNBA.com, July 2, 2026. All-Defensive First Team: Valkyries.wnba.com, Oct. 15, 2026. DPOY runner-up: WNBA.com, Oct. 1, 2026.
+
+Winner columns (lequipe_women_france_winners_1946_2026.csv)
+year: award year.
+winner: athlete named.
+sport: sport listed on the palmares.
+category: Individual or Team.
+era: Combined 1946-2011, or Women 2012-2026.
+joint_award: yes only for 1964.
+notes: short context.
+
+Voting columns (lequipe_2026_voting_comparison.csv)
+rank: place on that ballot.
+athlete, ballot, sport, points: the published ranking.
+margin_vs_gabby_williams: athlete points minus 904. Negative means Williams scored more.
+notes: one-line context. The 42.4 percent figure is 269 / 635.
+
+Triple-front columns (gabby_williams_2026_triple_front.csv)
+front, club_or_team, competition, window, honor: the 2026 stage.
+games, ppg, rpg, apg, spg: published or FCB rates. Blank means the source used here did not publish that rate.
+extra: counting totals or a second honor.
+source: the page used for that row.
+
+Notes
+- Combined-era female winner years before 2012: 10. Women's winner years 2012-2025: 14. All 24 of those winner years were individual sports. 2026 is the first team-sport year.
+- Counting people, the 1964 joint award makes 11 combined-era female winners, then 14 women's winners, then Williams.
+- Basketball France winners before 2026: Tony Parker in 2003 and 2013. Michael Jordan won the international award in 1992.
+- Playoff 15-point games: FCB game log lists 13 playoff games. Eleven were 15 points or more. Games under 15: 9 points on Oct. 26 and 14 points on Oct. 19.
+- Finals points from the FCB log: 26, 14, 15, 17, 9, 26, 30. Sum 137. 137 / 7 = 19.6.
+- Finals steals from the FCB log: 1, 4, 3, 2, 3, 3, 2. Sum 18. 18 / 7 = 2.6.
