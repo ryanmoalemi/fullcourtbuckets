@@ -1,0 +1,117 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Gabby Williams becomes the first female team-sport athlete to win L'Équipe's French Champion of Champions",
+  "url_path": "/news/gabby-williams-lequipe-champion-of-champions-2026/",
+  "files": [
+    "news/gabby-williams-lequipe-champion-of-champions-2026/index.html",
+    "news/gabby-williams-lequipe-champion-of-champions-2026/data/lequipe_women_france_winners_1946_2026.csv",
+    "news/gabby-williams-lequipe-champion-of-champions-2026/data/lequipe_2026_voting_comparison.csv",
+    "news/gabby-williams-lequipe-champion-of-champions-2026/data/gabby_williams_2026_triple_front.csv",
+    "news/gabby-williams-lequipe-champion-of-champions-2026/data/data-dictionary.txt",
+    "images/articles/gabby-williams-lequipe-champion-of-champions-2026/lequipe-2026-voting-comparison.png",
+    "images/articles/gabby-williams-lequipe-champion-of-champions-2026/lequipe-women-2012-2026-sport-split.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Gabby Williams scored 904 points and won L'Équipe's 2026 French Champion of Champions",
+      "She is the first female team-sport athlete to win the award in 81 editions",
+      "She finished 136 points ahead of men's winner Paul Seixas and 451 ahead of Victor Wembanyama"
+    ],
+    "chosen": "Gabby Williams scored 904 points and won L'Équipe's 2026 French Champion of Champions. The hero is Williams in a black Valkyries jersey. The Seixas and Wembanyama margins are the second sentence."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "franceinfo / ICI confirmed the Dec. 26 winners and the 216-journalist vote. FIBA pages confirm the EuroLeague and World Cup lines. WNBA.com confirms Finals MVP, 19.6 points, 2.6 steals, Game 7 and the Nakase quote. The FCB file confirms 39 games, 14.4 points, 13 playoff games and 11 games of 15 or more. The female-winner file counts 10 combined-era winner years, including the 1964 Goitschel joint award, plus 14 women's winners from 2012 to 2025. Not 10 because the L'Équipe ranking page itself was not fully readable, so the 904 / 635 / 595 / 768 / 453 / 351 totals are the published ranking as reported on Dec. 26."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "Other Dec. 26 stories named Williams the first female basketball winner. This page adds the full female palmares, the 24 individual-sport winner years before 2026, the men's and women's point margins on one scale, and the three-front 2026 file."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Three CC0 CSVs, a data dictionary and two charts were built from the palmares, the Dec. 26 ranking, FIBA, WNBA.com and the FCB game log. Finals points and steals were recomputed from the seven-game log. No new interview."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the team-sport first, set against every previous female France winner and against the men's 2026 ballot. The tables and charts are Full Court Buckets files."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Ryan Moalemi byline linked to his author page. The site already publishes Williams, the Valkyries, France and Game 7. No courtside reporting from the L'Équipe announcement."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, one-line lead, then the voting table and chart. The female-winner table, sport-split chart, triple-front table, Game 7 and sources follow. Tables use stacked labels and Williams rows carry the FCB headshot."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "House how-this-story-was-made note, CC0 downloads, John Mac CC BY-SA 4.0 credit, data-through date of Dec. 26, 2026, and a left-off list for the unread L'Équipe ranking page, the Dec. 27 Ouest-France vote, and two unrebuilt historical claims."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. Quotes are the published wording. In-article links open in a new tab. SEO title and description sit inside the site ranges."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the 904-point win, the 81-year first, the margins over Seixas and Wembanyama, the palmares count, and the 2026 club, World Cup and WNBA lines."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The page keeps the 1964 joint award, the FCB versus WNBA.com rounding, and the two claims it could not rebuild. No stock phrases."
+      }
+    ],
+    "info_gain": "Williams is the first female team-sport winner of L'Équipe's France award in 81 editions. Before 2026, 24 female winner years were individual sports. She scored 904, 136 more than Paul Seixas and 451 more than Victor Wembanyama.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:260824 Lynx Valkries JohnMc300 (55486705669).jpg",
+      "author": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:260824_Lynx_Valkries_JohnMc300_(55486705669).jpg",
+      "note": "Gabby Williams in a black Valkyries jersey at Target Center, Aug. 24, 2026. Existing FCB 16:9 crop reused from the Game 7 recap. photo.jpg is 3840x2160. Focal point center 38%."
+    }
+  ],
+  "unique": [
+    "Every female France winner from 1946 through 2026, with the 1964 joint award kept as two names.",
+    "2026 women's top 3 and men's top 3 on one point scale, with margins versus Williams.",
+    "2026 triple-front file: EuroLeague Women, World Cup and WNBA lines from FIBA, WNBA.com and the FCB game log."
+  ],
+  "unverified": [
+    "The L'Équipe ranking page for Dec. 26, 2026, was not fully readable. Winners and the 216-journalist vote are the franceinfo / ICI report. Point totals are the published ranking as reported that day.",
+    "Ouest-France results were scheduled for Dec. 27, so that vote is not treated as closed.",
+    "The fifth-player 17.0 points and 2.5 steals Finals claim was not rebuilt and is not used.",
+    "The FCB log supports 11 playoff games of 15 or more points. A claim that this led all players, or tied a WNBA postseason record, was not rebuilt."
+  ],
+  "standards": "Scores use the google-quality-scorecard categories. Ready requires Overall 8+, Accuracy 9+, Information gain 6+ and Human voice 7+."
+}
