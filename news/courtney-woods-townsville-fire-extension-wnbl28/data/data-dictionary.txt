@@ -1,0 +1,44 @@
+Courtney Woods Townsville Fire extension through WNBL28, and WNBL27 all-around leaders
+Data through Round 10, Dec. 26, 2026.
+Player season file stamped Dec. 24, 2026. Ladder stamped Dec. 26, 2026, 18:33 AEDT.
+Townsville has played 14 games, including the Dec. 23 win over Tasmania, and Courtney Woods has 14 games and 14 starts.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- wnbl27-mvp-all-around-leaders.csv: the top 15 WNBL27 players with at least 5 games, ranked by total efficiency.
+- wnbl27-ladder-point-differential.csv: all 9 WNBL27 teams, with wins, losses, point differential and margin per game.
+
+Sources
+- Player counting totals, per-game rates, shooting percentages, total efficiency, efficiency per game and plus-minus are the WNBL27 season rows in the Full Court Buckets WNBL player file, read on Dec. 26, 2026.
+- The ladder, including Townsville 12-2 and +183, is the Full Court Buckets WNBL ladder file, updated Dec. 26, 2026.
+- The file has 123 player rows and 118 unique player IDs. Five players appear twice after a split season line. Rankings on this page use all 123 rows. No split row enters the top 15 by total efficiency among players with at least 5 games.
+- The Dec. 25 contract release, including the Woods and Seebohm quotes, is the WNBL.com.au story "Christmas Day deal: Fire re-sign star for WNBL28."
+- That release listed Woods at 16.8 points, 7.1 rebounds, 7.1 assists and 1.4 steals "through her first 13 games." The player file shows 14 games, 14 starts, 235 points, 100 rebounds, 99 assists and 20 steals. Those totals still round to 16.8, 7.1, 7.1 and 1.4.
+- NIU career totals are the July 6, 2020 NIU Athletics release.
+- The Dec. 23 score, Townsville 103, Tasmania 85, is the AAP report on wnbl.com.au.
+- Next-game time and Australian broadcasters are the same Dec. 25 release. US streaming is the WNBL27 broadcast guide: every game outside Australia streams live on the FIBA YouTube channel.
+
+Columns in wnbl27-mvp-all-around-leaders.csv
+rank: total efficiency, then minutes, then name. Isabelle Bourne and Isobel Borlase are both at 224.0. Bourne ranks 10th on minutes.
+player, team, games: the season row.
+ppg, rpg, apg, spg: published per-game rates.
+pra: ppg + rpg + apg, one decimal.
+fg_pct, fg3_pct, ft_pct: published shooting percentages.
+total_eff: official season efficiency total.
+eff_per_game: official efficiency average.
+plus_minus: official season plus-minus.
+
+Woods leads the 123 rows in total efficiency (327), total assists (99) and total plus-minus (+170). Han Xu is second in total efficiency at 325. Teonni Key is third at 303.
+
+Columns in wnbl27-ladder-point-differential.csv
+rank: the published ladder rank, which sorts by wins, not by point differential. Bendigo is third on the ladder at 8-6 and +86. Sydney is second at 9-5 and +62.
+team, wins, losses, games, point_diff.
+margin_per_game: point_diff divided by games, one decimal, half up. Townsville is 183 / 14 = 13.1.
+
+Notes
+- Woods is the only player at 15+ points, 7+ rebounds and 7+ assists per game. Only Woods and Isobel Borlase (22.3 / 6.8 / 6.0 in 9 games) clear 15 / 5 / 5.
+- Woods (49.7% FG, 40.0% 3PT, 85.5% FT), Miela Sowah (19.4 PPG, 50.9 / 44.9 / 85.2 in 8 games) and Tess Heal (16.3 PPG, 57.7 / 43.8 / 92.6 in 7 games) are the only players averaging 15+ points on at least 49% FG, 40% 3PT and 85% FT.
+- Plus-minus rank is plus-minus, then minutes, then name. Woods +170, Abbey Ellis +163, Alexandra Fowler +156, Isobel Borlase +156, Miela Sowah +116, Alicia Froling +115, Lauren Jensen +103, Marie Gülich +101. Fowler ranks ahead of Borlase on minutes. Seven of those eight play for Townsville.
+- Georgia Amoore leads assists per game at 7.5 in 12 games. Woods leads total assists, 99 to Amoore's 90.
+- Han Xu leads efficiency per game among players with at least 5 games, at 25.0. Woods is at 23.4 and leads the total because she has played 14 games.

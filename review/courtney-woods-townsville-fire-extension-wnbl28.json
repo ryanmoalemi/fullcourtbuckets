@@ -1,0 +1,116 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Courtney Woods re-signs through WNBL28 while leading the WNBL in efficiency, assists and plus-minus",
+  "url_path": "/news/courtney-woods-townsville-fire-extension-wnbl28/",
+  "files": [
+    "news/courtney-woods-townsville-fire-extension-wnbl28/index.html",
+    "news/courtney-woods-townsville-fire-extension-wnbl28/data/wnbl27-mvp-all-around-leaders.csv",
+    "news/courtney-woods-townsville-fire-extension-wnbl28/data/wnbl27-ladder-point-differential.csv",
+    "news/courtney-woods-townsville-fire-extension-wnbl28/data/data-dictionary.txt",
+    "images/articles/courtney-woods-townsville-fire-extension-wnbl28/courtney-woods-wnbl27-efficiency-plus-minus.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Courtney Woods leads WNBL27 in total efficiency (327), total assists (99) and total plus-minus (+170) after a Christmas Day extension through WNBL28",
+      "Miela Sowah and Courtney Woods are two of three WNBL27 players averaging 15-plus points on 49/40/85 shooting during Townsville's 11-game win streak",
+      "Townsville is 12-2 with a league-best +183 point differential after a 103-85 win over Tasmania"
+    ],
+    "chosen": "Miela Sowah is one of three WNBL players averaging at least 15 points on 49% shooting, 40% from three and 85% at the line, and Townsville has won 11 straight. No licensed photo of Courtney Woods was found on Wikimedia Commons, so the first sentence names Sowah, who is in the Zafer CC BY-SA 4.0 photo. Woods's league leads and the WNBL28 extension are the second sentence of that same opening."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The Dec. 25 WNBL.com.au release matches the one-year WNBL28 extension and both quotes. Woods's season file line is 14 games, 14 starts, 235 points, 100 rebounds, 99 assists, 20 steals, which rounds to 16.8, 7.1, 7.1 and 1.4. She leads the 123-row file in total efficiency (327), assists (99) and plus-minus (+170). Townsville is 12-2 and +183. The 103-85 score is the Dec. 23 AAP report. NIU's 2,216 points, 327 threes and 130 games match the July 6, 2020 athletics release. Not 10 because the player file is stamped Dec. 24 and the ladder Dec. 26, and the file has 123 rows for 118 unique player IDs."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The league release has the signing and the 13-game averages. It does not have the triple lead in total efficiency, assists and plus-minus, the sole 15-7-7 line, the three-player 49/40/85 club, or the finding that seven of the top eight plus-minus players are on Townsville. The 14-game totals show the release averages still hold after the 14th game."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Season totals, the ladder, the 15-7-7 check, the 15-5-5 check, the 49/40/85 check and the plus-minus top eight were computed from the repo files. Two CSVs, a data dictionary and a 16:9 chart are downloadable. No new interview."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the Christmas Day extension set against Woods leading three league totals at once, with Han Xu ahead on efficiency per game and Georgia Amoore ahead on assists per game. The chart and CSVs are Full Court Buckets files."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes Woods, Sowah, Xu, Borlase, Key, Amoore, Maley, Ellis and the WNBL hub. No courtside reporting from the Dec. 25 announcement."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Sowah, opening, then the efficiency table and chart. The extension quotes, the 15-7-7 and 49/40/85 notes, the ladder, the NIU and US-ties section, where to watch, left-off notes and methods follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Sources, Round 10 and Dec. 26 data-through date, CC0 downloads, the Zafer CC BY-SA 4.0 credit, and a left-off list for the missing Woods photo, the 13-game wording, the unverified 17-win club record, and the older US how-to-watch page."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. Quotes are the published wording. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the extension and Woods's three league leads in the opening, then the table. The Dec. 29 Southside tip, ESPN2, 9Now, ESPN via Disney+ and the FIBA YouTube stream for the US are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The read is specific: Xu leads efficiency per game at 25.0, and Woods leads the total because she has played 14 games to Xu's 13. Amoore leads assists per game at 7.5, and Woods still leads total assists, 99 to 90."
+      }
+    ],
+    "info_gain": "Courtney Woods leads WNBL27 in total efficiency (327), total assists (99) and total plus-minus (+170). She is the only 15-7-7 player. She, Miela Sowah and Tess Heal are the only 15-point scorers at 49/40/85. Townsville is +183, and seven of the top eight plus-minus players are on the Fire. The Dec. 25 release averages still round the same way after 14 games.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Miela Sowah 1 Australia 20260906 (1).JPG",
+      "author": "Zafer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Miela_Sowah_1_Australia_20260906_(1).JPG",
+      "note": "Miela Sowah in Australia's green No. 1 against Turkiye at the 2026 FIBA Women's Basketball World Cup, Sept. 6, 2026. Source 4672x7008. 16:9 crop keeps the face and upper body. Focal point center 28%. No CC or public-domain photo of Courtney Woods was found on Wikimedia Commons, so the lead names Sowah."
+    }
+  ],
+  "unique": [
+    "Woods leads the 123-row WNBL27 file in total efficiency (327), total assists (99) and total plus-minus (+170).",
+    "Woods is the only player averaging at least 15 points, 7 rebounds and 7 assists. Only Woods and Isobel Borlase clear 15/5/5.",
+    "Woods, Sowah and Tess Heal are the only players averaging 15-plus points on at least 49% FG, 40% 3PT and 85% FT.",
+    "Townsville is +183. Seven of the top eight plus-minus players are on the Fire. The efficiency versus plus-minus chart and both CSVs are Full Court Buckets files."
+  ],
+  "unverified": [
+    "AAP's Dec. 23 line that Townsville was inching closer to a club record 17 consecutive wins. Older seasons were not rebuilt, so the claim is not used.",
+    "The Dec. 25 release said Woods's averages were through her first 13 games. The player file shows 14 games and the same rounded averages.",
+    "No licensed Creative Commons photo of Courtney Woods was found on Wikimedia Commons.",
+    "The older WNBL how-to-watch page still names All Women's Sports Network for US viewers. This page follows the WNBL27 broadcast guide and the FIBA YouTube stream."
+  ],
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items: primary quotes, named sources, original dataset, photo license, and a Ready grade with Accuracy 9, Information gain 8 and Human voice 8."
+}
