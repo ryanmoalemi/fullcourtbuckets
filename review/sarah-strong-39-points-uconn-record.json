@@ -1,0 +1,114 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Sarah Strong scores 41 at Villanova to tie Maya Moore for second in UConn history",
+  "url_path": "/news/sarah-strong-39-points-uconn-record/",
+  "files": [
+    "news/sarah-strong-39-points-uconn-record/index.html",
+    "news/sarah-strong-39-points-uconn-record/data/uconn-40-point-games-through-2026-12-23.csv",
+    "news/sarah-strong-39-points-uconn-record/data/sarah-strong-villanova-by-quarter.csv",
+    "news/sarah-strong-39-points-uconn-record/data/sarah-strong-2026-27-game-log-through-2026-12-23.csv",
+    "news/sarah-strong-39-points-uconn-record/data/data-dictionary.txt"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "own_pages_first": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Sarah Strong scored 41 on 18-of-23 with 11 rebounds, 8 assists, 5 steals and 2 blocks",
+      "UConn beat Villanova 99-79 after trailing 22-15 in the first quarter",
+      "The 41 ties Maya Moore for second in UConn women's basketball history"
+    ],
+    "chosen": "Sarah Strong scored 41 points on 18-of-23 shooting (78.3%) with 11 rebounds, 8 assists, 5 steals and 2 blocks in No. 11 UConn's 99-79 win at Villanova on Dec. 23, 2026, tying Maya Moore for second in UConn women's basketball history and tying Nykesha Sales' school record of 18 made field goals."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The Dec. 23 box PDF is Strong 37:54, 41 points, 18-23, 2-3, 3-3, 11 rebounds, 8 assists, 5 steals, 2 blocks, +20. UConn won 99-79. Quarters are 23-21-31-24 and 22-15-21-21. The play-by-play splits 11, 10, 11 and 9, with 58 points created. The six 40-point boxes match the file. The 15-game log totals 345 points, 135 rebounds, 60 assists, 58 steals, 23 blocks, 133-236 and 473:04, matching the Dec. 23 season PDF. Not 10 because the notes game-by-game table prints Iowa as 37, and this page uses the box figure of 39."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The UConn release has the 41, the 18-23, and the sixth 40-point game. It does not rank 78.3 percent against the other 41-point games, count 8 assists and 5 steals against the other 40-point lines, or split 58 points created by quarter from the play-by-play."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The Villanova box, play-by-play, season PDF, Dec. 22 notes boxes, and the five older 40-point boxes were read. Three CSVs and a data dictionary let a reporter rebuild the tables. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The story is the 40-point file plus the quarter ledger. The recap facts sit under those tables."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi. This is a refresh of the Nov. 9 Iowa page. No reporting from Finneran Pavilion."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Same URL, new headline, original Nov. 9 date, Updated December 25, 2026, a licensed 16:9 photo of Strong, one-line opening, then the 40-point table. Quarter split, box, season log and quotes follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 23 cutoff, CC0 downloads, the Katie Dugan CC BY 2.0 credit, and a left-off list for the 24-point Bascoe line, the notes' 37-point Iowa figure, and the rounded 38 minutes."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The 78.3 percent claim is scoped to the 41-point games, with Samuelson's 85.7 percent named as the high of the six."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader who had the Iowa page gets the new career high in the first sentence, then the six-game comparison, then the quarter split and the season log."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "Strong's own line is left as she said it: happy they won, and wishing the game had been played better. The tables carry most of the page."
+      }
+    ],
+    "info_gain": "Strong's 78.3 percent is the highest of the three UConn games of 41 or more, and second of the six 40-point games behind Samuelson's 85.7. Her 8 assists are the most in that 40-point file, and her 5 steals tie Sales. The play-by-play credits her with 58 points created, 34 of them in the first half.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Sarah_Strong.jpg",
+      "author": "Katie Dugan",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sarah_Strong.jpg",
+      "note": "The Nov. 9 hero was a chart, so it was replaced. Cropped to 16:9 from the Commons portrait. Head stays in frame. Focal center 20%."
+    }
+  ],
+  "unique": [
+    "Six 40-point games, five Huskies, three games of 41 or more. Strong's 18-23 is 78.3 percent, behind only Samuelson's 12-14 among the six.",
+    "Quarter split from the official play-by-play: 15, 19, 15 and 9 points created, 58 for the game.",
+    "Season log of 15 games totals 345 points, matching the Dec. 23 season PDF. No other Husky scored more than 29 this season through the Dec. 22 notes highs and the Villanova box."
+  ],
+  "unverified": [
+    "The UConn schedule lists Xavier on Dec. 31 at 5 p.m. on FS1. That page does not name a streaming service, so none is printed.",
+    "Finneran Pavilion opponent scoring record is the UConn release wording, not a rebuilt pavilion archive.",
+    "A wire recap listed Bascoe at 24. The official box is 26. The wire figure is not used."
+  ]
+}

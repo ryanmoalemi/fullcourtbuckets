@@ -498,7 +498,7 @@
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/wnba/data/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/wnba/draft-lottery-2027/</loc>
@@ -650,7 +650,7 @@
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/wnba/where-to-watch/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/wnbl/</loc>
@@ -1039,6 +1039,12 @@
   <url>
     <loc>https://fullcourtbuckets.com/wnbl/players/zoey-miller/</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/news/bec-allen-rules-out-wnbl-playing-return-commentary/</loc>
+    <lastmod>2026-12-25T10:00:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://fullcourtbuckets.com/news/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/</loc>
