@@ -1,44 +1,46 @@
-UConn 39-point club and Sarah Strong scoring files
-Data through Nov. 8, 2026
+Sarah Strong 41 at Villanova, and every 40-point game in UConn women's basketball
+Data through Dec. 23, 2026
 Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
 
 Files
-- uconn-39-point-club.csv: one row per UConn women's game of 39 or more points in this file.
-- sarah-strong-2026-27-games.csv: Strong's three games this season, from the official final boxes.
-- sarah-strong-career-seasons.csv: one row per Strong season.
+- uconn-40-point-games-through-2026-12-23.csv: one row per UConn women's game of 40 or more points through Dec. 23, 2026.
+- sarah-strong-villanova-by-quarter.csv: Sarah Strong's points, shooting, assists and points created by quarter at Villanova on Dec. 23, 2026.
+- sarah-strong-2026-27-game-log-through-2026-12-23.csv: Strong's 15 games this season, from the official boxes.
 
-What is in the club file
-The 2025-26 UConn women's media guide most-points list (https://uconnhuskies.com/documents/2025/11/1/2025-26_Media_Guide.pdf) is the starting list. That list's 39-or-more rows are Sales 46, Moore 41, Moore 40, Samuelson 40, Bascom 39, Abrosimova 39, Collier 39.
-Two games are added because the most-points list does not print them:
-- Paige Bueckers, 40, March 29, 2025, vs. Oklahoma. The same guide's NCAA individual records list the 40. The UConn box score confirms it.
-- Sarah Strong, 39, Nov. 8, 2026, vs. Iowa. The official final box confirms it.
-Rank is competition rank on this file: ties share a number and the next number skips. The guide prints the 39-point games as No. 5 because it does not include Bueckers. With her 40 included, those 39s are No. 6.
-This file does not re-score every UConn game after the guide. The Nov. 7, 2026 game notes say the last 30-point UConn game before Iowa was Azzi Fudd's 34 vs. Syracuse on March 23, 2026. That line does not prove there was no other 39-point game earlier in 2025-26.
+What the 40-point file counts
+The UConn release after Villanova says this is the sixth time a Husky has reached 40 points, and that Strong is the fifth player to do it. The six games are Sales 46, Moore 41, Strong 41, Moore 40, Samuelson 40 and Bueckers 40. Rank is competition rank: ties share a number and the next number skips.
+The 2025-26 media guide most-points list is the starting school list. Bueckers' 40 on March 29, 2025 is on that guide's NCAA individual records and on the UConn box, even though the most-points list in older copies left it off. Strong's 41 is the Dec. 23, 2026 official box.
+This file does not reprint the 39-point games. Strong's previous career high is 39 against Iowa on Nov. 8, 2026 (15-26 FG, 5-10 3PT, 4-5 FT, 10 reb, 3 ast, 2 blk), from the official Iowa box.
 
-Column definitions, club file
+Column definitions, 40-point file
 rank: competition rank in this file.
-player, points, date, opponent: the game.
-opponent_ap_rank: filled only when a UConn release or the game notes state an AP rank. Iowa is 10 from the preseason AP poll printed in the Nov. 7, 2026 notes and used in the Nov. 8 recap. A blank is not a claim that the opponent was unranked.
-site, result, uconn_points, opponent_points: from the box score when one was read. Blank when the guide line does not give them and no box was read.
-fg, fga, fg3, fga3, ft, fta, minutes: from the box. Blank when the box was not read or a figure on a fax was not clear.
-on_2025_26_guide_most_points_list: yes or no.
-guide_printed_rank: the number printed next to that points total on the guide's most-points list. Blank when the game is not on that list.
-marked_nov_8_2026: yes only for Strong vs. Iowa.
-shooting_source: where the shooting line came from.
+player, points, date, opponent, site, result, uconn_points, opponent_points: the game.
+fg, fga, fg_pct, fg3, fga3, ft, fta, rebounds, assists, steals, blocks, minutes: the player's line from the named box.
+fg_pct: field goals made divided by attempts, rounded half up to one decimal.
+source: the box score used for that row.
 
-Abrosimova: the 1998-99 box image shows 14-for-17 and 4 threes made. The guide also lists 14 field goals made in that game. Three-point attempts and the free-throw line on the fax were not clear, so those cells are blank. Four threes and 14 field goals need 7 made free throws to reach 39. That 7 is not printed here because the free-throw column on the fax was not clear.
+Sales: the 1997-98 archived box PDF, page for Dec. 21, 1997, vs. Stanford in Lakeland, shows 18-27, 6-7 from three, 4-6 at the line, 2 rebounds, 3 assists, 5 steals, 0 blocks, 38 minutes, 46 points. UConn won 94-78.
+Moore, Dec. 21, 2010: the UConn box page shows 15-24, 1-5 from three, 10-11 at the line, 10 rebounds, 3 assists, 1 steal, 3 blocks, 38 minutes, 41 points. UConn won 93-62.
+Moore, Jan. 17, 2009: the 2008-09 archived box PDF shows 14-23, 10-14 from three, 2-2 at the line, 13 rebounds, 2 assists, 2 steals, 0 blocks, 36 minutes, 40 points. UConn won 107-53.
+Samuelson: the UConn box page for March 6, 2017 shows 12-14, 10-10 from three, 6-6 at the line, 2 rebounds, 5 assists, 2 steals, 0 blocks, 28 minutes, 40 points. UConn won 100-44.
+Bueckers: the 2024-25 box PDF shows 16-27, 6-8 from three, 2-3 at the line, 6 rebounds, 1 assist, 3 steals, 2 blocks, 35:04, 40 points. UConn won 82-59.
+Strong: the Dec. 23, 2026 box PDF shows 18-23, 2-3 from three, 3-3 at the line, 11 rebounds (1 offensive, 10 defensive), 8 assists, 5 steals, 2 blocks, 37:54, 41 points. The HTML box page rounds the minutes to 38.
 
-Sales: the Dec. 21, 1997 box shows 18-for-27, 6-for-7 from three, 4-for-6 at the line, 46 points. The guide's separate field-goal record lists 18 makes against Stanford on Dec. 12, 1997. No Dec. 12 Stanford box was found in the 1997-98 PDF. This file does not add a second game for Dec. 12.
+Quarter file
+points_from_assists: points on the baskets Strong assisted, from the official play-by-play. A made two counts as 2. A made three counts as 3.
+points_created: Strong's points plus points_from_assists.
+The play-by-play first-half total is 34 points created. Whole-game totals match the box: 41 points, 18-23 FG, 3-3 FT, 8 assists.
 
-Samuelson: field-goal attempts are blank. The UConn game page lists 12 field goals made, 10 threes, and 6 free throws made. The guide lists the threes as 10-for-10.
+Season file
+One row per game. Minutes, shooting, rebounds, assists, turnovers, steals, blocks and plus-minus are the official box, not the rounded minute in the game-by-game notes table.
+The Dec. 22, 2026 Villanova notes reprint the first 14 boxes. The Iowa box is also the Nov. 8 PDF. The LSU box is the Dec. 20 PDF. Villanova is the Dec. 23 box PDF.
+The notes game-by-game table prints Iowa as 37 points. The Iowa box prints 39. This file uses 39.
+Season totals from these 15 rows match the UConn combined statistics PDF as of Dec. 23, 2026: 345 points, 135 rebounds, 60 assists, 58 steals, 23 blocks, 133-236 FG, 473:04.
+Plus-minus is the box figure. It is not a plus-minus model.
 
-Bascom: shooting and the final score are blank. The archived box PDFs on UConn's site start with 1994-95.
-
-Strong season file
-One row per game. Minutes and shooting are the official final box, not the rounded minute column in the game notes. Michigan rebounds are 8 from the box. The Nov. 5 recap says nine.
-
-Career file
-2024-25 and 2025-26 are the career block in the Nov. 7, 2026 game notes (through Nov. 6). 2026-27 is the combined statistics PDF dated as of Nov. 8, 2026, which includes the Iowa game. Points by season: 657 + 699 + 71 = 1,427 in 81 games. The notes' running total through Nov. 6 was 1,388 in 80 games. 1,388 + 39 = 1,427.
-The notes say 31 career games of 20 or more points through Nov. 6, and none yet in 2026-27. Iowa is a 32nd game of 20 or more. The notes do not list each 25-point game, so this file does not invent that list. The previous career high in those notes is 29, twice, last vs. Ohio State on Nov. 16, 2025. This page did not reopen that box.
-
-Strong's Nov. 8 line on the official box: 37:19, 15-for-26, 5-for-10 from three, 4-for-5 at the line, 10 rebounds, 3 assists, 3 turnovers, 0 steals, 2 blocks, 39 points.
+Notes
+- 78.3 percent (18-23) is the highest field-goal percentage of the three games of 41 or more. It is second among the six 40-point games, behind Samuelson's 85.7 percent (12-14).
+- Strong's 8 assists are the most in this 40-point file. Her 5 steals tie Sales for the most in this file.
+- Moore's 13 rebounds against Syracuse remain the rebound high in this file.
+- Sales still holds the 18-make field-goal mark. Strong tied it.
