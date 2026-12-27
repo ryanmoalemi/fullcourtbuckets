@@ -1,0 +1,128 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Bendigo beats Tasmania 74-66 for an eighth straight win after an 0-5 start",
+  "url_path": "/news/bendigo-eight-straight-after-0-5-start/",
+  "files": [
+    "news/bendigo-eight-straight-after-0-5-start/index.html",
+    "news/bendigo-eight-straight-after-0-5-start/data/bendigo-wnbl27-games.csv",
+    "news/bendigo-eight-straight-after-0-5-start/data/bendigo-with-without-borlase.csv",
+    "news/bendigo-eight-straight-after-0-5-start/data/tasmania-bendigo-dec-27-2026-quarters.csv",
+    "news/bendigo-eight-straight-after-0-5-start/data/tasmania-bendigo-dec-27-2026-lines.csv",
+    "news/bendigo-eight-straight-after-0-5-start/data/data-dictionary.txt",
+    "images/articles/bendigo-eight-straight-after-0-5-start/bendigo-margin-by-game.png",
+    "images/articles/bendigo-eight-straight-after-0-5-start/bendigo-margin-by-game.webp"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Bendigo is 9-1 since Isobel Borlase returned, and the 74-66 win at Tasmania made it eight straight after an 0-5 start",
+      "Marianna Tolo had 20 points and 10 rebounds as Bendigo came from 11 down to beat Tasmania 74-66",
+      "Madina Okot had 17 points and 18 rebounds, and Tasmania still scored only 20 points after half"
+    ],
+    "chosen": "Isobel Borlase is 9-1 since she returned to Bendigo Spirit, and Sunday's 74-66 win at Tasmania Jewels made it eight straight after an 0-5 start. The hero is Borlase in Australia's green No. 20, Zafer, CC BY-SA 4.0. The scoring split, 89.2 and 74.2 against 79.4 and 90.6, is the second sentence."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The official box is Tasmania 66, Bendigo 74. Quarters are 21, 25, 10, 10 and 22, 13, 25, 14. Bendigo's 15 games are 0-5, then 9-1. Without Borlase the Spirit scored 79.4 and allowed 90.6. With her, 89.2 and 74.2. Her plus-minus is +166 in 10 games. Through Dec. 22 it was +156 in 9, which is the WNBL's +17.3. Tolo is 20 and 10. Okot is 17 and 18, with five fouls on the box. Borlase is on the Dream roster. Martin is a Sky developmental player. Not 10 because the play-by-play score feed does not stay consistent with the box, so clock-and-score claims from that feed were left off."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The wire copy has the result, the 11-point half and the eight-game streak. It does not have the 0-5 versus 9-1 split, the 79.4/90.6 versus 89.2/74.2 rates, the game-by-game Borlase and Martin lines, or the finding that Tasmania's 20 second-half points are the lowest half by any team in 63 completed WNBL27 games. The lowest first half is 26. The Dec. 26 MVP note of 8-1 and +17.3 is checked against the boxes and updated to 9-1 and +16.6 a game."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "All 15 Bendigo box scores were read, plus both teams' quarter lines in all 63 completed regular-season games. The page has a margin chart, four CSVs and a data dictionary. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the size of the turnaround in the box scores: the defensive improvement, 16.4 points a game, is larger than the scoring improvement, and Martin arrived the same night so the game split cannot separate the two."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi. The site already publishes Borlase, Martin, Okot, Tolo, the WNBL hub, the Borlase triple-double and the earlier Okot and Martin pages. No reporting from Hobart."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Borlase, one-line opening, then the split table and the margin chart. The game log, Sunday's quarters, Okot's line, where to watch and the notes follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 27 data-through date, CC0 downloads, the Zafer CC BY-SA 4.0 credit, and a left-off list for the 12-1 run, the knee note, the 47-47 and 55-54 scores, Tolo's career rebound total, and older 0-5 history."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The split is stated once, then the game log carries the lines. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the 74-66 result and the 9-1 record in the first sentence, then the scoring split. Thursday's Townsville tip, TV, streaming and the US clock are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The read is specific: Martin was minus 28 in a win Bendigo took by 8, so the same-night arrival does not make her plus-minus the same as Borlase's. The one loss since Nov. 14 is named, with Borlase at minus 13."
+      }
+    ],
+    "info_gain": "Bendigo was 0-5 and minus 11.2 a game before Borlase played, and is 9-1 and plus 15.0 a game in her 10 games. Scoring rose from 79.4 to 89.2. Opponent scoring fell from 90.6 to 74.2. Tasmania's 20 second-half points are the lowest half by any team in 63 completed WNBL27 games. The Dec. 26 MVP figures, 8-1 and +17.3, match the boxes through Dec. 22 and are now 9-1 and +16.6 a game.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Isobel_Borlase_20_Australia_20260906_(2).JPG",
+      "author": "Zafer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Isobel_Borlase_20_Australia_20260906_(2).JPG",
+      "note": "Isobel Borlase in Australia No. 20 against Turkiye, Sept. 6, 2026. Commons structured data depicts Isobel Borlase. 16:9 crop from y=280 of the 3840x5760 preview, photo.jpg 1600x900. Focal point center 32%. A different Borlase photo is already used on the Dec. 12 triple-double story."
+    }
+  ],
+  "unique": [
+    "Bendigo's 15-game log with Borlase and Martin minutes, points and plus-minus, and the with/without split: 0-5, 79.4 scored, 90.6 allowed, against 9-1, 89.2 scored, 74.2 allowed.",
+    "Tasmania's 20 second-half points on Dec. 27 are the lowest half by any team in the 63 completed WNBL27 regular-season games. The lowest first half is 26.",
+    "The Dec. 26 MVP note of 8-1 and +17.3 matches the boxes through Dec. 22. After Sunday the record is 9-1 and Borlase is +16.6 a game, still the best rate among players with at least five games.",
+    "Martin and Borlase debuted the same night, so the team split is the same. Their plus-minus is not: Borlase +166, Martin +88. Martin was minus 28 in the Dec. 12 win."
+  ],
+  "unverified": [
+    "The AAP 12-1 run. Quarter scores show a 25-10 third quarter and a 60-56 lead after three. A clean 12-1 stretch could not be rebuilt without the play-by-play score disagreeing with the box.",
+    "The AAP line that Reid may have aggravated a knee injury. The box score does not confirm it.",
+    "Basketball Australia's 47-47 and 55-54 scores. Those depend on the same play-by-play feed.",
+    "Tolo's 1,800th WNBL rebound. A career rebound ledger was not rebuilt.",
+    "Whether an earlier WNBL team started 0-5 and made the finals. Older seasons were not checked against a primary archive.",
+    "Martin's three made threes in the third quarter. The whole-game box has four made threes. Player rows are not split by quarter.",
+    "Posts on X were not used for any number."
+  ],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. Scores, quarters, player lines, the 15-game log and the 63-game second-half check are the official WNBL game centre feed. Quotes are the AAP report on wnbl.com.au. WNBA teams are the Dream roster, the Dream signing release, the Sky signing release and the WNBA player pages. Where to watch is the Dec. 31 game record and the WNBL27 broadcast guide.",
+    "sounds_like_one_obsessive_human": "pass. The page keeps the Nov. 22 loss, Martin's minus 28, and the difference between the Dec. 26 plus-minus rate and the rate after Sunday.",
+    "plain_beats_polished": "pass. Sentences stay on the record, the margin and the box score. No filler lead-in.",
+    "built_to_be_cited": "pass. Methods, data-through date, CC0 CSVs and a data dictionary sit with the tables. The data is free to use."
+  },
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items: primary quotes, named sources, original dataset, photo license, and a Ready grade with Accuracy 9, Information gain 8 and Human voice 8."
+}
