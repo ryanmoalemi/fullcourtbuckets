@@ -12,7 +12,7 @@ Files
 Sources
 - Every counting stat is the official WNBL game centre box score (https://www.wnbl.com.au/game?id=<match_id>). Whole-game rows are the player lines where period is 0.
 - The game list is the league's WNBL27 regular-season fixtures. Preseason games are left out.
-- Second-half points are third-quarter points plus fourth-quarter points. Overtime, where a game had it, is not part of that second-half total. The Dec. 13 overtime game is not a Bendigo game.
+- First-half points are first-quarter points plus second-quarter points. Second-half points are third-quarter points plus fourth-quarter points. Overtime, where a game had it, is not part of either half total. The Dec. 13 overtime game is not a Bendigo game.
 - Quotes are from the AAP match report published on wnbl.com.au. Where to watch is the Dec. 31 game record, which lists 9Now and ESPN on Disney, plus the WNBL27 broadcast guide.
 
 Game log columns

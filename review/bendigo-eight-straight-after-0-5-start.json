@@ -9,7 +9,8 @@
     "news/bendigo-eight-straight-after-0-5-start/data/tasmania-bendigo-dec-27-2026-quarters.csv",
     "news/bendigo-eight-straight-after-0-5-start/data/tasmania-bendigo-dec-27-2026-lines.csv",
     "news/bendigo-eight-straight-after-0-5-start/data/data-dictionary.txt",
-    "images/articles/bendigo-eight-straight-after-0-5-start/bendigo-margin-by-game.png"
+    "images/articles/bendigo-eight-straight-after-0-5-start/bendigo-margin-by-game.png",
+    "images/articles/bendigo-eight-straight-after-0-5-start/bendigo-margin-by-game.webp"
   ],
   "opening_check": {
     "hook": true,
@@ -39,7 +40,7 @@
         "name": "Information gain",
         "score": 8,
         "max": 10,
-        "reason": "The wire copy has the result, the 11-point half and the eight-game streak. It does not have the 0-5 versus 9-1 split, the 79.4/90.6 versus 89.2/74.2 rates, the game-by-game Borlase and Martin lines, or the finding that Tasmania's 20 second-half points are the only team half under 25 in 63 completed WNBL27 games. The Dec. 26 MVP note of 8-1 and +17.3 is checked against the boxes and updated to 9-1 and +16.6 a game."
+        "reason": "The wire copy has the result, the 11-point half and the eight-game streak. It does not have the 0-5 versus 9-1 split, the 79.4/90.6 versus 89.2/74.2 rates, the game-by-game Borlase and Martin lines, or the finding that Tasmania's 20 second-half points are the lowest half by any team in 63 completed WNBL27 games. The lowest first half is 26. The Dec. 26 MVP note of 8-1 and +17.3 is checked against the boxes and updated to 9-1 and +16.6 a game."
       },
       {
         "name": "Effort and replication cost",
@@ -90,7 +91,7 @@
         "reason": "The read is specific: Martin was minus 28 in a win Bendigo took by 8, so the same-night arrival does not make her plus-minus the same as Borlase's. The one loss since Nov. 14 is named, with Borlase at minus 13."
       }
     ],
-    "info_gain": "Bendigo was 0-5 and minus 11.2 a game before Borlase played, and is 9-1 and plus 15.0 a game in her 10 games. Scoring rose from 79.4 to 89.2. Opponent scoring fell from 90.6 to 74.2. Tasmania's 20 second-half points are the only team half under 25 in 63 completed WNBL27 games. The Dec. 26 MVP figures, 8-1 and +17.3, match the boxes through Dec. 22 and are now 9-1 and +16.6 a game.",
+    "info_gain": "Bendigo was 0-5 and minus 11.2 a game before Borlase played, and is 9-1 and plus 15.0 a game in her 10 games. Scoring rose from 79.4 to 89.2. Opponent scoring fell from 90.6 to 74.2. Tasmania's 20 second-half points are the lowest half by any team in 63 completed WNBL27 games. The Dec. 26 MVP figures, 8-1 and +17.3, match the boxes through Dec. 22 and are now 9-1 and +16.6 a game.",
     "ai_flags": []
   },
   "photos": [
@@ -104,7 +105,7 @@
   ],
   "unique": [
     "Bendigo's 15-game log with Borlase and Martin minutes, points and plus-minus, and the with/without split: 0-5, 79.4 scored, 90.6 allowed, against 9-1, 89.2 scored, 74.2 allowed.",
-    "Tasmania's 20 second-half points on Dec. 27 are the only team half under 25 in the 63 completed WNBL27 regular-season games.",
+    "Tasmania's 20 second-half points on Dec. 27 are the lowest half by any team in the 63 completed WNBL27 regular-season games. The lowest first half is 26.",
     "The Dec. 26 MVP note of 8-1 and +17.3 matches the boxes through Dec. 22. After Sunday the record is 9-1 and Borlase is +16.6 a game, still the best rate among players with at least five games.",
     "Martin and Borlase debuted the same night, so the team split is the same. Their plus-minus is not: Borlase +166, Martin +88. Martin was minus 28 in the Dec. 12 win."
   ],
@@ -114,6 +115,7 @@
     "Basketball Australia's 47-47 and 55-54 scores. Those depend on the same play-by-play feed.",
     "Tolo's 1,800th WNBL rebound. A career rebound ledger was not rebuilt.",
     "Whether an earlier WNBL team started 0-5 and made the finals. Older seasons were not checked against a primary archive.",
+    "Martin's three made threes in the third quarter. The whole-game box has four made threes. Player rows are not split by quarter.",
     "Posts on X were not used for any number."
   ],
   "trusted_source_check": {
