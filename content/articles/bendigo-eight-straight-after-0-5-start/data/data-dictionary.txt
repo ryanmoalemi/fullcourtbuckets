@@ -1,0 +1,40 @@
+Bendigo Spirit WNBL27 game log, with and without Isobel Borlase
+Data through Dec. 27, 2026. The last game is Tasmania Jewels 66, Bendigo Spirit 74.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- bendigo-wnbl27-games.csv: Bendigo's 15 completed WNBL27 regular-season games.
+- bendigo-with-without-borlase.csv: team record and scoring rates in the games Borlase or Kate Martin played, and in the games they did not.
+- tasmania-bendigo-dec-27-2026-quarters.csv: quarter scores for Dec. 27.
+- tasmania-bendigo-dec-27-2026-lines.csv: every player with minutes in that game.
+
+Sources
+- Every counting stat is the official WNBL game centre box score (https://www.wnbl.com.au/game?id=<match_id>). Whole-game rows are the player lines where period is 0.
+- The game list is the league's WNBL27 regular-season fixtures. Preseason games are left out.
+- Second-half points are third-quarter points plus fourth-quarter points. Overtime, where a game had it, is not part of that second-half total. The Dec. 13 overtime game is not a Bendigo game.
+- Quotes are from the AAP match report published on wnbl.com.au. Where to watch is the Dec. 31 game record, which lists 9Now and ESPN on Disney, plus the WNBL27 broadcast guide.
+
+Game log columns
+game: Bendigo's regular-season game number, 1 to 15.
+date: Sydney date of the game.
+round, opponent, site, venue: site is home or away for Bendigo.
+bendigo_pts, opponent_pts, result, margin: Bendigo's score first. Margin is Bendigo minus the opponent.
+borlase_played, martin_played: yes if the official box score shows minutes.
+borlase_min, martin_min: official minutes and seconds.
+borlase_pts, borlase_reb, borlase_ast, borlase_plus_minus: official whole-game line. Blank if she did not play.
+martin_pts, martin_reb, martin_ast, martin_plus_minus: official whole-game line. Blank if she did not play.
+game_centre: official game page.
+
+Split columns
+stretch: the games in that group.
+games, wins, losses: team record.
+pts_for, pts_against: Bendigo points and opponent points.
+pts_for_per_game, pts_against_per_game, diff_per_game: totals divided by games, half up to one decimal.
+point_diff: pts_for minus pts_against.
+
+Notes
+- Borlase and Martin both first played on Nov. 14, so the with/without game split is the same for both. Their on-court plus-minus is not the same.
+- Borlase was listed and did not play on Nov. 10 at Perth. That game is in the without group.
+- Plus-minus is the official whole-game figure. It is shared by every player on the floor.
+- Through Dec. 22, Bendigo was 8-1 with Borlase and her plus-minus was +156 in 9 games, 17.3 a game. The Dec. 27 win made it 9-1 and +166 in 10 games, 16.6 a game.
