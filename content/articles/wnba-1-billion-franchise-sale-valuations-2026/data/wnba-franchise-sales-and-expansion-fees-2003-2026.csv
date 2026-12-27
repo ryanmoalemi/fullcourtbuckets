@@ -1,0 +1,14 @@
+year,team,transaction_type,buyer,reported_price_low_usd_m,reported_price_high_usd_m,primary_source,notes
+2003,Connecticut Sun,Control sale / relocation,Mohegan Tribal Gaming Authority,10,10,"CNBC (May 4, 2026)","Purchased Orlando Miracle and relocated to Uncasville, Connecticut"
+2008,Seattle Storm,Control sale,"Lisa Brummel, Ginny Gilder and Dawn Trudeau",1,1,"Sportico (May 1, 2026)",Approximate reported price paid to Clay Bennett to keep team in Seattle
+2019,New York Liberty,Control sale,Joe Tsai and Clara Wu Tsai,10,14,"Forbes (May 7, 2026)",Reported range between $10 million and $14 million
+2021,Las Vegas Aces,Control sale,Mark Davis,2,2,"Forbes (May 7, 2026); FCB owners ledger",Approximate reported purchase price
+2021,Atlanta Dream,Control sale,"Larry Gottesdiener, Suzanne Abair and Renee Montgomery",5,5,FCB owners ledger,Approximate reported purchase price
+2023,Golden State Valkyries,Expansion fee,Joe Lacob and Peter Guber,50,50,"CNBC (May 4, 2026); Forbes (May 7, 2026)",Expansion fee for 2025 debut
+2024,Toronto Tempo,Expansion fee,Larry Tanenbaum,50,50,FCB owners ledger,Reported expansion fee for 2026 debut
+2024,Portland Fire,Expansion fee,Lisa Bhathal Merage and Alex Bhathal,75,75,"CNBC (May 4, 2026)",Reported expansion fee for 2026 debut
+2025,Cleveland (2028),Expansion fee,Dan Gilbert,250,250,"CNBC (May 4, 2026); Forbes (May 7, 2026)",Expansion fee announced June 2025 for 2028 debut; Sportico reported subsequent investor stake at $290M valuation
+2025,Detroit (2029),Expansion fee,Tom Gores,250,250,"CNBC (May 4, 2026); Forbes (May 7, 2026)",Expansion fee announced June 2025 for 2029 debut; Sportico reported subsequent investor stake at $325M valuation
+2025,Philadelphia (2030),Expansion fee,Josh Harris and David Blitzer,250,250,"CNBC (May 4, 2026); Forbes (May 7, 2026)",Expansion fee announced June 2025 for 2030 debut
+2026,Connecticut Sun (Houston Comets),Control sale / relocation,Tilman Fertitta,300,300,"CNBC (May 4, 2026); Forbes (May 7, 2026); Sportico","Announced March 2026, acquired May 2026; relocating to Houston in 2027"
+2026,Los Angeles Sparks,Control sale (pending),Jose E. Feliciano and Kwanza Jones,705,750,"Sportico ($705M) and Bloomberg/FOS/WSJ ($750M), Nov. 19, 2026",Pending purchase from Mark Walter; initial asking price reported at $800M by FOS

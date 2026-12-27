@@ -1,0 +1,115 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Golden State Valkyries hit $1 billion on CNBC as the Sparks sale doubles May WNBA valuations",
+  "url_path": "/news/wnba-1-billion-franchise-sale-valuations-2026/",
+  "files": [
+    "news/wnba-1-billion-franchise-sale-valuations-2026/index.html",
+    "news/wnba-1-billion-franchise-sale-valuations-2026/data/wnba-2026-valuations-three-outlets.csv",
+    "news/wnba-1-billion-franchise-sale-valuations-2026/data/wnba-franchise-sales-and-expansion-fees-2003-2026.csv",
+    "news/wnba-1-billion-franchise-sale-valuations-2026/data/data-dictionary.txt",
+    "images/articles/wnba-1-billion-franchise-sale-valuations-2026/wnba-2026-valuations-three-outlets-vs-sparks-sale.png",
+    "images/articles/wnba-1-billion-franchise-sale-valuations-2026/wnba-implied-1-billion-sale-by-ownership.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Golden State Valkyries turned a $50 million expansion fee in 2023 into a 2026 WNBA championship, $78 million in inaugural revenue and CNBC's first $1 billion valuation in women's sports",
+      "Mark Walter's pending $705 million to $750 million Los Angeles Sparks sale prices the franchise at 1.82x to 1.93x its three-outlet May 2026 average",
+      "Front Office Sports predicted on Dec. 26 that a WNBA franchise will sell for $1 billion in 2027"
+    ],
+    "chosen": "Golden State Valkyries turned a $50 million expansion fee in 2023 into a 2026 WNBA championship, $78 million in inaugural revenue and CNBC's first $1 billion valuation in women's sports"
+  },
+  "scorecard": {
+    "overall": 9,
+    "max": 10,
+    "stars": 4.5,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 10,
+        "max": 10,
+        "reason": "Every valuation, revenue figure, expansion fee, sale price and quote verified against primary CNBC Datawrapper, Sportico, Forbes, Bloomberg, FOS and WSJ sources; $705M vs. $750M Sparks split carried transparently as a range."
+      },
+      {
+        "name": "Information gain",
+        "score": 9,
+        "max": 10,
+        "reason": "Original 15-team three-outlet comparison CSV, 13-deal 2003-2026 sales/expansion ledger CSV, Sparks 1.82x-1.93x multiple test of FOS's $1B prediction, and NBA-affiliated ($496.4M) vs. independent ($373.1M) split."
+      },
+      {
+        "name": "People-first usefulness",
+        "score": 9,
+        "max": 10,
+        "reason": "Directly answers which WNBA franchises can actually reach a $1B sale price in 2027 with two clean charts and downloadable CC0 datasets."
+      },
+      {
+        "name": "E-E-A-T and sourcing",
+        "score": 9,
+        "max": 10,
+        "reason": "Cites primary financial publications and FCB's own verified owners ledger; includes Left off this page and How the numbers were built disclosures."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Direct, concise sports-business prose in descending order of interest with zero em dashes, zero filler and natural chart introductions."
+      },
+      {
+        "name": "Headline and opening",
+        "score": 9,
+        "max": 10,
+        "reason": "Sentence-case result-first headline; opening leads with the Valkyries $50M-to-$1B positive standout and matches the Chase Center Valkyries hero photo."
+      },
+      {
+        "name": "Structure and scannability",
+        "score": 9,
+        "max": 10,
+        "reason": "Clear H2 progression from the $1B Sparks multiple test to the 3-outlet spread, ownership gap and 2003-2026 transaction history."
+      },
+      {
+        "name": "Visuals and data",
+        "score": 9,
+        "max": 10,
+        "reason": "Fresh CC0 16:9 Valkyries Chase Center lead photo plus two custom publication-grade charts and two CC0 CSV downloads."
+      },
+      {
+        "name": "Technical SEO and internal linking",
+        "score": 9,
+        "max": 10,
+        "reason": "Unique SEO title/meta description, OG/Twitter tags, and internal links on first mention to all 15 WNBA team pages, owner profiles, /wnba/owners/, expansion tracker and viewership database."
+      },
+      {
+        "name": "Editorial completeness",
+        "score": 9,
+        "max": 10,
+        "reason": "Explicitly documents methodology differences (Portland/Toronto exclusions, Forbes Dec. 16 reuse of May figures, $705M vs. $750M Sparks reporting)."
+      }
+    ],
+    "info_gain": "Combines CNBC, Sportico and Forbes 2026 valuations for all 15 WNBA franchises in one CC0 dataset, calculates the Sparks sale's 1.82x-1.93x premium over May estimates, and proves that none of the three independent clubs Front Office Sports named (Sky, Dream, Wings) clears $700M at that multiple.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Indiana Fever at Golden State Valkyries - August 2025 - Sarah Stierch 03.jpg",
+      "author": "Sarah Stierch (Missvain)",
+      "license": "CC0 1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Indiana_Fever_at_Golden_State_Valkyries_-_August_2025_-_Sarah_Stierch_03.jpg",
+      "note": "Golden State Valkyries hardwood court at Chase Center, August 2025. Source 2177x1633. 16:9 crop 1600x900 centered on the Valkyries center-court logo. Focal point center 50%."
+    }
+  ],
+  "unique": [
+    "Side-by-side 2026 valuation dataset across CNBC, Sportico and Forbes for all 15 WNBA teams, including 3-outlet averages and high-low spreads up to $220M on Golden State (CSV, CC0).",
+    "Mathematical test of Front Office Sports' Dec. 26 $1 billion 2027 sale prediction using the Sparks' 1.82x-1.93x transaction multiple, showing only Valkyries, Liberty and Fever clear $1B while Sky, Dream and Wings stay under $700M.",
+    "Ownership split showing NBA-affiliated clubs average $496.4M ($36.9M revenue) vs. $373.1M ($23.5M revenue) for independent clubs, a $123.4M valuation gap.",
+    "2003-2026 WNBA control-sale and expansion-fee ledger from the $1M Storm deal to the $705M-$750M Sparks deal (CSV, CC0)."
+  ],
+  "unverified": [
+    "Final closed price of the Los Angeles Sparks sale has not been announced by the WNBA; reported at $705M by Sportico and $750M by Bloomberg, Front Office Sports and the Wall Street Journal.",
+    "Sportico and Forbes did not publish 2026 valuations for expansion debutants Portland Fire and Toronto Tempo, so only CNBC figures ($380M and $325M) are available."
+  ],
+  "standards": "Scores use the google-quality-scorecard categories and FCB editorial checks: primary financial sources, original CC0 datasets and charts, fresh CC0 photo matching the lead, zero em dashes, and Ready grade (Overall 9, Accuracy 10, Information gain 9, Human voice 8)."
+}
