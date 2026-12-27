@@ -1,0 +1,6 @@
+stretch,games,wins,losses,pts_for,pts_against,pts_for_per_game,pts_against_per_game,diff_per_game,point_diff
+Without Borlase,5,0,5,397,453,79.4,90.6,-11.2,-56
+With Borlase,10,9,1,892,742,89.2,74.2,15.0,150
+Without Martin,5,0,5,397,453,79.4,90.6,-11.2,-56
+With Martin,10,9,1,892,742,89.2,74.2,15.0,150
+Eight-game win streak,8,8,0,723,580,90.4,72.5,17.9,143
