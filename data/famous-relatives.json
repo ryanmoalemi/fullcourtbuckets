@@ -1,7 +1,7 @@
 {
  "title": "Famous relatives of WNBA players",
  "page": "/news/wnba-players-famous-relatives/",
- "updated": "2026-12-16",
+ "updated": "2026-12-22",
  "corrections": "hello@fullcourtbuckets.com",
  "notes": "One row per WNBA player and relative pair. Team comes from FCB player data at build time. Every row links its sources; kind=report marks a news report used where no primary record exists.",
  "entries": [
@@ -3876,6 +3876,175 @@
     "source_page": "https://commons.wikimedia.org/wiki/File:2_Isabelle_Harrison.jpg"
    },
    "photo_relative": null
+  },
+  {
+   "rank": 100,
+   "player": "Mistie McCray Bass",
+   "player_slug": "mistie-mccray-bass",
+   "relative": "Chubby Checker",
+   "relative_slug": "chubby-checker",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "Music",
+   "known_for": "Rock & Roll Hall of Fame inductee (Class of 2025), born Ernest Evans, whose 1960 hit \"The Twist\" reached No. 1 twice. He won the 1962 Grammy for Best Rock & Roll Recording for \"Let's Twist Again\".",
+   "extra": null,
+   "sources": [
+    {
+     "label": "Duke University Athletics Q&A: Mistie Williams",
+     "url": "https://goduke.com/sports/2004/10/29/148429",
+     "kind": "primary"
+    },
+    {
+     "label": "Rock & Roll Hall of Fame: Chubby Checker",
+     "url": "https://rockhall.com/inductees/chubby-checker",
+     "kind": "primary"
+    },
+    {
+     "label": "Rock & Roll Hall of Fame: Class of 2025 inductees",
+     "url": "https://rockhall.com/press-release/the-rock-roll-hall-of-fame-foundation-unveils-electrifying-class-of-2025-inductees/",
+     "kind": "primary"
+    },
+    {
+     "label": "Recording Academy: Chubby Checker",
+     "url": "https://www.grammy.com/artists/chubby-checker/1240/",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-22",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/mistie-mccray-bass.webp",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mistie_Boyd_by_Gage_Skidmore.jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Chubby_Checker_1964.jpg"
+   }
+  },
+  {
+   "rank": 101,
+   "player": "Temi Fagbenle",
+   "player_slug": "temi-fagbenle",
+   "relative": "O-T Fagbenle",
+   "relative_slug": "o-t-fagbenle",
+   "relation": "Older brother",
+   "relation_type": "sibling",
+   "sport": "Acting",
+   "known_for": "British actor nominated for a 2021 Primetime Emmy Award for Outstanding Supporting Actor in a Drama Series for playing Luke in \"The Handmaid's Tale\". He also appeared in Marvel's \"Black Widow\".",
+   "extra": null,
+   "sources": [
+    {
+     "label": "Television Academy: O-T Fagbenle",
+     "url": "https://www.televisionacademy.com/bios/o-t-fagbenle",
+     "kind": "primary"
+    },
+    {
+     "label": "BBC Sport report, Feb. 4, 2020",
+     "url": "https://www.bbc.com/sport/basketball/51034491",
+     "kind": "report"
+    }
+   ],
+   "date_added": "2026-12-22",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/temi-fagbenle.webp",
+    "author": "Zafer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Temi_Fagbenle_14_Be%C5%9Fikta%C5%9F_WB_EuroCup_Women_20241017_(1).jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:O._T._Fagbenle_by_Gage_Skidmore.jpg"
+   }
+  },
+  {
+   "rank": 102,
+   "player": "Mariella Fasoula",
+   "player_slug": "mariella-fasoula",
+   "relative": "Panagiotis Fasoulas",
+   "relative_slug": "panagiotis-fasoulas",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "Basketball (Greece)",
+   "known_for": "2016 FIBA Hall of Fame center who made 244 appearances for Greece, winning EuroBasket 1987 in Athens and competing at the 1996 Atlanta Olympics. He also played at NC State under Jim Valvano and won five Greek league titles with PAOK and Olympiacos.",
+   "extra": null,
+   "sources": [
+    {
+     "label": "Vanderbilt University Athletics bio: Mariella Fasoula",
+     "url": "https://vucommodores.com/roster/mariella-fasoula/",
+     "kind": "primary"
+    },
+    {
+     "label": "FIBA: 2016 Class of FIBA Hall of Fame: Panagiotis Fasoulas",
+     "url": "https://www.fiba.basketball/en/news/2016-class-of-fiba-hall-of-fame-panagiotis-fasoulas",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-22",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/mariella-fasoula.webp",
+    "author": "Zafer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mariella_Fasoula_34_Greece_20250621_(7).jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 103,
+   "player": "DeWanna Bonner",
+   "player_slug": "dewanna-bonner",
+   "relative": "Candice Dupree",
+   "relative_slug": "candice-dupree",
+   "relation": "Former wife",
+   "relation_type": "spouse",
+   "sport": "WNBA",
+   "known_for": "Seven-time WNBA All-Star forward who was the Chicago Sky's first-ever draft pick at No. 6 overall in 2006 and played 16 WNBA seasons. She and Bonner married in the fall of 2016 and share twin daughters before later divorcing.",
+   "extra": null,
+   "sources": [
+    {
+     "label": "WNBA.com: Love & Basketball for Dupree, Bonner",
+     "url": "https://www.wnba.com/news/inside-the-w-love-basketball-for-dupree-bonner",
+     "kind": "primary"
+    },
+    {
+     "label": "Seattle Storm release: Candice Dupree",
+     "url": "https://storm.wnba.com/news/seattle-storm-waives-candice-dupree",
+     "kind": "primary"
+    },
+    {
+     "label": "Outsports report, May 18, 2024",
+     "url": "https://www.outsports.com/2024/5/18/24094078/dewanna-bonner-wnba-scoring-alyssa-thomas-candice-dupree/",
+     "kind": "report"
+    }
+   ],
+   "date_added": "2026-12-22",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/dewanna-bonner.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:DeWanna_Bonner_2024.jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Sergeev Pavel",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Candice_Dupree_48.JPG"
+   }
   }
  ]
 }

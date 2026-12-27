@@ -674,7 +674,7 @@ Averages are totals divided by games, rounded half up to one decimal. Points per
 
 Tag is her 2026 WNBA role, from the counting totals on her player page on this site. Rotation means at least 20 games and 15.0 minutes a game. Roster bubble means she played that season and missed one of those bars. Draft stash means no 2026 regular-season games, so those prospects stay out of the 15. Teonni Key is 84 points in 39 games, 2.2 a game. Those figures are not from a box-score vendor.
 
-A beat line is included only when a primary report is saved for that player. Georgia Amoore's Dec. 8 line is an injury-shortened game: [AAP](https://aapnews.aap.com.au/news/bendigo-pummel-perth-to-continue-wnbl-resurgence) and the [Perth Lynx](https://perthlynx.wnbl.com.au/news/lynx-go-down-to-bendigo-as-spirit-extend-winning-streak-to-four) reported the calf injury. Anneli Maley's 17 straight double-doubles are the official box scores, written up in [her record story](/news/anneli-maley-lauren-jackson-double-double-record/). Everyone else is not reported. Nyadiew Puoch was not in the Dec. 6 box score, and Madison Ryan was not in either Southside box score. The reason is not reported, so this page does not invent one.
+A beat line is included only when a primary report is saved for that player. Anneli Maley missed Dec. 17 and Dec. 20: [AAP](https://aapnews.aap.com.au/news/shiels-triple-double-lifts-flyers-to-major-wnbl-upset) reported illness on Dec. 17, and the [AAP report on wnbl.com.au](https://www.wnbl.com.au/news/nicholsons-clutch-bucket-seals-sydney-thriller) said she missed Dec. 20 with COVID. Anneli Maley's 17 straight double-doubles are the official box scores, written up in [her record story](/news/anneli-maley-lauren-jackson-double-double-record/). Everyone else is not reported. Madison Ryan, Maddison Rocci, Miela Sowah and Alex Wilson did not play in Round 10. The reason is not reported, so this page does not invent one.
 
 Free to use and republish (CC0). Download (CC0): [WNBA players and prospects through Round {state['round']} (CSV)](/news/{SLUG}/data/{csv_name}). Corrections: ryan@fullcourtbuckets.com.
 
@@ -690,6 +690,10 @@ def render(state: dict, root: Path = ROOT) -> str:
     if choice['player']['name'].split()[-1] not in hero.get('hero_alt', ''):
         raise RuntimeError('Hero photo does not show the lead player')
     voice = (ARTICLE / 'voice.md').read_text(encoding='utf-8').strip()
+    lead_path = ARTICLE / 'lead.md'
+    lead = lead_path.read_text(encoding='utf-8').strip() if lead_path.is_file() else _lead(state['players'], beats, heroes)
+    if len(lead) > 400:
+        raise RuntimeError('Lead is over 400 characters')
     existing = (ARTICLE / 'article.md').read_text(encoding='utf-8') if (ARTICLE / 'article.md').is_file() else ''
     date_match = re.search(r'^date:\s*(\S+)\s*$', existing, re.M)
     published = date_match.group(1) if date_match else '2026-12-10T00:30:00-08:00'
@@ -724,7 +728,7 @@ sortable_tables: true
 mobile_sort: true
 ---
 
-{_lead(state['players'], beats, heroes)}
+{lead}
 
 ## The 15 from the 2026 WNBA
 
@@ -836,8 +840,8 @@ Columns
 
 Notes
 - {state['games']} regular-season games through {pretty_date(state['last_game'])}. Preseason is excluded.
-- Madison Ryan and Nyadiew Puoch absences in this round are not reported.
-- Georgia Amoore's latest line may be an injury-shortened game. The page cites AAP and the Perth Lynx.
+- Madison Ryan, Maddison Rocci, Miela Sowah and Alex Wilson absences in this round are not reported.
+- Anneli Maley missed Dec. 17 and Dec. 20. AAP reported illness, then COVID.
 """
 
 

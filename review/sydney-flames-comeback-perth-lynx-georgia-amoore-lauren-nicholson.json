@@ -1,0 +1,128 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Sydney comes from 16 down to beat Perth 95-94 as Nicholson answers Amoore's late three",
+  "url_path": "/news/sydney-flames-comeback-perth-lynx-georgia-amoore-lauren-nicholson/",
+  "files": [
+    "news/sydney-flames-comeback-perth-lynx-georgia-amoore-lauren-nicholson/index.html",
+    "news/sydney-flames-comeback-perth-lynx-georgia-amoore-lauren-nicholson/data/sydney-perth-dec-20-2026.csv",
+    "news/sydney-flames-comeback-perth-lynx-georgia-amoore-lauren-nicholson/data/sydney-perth-dec-20-2026-lines.csv",
+    "news/sydney-flames-comeback-perth-lynx-georgia-amoore-lauren-nicholson/data/perth-lynx-wnbl27-split.csv",
+    "images/articles/sydney-flames-comeback-perth-lynx-georgia-amoore-lauren-nicholson/perth-swing-and-quarters.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Georgia Amoore had 24 points and 9 assists, and her three with 0:55 left put Perth ahead 94-93",
+      "Lauren Nicholson hit a floating jump shot at 0:03 as Sydney came from 16 down to beat Perth 95-94",
+      "Sydney's 95-94 win is the first one-point game in 58 WNBL27 games"
+    ],
+    "chosen": "Georgia Amoore had 24 points and 9 assists, and her three with 0:55 left put Perth ahead 94-93. The hero is Amoore in a Washington Mystics No. 8 jersey. Nicholson's winner and the 16-point comeback are the second sentence."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The official game centre feed is Sydney 95, Perth 94, attendance 1,836. Quarters are 15, 29, 28, 23 and 28, 25, 22, 19. Amoore is 24 points, 9 assists, 4 rebounds, 4 of 7 from three, 1 turnover, 33:11. Nicholson is 22 points, 10 of 16, 35:00, and the winner is a floating jump shot at 0:03. The 16-point hole is first 43-27 at 4:51 of the second, then 46-30. A scan of 58 completed regular-season finals finds one one-point game and two 16-point winning comebacks. Not 10 because the AAP clock of 2.5 seconds, the career 250-assist line, and a ladder rank were left off after they could not be matched to the feed."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The play-by-play continues after Perth's 5-second violation: Nicholson turnover, Peters steal, Perth jump ball at 0:01, then the horn with no shot. basketball.com.au stops at the violation. The AAP report does not say how Perth got the ball back. The page also lists the three straight Sydney offensive rebounds, Sydney's 0 of 0 fourth-quarter free throws, the 58-game one-point check, and Perth's 7-1 to 0-5 split from all 13 scores."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The Dec. 20 box score and play-by-play were read, and all 58 completed regular-season box scores and play-by-play files were checked for one-point margins, winning comebacks, season highs and Perth's 13 results. The page has a two-panel chart, three CSVs and a data dictionary. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the last three seconds the wire copy shortened, set next to the first one-point game of WNBL27 and Perth's five-game collapse after a 7-1 start."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes Amoore, Key, Peters, Maley, Nicholson, Shelley, Bourne, Dodson, Yang, the WNBL hub, and the earlier Perth and Bendigo comeback stories. No WNBL beat reporting from the arena."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Amoore, one-line opening, then the quarter table. The player lines with headshots, closing sequence, Perth split, chart, where to watch and the notes follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 20 read, CC0 downloads, the John Mac CC BY-SA 4.0 credit, and a left-off list for the 2.5-second clock, the 250-assist line, Bourne's reported second double-double, the fifth-place line, the Bobcats name, the captain word, and the X posts."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The 16-point hole, the three offensive rebounds and the 0:01 sequence are spelled out once each. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader who wants the result gets Amoore's 24 and 9, Nicholson's winner and the 95-94 score in the first two sentences, then the quarter scores. Next tip times, TV and streaming, and the US clock are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The read is specific: 24 and 9 looked like a double-double, and the sheet stops at 9 assists. Sydney's fourth quarter is 23-19 with 0 of 0 free throws, left as the odd split it is."
+      }
+    ],
+    "info_gain": "After Amoore's three at 0:55, Sydney grabbed three straight offensive rebounds before Nicholson's winner at 0:03. Perth's 5-second violation did not end the game: Nicholson turned it over at 0:01, Peters stole it, and Perth won a jump ball before the horn. This is the only one-point game in 58 WNBL27 finals, and the 16-point comeback ties Bendigo's Dec. 12 win. Perth went 7-1, then 0-5, a 22.3-point swing in average margin.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Georgia Amoore Mystics.jpg",
+      "author": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Georgia_Amoore_Mystics.jpg",
+      "note": "Georgia Amoore in Washington Mystics No. 8 against Minnesota, June 21, 2026. Original 4500x3000. 16:9 crop, photo.jpg 1600x900. Focal point center 28%. Table headshots use the publisher's existing player portraits, cropped to face thumbs, and the article page.css circle rule already used on other FCB stat pages."
+    }
+  ],
+  "unique": [
+    "The official play-by-play continues after Perth's 5-second violation at 0:03: Sydney timeout, Nicholson bad-pass turnover at 0:01, Peters steal, Perth jump ball, then the horn with no shot.",
+    "Sydney grabbed three straight offensive rebounds in the final 32 seconds: Dodson at 0:32, Nicholson at 0:19, Shelley at 0:07.",
+    "A scan of 58 completed WNBL27 regular-season finals finds one one-point game, this 95-94, and two winning comebacks of 16, Bendigo on Dec. 12 and Sydney on Dec. 20.",
+    "Perth's 13 WNBL27 scores split 7-1 and 0-5. First eight: 786 for, 696 against. Last five: 409 for, 464 against. The average-margin swing is 22.25, written 22.3 after half-up rounding.",
+    "Sydney shot 0 of 0 from the free-throw line in the fourth quarter and won that quarter 23-19. Amoore finished one assist short of a fifth double-double."
+  ],
+  "unverified": [
+    "The AAP report says Nicholson scored with 2.5 seconds remaining. The play-by-play clock is 0:03.",
+    "basketball.com.au says Shelley's 11 assists took her past 250 career WNBL assists. Older seasons were not rebuilt.",
+    "basketball.com.au says Bourne's double-double was her second of WNBL27. Her 14 boxes show one, this game.",
+    "basketball.com.au says Perth sits fifth. The official standings page did not render a ladder, so a rank is not used.",
+    "The Xinhua report calls the opponent Perth Bobcats. The official game record says Perth Lynx.",
+    "basketball.com.au calls Nicholson the Sydney captain. The Dec. 20 player row has no captain flag.",
+    "Maley's COVID absence is Petrik's quote in the AAP report. She is not on the sheet.",
+    "The 5-second row does not name the inbounder. Ciabattoni is named in the AAP and basketball.com.au reports.",
+    "Posts on X were not used for any number.",
+    "GPT and Gemini readability review could not run: OPENAI_API_KEY and GEMINI_API_KEY are not set in this environment."
+  ],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. The box score, play-by-play, 58-game counts, Perth split and next-game times are the official WNBL game centre feed. Quotes are the AAP report on wnbl.com.au, the basketball.com.au match report, and the Xinhua report. Where to watch is the WNBL how-to-watch page.",
+    "sounds_like_one_obsessive_human": "pass. The page keeps the 0:03 clock, the 0:01 turnover, and the unrounded Perth averages instead of smoothing them into the wire copy.",
+    "plain_beats_polished": "pass. Sentences stay on the score, the clock and the shot. No filler lead-in.",
+    "built_to_be_cited": "pass. Methods, data-through date, CC0 CSVs and a data dictionary sit with the tables. The data is free to use."
+  }
+}
