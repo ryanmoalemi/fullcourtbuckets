@@ -58,3 +58,5 @@
 }
 .unr-table th,.unr-table td{text-align:left}
 .unr-table caption{text-align:left}
+#quick-answer .table-scroll tbody td:nth-child(2){max-width:none;width:auto}
+#quick-answer .unr-table th:last-child,#quick-answer .unr-table td:last-child{width:4.5rem;white-space:nowrap}
