@@ -1,0 +1,111 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Caitlin Clark and Unrivaled 2027: who is not playing",
+  "url_path": "/unrivaled/who-is-not-playing/",
+  "files": [
+    "unrivaled/who-is-not-playing/index.html",
+    "unrivaled/data/unrivaled-2027-who-is-not-playing.csv",
+    "data/unrivaled/absences.json"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Caitlin Clark is not playing in Unrivaled 2027, and neither are A'ja Wilson, Angel Reese or Sabrina Ionescu",
+      "Twelve notable WNBA players are off the Season 3 club rosters ahead of the Jan. 8 opener",
+      "Season 3 tips off Friday, Jan. 8, 2027, in Boston and Los Angeles on TNT and truTV, streaming on HBO Max"
+    ],
+    "chosen": "The lede names Clark, Wilson, Reese and Ionescu in the first sentence, then the 12-player count. The hero graphic is the Unrivaled shield above 12 empty circles."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Dec. 28, 2026 recheck: Unrivaled players page still lists 48 club players and the same six pool players. Clark, Wilson, Reese and Ionescu are not on that page, the Front Office Sports Project B list updated Dec. 16, WNBL match data through Dec. 27, or the FIBA EuroLeague Women nationality roster list. Kate Martin is still Bendigo Spirit and scored 14 on Dec. 27. Mitchell, Loyd and Ogwumike remain on the Project B list. Seoul camp still opens Jan. 6. Opening Night TV logos on the official schedule are TNT, truTV and HBO Max."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The page groups the 12 by status, dates every source, and now adds a quick-answer table, a what-changed note, and the Opening Night watch line. The CSV carries the same checked date."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The refresh reopened the official players page, league news list, Project B list, WNBL file, EuroLeague Women roster list, Kate Martin match reports, and the official schedule logos."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The cut is who is not on a Season 3 club roster, with a dated absence check rather than a rewrite of the Nov. 4 release."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline linked to the author page. No interview. League pages and named reports are linked from the table."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 9,
+        "max": 10,
+        "reason": "Title and H1 stay. Byline date is Dec. 28, 2026. The new lede and Clark answer sit above the hero. The quick-answer table sits above the full sourced table."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "House how-this-story-was-made note, CC0 downloads, and absence-check wording that says what was not found. Project B stays labeled as a Front Office Sports report."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Approved mockup copy, sentence-case headings, no em dashes. Reasons stay in the source's words."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 9,
+        "max": 10,
+        "reason": "A reader who asks whether Clark is playing gets No. in the first screen, then all 12 names, statuses and sources."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Specific dates, names and the Jan. 8 opener. The page does not invent a reason for Clark, Wilson, Reese or Ionescu."
+      }
+    ],
+    "info_gain": [
+      "The 12 grouped by status, with a count on each row",
+      "Checked date moved from Dec. 3 to Dec. 28, 2026 after the absence checks were redone",
+      "Opening Night watch line: TV: TNT and truTV. Streaming: HBO Max.",
+      "What changed since Dec. 3: no status change; 48 club players and six pool players still listed"
+    ],
+    "ai_flags": [
+      "The optional mockup meta description is 203 characters, over the site's 160-character cap, so the existing description stayed.",
+      "Draft PR #720, which updates the schedule page TV lines, is not merged. This page states the Opening Night line from the official schedule logos checked Dec. 28."
+    ]
+  },
+  "verification": {
+    "checked": "2026-12-28",
+    "unrivaled_players_page": "https://www.unrivaled.basketball/players: 48 club players and pool Kaila Charles, Brittney Griner, Gabriela Jaquez, Raven Johnson, Ta'Niya Latson, Olivia Nelson-Ododa. None of the 11 non-pool names on this page appear. Griner is still in the pool.",
+    "league_news": "https://www.unrivaled.basketball/news: no roster-change release after Nov. 4. Newest story Dec. 24, Unrivaled By the Numbers: Season 3.",
+    "no_offseason_league": "Clark, Wilson, Reese and Ionescu are absent from the Project B Front Office Sports list updated Dec. 16, 2026, FCB WNBL players.json updated Dec. 27, 2026, and the FIBA EuroLeague Women 2026-27 nationality roster list.",
+    "kate_martin": "FCB WNBL file lists Kate Martin, Bendigo Spirit, 10 games through Dec. 27. basketball.com.au Round 11 report, Dec. 27, 2026: Martin scored 14 in Bendigo's 74-66 win at Tasmania.",
+    "project_b": "Front Office Sports list updated Dec. 16, 2026 still names Kelsey Mitchell, Jewell Loyd and Nneka Ogwumike. FOS and Seoul Economic Daily, Dec. 10, 2026: Seoul camp Jan. 6-12.",
+    "opening_night_tv": "Official schedule HTML, Dec. 28, 2026: Boston and Los Angeles night headers show TNT, truTV and HBO Max logos. Unrivaled Dec. 18 guide: most Friday games air on TNT, truTV and HBO Max.",
+    "clark_report": "Yahoo Sports republication of Fever On SI, Oct. 20, 2026, still says Clark will not compete anywhere this offseason, as far as we know."
+  },
+  "standards": "google-quality-scorecard skill was not in this environment. Scores use the same categories as review/unrivaled-season-3-rosters.json. Ready grade with Accuracy 9, Information gain 8 and Human voice 8."
+}

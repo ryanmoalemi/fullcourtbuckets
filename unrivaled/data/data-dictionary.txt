@@ -1,7 +1,7 @@
 Full Court Buckets, Unrivaled Season 3 (2027)
 Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
 Pages: https://fullcourtbuckets.com/unrivaled/ , https://fullcourtbuckets.com/unrivaled/schedule/ , https://fullcourtbuckets.com/unrivaled/who-is-not-playing/
-Schedule data through Dec. 9, 2026. Status data through Dec. 3, 2026.
+Schedule data through Dec. 9, 2026. Status data through Dec. 28, 2026.
 Corrections: hello@fullcourtbuckets.com
 
 unrivaled-2027-schedule.csv
