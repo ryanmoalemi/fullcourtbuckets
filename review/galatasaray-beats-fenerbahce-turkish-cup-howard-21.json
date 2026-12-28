@@ -1,0 +1,124 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Galatasaray beats Fenerbahçe 55-51 to win the Turkish Cup, and Natasha Howard scores 21",
+  "url_path": "/news/galatasaray-beats-fenerbahce-turkish-cup-howard-21/",
+  "files": [
+    "news/galatasaray-beats-fenerbahce-turkish-cup-howard-21/index.html",
+    "news/galatasaray-beats-fenerbahce-turkish-cup-howard-21/data/turkish_cup_final_2026_wnba_players.csv",
+    "news/galatasaray-beats-fenerbahce-turkish-cup-howard-21/data/data-dictionary.txt",
+    "images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/turkish-cup-final-day-split.png",
+    "images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/turkish-cup-final-day-split.webp"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Natasha Howard scored 21 as Galatasaray beat Fenerbahçe 55-51 to win the Turkish Cup, the club's first title in that competition since 2013-14",
+      "Galatasaray led 42-35 when the final stopped, then was outscored 16-13 after the closed-door restart and still won 55-51",
+      "Janelle Salaün had 10 points and 13 rebounds in the same final"
+    ],
+    "chosen": "Natasha Howard scored 21 points as Galatasaray beat Fenerbahçe 55-51 to win the Turkish Cup, the club's first title in that competition since 2013-14. Howard was named MVP. The hero is Howard in a ÇBK Mersin jersey, Zafer, CC BY 4.0."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "TBF has 55-51, quarters 18-13, 10-12, 18-13 and 9-13, the stoppage at 42-35 with 1:42 left in the third, and the team rates. Galatasaray's recap has Howard 21, Salaün 10 and 13 rebounds, Kuier 5, Uzun 4, Fitik 8 and Erdoğan 7. Both club statements are quoted as statements. Not 10 because the TBF player box and play-by-play did not load, so Fenerbahçe lines and minutes stay blank."
+      },
+      {
+        "name": "Information gain",
+        "score": 7,
+        "max": 10,
+        "reason": "Wire copy has the 55-51 result and the stoppage. This page adds the day split from the official scores: Galatasaray 42-35 on Sunday, then 13-16 on Monday. TBF also has Galatasaray leading 38:54 to 0:17, 18 assists to 6, and a largest lead of 12. The WNBA table ties 12 players to club, WNBA seasons and 2027 status, with blanks where the club recaps did not print a line."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 7,
+        "max": 10,
+        "reason": "TBF match page, TBF postponement note, both club recaps, both club statements, the TBF champions list, HT Spor clips and the HT Spor broadcast were checked. The player box and play-by-play were not retrieved. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 7,
+        "max": 10,
+        "reason": "The angle is the two-day score split and the WNBA names in the final, not the crowd trouble. Fenerbahçe won the restarted 11:42 and still lost by 4."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi. The site already publishes the Turkey tracker, the Betts page, the 2027 free-agent list and the player pages linked here. No reporting from Kocaeli or Istanbul."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Howard, one-line opening, then the day-split table and chart. The WNBA table, club statements, translated quotes and the left-off list follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 28 data-through date, CC0 download, the Zafer CC BY 4.0 credit, and a left-off list for the missing TBF box, secondary Fenerbahçe lines, the 7-second clock, the 12th final count and Memnun's 2013-14 coaching claim."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The day split is stated once. Quotes are marked as translated. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the 55-51 result and Howard's 21 in the first sentence, then the Sunday and Monday scores. Links go to the player pages, the free-agent list, the Betts page and the Turkey tracker."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "The read is specific: Galatasaray led almost the whole game, Fenerbahçe won the closed-door portion, and the club recaps do not print the same player detail. Blank cells are left blank."
+      }
+    ],
+    "info_gain": "Galatasaray led 42-35 when TBF stopped the final, then scored 13 to Fenerbahçe's 16 after the restart and still won 55-51. TBF has Galatasaray leading 38:54 and Fenerbahçe leading 0:17. Twelve players in the final have WNBA seasons in the Full Court Buckets file. Howard's 21 is from Galatasaray's recap.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Natasha_Howard_(basketball)_00_ÇBK_Mersin_TKBSL_20250104_(1).jpg",
+      "author": "Zafer",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Natasha_Howard_(basketball)_00_%C3%87BK_Mersin_TKBSL_20250104_(1).jpg",
+      "note": "Natasha Howard with ÇBK Mersin, Jan. 4, 2025. Commons structured data depicts the match Beşiktaş WB vs ÇBK Mersin. 16:9 crop, photo.jpg 1600x900. Focal point center 28%. The photo is not from the Turkish Cup final."
+    }
+  ],
+  "unique": [
+    "Day split from official scores: Galatasaray 42-35 through the Sunday stoppage, then 13-16 on Monday, final 55-51.",
+    "TBF team page: Galatasaray led 38:54, Fenerbahçe led 0:17, assists 18-6, largest leads 12 and 2.",
+    "WNBA players in the final, with club, WNBA seasons and 2027 status. Printed Galatasaray lines only where the club recap has them."
+  ],
+  "unverified": [
+    "TBF player box and play-by-play for match 364617 did not load. Minutes, shooting and Fenerbahçe lines are blank.",
+    "The two-day player split CSV was not built, because the play-by-play was not retrieved.",
+    "Secondary scoring lines, including Lacan 17, are not used.",
+    "A Lacan three with 7 seconds left is not used. The HT Spor broadcast places Fitik free throws inside the last 7 seconds after a Lacan three that made it 53-51.",
+    "Eurohoops' count of a 12th final and 6 wins in the previous 11 was not rebuilt from TBF records.",
+    "Memnun as coach of the 2013-14 Turkish Cup team is not on the TBF champions list.",
+    "Fan posts on X were not used for any number."
+  ],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. Score, quarters and team stats are the TBF match page. The stoppage is the TBF note. Galatasaray lines are the club recap. Club statements are the club pages. Quotes are HT Spor clips.",
+    "sounds_like_one_obsessive_human": "pass. The page keeps the 0:17 lead time, the blank cells, and the Monday scoring edge for Fenerbahçe.",
+    "plain_beats_polished": "pass. Sentences stay on the score, the stoppage and the printed lines.",
+    "built_to_be_cited": "pass. Methods, data-through date, CC0 CSV and a data dictionary sit with the tables."
+  },
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items: primary quotes, named sources, original dataset, photo license, and a Ready grade with Accuracy 9, Information gain 7 and Human voice 7."
+}

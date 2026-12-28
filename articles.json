@@ -1,5 +1,31 @@
 [
   {
+    "slug": "galatasaray-beats-fenerbahce-turkish-cup-howard-21",
+    "url": "/news/galatasaray-beats-fenerbahce-turkish-cup-howard-21/",
+    "title": "Galatasaray beats Fenerbahçe 55-51 to win the Turkish Cup, and Natasha Howard scores 21",
+    "description": "Natasha Howard scored 21 as Galatasaray beat Fenerbahçe 55-51 for the Turkish Cup. The final stopped at 42-35 and finished a day later behind closed doors.",
+    "category": "news",
+    "date": "2026-12-28T12:00:00-08:00",
+    "imageAlt": "Natasha Howard in an orange ÇBK Mersin jersey, looking to her left during a Turkish league game on Jan. 4, 2025.",
+    "imageCredit": "Howard with ÇBK Mersin, Jan. 4, 2025. She scored 21 for Galatasaray in Monday's Turkish Cup final. Photo: Zafer, CC BY 4.0, via Wikimedia Commons",
+    "teams": [],
+    "imageFocal": "center 28%",
+    "imageSourceSha": "272b57579d9d45a3b73cf58d217b0da6d69df2cd81b832bb8ef0daa0064ec98d",
+    "image": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/hero-1200.webp",
+    "imageSource": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/photo.jpg",
+    "imageHero": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageHero2x": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/hero-2x.webp",
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
+    "imageOg": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageWidth": 1200,
+    "imageHeight": 675
+  },
+  {
     "slug": "bendigo-eight-straight-after-0-5-start",
     "url": "/news/bendigo-eight-straight-after-0-5-start/",
     "title": "Bendigo beats Tasmania 74-66 for an eighth straight win after an 0-5 start",
@@ -386,7 +412,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "imageSourceSha": "2eff3a273eaacd266fca9763c6f5db58cfa2eab3a100792c772b89a76d3b7f55"
+    "imageSourceSha": "2eff3a273eaacd266fca9763c6f5db58cfa2eab3a100792c772b89a76d3b7f55",
+    "dateModified": "2026-12-28T12:00:00-08:00"
   },
   {
     "slug": "anneli-maley-lauren-jackson-double-double-record",
@@ -907,15 +934,15 @@
   {
     "slug": "sarah-strong-39-points-uconn-record",
     "url": "/news/sarah-strong-39-points-uconn-record/",
-    "title": "Sarah Strong scores career-high 39 as UConn beats Iowa: where it ranks in UConn history",
-    "description": "Sarah Strong scored 39 in No. 2 UConn's 91-79 win over No. 10 Iowa. Counting a 40 the school list leaves off, the 39s tie for sixth.",
+    "title": "Sarah Strong scores 41 at Villanova to tie Maya Moore for second in UConn history",
+    "description": "Sarah Strong scored 41 points on 18-of-23 shooting as No. 11 UConn beat Villanova 99-79. The 41 ties Maya Moore for second in UConn women's history.",
     "category": "news",
     "date": "2026-11-09",
     "image": "/images/articles/sarah-strong-39-points-uconn-record/hero-1200.webp",
-    "imageAlt": "Bar chart of nine UConn women's single-game totals of 39 or more points. Sarah Strong's 39 against Iowa on Nov. 8, 2026 is the orange bar. Nykesha Sales' 46 is the longest bar.",
-    "imageCredit": "Chart: Full Court Buckets. UConn women's games of 39 or more points, through Nov. 8, 2026. Free to use and republish (CC0).",
+    "imageAlt": "Sarah Strong, in a navy UConn No. 21 jersey, looks up with both arms raised during a game on Feb. 16, 2025",
+    "imageCredit": "Sarah Strong in a UConn No. 21 jersey, Feb. 16, 2025. Photo: Katie Dugan, CC BY 2.0, via Wikimedia Commons",
     "teams": [],
-    "imageFocal": "center",
+    "imageFocal": "center 20%",
     "imageSource": "/images/articles/sarah-strong-39-points-uconn-record/photo.webp",
     "imageHero": "/images/articles/sarah-strong-39-points-uconn-record/hero-1200.webp",
     "imageHeroWidth": 1200,
@@ -925,7 +952,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "imageSourceSha": "741399225f0910941f57b6ddfe1eda7a8afb89f26a0cf167c819798512c502c6"
+    "imageSourceSha": "6a10a9d460e195db8cf55d6b9a88a9395511eb95809b414b136b4bc0debe9a56",
+    "dateModified": "2026-12-25T12:00:00-08:00"
   },
   {
     "slug": "kelsey-mitchell-2027-free-agency-cap",
