@@ -1,6 +1,15 @@
 {
+  "isobel-borlase": {
+    "kind": "streak",
+    "length": 8,
+    "text": "Bendigo won an eighth straight, 74-66 at Tasmania on Dec. 27. Borlase had 15 points, 7 rebounds and 6 assists."
+  },
   "anneli-maley": {
     "kind": "injury",
-    "text": "AAP reported illness on Dec. 17, then COVID on Dec. 20. She did not play either game."
+    "text": "The WNBL injury list updated Dec. 21 lists Maley out, illness, return TBC. Perth did not play from Dec. 21 to Dec. 27."
+  },
+  "alex-wilson": {
+    "kind": "injury",
+    "text": "The WNBL injury list updated Dec. 21 lists Ally Wilson out with a groin injury, expected return Round 13. Sydney did not play in this window."
   }
 }

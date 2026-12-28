@@ -11,7 +11,7 @@ import csv
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -253,6 +253,13 @@ def fetch_bundle(root: Path) -> dict:
         raise RuntimeError('No completed WNBL regular-season games on the feed.')
     played.sort(key=lambda item: item['start'])
     latest = max(item['round'] for item in played)
+    last_game = played[-1]['start'].date()
+    window_start = last_game - timedelta(days=6)
+    round_matches = [match for match in matches if str(match.get('round') or '') == str(latest)]
+    round_complete = bool(round_matches) and all(
+        match.get('match_status') == 'complete' and match.get('home_score') not in (None, '')
+        for match in round_matches
+    )
     names = data.index_names(root)
     published = set(data.published_slugs(root))
     totals: dict[str, dict] = {}
@@ -297,7 +304,11 @@ def fetch_bundle(root: Path) -> dict:
             bucket['fg3a'] += int(row.get('three_points_attempted') or 0)
             bucket['ftm'] += int(row.get('free_throws_made') or 0)
             bucket['fta'] += int(row.get('free_throws_attempted') or 0)
-            if match['round'] != latest:
+            in_week = match['start'].date() >= window_start
+            if round_complete:
+                if match['round'] != latest:
+                    continue
+            elif not in_week:
                 continue
             her_home = team == match['home']
             her_score = int(match['home_score'] if her_home else match['away_score'])
@@ -330,13 +341,16 @@ def fetch_bundle(root: Path) -> dict:
         print('Prospects with no box-score minutes: ' + ', '.join(quiet))
     players = [_finish(root, totals[slug]) for slug in data.FIFTEEN]
     prospects = [_finish(root, totals[slug]) for slug in PROSPECTS if slug in totals]
-    later = [item for item in upcoming if item['round'] > latest]
-    next_round = min((item['round'] for item in later), default=None)
-    next_start = min((item['start'].date() for item in later if item['round'] == next_round), default=None)
+    upcoming.sort(key=lambda item: item['start'])
+    next_game = upcoming[0] if upcoming else None
+    next_round = next_game['round'] if next_game else None
+    next_start = next_game['start'].date() if next_game else None
     return {
         'round': latest,
+        'round_complete': round_complete,
+        'window_start': window_start,
         'games': len(played),
-        'last_game': played[-1]['start'].date(),
+        'last_game': last_game,
         'next_round': next_round,
         'next_start': next_start,
         'players': players,
@@ -441,7 +455,7 @@ def _sort_key(player: dict):
     return (-(player['ppg'] or 0), -(player['pts40'] or 0), player['name'])
 
 
-def _cards(players: list[dict], prospects: list[dict], beats: dict) -> str:
+def _cards(players: list[dict], prospects: list[dict], beats: dict, round_complete: bool = True) -> str:
     ranked = sorted(players, key=_sort_key)
     by_round = sorted(players, key=lambda player: (-(player['round_games'][0]['pts'] if player['round_games'] else -1), player['name']))
     lead = by_round[0]
@@ -485,16 +499,17 @@ def _cards(players: list[dict], prospects: list[dict], beats: dict) -> str:
     if prospect_pool:
         prospect = max(prospect_pool, key=lambda player: (player['round_games'][0]['pts'] if player['round_games'] else -1, player['ppg'] or 0))
         prospect_games = prospect['round_games']
+        span = 'this week' if not round_complete else 'this round'
         if len(prospect_games) >= 2:
             cards.append((
-                prospect['name'], f"{prospect['team']}, this round",
+                prospect['name'], f"{prospect['team']}, {span}",
                 [(str(prospect_games[0]['pts']), 'High'), (str(prospect_games[1]['pts']), 'Other'), (str(prospect['g']), 'G')],
-                f"Not one of the 15. {prospect_games[0]['pts']} and {prospect_games[1]['pts']} this round.",
+                f"Not one of the 15. {prospect_games[0]['pts']} and {prospect_games[1]['pts']} {span}.",
                 '',
             ))
         elif prospect_games:
             cards.append((
-                prospect['name'], f"{prospect['team']}, this round",
+                prospect['name'], f"{prospect['team']}, {span}",
                 [(str(prospect_games[0]['pts']), 'PTS'), (str(prospect['g']), 'G'), (prospect['tag'], 'Tag')],
                 f"Not one of the 15. {prospect['pts']} points in {prospect['g']} games.",
                 '',
@@ -507,8 +522,8 @@ def _cards(players: list[dict], prospects: list[dict], beats: dict) -> str:
     return '\n'.join(lines)
 
 
-def _table(players: list[dict], rnd: int) -> str:
-    header = f'| Player | WNBL team | 2026 WNBA team | G | MPG | PPG | Tag | Round {rnd} game |'
+def _table(players: list[dict], rnd: int, game_column: str | None = None) -> str:
+    header = f'| Player | WNBL team | 2026 WNBA team | G | MPG | PPG | Tag | {game_column or f"Round {rnd} game"} |'
     align = '| --- | --- | --- | ---: | ---: | ---: | --- | --- |'
     rows = [header, align]
     for player in sorted(players, key=_sort_key):
@@ -528,8 +543,8 @@ def _table(players: list[dict], rnd: int) -> str:
     return '\n'.join(rows)
 
 
-def _compare(players: list[dict], beats: dict) -> str:
-    header = '| Player | WNBL per 40 | WNBA per 40 | Role | This round |'
+def _compare(players: list[dict], beats: dict, round_complete: bool = True) -> str:
+    header = '| Player | WNBL per 40 | WNBA per 40 | Role | This round |' if round_complete else '| Player | WNBL per 40 | WNBA per 40 | Role | This week |'
     align = '| --- | --- | --- | --- | --- |'
     rows = [header, align]
     for player in sorted(players, key=_sort_key):
@@ -652,9 +667,13 @@ def _lead(players: list[dict], beats: dict, heroes: dict) -> str:
     return text
 
 
-def _description(rnd: int) -> str:
+def _description(state: dict) -> str:
+    if state.get('round_complete', True):
+        through = f"Round {state['round']}"
+    else:
+        through = pretty_day(state['last_game'])
     text = (
-        f"Season lines through Round {rnd} for all 15 WNBA players in the WNBL: "
+        f"Season lines through {through} for all 15 WNBA players in the WNBL: "
         f"team, roster tag, minutes, points and each player's latest game."
     )
     if not 130 <= len(text) <= 160:
@@ -662,21 +681,49 @@ def _description(rnd: int) -> str:
     return text
 
 
+def _csv_name(state: dict) -> str:
+    if state.get('round_complete', True):
+        return f"wnba-players-in-wnbl-through-round-{state['round']}.csv"
+    return f"wnba-players-in-wnbl-through-{state['last_game'].isoformat()}.csv"
+
+
+def _coverage_phrase(state: dict) -> str:
+    if state.get('round_complete', True):
+        return f"Round {state['round']}"
+    return pretty_day(state['last_game'])
+
+
+def _game_column(state: dict) -> str:
+    if state.get('round_complete', True):
+        return f"Round {state['round']} game"
+    start = state.get('window_start') or state['last_game']
+    return f"{pretty_day(start)} to {pretty_day(state['last_game'])} game"
+
+
 def _methods(state: dict, csv_name: str) -> str:
     nxt = ''
     if state.get('next_round') and state.get('next_start'):
-        nxt = f" Round {state['next_round']} starts {pretty_date(state['next_start'])}."
+        if state.get('round_complete', True):
+            nxt = f" Round {state['next_round']} starts {pretty_date(state['next_start'])}."
+        else:
+            nxt = f" Round {state['round']} continues {pretty_date(state['next_start'])}."
+    column = 'round' if state.get('round_complete', True) else 'week'
+    download_label = (
+        f"WNBA players and prospects through Round {state['round']} (CSV)"
+        if state.get('round_complete', True)
+        else f"WNBA players and prospects through {pretty_day(state['last_game'])} (CSV)"
+    )
     return f"""## Where these numbers came from
 
 Every WNBL line on this page is the official game centre box score, the whole-game row, for the {state['games']} regular-season games through {pretty_date(state['last_game'])}. The league's public match feed is the same one wnbl.com.au uses. One preseason game is on the feed and is not in these totals. No later game had a final score when this page was built.{nxt}
 
-Averages are totals divided by games, rounded half up to one decimal. Points per 40, and field-goal attempts per 40, are the counting total divided by minutes, times 40. True shooting is points divided by two times (field-goal attempts plus 0.44 times free-throw attempts). Each Round column is that player's highest-scoring game in the round. If she played twice, the other game is in the [download](/news/{SLUG}/data/{csv_name}). The feed lists Maddy Westbeld as Madeline Westbeld.
+Averages are totals divided by games, rounded half up to one decimal. Points per 40, and field-goal attempts per 40, are the counting total divided by minutes, times 40. True shooting is points divided by two times (field-goal attempts plus 0.44 times free-throw attempts). Each {column} column is that player's highest-scoring game in that span. If she played twice, the other game is in the [download](/news/{SLUG}/data/{csv_name}). The feed lists Maddy Westbeld as Madeline Westbeld.
 
 Tag is her 2026 WNBA role, from the counting totals on her player page on this site. Rotation means at least 20 games and 15.0 minutes a game. Roster bubble means she played that season and missed one of those bars. Draft stash means no 2026 regular-season games, so those prospects stay out of the 15. Teonni Key is 84 points in 39 games, 2.2 a game. Those figures are not from a box-score vendor.
 
-A beat line is included only when a primary report is saved for that player. Anneli Maley missed Dec. 17 and Dec. 20: [AAP](https://aapnews.aap.com.au/news/shiels-triple-double-lifts-flyers-to-major-wnbl-upset) reported illness on Dec. 17, and the [AAP report on wnbl.com.au](https://www.wnbl.com.au/news/nicholsons-clutch-bucket-seals-sydney-thriller) said she missed Dec. 20 with COVID. Anneli Maley's 17 straight double-doubles are the official box scores, written up in [her record story](/news/anneli-maley-lauren-jackson-double-double-record/). Everyone else is not reported. Madison Ryan, Maddison Rocci, Miela Sowah and Alex Wilson did not play in Round 10. The reason is not reported, so this page does not invent one.
+A beat line is included only when a primary report is saved for that player. The WNBL injury list updated Dec. 21 still lists Anneli Maley out, illness, return TBC, and Ally Wilson out with a groin injury, expected return Round 13. Perth and Sydney did not play from Dec. 21 to Dec. 27. Anneli Maley's 17 straight double-doubles are the official box scores, written up in [her record story](/news/anneli-maley-lauren-jackson-double-double-record/). Everyone else is not reported.
 
-Free to use and republish (CC0). Download (CC0): [WNBA players and prospects through Round {state['round']} (CSV)](/news/{SLUG}/data/{csv_name}). Corrections: ryan@fullcourtbuckets.com.
+Free to use and republish (CC0). Download (CC0): [{download_label}](/news/{SLUG}/data/{csv_name}). Corrections: ryan@fullcourtbuckets.com.
 
 More on these players: [Kate Martin](/news/kate-martin-wnbl-bendigo-stats/), [Gianna Kneepkens](/news/gianna-kneepkens-tasmania-jewels-wnbl-stats/), [Madina Okot and Isobel Borlase](/news/madina-okot-isobel-borlase-wnbl-stats/), [Miela Sowah](/news/miela-sowah-townsville-fire-wnbl-stats/), [Han Xu](/news/han-xu-geelong-venom-wnbl-stats/), [Anneli Maley](/news/anneli-maley-lauren-jackson-double-double-record/), [Georgia Amoore](/news/georgia-amoore-opals-point-guard-wnbl-stats/), and [Jaz Shelley and the Brondello names](/news/sandy-brondello-wnbl-wnba-prospects/).
 """
@@ -699,7 +746,7 @@ def render(state: dict, root: Path = ROOT) -> str:
     published = date_match.group(1) if date_match else '2026-12-10T00:30:00-08:00'
     rnd = state['round']
     update_line = state['update_line']
-    csv_name = f'wnba-players-in-wnbl-through-round-{rnd}.csv'
+    csv_name = _csv_name(state)
     teams = '\n'.join(f'  - {team}' for team in TEAMS)
     body = f"""---
 title: "WNBA players in the WNBL, 2026-27"
@@ -707,7 +754,7 @@ slug: {SLUG}
 date: {published}
 updated: {state['updated_stamp']}
 category: news
-description: "{_description(rnd)}"
+description: "{_description(state)}"
 update_line: "{update_line}"
 stats_hash: "{state['stats_hash']}"
 tags:
@@ -732,13 +779,13 @@ mobile_sort: true
 
 ## The 15 from the 2026 WNBA
 
-All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through Round {rnd}. Sorted by points per game. A tie goes to points per 40. Tag is her 2026 WNBA role. The last column is her highest-scoring Round {rnd} game.
+All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through {_coverage_phrase(state)}. Sorted by points per game. A tie goes to points per 40. Tag is her 2026 WNBA role. The last column is her highest-scoring game in that span.
 
 {{#wnba-roundup}}
 
-{_table(state['players'], rnd)}
+{_table(state['players'], rnd, _game_column(state))}
 
-{_cards(state['players'], state['prospects'], beats)}
+{_cards(state['players'], state['prospects'], beats, state.get('round_complete', True))}
 
 The same 15 are on the [WNBL hub](/wnbl/). This page is the one that moves each week.
 
@@ -748,7 +795,7 @@ Points per 40 and true shooting, WNBL season against the 2026 WNBA regular seaso
 
 {{#wnba-compare}}
 
-{_compare(state['players'], beats)}
+{_compare(state['players'], beats, state.get('round_complete', True))}
 
 X is field-goal attempts per 40 minutes. Y is true shooting. The menu dims the other teams.
 
@@ -819,6 +866,11 @@ def _csv_rows(state: dict) -> list[dict]:
 
 
 def _dictionary(state: dict, csv_name: str) -> str:
+    span = (
+        f"Round {state['round']}"
+        if state.get('round_complete', True)
+        else f"{pretty_day(state.get('window_start') or state['last_game'])} to {pretty_day(state['last_game'])}"
+    )
     return f"""WNBA players and notable draft prospects in the 2026-27 WNBL
 {state['update_line']}
 Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
@@ -834,14 +886,13 @@ Sources
 Columns
 - wnba_2026_team: 2026 WNBA team abbreviations. A split season lists both.
 - tag: Rotation, Roster bubble, or Draft stash. Rotation is at least 20 games and 15.0 minutes a game in the 2026 WNBA regular season. Roster bubble is a 2026 player who missed one bar. Draft stash is no 2026 regular-season games.
-- latest_*: her highest-point game in Round {state['round']}. latest_note is the other game when she played twice, or a not-reported note when she did not play.
+- latest_*: her highest-point game in {span}. latest_note is the other game when she played twice, or a not-reported note when she did not play.
 - pts_per_40 and fga_per_40: counting total divided by minutes, times 40, rounded half up to one decimal.
 - ts_pct: true shooting percent, points / (2 * (FGA + 0.44 * FTA)), rounded half up to one decimal.
 
 Notes
 - {state['games']} regular-season games through {pretty_date(state['last_game'])}. Preseason is excluded.
-- Madison Ryan, Maddison Rocci, Miela Sowah and Alex Wilson absences in this round are not reported.
-- Anneli Maley missed Dec. 17 and Dec. 20. AAP reported illness, then COVID.
+- Perth and Sydney did not play from Dec. 21 to Dec. 27. The WNBL injury list updated Dec. 21 lists Anneli Maley out, illness, return TBC, and Ally Wilson out, groin, expected return Round 13.
 """
 
 
@@ -875,7 +926,7 @@ def _hash(state: dict) -> str:
 
 
 def write_outputs(state: dict, root: Path = ROOT) -> None:
-    csv_name = f"wnba-players-in-wnbl-through-round-{state['round']}.csv"
+    csv_name = _csv_name(state)
     rows = _csv_rows(state)
     chart = _chart(state['players'])
     dictionary = _dictionary(state, csv_name)
@@ -929,7 +980,10 @@ def refresh(root: Path = ROOT) -> dict:
         existing = article_path.read_text(encoding='utf-8')
     old_hash = (re.search(r'^stats_hash:\s*"?([0-9a-f]+)"?\s*$', existing, re.M) or type('M', (), {'group': lambda self, n: ''})()).group(1)
     old_stamp = (re.search(r'^updated:\s*(\S+)\s*$', existing, re.M) or type('M', (), {'group': lambda self, n: ''})()).group(1)
-    bundle['update_line'] = f"Through Round {bundle['round']}."
+    if bundle.get('round_complete', True):
+        bundle['update_line'] = f"Through Round {bundle['round']}."
+    else:
+        bundle['update_line'] = f"Through {pretty_date(bundle['last_game'])}."
     if old_hash == digest and old_stamp:
         bundle['updated_stamp'] = old_stamp
     else:

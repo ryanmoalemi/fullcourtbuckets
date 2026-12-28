@@ -72,9 +72,25 @@ class UnrivaledDataTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             up.watch_line({'tv': 'TNT', 'tv_source': None, 'stream': 'HBO Max'})
 
-    def test_only_the_three_announced_stops_have_a_channel(self):
-        with_tv = {(g['date'], g['city_label']) for g in self.schedule['games'] if g.get('tv')}
-        self.assertEqual(with_tv, {('2027-01-08', 'Boston'), ('2027-01-08', 'Los Angeles'), ('2027-01-11', 'Detroit')})
+    def test_official_night_channels_cover_52_games(self):
+        games = self.schedule['games']
+        tnt = [g for g in games if g.get('tv') == 'TNT and truTV']
+        tru = [g for g in games if g.get('tv') == 'truTV']
+        flex = [g for g in games if not g.get('tv')]
+        self.assertEqual(len(tnt), 30)
+        self.assertEqual(len(tru), 22)
+        self.assertEqual(len(flex), 4)
+        self.assertTrue(all(g['date'] == '2027-03-05' and g.get('flex') for g in flex))
+        for g in tnt:
+            self.assertEqual(up.watch_line(g), 'TV: TNT and truTV. Streaming: HBO Max.')
+        for g in tru:
+            self.assertEqual(up.watch_line(g), 'TV: truTV. Streaming: HBO Max.')
+        for g in flex:
+            self.assertEqual(up.watch_line(g), 'TV: not yet announced. Streaming: HBO Max.')
+        nights = {n['date']: up.one_on_one_watch(n) for n in self.schedule['one_on_one']}
+        self.assertEqual(nights['2027-02-18'], 'TV: TNT. Streaming: HBO Max.')
+        self.assertEqual(nights['2027-02-19'], 'TV: TNT and truTV. Streaming: HBO Max.')
+        self.assertEqual(nights['2027-02-20'], 'TV: TNT and truTV. Streaming: HBO Max.')
 
     def test_clark_first_and_every_absence_sourced(self):
         rows = self.absences['rows']
@@ -236,7 +252,7 @@ class UnrivaledHeroTests(unittest.TestCase):
     def test_schedule_hero_alt_matches_the_tv_count(self):
         games = up.load_schedule()['games']
         n = sum(1 for g in games if g.get('tv'))
-        word = up.NUMBER_WORDS[n].lower()
+        word = up.count_word(n).lower()
         self.assertIn(f'the {word} games that have a confirmed TV channel', up.HEROES[up.SCHEDULE][1])
         self.assertEqual(len(games), 56)
         self.assertIn('56 squares', up.HEROES[up.SCHEDULE][1])

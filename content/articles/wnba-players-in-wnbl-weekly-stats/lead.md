@@ -1,1 +1,1 @@
-[Isobel Borlase](/wnba/isobel-borlase/) scored 20 as Bendigo won a sixth straight, 75-70 over Sydney, and she is tied for the WNBL scoring lead at 23.0 points a game. Round 10 also brought two triple-doubles.
+[Isobel Borlase](/wnba/isobel-borlase/) had 15 points, 7 rebounds and 6 assists as Bendigo won an eighth straight, 74-66 at Tasmania on Dec. 27, and [Han Xu](/wnba/han-xu/) is now alone at the top of the scoring list at 23.3.
