@@ -499,17 +499,15 @@
   {
     "slug": "han-xu-geelong-venom-wnbl-stats",
     "url": "/news/han-xu-geelong-venom-wnbl-stats/",
-    "title": "Han Xu scores 24 with 14 rebounds as Geelong beats Tasmania, and she has 30% of the Venom's points",
-    "description": "Han Xu had 24 and 14 as Geelong beat Tasmania 89-81. She leads the WNBL at 22.5 a game and scored 29.9% of the Venom's points, the highest share in the league.",
+    "title": "Han Xu scores 27 with 10 rebounds as Geelong wins the first open-air game, and she leads the WNBL",
+    "description": "Han Xu had 27, 10 and 5 as Geelong beat Southside 92-70. She leads the WNBL at 23.3 a game and is the first player this season to 300 points.",
     "category": "news",
     "date": "2026-12-06T09:00:00-08:00",
     "image": "/images/articles/han-xu-geelong-venom-wnbl-stats/hero-1200.webp",
-    "imageAlt": "Han Xu, wearing China's white No. 15 jersey, stands on the court at the 2026 FIBA Women's Basketball World Cup in Berlin on Sept. 6, 2026",
-    "imageCredit": "Han Xu in China's No. 15 at the 2026 FIBA Women's Basketball World Cup in Berlin, Sept. 6, 2026. Photo: Zafer, CC BY-SA 4.0, via Wikimedia Commons",
+    "imageAlt": "Han Xu, in a black New York Liberty shirt, holds a basketball during warmups before a playoff game against the Minnesota Lynx on Sept. 27, 2026. The story is her 27-point game as Geelong beat Southside Melbourne Flyers.",
+    "imageCredit": "Han Xu with the New York Liberty before a playoff game against the Minnesota Lynx at Target Center, Sept. 27, 2026. Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons",
     "teams": [
-      "new-york-liberty",
-      "atlanta-dream",
-      "connecticut-sun"
+      "new-york-liberty"
     ],
     "imageFocal": "center 32%",
     "imageSource": "/images/articles/han-xu-geelong-venom-wnbl-stats/photo.jpg",
@@ -524,7 +522,9 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "imageSourceSha": "85f24cc5a086448060d0842bf484338079533769b44fe364f9ac415ffe38bc8f"
+    "imageSourceSha": "548df31c8b04af10f7e03c68dc0a0c71a893561be94d559ac4efbd50918a636d",
+    "dateModified": "2026-12-28T09:00:00-08:00",
+    "statSource": "wnbl"
   },
   {
     "slug": "miela-sowah-townsville-fire-wnbl-stats",
@@ -936,15 +936,15 @@
   {
     "slug": "sarah-strong-39-points-uconn-record",
     "url": "/news/sarah-strong-39-points-uconn-record/",
-    "title": "Sarah Strong scores career-high 39 as UConn beats Iowa: where it ranks in UConn history",
-    "description": "Sarah Strong scored 39 in No. 2 UConn's 91-79 win over No. 10 Iowa. Counting a 40 the school list leaves off, the 39s tie for sixth.",
+    "title": "Sarah Strong scores 41 at Villanova to tie Maya Moore for second in UConn history",
+    "description": "Sarah Strong scored 41 points on 18-of-23 shooting as No. 11 UConn beat Villanova 99-79. The 41 ties Maya Moore for second in UConn women's history.",
     "category": "news",
     "date": "2026-11-09",
     "image": "/images/articles/sarah-strong-39-points-uconn-record/hero-1200.webp",
-    "imageAlt": "Bar chart of nine UConn women's single-game totals of 39 or more points. Sarah Strong's 39 against Iowa on Nov. 8, 2026 is the orange bar. Nykesha Sales' 46 is the longest bar.",
-    "imageCredit": "Chart: Full Court Buckets. UConn women's games of 39 or more points, through Nov. 8, 2026. Free to use and republish (CC0).",
+    "imageAlt": "Sarah Strong, in a navy UConn No. 21 jersey, looks up with both arms raised during a game on Feb. 16, 2025",
+    "imageCredit": "Sarah Strong in a UConn No. 21 jersey, Feb. 16, 2025. Photo: Katie Dugan, CC BY 2.0, via Wikimedia Commons",
     "teams": [],
-    "imageFocal": "center",
+    "imageFocal": "center 20%",
     "imageSource": "/images/articles/sarah-strong-39-points-uconn-record/photo.webp",
     "imageHero": "/images/articles/sarah-strong-39-points-uconn-record/hero-1200.webp",
     "imageHeroWidth": 1200,
@@ -954,7 +954,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "imageSourceSha": "741399225f0910941f57b6ddfe1eda7a8afb89f26a0cf167c819798512c502c6"
+    "imageSourceSha": "6a10a9d460e195db8cf55d6b9a88a9395511eb95809b414b136b4bc0debe9a56",
+    "dateModified": "2026-12-25T12:00:00-08:00"
   },
   {
     "slug": "kelsey-mitchell-2027-free-agency-cap",
