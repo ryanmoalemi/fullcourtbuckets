@@ -1,5 +1,31 @@
 [
   {
+    "slug": "galatasaray-beats-fenerbahce-turkish-cup-howard-21",
+    "url": "/news/galatasaray-beats-fenerbahce-turkish-cup-howard-21/",
+    "title": "Galatasaray beats Fenerbahçe 55-51 to win the Turkish Cup, and Natasha Howard scores 21",
+    "description": "Natasha Howard scored 21 as Galatasaray beat Fenerbahçe 55-51 for the Turkish Cup. The final stopped at 42-35 and finished a day later behind closed doors.",
+    "category": "news",
+    "date": "2026-12-28T12:00:00-08:00",
+    "imageAlt": "Natasha Howard in an orange ÇBK Mersin jersey, looking to her left during a Turkish league game on Jan. 4, 2025.",
+    "imageCredit": "Howard with ÇBK Mersin, Jan. 4, 2025. She scored 21 for Galatasaray in Monday's Turkish Cup final. Photo: Zafer, CC BY 4.0, via Wikimedia Commons",
+    "teams": [],
+    "imageFocal": "center 28%",
+    "imageSourceSha": "272b57579d9d45a3b73cf58d217b0da6d69df2cd81b832bb8ef0daa0064ec98d",
+    "image": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/hero-1200.webp",
+    "imageSource": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/photo.jpg",
+    "imageHero": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageHero2x": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/hero-2x.webp",
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
+    "imageOg": "/images/articles/galatasaray-beats-fenerbahce-turkish-cup-howard-21/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageWidth": 1200,
+    "imageHeight": 675
+  },
+  {
     "slug": "bendigo-eight-straight-after-0-5-start",
     "url": "/news/bendigo-eight-straight-after-0-5-start/",
     "title": "Bendigo beats Tasmania 74-66 for an eighth straight win after an 0-5 start",
@@ -386,7 +412,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "imageSourceSha": "2eff3a273eaacd266fca9763c6f5db58cfa2eab3a100792c772b89a76d3b7f55"
+    "imageSourceSha": "2eff3a273eaacd266fca9763c6f5db58cfa2eab3a100792c772b89a76d3b7f55",
+    "dateModified": "2026-12-28T12:00:00-08:00"
   },
   {
     "slug": "anneli-maley-lauren-jackson-double-double-record",

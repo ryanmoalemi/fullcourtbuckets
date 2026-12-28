@@ -1048,4 +1048,10 @@
     <loc>https://fullcourtbuckets.com/wnbl/players/zoey-miller/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
+  <url>
+    <loc>https://fullcourtbuckets.com/news/galatasaray-beats-fenerbahce-turkish-cup-howard-21/</loc>
+    <lastmod>2026-12-28T12:00:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
