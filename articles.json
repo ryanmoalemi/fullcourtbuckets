@@ -497,17 +497,15 @@
   {
     "slug": "han-xu-geelong-venom-wnbl-stats",
     "url": "/news/han-xu-geelong-venom-wnbl-stats/",
-    "title": "Han Xu scores 24 with 14 rebounds as Geelong beats Tasmania, and she has 30% of the Venom's points",
-    "description": "Han Xu had 24 and 14 as Geelong beat Tasmania 89-81. She leads the WNBL at 22.5 a game and scored 29.9% of the Venom's points, the highest share in the league.",
+    "title": "Han Xu scores 27 with 10 rebounds as Geelong wins the first open-air game, and she leads the WNBL",
+    "description": "Han Xu had 27, 10 and 5 as Geelong beat Southside 92-70. She leads the WNBL at 23.3 a game and is the first player this season to 300 points.",
     "category": "news",
     "date": "2026-12-06T09:00:00-08:00",
     "image": "/images/articles/han-xu-geelong-venom-wnbl-stats/hero-1200.webp",
-    "imageAlt": "Han Xu, wearing China's white No. 15 jersey, stands on the court at the 2026 FIBA Women's Basketball World Cup in Berlin on Sept. 6, 2026",
-    "imageCredit": "Han Xu in China's No. 15 at the 2026 FIBA Women's Basketball World Cup in Berlin, Sept. 6, 2026. Photo: Zafer, CC BY-SA 4.0, via Wikimedia Commons",
+    "imageAlt": "Han Xu, in a black New York Liberty shirt, holds a basketball during warmups before a playoff game against the Minnesota Lynx on Sept. 27, 2026. The story is her 27-point game as Geelong beat Southside Melbourne Flyers.",
+    "imageCredit": "Han Xu with the New York Liberty before a playoff game against the Minnesota Lynx at Target Center, Sept. 27, 2026. Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons",
     "teams": [
-      "new-york-liberty",
-      "atlanta-dream",
-      "connecticut-sun"
+      "new-york-liberty"
     ],
     "imageFocal": "center 32%",
     "imageSource": "/images/articles/han-xu-geelong-venom-wnbl-stats/photo.jpg",
@@ -522,7 +520,9 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "imageSourceSha": "85f24cc5a086448060d0842bf484338079533769b44fe364f9ac415ffe38bc8f"
+    "imageSourceSha": "548df31c8b04af10f7e03c68dc0a0c71a893561be94d559ac4efbd50918a636d",
+    "dateModified": "2026-12-28T09:00:00-08:00",
+    "statSource": "wnbl"
   },
   {
     "slug": "miela-sowah-townsville-fire-wnbl-stats",

@@ -1,10 +1,31 @@
 {
   "site": "fullcourtbuckets.com",
-  "title": "Han Xu scores 24 with 14 rebounds as Geelong beats Tasmania, and she has 30% of the Venom's points",
+  "title": "Han Xu scores 27 with 10 rebounds as Geelong wins the first open-air game, and she leads the WNBL",
   "url_path": "/news/han-xu-geelong-venom-wnbl-stats/",
   "files": [
-    "news/han-xu-geelong-venom-wnbl-stats/index.html"
+    "news/han-xu-geelong-venom-wnbl-stats/index.html",
+    "news/han-xu-geelong-venom-wnbl-stats/data/han-xu-wnbl27-games.csv",
+    "news/han-xu-geelong-venom-wnbl-stats/data/han-xu-wnbl27-season-totals.csv",
+    "news/han-xu-geelong-venom-wnbl-stats/data/geelong-venom-wnbl27-games.csv",
+    "news/han-xu-geelong-venom-wnbl-stats/data/wnbl27-scoring-race-top8.csv",
+    "news/han-xu-geelong-venom-wnbl-stats/data/wnbl27-scoring-leaders-share.csv",
+    "news/han-xu-geelong-venom-wnbl-stats/data/southside-geelong-2026-12-21-box.csv",
+    "news/han-xu-geelong-venom-wnbl-stats/data/data-dictionary.txt",
+    "images/articles/han-xu-geelong-venom-wnbl-stats/han-xu-points-by-game.png",
+    "images/articles/han-xu-geelong-venom-wnbl-stats/han-xu-points-by-game.webp"
   ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Han Xu scored 27, 10 and 5 as Geelong won the first open-air game, and she is the first player to 300 points and the WNBL scoring leader at 23.3",
+      "Han Xu leads the WNBL at 23.3 points a game, with 29.8% of Geelong's points",
+      "Han Xu has scored 20 or more in seven straight games"
+    ],
+    "chosen": "Han Xu scored 27 points, 10 rebounds and 5 assists as Geelong beat Southside 92-70 in the first open-air game. She is the first player to 300 points this season and leads the league at 23.3 a game. The hero is Han Xu in a Liberty shirt, John Mac, CC BY-SA 4.0."
+  },
   "scorecard": {
     "overall": 8,
     "max": 10,
@@ -15,89 +36,94 @@
         "name": "Accuracy",
         "score": 9,
         "max": 10,
-        "reason": "Every WNBL figure was re-pulled Dec. 6, 2026 from the official match feed (46 completed games, last Geelong 89-81 Tasmania and Southside 99-78 UC Capitals). Han's 10-game line, the box, the quarters, the 54-64 lead at 3:55 of the third, the 79-77 and 82-77 makes, the ladder, and the share, points-per-game, and points-per-40 tables match that feed. The 2026 WNBA rows are the rates on the Full Court Buckets player files. Okot's file stores 5.38 points a game, which her page rounds to 5.4, so her per-40 rate is 23.6 rather than 23.7."
+        "reason": "Every WNBL figure was rebuilt from the official match feed: 63 completed regular-season games through Dec. 27, 2026. Han's 13-game line is 303 points, 23.3 a game, 8.6 rebounds, 1.8 assists, 51.1/39.7/91.2 shooting and a 29.8% share of Geelong's 1,016 points. The Dec. 21 box is 27 points, 10 rebounds, 5 assists, 7-of-18, 3-of-4 from three and 10-of-12 at the line. Geelong is 6-8. The scoring race, first-to-300 check, seven-game 20-point streak and 25-point split match those boxes. WNBA status is the Liberty roster and the WNBA player profile. Not 10 because The Loop comments were left unquoted without an official transcript."
       },
       {
         "name": "Information gain",
         "score": 8,
         "max": 10,
-        "reason": "Han has scored 29.9% of Geelong's points in her 10 games, the highest share among 88 players with 5 or more games. The Venom are 5-5 with her and 0-1 without. The page also puts her WNBA per-40 rate next to Okot and Kneepkens, and ranks points per 40 for 80 players. Google's results for her name do not do that."
+        "reason": "League copy has the 23.3 lead, the seven-game streak and the 27-10-5 line. It does not have the full game log with share of Geelong's points, the 29.8% share against the other scoring leaders, the true-shooting and eFG rates, the first-to-300 check, or the finding that Geelong is 3-4 when she scores 25 or more."
       },
       {
-        "name": "Effort",
+        "name": "Effort and replication cost",
         "score": 8,
         "max": 10,
-        "reason": "Own dataset from the official per-game feed, a game-by-game margin chart, and seven downloadable CSVs. No first-hand interview and no own photos."
+        "reason": "All 63 completed regular-season box scores were read. The page has a 13-game log, a scoring-race table, a share table, a points chart, six CSVs and a data dictionary. No courtside reporting."
       },
       {
         "name": "Originality",
         "score": 8,
         "max": 10,
-        "reason": "The share-of-team-points table, the with-and-without record, and the WNBA versus WNBL per-40 comparison are built here. The game story uses the league report and the box, and says so."
+        "reason": "The share table, the game-by-game share column, the first-to-300 check and the 25-point win-loss split are built here from the official boxes. The open-air result uses the league report and the box, and says so."
       },
       {
         "name": "Experience and expertise",
         "score": 7,
         "max": 10,
-        "reason": "Real byline and author page, data methods shown. No first-hand reporting."
+        "reason": "Byline is Ryan Moalemi. The site already publishes Han Xu, the WNBL hub, the weekly tracker and the earlier Han Xu page. No reporting from Melbourne or Perth."
       },
       {
         "name": "Main content and layout",
         "score": 8,
         "max": 10,
-        "reason": "Headline, byline, 16:9 photo, then the share table and the margin chart. Fine print at the bottom. The share table sits above the game narrative so the data stays high, the same way the Amoore, Martin, and Sowah pages do."
+        "reason": "Result headline, byline, 16:9 photo of Han Xu, one-line opening, then the scoring race and the points chart. The share table, game log, open-air box, Liberty note, where to watch and methods follow."
       },
       {
         "name": "Transparency",
         "score": 9,
         "max": 10,
-        "reason": "AI note, methods, sources, photo credit and license. Data is free to use. Okot's 5.38 versus the page's rounded 5.4 is spelled out, and the dropped claims are listed."
+        "reason": "Methods, the Dec. 27 data-through date, CC0 downloads, the John Mac CC BY-SA 4.0 credit, and a left-off list for The Loop quotes, the fan post, the 45-point gap, the 163.com WNBA scoring-leader line and past scoring champions."
       },
       {
         "name": "Writing craft",
         "score": 8,
         "max": 10,
-        "reason": "Plain voice, no em dashes, real subheads. Sentence-case headline."
+        "reason": "Sentence-case result headline. No em dashes. The scoring lead is stated once, then the game log carries the lines. In-article links open in a new tab."
       },
       {
-        "name": "People-first",
+        "name": "People-first purpose",
         "score": 8,
         "max": 10,
-        "reason": "Answers what she did on Sunday, what share of Geelong's points she has scored, and how to watch the next game, with US times."
+        "reason": "A reader gets the 27-10-5 line and the 23.3 scoring lead in the first two sentences, then the race, the share and the game log. Wednesday's Perth tip, TV, streaming and the US clock are on the page."
       },
       {
         "name": "Human voice",
-        "score": 7,
+        "score": 8,
         "max": 10,
-        "reason": "Specific numbers and a clear position. No tidy summary ending."
+        "reason": "The read is specific: Geelong is 3-4 when she scores 25 or more, so the scoring lead is not the same thing as a win. The share is 29.8%, and the next player is at 24.2%."
       }
     ],
-    "info_gain": "Han has scored 29.9% of Geelong's points in her games, the highest share in the WNBL, and the Venom are 5-5 with her and 0-1 without. WNBA versus WNBL per-40 rates for Han, Okot, and Kneepkens, plus the points-per-40 ranking.",
+    "info_gain": "Han Xu has 303 points in 13 games, 23.3 a game, and 29.8% of Geelong's points, the highest share among 95 players with at least five games. She was the first player to 300. Geelong is 6-7 with her and 3-4 when she scores 25 or more. Borlase is second in scoring at 21.6 and second in share at 24.2%.",
     "ai_flags": []
   },
   "photos": [
     {
-      "file": "File:Han_Xu_(basketball)_15_China_20260906_(1).JPG",
-      "author": "User:Zafer",
+      "file": "File:260927 Lynx Liberty JohnMc03 (55554089332).jpg",
+      "author": "John Mac",
       "license": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Han_Xu_(basketball)_15_China_20260906_(1).JPG",
-      "note": "China vs Czechia, 2026 FIBA Women's Basketball World Cup, Group D, Berlin Arena, Sept. 6, 2026. Stored 7008x4672 with EXIF orientation 8. Rotated upright, then cropped (0, 780, 4672, 3408) to 16:9. Face is in frame, China's No. 15 is readable, and a second player is partly visible on the left. Focal center 32%. The other three files in that series were not used."
+      "url": "https://commons.wikimedia.org/wiki/File:260927_Lynx_Liberty_JohnMc03_(55554089332).jpg",
+      "note": "Han Xu with the New York Liberty before playoffs round 1, game 1 against the Minnesota Lynx at Target Center, Sept. 27, 2026. The Commons category lists the file under Han Xu. 16:9 crop from y=160 of the 4500x3000 original, photo.jpg 4500x2531. Focal point center 32%. This replaces the Sept. 6 World Cup photo previously used on the page."
     }
   ],
   "unique": [
-    "Han has scored 29.9% of Geelong's points in her games, the highest share of any WNBL27 player (88-player table, CSV download)",
-    "Venom 5-5 with her and 0-1 without; 20+ and 25+ game counts, from official box scores",
-    "WNBA vs WNBL per-40 rates for Han, Okot and Kneepkens, showing Okot's rate is flat and the jump is minutes",
-    "WNBL27 points per 40 (80 players) and top scorers vs team record, CSV downloads"
+    "Han Xu's 13-game WNBL27 log with minutes, points, rebounds, assists, FG/3P/FT and her share of Geelong's points each night.",
+    "Scoring race for the top eight, with PPG, games, true shooting and eFG%, plus the share of team points for those scorers. Han is first on both lists, at 23.3 and 29.8%.",
+    "She was the first player to 300 points in WNBL27, on Dec. 21. Amy Atwell is next at 277 through Dec. 27.",
+    "Geelong is 6-7 in her games and 3-4 when she scores 25 or more. The season margin is -42, of which -29 came in her games."
   ],
   "unverified": [
-    "Why Rebecca Cole has missed 7 of Geelong's 11 games. No official Geelong or WNBL note gives a reason, so the page does not",
-    "A Sina Sports line that Han scored 20 or more in 6 of 10 games. The box scores show 7, so the page uses 7",
-    "A fan-account claim of 500 career WNBL points. The official game feed used here does not carry a career total",
-    "The AAP line that Han, Heal and Cole scored 20 of Geelong's 25 fourth-quarter points. The feed has team points by quarter and not player points by quarter, so that figure is left off the page",
-    "AAP's description of Sunday as Heal's fourth game back. The box scores show three games",
-    "MVP voting mechanics. The Dec. 3 ranking is quoted. A round 8 ranking was not published on Dec. 6",
-    "Reddit discussion volume. A direct request to Reddit was blocked. The r/WNBL listing was read through a web fetch and had no Dec. 5-6 thread on this game. An r/wnba search timed out"
+    "The Loop comments from Bec Allen. The official WNBL page does not print a transcript, so no quote is used.",
+    "A fan post on X citing 23.3 points, 8.6 rebounds and 27, 10 and 5. The boxes match those figures. The post is not a source.",
+    "Basketball Australia's line that she was 45 points clear of Key and Atwell. Through Dec. 27 the gap to Atwell is 26.",
+    "A 163.com line calling her the WNBA scoring leader. The WNBL boxes show a WNBL lead. The WNBA profile lists 6.3 points a game.",
+    "Past WNBL scoring champions' PPG. No official season archive was used.",
+    "A club-history ledger for Geelong's first post-season berth. The Dec. 27 AAP report is cited for that chase."
   ],
-  "standards": "google-quality-scorecard and trusted-source-page-check skills were not in this environment. Scores use the same categories as review/miela-sowah-townsville-fire-wnbl-stats.json"
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. Scores, player lines, the 13-game log, the scoring race and the share table are the official WNBL game centre feed. Quotes are AAP reports on wnbl.com.au. WNBA status is the Liberty roster and the WNBA player profile. Where to watch is the Dec. 30 game record and the WNBL27 broadcast guide.",
+    "sounds_like_one_obsessive_human": "pass. The page keeps the 3-4 record when she scores 25 or more, the missed opener, and the difference between the scoring lead and Geelong's 6-8 record.",
+    "plain_beats_polished": "pass. Sentences stay on the box score, the share and the next game. No filler lead-in.",
+    "built_to_be_cited": "pass. Methods, data-through date, CC0 CSVs and a data dictionary sit with the tables. The data is free to use."
+  },
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items: primary quotes, named sources, original dataset, photo license, and a Ready grade with Accuracy 9, Information gain 8 and Human voice 8."
 }
