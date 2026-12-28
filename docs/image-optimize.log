@@ -1,8 +1,9 @@
-files rewritten: 1
-html files rewritten: 125
+files rewritten: 2
+html files rewritten: 823
 images missing alt: 0
 
-KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/agent/repos/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
-KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/agent/repos/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
-KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/agent/repos/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
+fallback dropped images/articles/bendigo-eight-straight-after-0-5-start/bendigo-margin-by-game.png; serving bendigo-margin-by-game.webp (35106 bytes)
+KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
+KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
+KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
 fallback dropped images/social/players/rebekkah-brunson.jpg; serving rebekkah-brunson.webp (17024 bytes)
