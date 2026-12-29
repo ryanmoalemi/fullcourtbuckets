@@ -1,0 +1,42 @@
+Cathy Engelbert's WNBA tenure ledger and WNBA salary cap ceiling, 2026 to 2032
+Data through Dec. 29, 2026.
+Compiled by Full Court Buckets.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- wnba-salary-cap-ceiling-2026-2032.csv: one row per season under the 2026 collective bargaining agreement.
+- engelbert-wnba-tenure-ledger.csv: one row per measure comparing an earlier and a later point in Cathy Engelbert's tenure as WNBA commissioner (July 2019 to Dec. 31, 2026).
+
+wnba-salary-cap-ceiling-2026-2032.csv columns
+season: WNBA season.
+teams: number of teams. 15 in 2026 and 2027; Cleveland joins in 2028, Detroit in 2029 and Philadelphia in 2030.
+salary_cap_ceiling: team salary cap in US dollars. $7,000,000 in 2026, multiplied by 1.13 in 2027 and by 1.10 each year from 2028 through 2032.
+leaguewide_cap_ceiling: salary_cap_ceiling multiplied by teams.
+standard_max: 17% of salary_cap_ceiling.
+supermax: 20% of salary_cap_ceiling.
+minimum_team_salary_at_ceiling: 85% of salary_cap_ceiling.
+lowest_possible_salary_cap: separate scenario starting at $7,000,000 in 2026, multiplied by 0.87 in 2027 and by 0.90 each later year.
+status: whether the value is set, expected by Engelbert, or a calculated maximum.
+source_url: primary source.
+
+engelbert-wnba-tenure-ledger.csv columns
+measure: the metric.
+earlier_value: earlier figure and the year it describes.
+later_value: later figure and the year it describes.
+change: Full Court Buckets calculation, or a note explaining why figures are not directly comparable.
+source_url: primary sources, separated by |.
+data_through: date of the latest information included.
+
+Notes
+- Dollar amounts are calculated from unrounded values and rounded to the nearest dollar for this file.
+- Only the 2026 salary cap is officially set. Engelbert said on Dec. 29, 2026 that she expected the 2027 cap to rise by the maximum 13%, pending the audit.
+- Leaguewide figures add up team caps. They are not league revenue or actual spending.
+- Baseline years differ by row in the tenure ledger. Figures described as Engelbert's recollection come from her Dec. 29, 2026 exit interview.
+- Total games in 2019 and 2027 are teams multiplied by games per team, divided by two.
+
+Sources
+- 2026 WNBA CBA, Article VII: https://www.wnbpa.com/_files/ugd/8121a3_675911316ca142178932adc1e56519ac.pdf
+- Engelbert exit interview, The Athletic No Offseason, Dec. 29, 2026: https://www.youtube.com/watch?v=9il-gD2_ROA
+- WNBA expansion: https://www.wnba.com/news/wnba-expansion-cleveland-detroit-philadelphia
+- Other sources are listed in each row.
