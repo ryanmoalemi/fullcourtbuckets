@@ -1,9 +1,7 @@
-files rewritten: 3
-html files rewritten: 829
+files rewritten: 1
+html files rewritten: 830
 images missing alt: 0
 
-fallback dropped images/articles/steph-talbot-triple-double-adelaide-comeback-geelong/photo.jpg; serving photo.webp (60150 bytes)
-resized images/articles/steph-talbot-triple-double-adelaide-comeback-geelong/quarter-scores.png to (1200, 675) (19103 bytes) + quarter-scores.webp
 KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
 KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
 KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
