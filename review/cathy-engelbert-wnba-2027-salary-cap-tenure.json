@@ -1,0 +1,122 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Cathy Engelbert expects 2027 WNBA salary cap to rise 13% to $7.91 million",
+  "url_path": "/news/cathy-engelbert-wnba-2027-salary-cap-tenure/",
+  "files": [
+    "news/cathy-engelbert-wnba-2027-salary-cap-tenure/index.html",
+    "news/cathy-engelbert-wnba-2027-salary-cap-tenure/data/wnba-salary-cap-ceiling-2026-2032.csv",
+    "news/cathy-engelbert-wnba-2027-salary-cap-tenure/data/engelbert-wnba-tenure-ledger.csv",
+    "news/cathy-engelbert-wnba-2027-salary-cap-tenure/data/data-dictionary.txt",
+    "images/articles/cathy-engelbert-wnba-2027-salary-cap-tenure/wnba-salary-cap-ceiling.png",
+    "images/articles/cathy-engelbert-wnba-2027-salary-cap-tenure/wnba-salary-cap-ceiling.webp"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Cathy Engelbert expects the 2027 WNBA salary cap to rise by the maximum 13%, to $7.91 million per team, adding $13.65 million across 15 teams",
+      "A $7.91 million cap would raise the supermax by $182,000, to $1,582,000, for an eligible player who stays with her team",
+      "If the cap hit its yearly limit every year, combined team caps would rise from $105 million in 2026 to about $229.3 million in 2032"
+    ],
+    "chosen": "Cathy Engelbert expects the 2027 WNBA salary cap to rise by the maximum 13%, to $7.91 million per team. That would add $13.65 million across 15 teams. She said so on Dec. 29, pending the audit. The hero is Engelbert at Target Center, John Mac, CC BY-SA 2.0."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The 13% and 10% limits, 17% standard max, 20% supermax, 85% minimum, core-designation window and Feb. 4 negotiation start are the 2026 CBA. $7.91 million is 13% above the $7 million 2026 cap. Expansion years are the June 30, 2025 WNBA release. Attendance, sellouts, 216 national games, the 50-game 2027 season and the 1.88 million Finals average are league releases. Engelbert's forecast and the quotes are the Dec. 29 interview. Not 10 because the 2027 cap is still pending the audit, and the 2019 national-game, travel and staff figures are her recollections."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "Interview writeups summarized Engelbert's forecast. This page calculates the 2026-2032 cap ceilings, combined caps with Cleveland, Detroit and Philadelphia, standard max and supermax, and the $182,000 supermax increase. It also publishes a tenure ledger from 2019 or the earliest primary figure to 2026. FCB's Nov. 18 page already used the $7.91 million ceiling as a projection; the new facts are her expectation and the series through 2032."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The CBA PDF, the exit interview with timestamps, and the league releases were checked. Two CC0 files, a data dictionary and a branded chart were built from those sources. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the cap math and the tenure ledger, not a recap of the interview. The page separates the set 2026 cap, Engelbert's 2027 expectation, and the 2028-2032 ceilings."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi. The site already publishes the Nov. 18 max-salary page, the free-agency tracker, expansion, owners, viewership and the leadership table. The interview was read from the recording, not conducted by FCB."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Engelbert, one-line opening, then the cap table and chart. The tenure ledger, free-agency math and interview sections follow. Methods sit with the tables."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Data through Dec. 29, 2026, methods, CC0 downloads, the John Mac CC BY-SA 2.0 credit, and a clear line that the 2027 cap is not official. Media-rights dollar figures were left out because the interview audio was unclear."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case headline. No em dashes. The forecast is stated once, then the calculated numbers. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the 13% forecast and the $7.91 million figure in the first sentence, then the cap table. Links go to the Nov. 18 max-salary page, free agency, expansion, owners and the Finals recap."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "The page keeps the audit caveat, the fiscal-year timing, and the distinction between set, expected and ceiling figures. Some later sections still follow the interview in order."
+      }
+    ],
+    "info_gain": "Engelbert said she expects the 2027 cap to rise the maximum 13%, pending the audit. At $7.91 million the standard max is $1,344,700 and the supermax is $1,582,000. If the cap then rose 10% a year, the 2032 ceiling would be $12,739,134, and combined caps with 18 teams would be about $229.3 million.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Cathy Engelbert 2024.jpg",
+      "author": "John Mac",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cathy_Engelbert_2024.jpg",
+      "note": "Cathy Engelbert at Target Center, Aug. 15, 2024. Crop box on the 3105x2787 original: left 350, top 360, width 2560, height 1440. Published photo.jpg is 1600x900. Focal point center 38%. The older owners-page crop was not reused."
+    }
+  ],
+  "unique": [
+    "2026-2032 salary cap ceilings, combined caps with expansion, standard max and supermax, calculated from the 2026 CBA.",
+    "Engelbert's Dec. 29 expectation that the 2027 cap rises the maximum 13%, kept separate from the official 2026 cap.",
+    "Tenure ledger comparing teams, games, attendance, sellouts, cap, travel and staff from the start of her tenure to 2026."
+  ],
+  "unverified": [
+    "The 2027 salary cap awaits the league audit. Engelbert said the financials were not finished and the number could not yet be announced.",
+    "The 2019 count of 15 games on national platforms, commercial travel in 2019, and the staff counts are Engelbert's recollections from the interview.",
+    "The 16% stake and the statement that half of it belonged to existing owners are from the interview. The Feb. 3, 2022 capital-raise release does not state the percentage.",
+    "Media-rights total and annual dollar figures were not used. The interview audio is unclear, and published reports disagree."
+  ],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. Cap rules are the 2026 CBA. The forecast and quotes are the recorded interview. Attendance, expansion, charters, the retirement and the Finals audience are WNBA or NBA releases.",
+    "sounds_like_one_obsessive_human": "pass. The page keeps the audit caveat, the $182,000 supermax increase, and the difference between a set cap, an expectation and a ceiling.",
+    "plain_beats_polished": "pass. Sentences stay on the forecast, the calculated dollars and the sourced comparisons.",
+    "built_to_be_cited": "pass. Methods, the Dec. 29 data-through date, CC0 CSVs, a data dictionary and the chart sit with the tables."
+  },
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items: primary quotes, named sources, original dataset, photo license, and a Ready grade with Accuracy 9, Information gain 8 and Human voice 7."
+}
