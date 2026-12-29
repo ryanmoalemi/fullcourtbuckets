@@ -1,0 +1,123 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Tasmania beats Sydney 73-69 with 15 threes to end a three-game losing streak",
+  "url_path": "/news/tasmania-jewels-15-threes-beat-sydney-flames/",
+  "files": [
+    "news/tasmania-jewels-15-threes-beat-sydney-flames/index.html",
+    "news/tasmania-jewels-15-threes-beat-sydney-flames/data/wnbl27-all-team-games.csv",
+    "news/tasmania-jewels-15-threes-beat-sydney-flames/data/tasmania-wnbl27-games.csv",
+    "news/tasmania-jewels-15-threes-beat-sydney-flames/data/tasmania-sydney-dec-29-threes.csv",
+    "news/tasmania-jewels-15-threes-beat-sydney-flames/data/tasmania-sydney-dec-29-lines.csv",
+    "news/tasmania-jewels-15-threes-beat-sydney-flames/data/data-dictionary.txt",
+    "images/articles/tasmania-jewels-15-threes-beat-sydney-flames/tasmania-threes-by-game.png",
+    "images/articles/tasmania-jewels-15-threes-beat-sydney-flames/tasmania-threes-by-game.webp"
+  ],
+  "opening_check": {
+    "hook": "pass",
+    "hook_test": "pass",
+    "photo_match": "pass",
+    "unseen_refs": "pass",
+    "lead_candidates": [
+      "Stephanie Reid scored or assisted on 10 of 15 threes, and Tasmania's 61.6% of points from threes is the WNBL27 season high.",
+      "Tasmania is 5-0 this season when it makes at least 12 three-pointers.",
+      "Tasmania won with only 10 two-pointers, the fewest by any winning team this season."
+    ],
+    "chosen": "Stephanie Reid scored or assisted on 10 of 15 three-pointers as Tasmania beat Sydney 73-69, with those threes supplying the highest share of a team's points this season."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Score, player lines, play-by-play and the full-season comparisons come from official WNBL game data; league shares, splits, minimum winning two-pointers and Sydney turnovers were recalculated from the published CSV. Coach quotes are attributed to the AAP report published by the WNBL."
+      },
+      {
+        "name": "Information gain",
+        "score": 9,
+        "max": 10,
+        "reason": "Across all 130 team performances, Tasmania's 61.6% of points from threes is the highest share this season. The page also pairs each three with its assist and shows Tasmania is 5-0 with 12 or more threes while its two-point shooting is nearly identical in wins and losses."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Built from all 65 completed WNBL27 regular-season games and this game's play-by-play, with four CSV files, a data dictionary and a custom chart. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "Frames the win around Tasmania's dependence on three-point shooting and credits Reid with 10 of the 15 threes by making three and assisting seven."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 8,
+        "max": 10,
+        "reason": "Named byline links to Ryan Moalemi's author page, and the article connects to FCB's existing WNBL player pages and earlier Tasmania coverage."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result-first headline above the fold on desktop and mobile, followed by the season splits and chart. Full game log and watch details sit lower. Eight players have circular headshots."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Each data table lists source, method and data-through date; the photo has a CC BY-SA 4.0 credit and license link; the standard How this story was made note is present."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain, specific sentences with no em dashes or placeholders. Body links open in a new tab, and all internal links resolve."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "Explains how Tasmania won, includes the WNBA players' contributions, and gives the next game in Australian and US time with TV and streaming options."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Direct game narrative and a clear opinion on what to watch against Perth. Notes early scoring and the final possessions in specific detail."
+      }
+    ],
+    "info_gain": "League-wide comparison of all 130 WNBL27 team performances shows Tasmania's 61.6% share of points from threes is the season high, pairs every Tasmania three in this game with its assist, and separates the three-point and two-point shooting in Tasmania's wins and losses.",
+    "ai_flags": [
+      "Placeholder text in the initial generated draft was removed.",
+      "The awkward viewing line was rewritten to give TV and streaming separately for Australia and the US."
+    ]
+  },
+  "photos": [
+    {
+      "file": "File:Stephanie_Reid_12_Australia_20260906_(2).JPG",
+      "author": "Zafer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stephanie_Reid_12_Australia_20260906_(2).JPG",
+      "note": "Stephanie Reid with Australia, Sept. 6, 2026. 16:9 crop, 1600x900."
+    }
+  ],
+  "unique": [
+    "CC0 dataset of all 130 WNBL27 team performances through Dec. 29, 2026, with the share of each team's points scored from three-pointers.",
+    "A play-by-play ledger of every Tasmania three-pointer against Sydney and who assisted it: Reid made three and assisted seven.",
+    "Tasmania's win-loss shooting splits: 40.3% versus 26.7% from three, but 49.3% versus 49.7% from two.",
+    "Tasmania won with 10 made two-pointers; every other winning team this season made at least 13."
+  ],
+  "unverified": [],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. Official WNBL game pages, the WNBL's published match report, the Tasmania Jewels match report, the WNBL Player of the Game post and the WNBL broadcast guide. Methods and data-through date accompany the tables.",
+    "sounds_like_one_obsessive_human": "pass. Named byline and a direct view on what to watch against Perth.",
+    "plain_beats_polished": "pass. Result and key fact in the first two sentences, short mobile hero, credited real photo.",
+    "built_to_be_cited": "pass. Quotable opening stat and free CC0 CSVs and chart, with no request for a backlink."
+  },
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items."
+}

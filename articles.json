@@ -1,5 +1,32 @@
 [
   {
+    "slug": "tasmania-jewels-15-threes-beat-sydney-flames",
+    "url": "/news/tasmania-jewels-15-threes-beat-sydney-flames/",
+    "title": "Tasmania beats Sydney 73-69 with 15 threes to end a three-game losing streak",
+    "description": "Tasmania beat Sydney 73-69 with a team-high 15 threes. Stephanie Reid scored or assisted on 10, and the Jewels are 5-0 with 12 or more threes.",
+    "category": "news",
+    "date": "2026-12-29T09:10:00-08:00",
+    "imageAlt": "Stephanie Reid of the Tasmania Jewels, wearing Australia's green jersey, looks up during a game on Sept. 6, 2026",
+    "imageCredit": "Reid with Australia, Sept. 6, 2026. Photo: Zafer, CC BY-SA 4.0, via Wikimedia Commons",
+    "teams": [],
+    "imageFocal": "center 35%",
+    "statSource": "wnbl",
+    "imageSourceSha": "7ef212109711177abe05b8c5593b1693ad6b1d4580e4fda722d308c76744c6d1",
+    "image": "/images/articles/tasmania-jewels-15-threes-beat-sydney-flames/hero-1200.webp",
+    "imageSource": "/images/articles/tasmania-jewels-15-threes-beat-sydney-flames/photo.jpg",
+    "imageHero": "/images/articles/tasmania-jewels-15-threes-beat-sydney-flames/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageHero2x": "/images/articles/tasmania-jewels-15-threes-beat-sydney-flames/hero-2x.webp",
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
+    "imageOg": "/images/articles/tasmania-jewels-15-threes-beat-sydney-flames/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageWidth": 1200,
+    "imageHeight": 675
+  },
+  {
     "slug": "cathy-engelbert-wnba-2027-salary-cap-tenure",
     "url": "/news/cathy-engelbert-wnba-2027-salary-cap-tenure/",
     "title": "Cathy Engelbert expects 2027 WNBA salary cap to rise 13% to $7.91 million",
@@ -1494,8 +1521,8 @@
   {
     "slug": "wnba-players-famous-relatives",
     "url": "/news/wnba-players-famous-relatives/",
-    "title": "Steph Curry, Karl Malone and Donovan McNabb top our list of 103 WNBA players' famous relatives",
-    "description": "Steph Curry, Karl Malone, Donovan McNabb and Angel Reese's NBA brother lead 103 famous relatives of 80 WNBA players, each checked against official records. Updated December 22, 2026.",
+    "title": "Steph Curry, Karl Malone and Donovan McNabb top our list of 114 WNBA players' famous relatives",
+    "description": "Steph Curry, Karl Malone, Donovan McNabb and Angel Reese's NBA brother lead 114 famous relatives of 88 WNBA players, each checked against official records. Updated December 29, 2026.",
     "category": "WNBA",
     "date": "2026-10-19",
     "image": "/images/articles/wnba-players-famous-relatives/hero-1200.webp",
@@ -1518,7 +1545,7 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-29"
   },
   {
     "slug": "wnba-finals-bonus-2026-champions-60000",
