@@ -40,7 +40,9 @@ class SeoMeta(unittest.TestCase):
             text = page.read_text(encoding='utf-8', errors='ignore')
             self.assertNotIn('Stream: ESPN App', text, page)
             self.assertNotIn('ESPN noted', text, page)
-            for line in __import__('re').findall(r'class="broadcast-line"[^>]*>([^<]*)<', text):
+            # Read the whole broadcast paragraph, including text after inline links.
+            for paragraph in __import__('re').findall(r'class="broadcast-line"[^>]*>(.*?)</p>', text, __import__('re').S):
+                line = __import__('re').sub(r'<[^>]*>', '', paragraph)
                 if 'TV:' in line:
                     self.assertIn('Stream:', line, page)
 

@@ -1,0 +1,21 @@
+row,item,value,unit,rank_or_note,formula,source_name,source_url,checked_date
+1,2027 league cap maximum,7000000,dollars,Spotrac 2027 cap table,,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+2,Aces 2027 committed payroll,4227600,dollars,10th of 15,1650000+1050000+840000+399000+288600,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+3,Aces 2027 cap space,2772400,dollars,15th of 15,7000000-4227600,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+4,Wilson 2027 cap hit,1650000,dollars,1st in the WNBA,printed cap hit,Spotrac A'ja Wilson contract page,https://www.spotrac.com/wnba/player/_/id/29875/aja-wilson/contract/summary,2026-12-19
+5,Wilson 2027 share of league cap,0.2357,share,,1650000/7000000,FCB calculation,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+6,Wilson 2027 share of Aces committed payroll,0.3903,share,,1650000/4227600,FCB calculation,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+7,Wilson 2026 salary,1400000,dollars,20.00 percent of the 2026 cap,printed,Spotrac A'ja Wilson contract page,https://www.spotrac.com/wnba/player/_/id/29875/aja-wilson/contract/summary,2026-12-19
+8,Wilson 2028 salary,1950000,dollars,Spotrac marks 2027 and 2028 as estimates,printed,Spotrac A'ja Wilson contract page,https://www.spotrac.com/wnba/player/_/id/29875/aja-wilson/contract/summary,2026-12-19
+9,Wilson contract length and total,3 years and 5000000,years and dollars,signed April 15 2026; UFA in 2029,printed,Spotrac A'ja Wilson contract page,https://www.spotrac.com/wnba/player/_/id/29875/aja-wilson/contract/summary,2026-12-19
+10,Cap space if Wilson salary is exempt,4422400,dollars,,2772400+1650000,FCB calculation,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+11,Cap-space increase if Wilson salary is exempt,0.5952,share,,1650000/2772400,FCB calculation,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+12,Players signed for 2027,5,players,roster listed as 5 of 12,,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+13,Open roster spots,7,spots,,12-5,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+14,Other centers signed for 2027,0,players,Wilson is the only center on the 2027 cap table,,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+15,2027 draft picks,R2 28 and R3 43,picks,no first-round pick; placeholders of 280800 each are not in the committed total,,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+16,Chelsea Gray 2027 salary,1050000,dollars,15.00 percent of the cap,,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+17,Jewell Loyd 2027 salary,840000,dollars,12.00 percent of the cap,,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+18,Dana Evans 2027 salary,399000,dollars,5.70 percent of the cap,,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+19,Janiah Barker 2027 salary,288600,dollars,4.12 percent of the cap,,Spotrac Las Vegas Aces 2027 cap table,https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027,2026-12-19
+20,2026 salary cap cited by Sports Business Journal,7000000,dollars,SBJ says the 2026 cap is 7 million with annual increases,,Sports Business Journal June 2 2026,https://www.sportsbusinessjournal.com/Articles/2026/06/02/full-court-protection-wnbas-new-cba-addresses-pregnancy-retaliation/,2026-12-19

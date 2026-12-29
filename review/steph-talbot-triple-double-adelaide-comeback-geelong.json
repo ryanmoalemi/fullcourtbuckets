@@ -1,0 +1,125 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Adelaide comes from 15 down to beat Geelong 84-80 as Steph Talbot records a triple-double",
+  "url_path": "/news/steph-talbot-triple-double-adelaide-comeback-geelong/",
+  "files": [
+    "news/steph-talbot-triple-double-adelaide-comeback-geelong/index.html",
+    "news/steph-talbot-triple-double-adelaide-comeback-geelong/data/geelong-adelaide-dec-19-2026.csv",
+    "news/steph-talbot-triple-double-adelaide-comeback-geelong/data/geelong-adelaide-dec-19-2026-lines.csv",
+    "news/steph-talbot-triple-double-adelaide-comeback-geelong/data/wnbl27-triple-doubles-and-comebacks.csv",
+    "images/articles/steph-talbot-triple-double-adelaide-comeback-geelong/quarter-scores.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Steph Talbot had 16 points, 10 rebounds and 10 assists, and Adelaide came from 15 down to beat Geelong 84-80",
+      "All three WNBL27 triple-doubles came from Dec. 12 through Dec. 19, each in a comeback of 14 or more",
+      "Shay Ciezki scored 25 points, 19 of them after halftime, in the 84-80 win"
+    ],
+    "chosen": "Steph Talbot had 16 points, 10 rebounds and 10 assists, and Adelaide came from 15 down to beat Geelong 84-80. The hero is Talbot in Australia's green No. 6 jersey."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The official game centre feed is Adelaide 84, Geelong 80. Quarters are 14, 18, 28, 24 and 27, 18, 16, 19. Talbot is 16, 10 and 10, 5-of-13, 2-of-5, 4-of-6, 33:54, +2. The 15-point hole first appears at 45-30 with 0:36 left in the second, then again at 47-32. A scan of 57 completed regular-season box scores finds three triple-doubles. Not 10 because the basketball.com.au page did not render the box, and Xu's reported 30th career game was not rebuilt."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The page separates the first 15-point score, 45-30 late in the second, from the 47-32 score early in the third. It lists the three triple-doubles against the largest deficit in each win, and it splits Han Xu's Dec. 12 and Dec. 19 scoring into points through three quarters and fourth-quarter points. Adelaide's threes are 4-of-15, then 7-of-10."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The Dec. 19 box score and play-by-play were read, and all 57 completed regular-season box scores were checked for another triple-double and for larger winning comebacks. The page has a quarter chart, three CSVs and a data dictionary. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the eight-day run of three triple-doubles, all in comebacks of 14 or more, with the two largest winning comebacks of the season both against Geelong."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes Talbot, Ciezki, Westbeld, Xu, Borlase, Heal, Aokuso, the WNBL hub, and the Dec. 12 and Dec. 17 triple-double stories. No WNBL beat reporting from the arena."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Talbot, one-line opening, then the quarter table and chart. The player lines, closing sequence, triple-double ledger, Xu split, where to watch and the notes follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 19 read, CC0 downloads, the Zafer CC BY 4.0 credit, and a left-off list for the Dec. 23 date, the 56-game count, Xu's career totals, the 298-steal note, Westbeld's WNBA team, the venue name, and the X posts."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The 15-point hole and the later close are spelled out once each. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader who wants the result gets Talbot's 16, 10 and 10 and the 84-80 score in the first two sentences, then the quarter scores. Monday and Tuesday tip times, TV and streaming, and the US clock are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The read is specific: 16, 10 and 10 looked like a scoring night, and the quarters say 5, 4, 3 and 4. Ciezki's 25 points sit next to a plus-minus of -5 instead of being smoothed over."
+      }
+    ],
+    "info_gain": "The largest deficit is 15, first Adelaide 30, Geelong 45, with 0:36 left in the second, and still 15 at 47-32 early in the third. All three WNBL27 triple-doubles came from Dec. 12 through Dec. 19, and the two largest winning comebacks in 57 games, 16 and 15, both came against Geelong. Xu scored 25 and 0 on Dec. 12, then 22 and 4 on Dec. 19. Adelaide shot 4-of-15 from three, then 7-of-10.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Stephanie Talbot 6 Australia 20260315 (4).jpg",
+      "author": "Zafer",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stephanie_Talbot_6_Australia_20260315_(4).jpg",
+      "note": "The requested Sept. 6, 2026 file is a portrait after EXIF orientation, 4672x7008. This March 15, 2026 landscape file is 7728x5152, CC BY 4.0, and shows Talbot in Australia No. 6. 16:9 crop from y=280, photo.jpg 1600x900. Focal point center 28%."
+    }
+  ],
+  "unique": [
+    "The 15-point hole is first 45-30 with 0:36 left in the second, then 47-32 early in the third.",
+    "All three WNBL27 triple-doubles, from a scan of 57 completed regular-season box scores, came from Dec. 12 through Dec. 19, each in a win after a deficit of 14 or more.",
+    "The two largest winning comebacks in those 57 games are Bendigo from 16 down and Adelaide from 15 down, both against Geelong.",
+    "Han Xu scored 25 through three quarters and 0 in the fourth on Dec. 12, and 22 through three quarters and 4 in the fourth on Dec. 19.",
+    "Adelaide made 4 of 15 threes in the first half and 7 of 10 in the second, and won the glass 42-27."
+  ],
+  "unverified": [
+    "basketball.com.au lists Adelaide hosting Bendigo on Dec. 23. The official match list has Tuesday, Dec. 22.",
+    "A count of 56 games leaves out UC Capitals 88, Tasmania 84. The completed regular-season count is 57.",
+    "basketball.com.au says Xu's game was his 30th regular-season WNBL game and gives a career points total. Those career figures were not rebuilt.",
+    "The WNBL Dec. 16 preview listed Talbot on 298 career steals. She had 2 on Saturday. The career total was not rebuilt, so 300 is not used.",
+    "Westbeld is listed on the Full Court Buckets player file as Phoenix, so a Chicago line is not used.",
+    "The basketball.com.au box-score page did not render player lines. Numbers are the official WNBL game centre feed.",
+    "Posts on X were not used for any number."
+  ],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. The box score, play-by-play, ladder count and next-game times are the official WNBL game centre feed. Quotes are the AAP report on wnbl.com.au and Talbot's interview as reported by basketball.com.au. The Aces bio and the WNBL how-to-watch page are the primary pages for those facts.",
+    "sounds_like_one_obsessive_human": "pass. The page keeps the 45-30 score, Ciezki's -5, and the Dec. 22 date instead of smoothing them into the wire copy.",
+    "plain_beats_polished": "pass. Sentences stay on the score, the clock and the shot. No filler lead-in.",
+    "built_to_be_cited": "pass. Methods, data-through date, CC0 CSVs and a data dictionary sit with the tables. The data is free to use."
+  }
+}

@@ -1,0 +1,37 @@
+Rebecca Allen WNBA career, 2015-2026, and global club stints, 2009-2026
+Data through Dec. 25, 2026.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- rebecca-allen-wnba-career-2015-2026.csv: every WNBA regular season from 2015 through 2026, including the 2020 opt-out, plus career and franchise totals.
+- rebecca-allen-global-stints-2009-2026.csv: 16 pro club stints across the WNBL, WNBA, Europe and Unrivaled.
+
+Sources
+- WNBA regular-season totals, per-game rates, shooting percentages and eFG% are the Basketball-Reference Rebecca Allen page, read on Dec. 25, 2026, and checked against the WNBA.com player bio for birth date, draft status, teams, the 2020 opt-out and the overseas club list.
+- Full Court Buckets also keeps a Rebecca Allen WNBA page at https://fullcourtbuckets.com/wnba/rebecca-allen/. Season games, starts and the 2026 line on that page match the 2026 row here. Career totals on this file are the Basketball-Reference counting totals, not a new box-score rebuild.
+- Club stints follow the WNBA.com overseas list, the 2015/16 WNBL ladder for SEQ Stars, FIBA European club competition rows, and the Unrivaled Lunar Owls player page.
+- Europe games-weighted averages, 12.3 PPG, 4.5 RPG and 1.3 APG, are Full Court Buckets calculations from eight FIBA EuroLeague, EuroCup and SuperCup campaigns totaling 60 games.
+
+Career columns (rebecca-allen-wnba-career-2015-2026.csv)
+row_type: season, career or franchise.
+season: WNBA year, or Career / NYL total / CHI total / CON total / PHO total.
+team: NYL, CON, PHO or CHI. Blank on the 2020 opt-out and the career row.
+age: Basketball-Reference season age.
+g, gs, mp: games, starts and total minutes.
+mpg, ppg, rpg, apg, spg, bpg: published per-game rates.
+fgm, fga, fg3m, fg3a, ftm, fta, orb, drb, trb, ast, stl, blk, tov, pf, pts: counting totals.
+fg_pct, fg3_pct, ft_pct, efg_pct: published rates, stored as decimals. 2026 eFG% is .562, shown as 56.2% in the story. 2026 3P% is .406, shown as 40.6%.
+note: the 2020 row is the opt-out. A blank counting cell on that row means she did not play.
+
+Stint columns (rebecca-allen-global-stints-2009-2026.csv)
+stint: 1 to 16, in the order the clubs appear on the WNBA.com bio, with later WNBA, Fenerbahce, Unrivaled and 2026 Liberty rows added after that list.
+years, club, competition, country, continent: the club season as listed.
+note: award, title, or a source limit. SEQ Stars are listed as WNBL, matching the WNBA.com bio and the 2015/16 WNBL ladder. basketball.com.au labeled that stint SEABL.
+
+Notes
+- 11 played WNBA seasons: 2015-2019, 2021-2026. 2020 is kept as a row so the opt-out is not read as a missing year.
+- Career games 289 and points 1,682 are the sum of the 11 played seasons.
+- Franchise games 187 + 44 + 40 + 18 = 289.
+- eFG% is (FGM + 0.5 x 3PM) / FGA. The 2026 figure, 56.2%, is her highest season mark in this file.
+- The 2016 3P% of 56.7% came on 30 attempts. The 2026 40.6% came on 96 attempts.

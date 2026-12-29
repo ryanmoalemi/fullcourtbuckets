@@ -120,9 +120,20 @@ def slugify(first: str, last: str) -> str:
 
 
 def one(value) -> float | None:
+    """One decimal, half up. Python round() uses half-to-even, so 6.25 became 6.2."""
     if value is None or value == '':
         return None
-    return round(float(value) + 0.0, 1)
+    from decimal import Decimal, ROUND_HALF_UP
+    return float(Decimal(str(value)).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP))
+
+
+def average_from_total(total, games) -> float | None:
+    """Per-game average from the counting total, rounded half up to one decimal."""
+    if total is None or total == '' or not games:
+        return None
+    from decimal import Decimal, ROUND_HALF_UP
+    shown = (Decimal(int(total)) / Decimal(int(games))).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP)
+    return float(shown)
 
 
 def whole(value) -> int | None:
@@ -132,10 +143,22 @@ def whole(value) -> int | None:
 
 
 def rate_pct(value) -> float | None:
-    """Feed shooting rates are 0-1. Store a percentage to one decimal."""
+    """Feed shooting rates are 0-1. Store a percentage to one decimal, half up."""
     if value is None or value == '':
         return None
-    return round(float(value) * 100, 1)
+    from decimal import Decimal, ROUND_HALF_UP
+    shown = (Decimal(str(value)) * Decimal(100)).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP)
+    return float(shown)
+
+
+def pct_from_counts(made, attempts) -> float | None:
+    if made is None or not attempts:
+        return None
+    from decimal import Decimal, ROUND_HALF_UP
+    shown = (Decimal(100) * Decimal(int(made)) / Decimal(int(attempts))).quantize(
+        Decimal('0.1'), rounding=ROUND_HALF_UP
+    )
+    return float(shown)
 
 
 def signed(value) -> str:
@@ -392,24 +415,24 @@ def normalize_leaders(rows: list, root: Path) -> list[dict]:
             'minutes': one(row.get('minutes')),
             'mpg': one(row.get('minutes_average')),
             'pts': whole(row.get('points')) or 0,
-            'ppg': one(row.get('points_average')),
+            'ppg': average_from_total(whole(row.get('points')) or 0, games) if games else one(row.get('points_average')),
             'reb': whole(row.get('rebounds')) or 0,
-            'rpg': one(row.get('rebounds_average')),
+            'rpg': average_from_total(whole(row.get('rebounds')) or 0, games) if games else one(row.get('rebounds_average')),
             'ast': whole(row.get('assists')) or 0,
-            'apg': one(row.get('assists_average')),
+            'apg': average_from_total(whole(row.get('assists')) or 0, games) if games else one(row.get('assists_average')),
             'stl': whole(row.get('steals')) or 0,
-            'spg': one(row.get('steals_average')),
+            'spg': average_from_total(whole(row.get('steals')) or 0, games) if games else one(row.get('steals_average')),
             'blk': whole(row.get('blocks')) or 0,
-            'bpg': one(row.get('blocks_average')),
+            'bpg': average_from_total(whole(row.get('blocks')) or 0, games) if games else one(row.get('blocks_average')),
             'fgm': whole(row.get('field_goals_made')) or 0,
             'fga': whole(row.get('field_goals_attempted')) or 0,
-            'fg_pct': rate_pct(row.get('field_goals_percentage')),
+            'fg_pct': pct_from_counts(whole(row.get('field_goals_made')) or 0, whole(row.get('field_goals_attempted')) or 0),
             'fg3m': whole(row.get('three_points_made')) or 0,
             'fg3a': whole(row.get('three_points_attempted')) or 0,
-            'fg3_pct': rate_pct(row.get('three_points_percentage')),
+            'fg3_pct': pct_from_counts(whole(row.get('three_points_made')) or 0, whole(row.get('three_points_attempted')) or 0),
             'ftm': whole(row.get('free_throws_made')) or 0,
             'fta': whole(row.get('free_throws_attempted')) or 0,
-            'ft_pct': rate_pct(row.get('free_throws_percentage')),
+            'ft_pct': pct_from_counts(whole(row.get('free_throws_made')) or 0, whole(row.get('free_throws_attempted')) or 0),
             'plus_minus': whole(row.get('plus_minus')),
             'efficiency': one(row.get('efficiency')),
             'efficiency_average': one(row.get('efficiency_average')),
@@ -530,7 +553,7 @@ def _pct_from_counts(rows: list[dict], made: str, att: str):
         attempts += float(row[att]) * games
     if attempts <= 0:
         return None
-    return round(100 * makes / attempts, 1)
+    return pct_from_counts(round(makes), round(attempts))
 
 
 def wnba_line(root: Path, slug: str) -> dict | None:

@@ -1,7 +1,7 @@
 {
  "title": "Famous relatives of WNBA players",
  "page": "/news/wnba-players-famous-relatives/",
- "updated": "2026-12-16",
+ "updated": "2026-12-29",
  "corrections": "hello@fullcourtbuckets.com",
  "notes": "One row per WNBA player and relative pair. Team comes from FCB player data at build time. Every row links its sources; kind=report marks a news report used where no primary record exists.",
  "entries": [
@@ -3874,6 +3874,534 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:2_Isabelle_Harrison.jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 100,
+   "player": "Mistie McCray Bass",
+   "player_slug": "mistie-mccray-bass",
+   "relative": "Chubby Checker",
+   "relative_slug": "chubby-checker",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "Music",
+   "known_for": "Rock & Roll Hall of Fame inductee (Class of 2025), born Ernest Evans, whose 1960 hit \"The Twist\" reached No. 1 twice. He won the 1962 Grammy for Best Rock & Roll Recording for \"Let's Twist Again\".",
+   "extra": null,
+   "sources": [
+    {
+     "label": "Duke University Athletics Q&A: Mistie Williams",
+     "url": "https://goduke.com/sports/2004/10/29/148429",
+     "kind": "primary"
+    },
+    {
+     "label": "Rock & Roll Hall of Fame: Chubby Checker",
+     "url": "https://rockhall.com/inductees/chubby-checker",
+     "kind": "primary"
+    },
+    {
+     "label": "Rock & Roll Hall of Fame: Class of 2025 inductees",
+     "url": "https://rockhall.com/press-release/the-rock-roll-hall-of-fame-foundation-unveils-electrifying-class-of-2025-inductees/",
+     "kind": "primary"
+    },
+    {
+     "label": "Recording Academy: Chubby Checker",
+     "url": "https://www.grammy.com/artists/chubby-checker/1240/",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-22",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/mistie-mccray-bass.webp",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mistie_Boyd_by_Gage_Skidmore.jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Chubby_Checker_1964.jpg"
+   }
+  },
+  {
+   "rank": 101,
+   "player": "Temi Fagbenle",
+   "player_slug": "temi-fagbenle",
+   "relative": "O-T Fagbenle",
+   "relative_slug": "o-t-fagbenle",
+   "relation": "Older brother",
+   "relation_type": "sibling",
+   "sport": "Acting",
+   "known_for": "British actor nominated for a 2021 Primetime Emmy Award for Outstanding Supporting Actor in a Drama Series for playing Luke in \"The Handmaid's Tale\". He also appeared in Marvel's \"Black Widow\".",
+   "extra": null,
+   "sources": [
+    {
+     "label": "Television Academy: O-T Fagbenle",
+     "url": "https://www.televisionacademy.com/bios/o-t-fagbenle",
+     "kind": "primary"
+    },
+    {
+     "label": "BBC Sport report, Feb. 4, 2020",
+     "url": "https://www.bbc.com/sport/basketball/51034491",
+     "kind": "report"
+    }
+   ],
+   "date_added": "2026-12-22",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/temi-fagbenle.webp",
+    "author": "Zafer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Temi_Fagbenle_14_Be%C5%9Fikta%C5%9F_WB_EuroCup_Women_20241017_(1).jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:O._T._Fagbenle_by_Gage_Skidmore.jpg"
+   }
+  },
+  {
+   "rank": 102,
+   "player": "Mariella Fasoula",
+   "player_slug": "mariella-fasoula",
+   "relative": "Panagiotis Fasoulas",
+   "relative_slug": "panagiotis-fasoulas",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "Basketball (Greece)",
+   "known_for": "2016 FIBA Hall of Fame center who made 244 appearances for Greece, winning EuroBasket 1987 in Athens and competing at the 1996 Atlanta Olympics. He also played at NC State under Jim Valvano and won five Greek league titles with PAOK and Olympiacos.",
+   "extra": "On Dec. 20, 2026, he was elected president of the Hellenic Basketball Federation with 190 votes.",
+   "sources": [
+    {
+     "label": "Vanderbilt University Athletics bio: Mariella Fasoula",
+     "url": "https://vucommodores.com/roster/mariella-fasoula/",
+     "kind": "primary"
+    },
+    {
+     "label": "FIBA: 2016 Class of FIBA Hall of Fame: Panagiotis Fasoulas",
+     "url": "https://www.fiba.basketball/en/news/2016-class-of-fiba-hall-of-fame-panagiotis-fasoulas",
+     "kind": "primary"
+    },
+    {
+     "label": "Hellenic Basketball Federation: election results, Dec. 20, 2026",
+     "url": "https://www.basket.gr/ellinika/eidhseis/anakoinosi-apotelesmaton-eklogon-eo/199581/",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-22",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/mariella-fasoula.webp",
+    "author": "Zafer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mariella_Fasoula_34_Greece_20250621_(7).jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 103,
+   "player": "DeWanna Bonner",
+   "player_slug": "dewanna-bonner",
+   "relative": "Candice Dupree",
+   "relative_slug": "candice-dupree",
+   "relation": "Former wife",
+   "relation_type": "spouse",
+   "sport": "WNBA",
+   "known_for": "Seven-time WNBA All-Star forward who was the Chicago Sky's first-ever draft pick at No. 6 overall in 2006 and played 16 WNBA seasons. She and Bonner married in the fall of 2016 and share twin daughters before later divorcing.",
+   "extra": null,
+   "sources": [
+    {
+     "label": "WNBA.com: Love & Basketball for Dupree, Bonner",
+     "url": "https://www.wnba.com/news/inside-the-w-love-basketball-for-dupree-bonner",
+     "kind": "primary"
+    },
+    {
+     "label": "Seattle Storm release: Candice Dupree",
+     "url": "https://storm.wnba.com/news/seattle-storm-waives-candice-dupree",
+     "kind": "primary"
+    },
+    {
+     "label": "Outsports report, May 18, 2024",
+     "url": "https://www.outsports.com/2024/5/18/24094078/dewanna-bonner-wnba-scoring-alyssa-thomas-candice-dupree/",
+     "kind": "report"
+    }
+   ],
+   "date_added": "2026-12-22",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/dewanna-bonner.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:DeWanna_Bonner_2024.jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Sergeev Pavel",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Candice_Dupree_48.JPG"
+   }
+  },
+  {
+   "rank": 104,
+   "player": "A'ja Wilson",
+   "player_slug": "aja-wilson",
+   "relative": "Roscoe Wilson Jr.",
+   "relative_slug": "roscoe-wilson-jr",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "Basketball",
+   "known_for": "Benedict College center and member of its 2011 Athletics Hall of Fame class, who became the first Benedict player to play professional basketball in Europe.",
+   "extra": "He played in seven countries from 1974 to 1984 after a short preseason stint with the New York Nets.",
+   "sources": [
+    {
+     "label": "Team USA athlete profile: A'ja Wilson",
+     "url": "https://www.teamusa.com/profiles/a-ja-wilson-837897",
+     "kind": "primary"
+    },
+    {
+     "label": "Benedict College Athletics Hall of Fame: Roscoe Wilson Jr.",
+     "url": "https://benedicttigers.com/honors/hall-of-fame/roscoe-wilson-jr-/133",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/aja-wilson.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:A%27ja_Wilson_(53756794398)_(cropped).jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 105,
+   "player": "Taylor Thierry",
+   "player_slug": "taylor-thierry",
+   "relative": "John Thierry",
+   "relative_slug": "john-thierry",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "NFL",
+   "known_for": "Former NFL first-round pick who played seven seasons in the league, including a 1999 season with the Cleveland Browns.",
+   "extra": null,
+   "sources": [
+    {
+     "label": "Ohio State Athletics bio: Taylor Thierry",
+     "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/roster/taylor-thierry/11658",
+     "kind": "primary"
+    },
+    {
+     "label": "Ohio State Athletics: Buckeyes Ink Two in the 2021 Class",
+     "url": "https://ohiostatebuckeyes.com/news/2020/11/11/buckeyes-ink-two-in-the-2021-class",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/taylor-thierry.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Thierry_2025_(cropped).jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Erik Drost",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:John_Thierry_Cleveland_Browns_New_Uniform_Unveiling_(16534129443).jpg"
+   }
+  },
+  {
+   "rank": 106,
+   "player": "Alaina Coates",
+   "player_slug": "alaina-coates",
+   "relative": "Ben Coates",
+   "relative_slug": "ben-coates",
+   "relation": "Uncle",
+   "relation_type": "uncle/aunt",
+   "sport": "NFL",
+   "known_for": "Played in the NFL in the 1990s for the New England Patriots and for one season with the Baltimore Ravens.",
+   "extra": null,
+   "sources": [
+    {
+     "label": "South Carolina Athletics bio: Alaina Coates",
+     "url": "https://gamecocksonline.com/sports/wbball/roster/player/alaina-coates/",
+     "kind": "primary"
+    },
+    {
+     "label": "WNBA.com draft profile: Alaina Coates",
+     "url": "https://www.wnba.com/draft/2017/prospects/50122/alaina-coates",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/alaina-coates.webp",
+    "author": "Lorie Shaull",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Alaina_Coates.jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 107,
+   "player": "Maria Conde",
+   "player_slug": "maria-conde",
+   "relative": "Diego Conde",
+   "relative_slug": "diego-conde",
+   "relation": "Younger brother",
+   "relation_type": "sibling",
+   "sport": "Soccer",
+   "known_for": "Spanish goalkeeper who came through Atlético Madrid. Real Betis presented him as one of its first signings for the 2026-27 season on July 24, 2026.",
+   "extra": null,
+   "sources": [
+    {
+     "label": "Spanish Basketball Federation: The Condes, between soccer and basketball",
+     "url": "https://www.feb.es/2018/2/12/baloncesto/los-conde-entre-futbol-baloncesto/73495.aspx",
+     "kind": "primary"
+    },
+    {
+     "label": "Real Betis release: Facundo Bernal, Fran García and Diego Conde presented",
+     "url": "https://www.realbetisbalompie.es/news/current_news/el-real-betis-presenta-a-facundo-bernal-fran-garcia-y-diego-conde-32547",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/maria-conde.webp",
+    "author": "Zafer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Conde_10_ZVVZ_USK_Praha_EuroLeague_Women_20241212_(6).jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 108,
+   "player": "Erin Phillips",
+   "player_slug": "erin-phillips",
+   "relative": "Shaun Burgoyne",
+   "relative_slug": "shaun-burgoyne",
+   "relation": "Brother-in-law",
+   "relation_type": "in-law",
+   "sport": "AFL",
+   "known_for": "Australian rules footballer who won four premierships with Port Adelaide and Hawthorn. The AFL wrote that he gave Phillips kicking advice when she returned to football.",
+   "extra": null,
+   "sources": [
+    {
+     "label": "AFL: Erin Phillips joins father Greg in the Australian Football Hall of Fame",
+     "url": "https://www.afl.com.au/news/1336496/best-of-the-best-aflw-trailblazer-erin-phillips-joins-father-greg-in-the-australian-football-hall-of-fame",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/erin-phillips.webp",
+    "author": "Lorie Shaull",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Erin_Phillips_2019_(cropped).jpg"
+   },
+   "photo_relative": {
+    "file": null,
+    "author": "Flickerd",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Shaun_Burgoyne_2018.2.jpg"
+   }
+  },
+  {
+   "rank": 109,
+   "player": "Nneka Ogwumike",
+   "player_slug": "nneka-ogwumike",
+   "relative": "Erica Ogwumike",
+   "relative_slug": "erica-ogwumike",
+   "relation": "Younger sister",
+   "relation_type": "sibling",
+   "sport": "WNBA",
+   "known_for": "Rice University forward whom the New York Liberty selected 26th overall in the 2020 WNBA draft, before trading her rights to the Minnesota Lynx.",
+   "extra": "When Rice announced her draft selection in 2020, she ranked first in program history in career scoring average, at 17.7 points per game.",
+   "sources": [
+    {
+     "label": "Minnesota Lynx: Erica Ogwumike Is Much More Than Just The Youngest Ogwumike Sister (archived)",
+     "url": "https://web.archive.org/web/20201101032222/https://lynx.wnba.com/news/erica-ogwumike-is-much-more-than-just-the-youngest-ogwumike-sister",
+     "kind": "primary"
+    },
+    {
+     "label": "Rice University Athletics: Ogwumike Selected in WNBA Draft",
+     "url": "https://riceowls.com/news/2020/4/17/womens-basketball-erica-ogwumike-selected-in-wnba-draft",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/nneka-ogwumike.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Nneka_Ogwumike_2024_(cropped).jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 110,
+   "player": "Nyadiew Puoch",
+   "player_slug": "nyadiew-puoch",
+   "relative": "Manuela Puoch",
+   "relative_slug": "manuela-puoch",
+   "relation": "Younger sister",
+   "relation_type": "sibling",
+   "sport": "WNBA",
+   "known_for": "Australian forward whom the New York Liberty selected 41st overall in the 2026 WNBA draft. She played for the Southside Flyers in the WNBL during the 2025-26 season.",
+   "extra": "Basketball Australia wrote in 2025 that both sisters played in the WNBL and for their home club, the Dandenong Rangers, in NBL1.",
+   "sources": [
+    {
+     "label": "Basketball Australia: Nyadiew Puoch's Family-Driven Dream",
+     "url": "https://www.australia.basketball/news/4294935/nyadiew-puochs-family-driven-dream",
+     "kind": "primary"
+    },
+    {
+     "label": "New York Liberty release: New York Liberty Select Manuela Puoch",
+     "url": "https://liberty.wnba.com/news/new-york-liberty-select-manuela-puoch",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": null,
+   "photo_relative": null
+  },
+  {
+   "rank": 111,
+   "player": "Ndjakalenga Mwenentanda",
+   "player_slug": "ndjakalenga-mwenentanda",
+   "relative": "Muene Tshijuka",
+   "relative_slug": "muene-tshijuka",
+   "relation": "Mother",
+   "relation_type": "parent",
+   "sport": "Basketball",
+   "known_for": "Represented the Democratic Republic of Congo in basketball at the 1996 Summer Olympics in Atlanta.",
+   "extra": "She played college basketball at Old Dominion in 1998 before transferring to Nebraska Kearney in 2000.",
+   "sources": [
+    {
+     "label": "Vanderbilt University Athletics bio: Ndjakalenga Mwenentanda",
+     "url": "https://vucommodores.com/roster/ndjakalenga-mwenentanda/",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/ndjakalenga-mwenentanda.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ndjakalenga_Mwenentanda_2026.jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 112,
+   "player": "Kiara Leslie",
+   "player_slug": "kiara-leslie",
+   "relative": "C.J. Leslie",
+   "relative_slug": "cj-leslie",
+   "relation": "Older brother",
+   "relation_type": "sibling",
+   "sport": "College basketball",
+   "known_for": "Three-time All-ACC forward who played for NC State from 2010 to 2013. He left after his junior season to enter the 2013 NBA draft.",
+   "extra": null,
+   "sources": [
+    {
+     "label": "NC State Athletics bio: Kiara Leslie",
+     "url": "https://gopack.com/sports/womens-basketball/roster/kiara--leslie/7816",
+     "kind": "primary"
+    },
+    {
+     "label": "NC State Athletics: C.J. Leslie to Enter NBA Draft",
+     "url": "https://gopack.com/news/2013/4/1/NC_State_Junior_Forward_C_J_Leslie_to_Enter_NBA_Draft",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": null,
+   "photo_relative": null
+  },
+  {
+   "rank": 113,
+   "player": "DeWanna Bonner",
+   "player_slug": "dewanna-bonner",
+   "relative": "Greg McCall",
+   "relative_slug": "greg-mccall",
+   "relation": "Father",
+   "relation_type": "parent",
+   "sport": "College basketball coach",
+   "known_for": "Became the head women's basketball coach at California State University, Bakersfield ahead of the 2011-12 season, after four seasons as an assistant there.",
+   "extra": "He was a team captain on Bakersfield's Division II Final Four men's team in 1991. His daughter Erica McCall also played in the WNBA.",
+   "sources": [
+    {
+     "label": "Cal State Bakersfield Athletics bio: Greg McCall",
+     "url": "https://gorunners.com/staff.aspx?staff=118",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/dewanna-bonner.webp",
+    "author": "John Mac",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:DeWanna_Bonner_2024.jpg"
+   },
+   "photo_relative": null
+  },
+  {
+   "rank": 114,
+   "player": "Luisa Geiselsoder",
+   "player_slug": "luisa-geiselsoder",
+   "relative": "Laura Geiselsöder",
+   "relative_slug": "laura-geiselsoder",
+   "relation": "Older sister",
+   "relation_type": "sibling",
+   "sport": "Basketball (Germany)",
+   "known_for": "German basketball player who captained Nördlingen's Bundesliga team in 2019, according to the German women's basketball league.",
+   "extra": "Luisa followed Laura into Nördlingen's basketball program.",
+   "sources": [
+    {
+     "label": "Damen Basketball Bundesliga: Luisa Geiselsöder, a real homegrown",
+     "url": "https://toyota-dbbl.de/eigner-angels-noerdlingen/a-real-homegrown/",
+     "kind": "primary"
+    }
+   ],
+   "date_added": "2026-12-29",
+   "origin": "added",
+   "photo_player": {
+    "file": "/images/relatives/luisa-geiselsoder.webp",
+    "author": "Zafer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Luisa_Geisels%C3%B6der_15_Germany_20250629_(4).jpg"
    },
    "photo_relative": null
   }
