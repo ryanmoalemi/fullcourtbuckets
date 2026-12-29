@@ -1,11 +1,8 @@
-files rewritten: 2
-html files rewritten: 824
+files rewritten: 1
+html files rewritten: 825
 images missing alt: 0
 
-fallback dropped images/articles/han-xu-geelong-venom-wnbl-stats/han-xu-points-by-game.png; serving han-xu-points-by-game.webp (45482 bytes)
 KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
 KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
 KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
 fallback dropped images/social/players/rebekkah-brunson.jpg; serving rebekkah-brunson.webp (17024 bytes)
-removed unused face thumbnail 81d525e38abcb9f5.webp
-removed unused face thumbnail 60acfb0918fb2d53.webp

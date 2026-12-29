@@ -128,7 +128,7 @@ The [league report on her Geelong signing](https://www.wnbl.com.au/news/chinese-
 
 Geelong plays at [Perth Lynx](/wnbl/#perth-lynx) on Wednesday, Dec. 30, at 9 p.m. AEDT at Perth High Performance Centre. In the US that is 5 a.m. ET and 2 a.m. PT on Wednesday, Dec. 30. [Game centre](https://www.wnbl.com.au/game?id=69fdab6c-7351-11f1-8280-41ccd118dd05). Perth is 7-6 after five straight losses. The [league's Round 11 notes](https://www.wnbl.com.au/news/crunch-time-the-key-storylines-leading-into-round-11) list the game as Han's return to Perth.
 
-TV: the game record lists 9Now and ESPN on Disney. Streaming: 9Now and ESPN via Disney+ in Australia. Outside Australia, including the US, the game streams on the FIBA YouTube channel. The [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season) says every game streams on 9Now and ESPN via Disney+, Sunday games air on 9GO!, and select games air on ESPN and ESPN2. Wednesday is not a Sunday game.
+TV: the game record lists 9Now and ESPN on Disney. Stream: 9Now and ESPN via Disney+ in Australia. Outside Australia, including the US, the game streams on the FIBA YouTube channel. The [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season) says every game streams on 9Now and ESPN via Disney+, Sunday games air on 9GO!, and select games air on ESPN and ESPN2. Wednesday is not a Sunday game.
 
 ## Left off this page
 
