@@ -1,0 +1,4 @@
+record_type,date,player,team,opponent,points,rebounds,assists,steals,blocks,largest_deficit,deficit_score,deficit_clock,winner,winner_score,loser_score,game_id
+triple_double,2026-12-12,Isobel Borlase,Bendigo Spirit,Geelong Venom,29,14,10,1,1,16,"Bendigo 66, Geelong 82",7:13 Q4,Bendigo Spirit,99,91,69f43fcf-7351-11f1-b73b-0b8369d93cc9
+triple_double,2026-12-17,Saffron Shiels,Southside Melbourne Flyers,Perth Lynx,13,10,10,2,0,14,"Southside 45, Perth 59",Q3,Southside Melbourne Flyers,90,81,69fc9255-7351-11f1-8f4f-7df5d7b1deac
+triple_double,2026-12-19,Stephanie Talbot,Adelaide Lightning,Geelong Venom,16,10,10,2,1,15,"Adelaide 30, Geelong 45",0:36 Q2,Adelaide Lightning,84,80,69fb43a9-7351-11f1-beb1-057fda5cf68b
