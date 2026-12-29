@@ -106,7 +106,7 @@ Geelong beat Southside [92-70](https://www.wnbl.com.au/game?id=69fff071-7351-11f
 
 The quarters were Geelong 21, 23, 24 and 24, and Southside 19, 17, 14 and 20. Geelong led 44-36 at the half and 68-50 after three.
 
-Han started and played 28:02. She had 27 points on 7-of-18 shooting, 3-of-4 from three and 10-of-12 at the line, with 10 rebounds, 5 assists, 1 block, 3 turnovers and a +28. Five of the rebounds were offensive. Those 27 points were 29.3% of Geelong's 92. [Shyla Heal](/wnbl/players/shyla-heal/) had 18 points and 5 assists. Rebecca Pizzey had 10 points and 8 rebounds. [Lil Dart](/wnbl/players/lil-dart/) led Southside with 21.
+Han started and played 28:02. She had 27 points on 7-of-18 shooting, 3-of-4 from three and 10-of-12 at the line, with 10 rebounds, 5 assists, 1 block, 3 turnovers and a +28. Five of the rebounds were offensive. Those 27 points were 29.3% of Geelong's 92. [Shyla Heal](/wnbl/players/shyla-heal/) had 18 points and 5 assists. Rebecca Pizzey had 10 points and 8 rebounds. Lil Dart led Southside with 21.
 
 The AAP report says Han was struck in the eye by [Lucy Cochrane](/wnbl/players/lucy-cochrane/) and left the court midway through the second quarter. She returned and finished the game. Han, in that report: "That's my first time playing in an open arena. I'm so excited. I love it. I hope I can play there every single game." She also said: "I just feel good (when) I can see the sky."
 
