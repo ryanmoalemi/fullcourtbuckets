@@ -119,9 +119,11 @@ On Dec. 12 Xu scored 25 points through three quarters and 0 in the fourth, and B
 
 !note: Han Xu points from the official play-by-play of both games. Dec. 12 quarters are in the [Borlase game file](/news/isobel-borlase-triple-double-bendigo-comeback/data/bendigo-geelong-dec-12-2026.csv). Data through Dec. 19, 2026. Free to use and republish (CC0).
 
-## 5-7, and the season series
+## Records after the win, and the season series
 
-Adelaide is 5-7 and sixth on a wins sort of the 57 finals. This win ended a two-game losing streak, 74-94 at Townsville on Dec. 5 and 76-80 at UC Capitals on Dec. 11. It is Adelaide's second road win, after 81-74 at Southside on Nov. 1. The season series with Geelong is 2-0, after 78-69 in Adelaide on Nov. 17. Geelong is 5-8 and seventh, with two losses in a row.
+After this win, Adelaide was 5-7 and sixth on a wins sort of the 57 finals. This win ended a two-game losing streak, 74-94 at Townsville on Dec. 5 and 76-80 at UC Capitals on Dec. 11. It was Adelaide's second road win, after 81-74 at Southside on Nov. 1. The season series with Geelong is 2-0, after 78-69 in Adelaide on Nov. 17. After the Dec. 19 game, Geelong was 5-8 and seventh, with two losses in a row.
+
+As of Dec. 29, Adelaide is 6-8 and seventh on the [WNBL](/wnbl/) ladder, and Geelong is 6-8 and sixth. Adelaide beat the UC Capitals 87-74 on [Dec. 27](https://www.wnbl.com.au/news/aokuso-and-ciezki-spark-lightning-victory).
 
 The same Saturday, UC Capitals beat Tasmania 88-84. That game is in the 57.
 
@@ -139,7 +141,7 @@ The basketball.com.au report says Adelaide hosts Bendigo on Dec. 23. The officia
 
 A count of 56 games leaves out UC Capitals 88, Tasmania 84, played later on Dec. 19. The completed regular-season count through Saturday is 57.
 
-The same report says Xu's game was her 30th regular-season WNBL game, and it gives a career points total. Those career figures were not rebuilt from older seasons, so they are not used. Her fourth WNBL27 double-double is the part that is in the 57 box scores. She has played 12 games this season.
+The same report says Xu's game was her 30th regular-season WNBL game, and it gives a career points total. Those career figures were not rebuilt from older seasons, so they are not used. Her fourth WNBL27 double-double is the part that is in the 57 box scores. She had played 12 games this season through Dec. 19.
 
 The WNBL's Dec. 16 round preview listed Talbot on 298 career steals. She had 2 steals on Saturday. The career total was not rebuilt from older box scores, so a 300-steal line is not used.
 
