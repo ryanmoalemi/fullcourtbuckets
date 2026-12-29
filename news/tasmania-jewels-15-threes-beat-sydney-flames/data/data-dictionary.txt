@@ -1,0 +1,31 @@
+Full Court Buckets: Tasmania Jewels three-point shooting, WNBL27
+Data through Dec. 29, 2026 (Australian date).
+Source: official WNBL game centre box scores and play-by-play, linked in each row.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+
+wnbl27-all-team-games.csv: one row per team per completed WNBL27 regular-season game (65 games, 130 rows). Preseason excluded.
+tasmania-wnbl27-games.csv: the 14 Tasmania Jewels rows from the same data.
+date_australia: game date in Australia/Sydney.
+team, opponent: team names.
+site: home or away for team.
+result: W or L for team.
+points, opponent_points: final scores.
+three_points_made, three_points_attempted: three-point shots.
+three_point_share_pct: three-pointers made times 3, divided by team points, times 100.
+two_points_made, two_points_attempted: two-point shots (all two-pointers, not only shots in the paint).
+free_throws_made, free_throws_attempted: free throws.
+opponent_three_points_made: opponent made three-pointers.
+turnovers, opponent_turnovers: official team-total turnovers from the whole-game team row.
+source: official WNBL game centre.
+
+tasmania-sydney-dec-29-threes.csv: each made Tasmania three-pointer on Dec. 29, 2026.
+quarter: quarter number. clock: official time remaining in the quarter.
+shooter: player who made the shot.
+assist: teammate credited with an assist at the same quarter and clock; blank if none.
+
+tasmania-sydney-dec-29-lines.csv: whole-game box score for every player with minutes in the Dec. 29 game.
+starter: yes if the player started. minutes: official time played.
+points, rebounds, assists, turnovers: official counts.
+plus_minus: official whole-game plus-minus.
+
+Corrections: ryan@fullcourtbuckets.com
