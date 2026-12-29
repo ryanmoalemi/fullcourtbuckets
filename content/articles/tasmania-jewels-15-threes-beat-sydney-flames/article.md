@@ -98,7 +98,7 @@ Tasmania is 7-7 and fifth, one win ahead of [Geelong Venom](/wnbl/#geelong-venom
 
 The Jewels host Perth, featuring [Georgia Amoore](/wnba/georgia-amoore/), at the Silverdome on Saturday, Jan. 2, at 3 p.m. AEDT. In the US that is Friday, Jan. 1, at 8 p.m. PT and 11 p.m. ET. Perth has lost five straight, including a [78-71 home loss to Tasmania](https://www.wnbl.com.au/game?id=69fb67c9-7351-11f1-a6a2-f7e8d8f93460) on Dec. 13. Opponents have made 9.5 threes a game against Perth, shooting 33.0%. Adelaide comes to Tasmania on Jan. 7 and [Southside Melbourne Flyers](/wnbl/#southside-melbourne-flyers) on Jan. 9.
 
-TV: none listed for this Saturday game in the [official game record](https://www.wnbl.com.au/game?id=69fd9136-7351-11f1-8d35-29358f365fa4). Streaming: 9Now and ESPN via Disney+ in Australia. In the US and elsewhere overseas, every WNBL game streams live on the FIBA YouTube channel, according to the [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season).
+TV: none listed for this Saturday game in the [official game record](https://www.wnbl.com.au/game?id=69fd9136-7351-11f1-8d35-29358f365fa4). Stream: 9Now and ESPN via Disney+ in Australia. In the US and elsewhere overseas, every WNBL game streams live on the FIBA YouTube channel, according to the [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season).
 
 ## Every Tasmania game this season
 
