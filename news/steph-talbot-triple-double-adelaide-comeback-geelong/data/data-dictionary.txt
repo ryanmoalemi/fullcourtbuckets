@@ -1,0 +1,60 @@
+Steph Talbot triple-double, Adelaide Lightning 84, Geelong Venom 80
+Dec. 19, 2026, Microkeeper Arena, Geelong
+Round 10, WNBL27
+Attendance 1,800
+Data through Dec. 19, 2026
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Key finding
+All three WNBL27 triple-doubles came from Dec. 12 through Dec. 19, each in a win after a deficit of 14 or more. The two largest winning comebacks in the 57 completed regular-season games, 16 points and 15 points, both came against Geelong Venom.
+
+Files
+- geelong-adelaide-dec-19-2026.csv: quarter scores, three-point splits, the closing sequence, and Han Xu's quarter split for Dec. 12 and Dec. 19.
+- geelong-adelaide-dec-19-2026-lines.csv: every player on the official whole-game box, including rows that did not play.
+- wnbl27-triple-doubles-and-comebacks.csv: the three triple-doubles in the 57 completed regular-season box scores, with the largest deficit in each winning comeback.
+
+Sources
+- Official WNBL game centre box score and play-by-play: https://www.wnbl.com.au/game?id=69fb43a9-7351-11f1-beb1-057fda5cf68b
+- The feed is get/match/69fb43a9-7351-11f1-beb1-057fda5cf68b on prod.rosetta.nbl.com.au, requested with Origin https://www.wnbl.com.au. The game list is get/wnbl/matches/in/season/2026/all.
+- Whole-game player lines are period 0 of player_match_statistics. Quarter team points and threes are team_match_statistics, periods 1 to 4.
+- A make is a play-by-play row with success true. score_1 is Geelong (home). score_2 is Adelaide (away). The final row is 80 and 84.
+- The triple-double scan is every completed WNBL27 regular-season game with a numeric round and a Sydney date on or before Dec. 19, 2026. That is 57 games. One preseason game on the list is left out. A line counts only when the player has minutes. A triple-double here is 10 or more in at least three of points, rebounds, assists, steals and blocks. The only three lines are Borlase on Dec. 12, Shiels on Dec. 17 and Talbot on Dec. 19. All three are points, rebounds and assists.
+- Largest deficit is the biggest lead the eventual winner trailed by, from that game's play-by-play, walking scores in timestamp order.
+- Quotes are the AAP report on wnbl.com.au and the basketball.com.au match report, which quotes Talbot's post-game interview with Brad Rosen. The X posts are not sources for any number.
+- Next games and broadcasters are the same match list. Geelong at Southside is 2026-12-21 08:00 UTC, primary WNBL 9Now, secondary ESPN on Disney. Bendigo at Adelaide is 2026-12-22 08:00 UTC, primary WNBL 9Now, secondary ESPN on Disney. The open-air wording is the WNBL story of Dec. 1, 2026. US, Australia and rest-of-world platforms are the WNBL how-to-watch page.
+
+Columns in geelong-adelaide-dec-19-2026.csv
+record_type: quarter, threes, closing, or xu_split.
+team: Adelaide Lightning or Geelong Venom. Blank on closing rows.
+period: 1 to 4, or H1, H2 or game on a threes row.
+clock: time remaining in the quarter on a closing row.
+player: the scorer on a closing or xu_split row.
+shot: shot family on a closing row. On an xu_split row this column holds the game date.
+points: quarter points, threes made, points on that make, or Han Xu's whole-game points.
+adelaide: on a threes row, attempts. On a closing row, Adelaide's score after the make. On an xu_split row, Xu's points through three quarters.
+geelong: on a closing row, Geelong's score after the make. On an xu_split row, Xu's fourth-quarter points.
+note: a short label. Blank when none.
+
+Quarter points add to 84 and 80. Adelaide threes are 4-of-15 in the first half and 7-of-10 in the second. Geelong threes are 4-of-13 in the first half and 5-of-12 in the second. Xu's Dec. 12 points are 25 through three quarters and 0 in the fourth. His Dec. 19 points are 22 through three quarters and 4 in the fourth.
+
+Columns in geelong-adelaide-dec-19-2026-lines.csv
+player, team, starter, participated, minutes, points, rebounds, offensive_rebounds, defensive_rebounds, assists, steals, blocks, turnovers, personal_fouls, plus_minus, fgm, fga, fg3m, fg3a, ftm, fta.
+minutes are the official clock, written M:SS. plus_minus is the official whole-game figure. A 0:00 row is on the sheet and did not play. Aspen Crase, Aleks Connolly, Millicent McCarthy and Jasmine King are the 0:00 rows.
+
+Columns in wnbl27-triple-doubles-and-comebacks.csv
+record_type is triple_double.
+date is the Australia/Sydney date of the tip.
+largest_deficit is the biggest hole the winner overcame.
+deficit_score is the winner, then the loser, at the first time that hole was reached.
+deficit_clock is the play-by-play clock at that score. Talbot's 15-point hole was first Adelaide 30, Geelong 45, with 0:36 left in the second. The same 15-point margin was still there at 47-32 early in the third.
+game_id is the WNBL external id. The game centre URL is https://www.wnbl.com.au/game?id= plus that id.
+
+Notes
+- Adelaide's first lead was 5-4, on Talbot's second free throw with 7:05 left in the first. The next Adelaide lead was Westbeld's three for 78-77. The made-shot clock on that three is 2:09.
+- The 13-1 run is Adelaide from 42 to 55, while Geelong scored 1, from Heal's three at 55-42 to Westbeld's three at 56-55.
+- Han Xu's last basket made it 73-68 with 5:10 left. She did not score after that.
+- Rebecca Pizzey is on one WNBL27 box score, this game. That is a WNBL27 debut. A career debut was not checked against older seasons.
+- Talbot's 10 rebounds and 10 assists are her highs in 8 WNBL27 games. Her points high in those 8 games is 19, on Oct. 24.
+- Records add the 57 finals. Adelaide is 5-7. Geelong is 5-8. On a wins sort Adelaide is sixth and Geelong is seventh.
+- The basketball.com.au report lists Adelaide hosting Bendigo on Dec. 23. The official game record has Tuesday, Dec. 22, and the final is Bendigo 93, Adelaide 63.

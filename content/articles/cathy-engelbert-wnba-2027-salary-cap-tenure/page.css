@@ -1,0 +1,9 @@
+/* Phone tables: keep the key figure in its own column and put every other field on a full-width line. */
+@media (max-width:640px){
+html body .article table.fcb-stack:not(#fcb-x) tbody tr{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:start;column-gap:12px;row-gap:4px}
+html body .article table.fcb-stack:not(#fcb-x) tbody tr::after{content:none!important;display:none!important}
+html body .article table.fcb-stack:not(#fcb-x) .fcb-r-name{grid-column:1;grid-row:1;max-width:100%!important}
+html body .article table.fcb-stack:not(#fcb-x) tbody tr:not(:has(.fcb-r-key)) .fcb-r-name{grid-column:1/-1}
+html body .article table.fcb-stack:not(#fcb-x) .fcb-r-key{grid-column:2;grid-row:1;max-width:none!important;justify-self:end}
+html body .article table.fcb-stack:not(#fcb-x) .fcb-r-more{grid-column:1/-1;flex:none!important;width:100%!important;max-width:100%!important}
+}

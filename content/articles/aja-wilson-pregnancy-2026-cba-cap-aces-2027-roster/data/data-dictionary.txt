@@ -1,0 +1,34 @@
+A'ja Wilson 2026 production, Las Vegas 2027 cap, and the pregnancy cap exception
+Built by Full Court Buckets. Free to use and republish (CC0 1.0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+Data through: Dec. 19, 2026.
+
+Files
+- aces-2026-production-by-2027-contract.csv: every Las Vegas player with a 2026 regular-season line, plus Janiah Barker, who is signed for 2027 and has no 2026 Aces line. Three group rows and a team row sit at the bottom.
+- aces-2027-cap-and-maternity-exception.csv: the Spotrac 2027 Aces cap figures, Wilson's contract years, and the cap-space math if her salary is exempt while she is out.
+
+Methods
+Regular-season totals are the Basketball-Reference 2026 Las Vegas Aces team page, read Dec. 19, 2026. Shares use the team totals on that page: 4,025 points, 1,471 rebounds, 216 blocks, 717 free throws made. A share is the player or group total divided by the team total, shown to four decimals in the CSV and to one decimal in the story.
+The three groups are:
+1. A'ja Wilson.
+2. The other four players on the Spotrac 2027 Aces cap table: Chelsea Gray, Jewell Loyd, Dana Evans and Janiah Barker.
+3. Every other 2026 Ace. That residual is 4,025 minus 1,073 minus 907 = 2,045 points.
+Barker is on the Basketball-Reference roster and is not in the totals table, so her 2026 line is entered as zero games.
+Group minutes for "other 4 signed" are Gray 1,406 + Loyd 1,089 + Evans 214 + Barker 0 = 2,709. Group games are not a team game count.
+Cap space with Wilson's salary exempt is 2,772,400 + 1,650,000 = 4,422,400. The increase is 1,650,000 / 2,772,400 = 0.59515, shown as 59.5 percent.
+Wilson's share of committed payroll is 1,650,000 / 4,227,600 = 0.39029, shown as 39.0 percent.
+Wilson's share of the $7,000,000 cap is 1,650,000 / 7,000,000 = 0.23571, which matches Spotrac's 23.57 percent.
+
+Sources checked Dec. 19, 2026
+- https://www.basketball-reference.com/wnba/teams/LVA/2026.html
+- https://www.spotrac.com/wnba/las-vegas-aces/cap/_/year/2027
+- https://www.spotrac.com/wnba/free-agents/_/year/2027/team/lv
+- https://www.spotrac.com/wnba/player/_/id/29875/aja-wilson/contract/summary
+- https://www.wnba.com/news/wilson-named-2026-most-valuable-player
+- https://www.wnba.com/news/las-vegas-aces-re-sign-aja-wilson
+- https://www.vogue.com/article/aja-wilson-and-bam-adebayo-pregnancy-engagement-announcement-exclusive
+
+What this file does not do
+It does not treat Spotrac's Aces free-agent page as a complete list. That page, read Dec. 19, 2026, lists Jackie Young, Stephanie Talbot, Kierstan Bell, Brianna Turner, Cheyenne Parker-Tyus and Justine Pissott. It does not list NaLyssa Smith or Mai Yamamoto. The residual group is "no 2027 contract on the Spotrac cap table," not a certified free-agent roll.
+It does not use Spotrac's note that Wilson's 2027 salary will rise to 20 percent of the 2027 cap. The printed 2027 cap hit is $1,650,000, and Spotrac marks the 2027 and 2028 rows as estimates.
+It does not count the $280,800 draft placeholders in the $4,227,600 committed total. Spotrac says those placeholders are not in the allocation total.

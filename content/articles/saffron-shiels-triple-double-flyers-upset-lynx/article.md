@@ -150,11 +150,11 @@ Tasmania is 6-4. Perth has more wins. Tasmania has the better win percentage, .6
 
 Perth plays at Sydney on Sunday, Dec. 20, at 1 p.m. AEDT at Quaycentre. In the US that is 6 p.m. PT and 9 p.m. ET on Saturday, Dec. 19. [Game centre](https://www.wnbl.com.au/game?id=6a203524-7351-11f1-a309-5fd3a6c01734).
 
-TV: 9Go. Streaming: 9Now and ESPN via Disney+ in Australia. Outside Australia, including the US, the game streams live on the FIBA YouTube channel. The game record lists 9Go, with 9Now and ESPN on Disney. [How to watch the WNBL27 season](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season).
+TV: 9Go. Stream: 9Now and ESPN via Disney+ in Australia. Outside Australia, including the US, the game streams live on the FIBA YouTube channel. The game record lists 9Go, with 9Now and ESPN on Disney. [How to watch the WNBL27 season](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season).
 
 Southside hosts Geelong on Monday, Dec. 21, at 7 p.m. AEDT at John Cain Arena. In the US that is 12 a.m. PT and 3 a.m. ET, still Monday, Dec. 21. [Game centre](https://www.wnbl.com.au/game?id=69fff071-7351-11f1-bdea-47bec49b504a).
 
-TV: none listed on this game record. Streaming: 9Now and ESPN via Disney+ in Australia, and the FIBA YouTube channel outside Australia, including the US. The game record lists 9Now and ESPN on Disney. 9Go is the Sunday window.
+TV: none listed on this game record. Stream: 9Now and ESPN via Disney+ in Australia, and the FIBA YouTube channel outside Australia, including the US. The game record lists 9Now and ESPN on Disney. 9Go is the Sunday window.
 
 ## Left off this page
 

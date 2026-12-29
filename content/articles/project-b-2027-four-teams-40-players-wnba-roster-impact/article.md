@@ -1,6 +1,6 @@
 ---
 title: "Kelsey Mitchell leads 4 unrestricted free agents on Project B's 30-player list as the league cuts to 4 teams"
-seo_title: "Project B cuts to 4 teams: 4 of 30 named players are 2027 UFAs"
+seo_title: "Project B cuts to four teams"
 slug: project-b-2027-four-teams-40-players-wnba-roster-impact
 date: 2026-12-20T12:00:00-08:00
 category: news
@@ -34,7 +34,9 @@ table_headshots: true
 sortable_tables: true
 ---
 
-[Kelsey Mitchell](/wnba/kelsey-mitchell/) averaged 24.7 points for the [Indiana Fever](/wnba/teams/indiana-fever/) in 2026 and is a 2027 unrestricted free agent. She is one of 30 players named for Project B, which now plans 4 teams and 40 spots, with 10 still open 17 days before Seoul camp on Jan. 6.
+[Kelsey Mitchell](/wnba/kelsey-mitchell/) averaged 24.7 points for the [Indiana Fever](/wnba/teams/indiana-fever/) in 2026 and is a 2027 unrestricted free agent. She is one of 30 players named for Project B, which now plans 4 teams and 40 spots, with 10 still unnamed as of Dec. 20. Seoul camp starts Jan. 6.
+
+Update, Dec. 29: Fenerbahçe signed [Leonie Fiebich](/wnba/leonie-fiebich/), and [Essentially Sports reported](https://www.essentiallysports.com/wnba-basketball-newsny-liberty-star-reportedly-pulls-out-of-project-b-to-join-fenerbahce-this-offseason/), citing The Athletic's Anne Costabile, that Fiebich had pulled out of Project B. That leaves 29 of the 30 previously named players and 11 spots if the camp has 40 players. The tables and chart keep the Dec. 20 snapshot.
 
 ## The 30 named players, with 2026 scoring and 2027 WNBA status
 
@@ -99,27 +101,27 @@ Prentice told Yonhap on Dec. 17: "The players, in aggregate, will be the biggest
 
 [Unrivaled Season 3](/unrivaled/) tips off Jan. 8, 2027, one day before Project B's Seoul draft. Unrivaled's [Dec. 18 guide](https://www.unrivaled.basketball/news/season-3-of-unrivaled-everything-you-need-to-know-o4gbj52gy6xi) lists eight clubs: Breeze BC, Lunar Owls BC, Hive BC, Rose BC, Phantom BC, Mist BC, Laces BC and Vinyl BC. The eight tour stops on that page are Boston, Los Angeles, Detroit, San Francisco, New York, Minneapolis, Houston and Philadelphia. Games also run from the league's Miami home at Sephora Arena. The same guide says Season 3 airs exclusively on TNT, truTV and HBO Max.
 
-TV: TNT and truTV. Streaming: HBO Max.
+TV: TNT and truTV. Stream: HBO Max.
 
 None of Project B's 30 named players is on Unrivaled's Nov. 4 roster of 48. The [Season 3 roster page](/news/unrivaled-season-3-rosters/) has that club list. Front Office Sports wrote that Project B's January-to-April window conflicts with Unrivaled and European leagues, and does not conflict with the WNBA or FIBA.
 
-The [WNBL](/wnbl/) is already in season. Full Court Buckets' 2026-27 files run from Oct. 15, 2026 to March 31, 2027, with 9 teams and 121 players on the Dec. 20 feed. None of the 30 is on that feed. In Australia, WNBL games are on 9Now and on ESPN through Disney+. Outside Australia, every game streams free on the FIBA YouTube channel.
+The [WNBL](/wnbl/) is already in season. Full Court Buckets' 2026-27 files run from Oct. 15, 2026 to March 31, 2027, with 9 teams and 121 players on the Dec. 20 feed. None of the 30 is on that feed. In Australia, WNBL games are on 9Now and on ESPN through Disney+. Outside Australia, the [WNBL how-to-watch page](https://www.wnbl.com.au/pages/how-to-watch) lists All Women's Sports Network for the US and the WNBL YouTube channel for every other country.
 
 The WNBA's 2027 regular season starts May 7 and runs through Sept. 16, with 15 teams and 50 games each, in the league's [Dec. 14 schedule release](https://www.wnba.com/news/2027-schedule-release). That release says the television and streaming schedule will come later.
 
 Project B told USA TODAY that Host Broadcast Services is the official broadcaster and that games will stream live on YouTube. Yonhap reported Prentice saying the first season will stream live and free on the league's YouTube channel.
 
-TV: Host Broadcast Services, as USA TODAY reported. Streaming: YouTube, free, as Yonhap and USA TODAY reported.
+TV: Host Broadcast Services, as USA TODAY reported. Stream: YouTube, free, as Yonhap and USA TODAY reported.
 
 ## How the four winter options compare
 
-Project B is the smallest of the four by team count, and the only one of the four that is still filling 10 public roster spots 17 days before camp. Unrivaled has 48 players already assigned to clubs. The WNBA does not start until May.
+Project B is the smallest of the four by team count, and the only one of the four that is still filling public roster spots eight days before the Jan. 6 camp. Unrivaled has 48 players already assigned to clubs. The WNBA does not start until May.
 
 | League | Teams | Players | Format | Dates | Stops | Pay and equity | TV and streaming |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Project B | 4 | 40 planned, 30 named | 5-on-5 tour | Jan. 6 to April 4, 2027 | Seoul camp, Hangzhou, Tokyo, 2 open | Player equity. Salaries not disclosed | TV: HBS. Streaming: YouTube |
 | [Unrivaled Season 3](/unrivaled/) | 8 | 48 | 3-on-3 | Jan. 8 to March 5, 2027 | 8 U.S. tour stops, plus Miami | Not restated from a primary Unrivaled release | TV: TNT and truTV. Streaming: HBO Max |
-| [WNBL](/wnbl/) | 9 | 121 on the Dec. 20 feed | 5-on-5 clubs | Oct. 15, 2026 to March 31, 2027 | Australian clubs | Club contracts | TV: 9Now, ESPN via Disney+ in Australia. Streaming: FIBA YouTube outside Australia |
+| [WNBL](/wnbl/) | 9 | 121 on the Dec. 20 feed | 5-on-5 clubs | Oct. 15, 2026 to March 31, 2027 | Australian clubs | Club contracts | TV: 9Now, ESPN via Disney+ in Australia. Streaming: All Women's Sports Network in the US; WNBL YouTube elsewhere |
 | WNBA 2027 | 15 | 50-game season | 5-on-5 clubs | May 7 to Sept. 16, 2027 | 15 home arenas | CBA salaries | TV and streaming assignments not released |
 
 Source: Project B counts and dates are the December reports cited above. Unrivaled clubs, dates and the broadcast line are Unrivaled's Dec. 18 guide and the Season 3 roster file. WNBL teams, dates and the player count are Full Court Buckets files checked Dec. 20. WNBA dates are the Dec. 14 league release. Data through Dec. 20, 2026. Methods: one row per league. Free to use and republish (CC0). Download (CC0): [league comparison (CSV)](/news/project-b-2027-four-teams-40-players-wnba-roster-impact/data/project-b-2027-offseason-league-comparison.csv).

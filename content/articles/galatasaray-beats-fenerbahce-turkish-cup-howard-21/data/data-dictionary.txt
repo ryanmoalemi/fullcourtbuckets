@@ -1,0 +1,32 @@
+Turkish Cup final, Dec. 27-28, 2026: WNBA players in the Galatasaray-Fenerbahce final
+Data through Dec. 28, 2026.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- turkish_cup_final_2026_wnba_players.csv: every player in the final with WNBA experience in the Full Court Buckets player file.
+
+Not built
+- turkish_cup_final_2026_two_day_split.csv was not built. The TBF play-by-play for match 364617 did not load from this workspace. Player scoring was not split across Dec. 27 and Dec. 28 by estimate.
+
+Sources
+- Score, quarters, team rates, assists, rebounds, turnovers, largest lead, lead time and attendance: TBF match page https://www.tbf.org.tr/ligler/ktk/mac-detay/364617
+- Stoppage clock, 42-35 score, Monday 18:00 restart, closed doors, Turkcell Basketbol Gelisim Merkezi Milli Takimlar Salonu: TBF note https://tbf.org.tr/haber/halkbank-kadinlar-turkiye-kupasi-final-maci-yarina-ertelendi-2026-12-27
+- Galatasaray player lines that the club printed: https://www.galatasaray.org/haber/basketbol/kadin-basketbol/halkbank-kadinlar-turkiye-kupasi-sampiyonu-galatasaray-cagdas-faktoring/61754
+- WNBA teams and seasons: Full Court Buckets player files, checked Dec. 27, 2026.
+- 2027 status: Full Court Buckets 2027 free-agent list, checked Dec. 1, 2026. A blank or "Not on FCB 2027 free-agent list" means that list does not carry the player.
+
+Columns
+player: name used on the Full Court Buckets player page.
+fcb_slug: player-page slug.
+club: Turkish club in this final.
+wnba_teams: WNBA teams in the Full Court Buckets season file, most recent first where the file lists them that way. The CSV lists them in the order stored.
+wnba_seasons: seasons with a row in that file.
+status_2027: label on the Full Court Buckets 2027 free-agent list, or a note that the player is not on that list.
+min, pts, reb, ast, stl, blk, fg: final line. Blank means the primary recap used here did not print that cell. Blank is not zero.
+stats_note: where the printed line came from, or why the cells are blank.
+
+Notes
+- Day-1 team points are the TBF stoppage score, Galatasaray 42, Fenerbahce 35, with 1:42 left in the third quarter.
+- Day-2 team points are the final score minus that stoppage score: Galatasaray 13, Fenerbahce 16.
+- Those team splits do not need the play-by-play. Player splits do, so they are omitted.
