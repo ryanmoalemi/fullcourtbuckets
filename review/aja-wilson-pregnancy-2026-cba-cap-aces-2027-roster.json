@@ -1,0 +1,120 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "A'ja Wilson is engaged and expecting, and her $1.65 million salary is the top 2027 cap hit",
+  "url_path": "/news/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/",
+  "files": [
+    "content/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/article.md",
+    "content/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/photo.jpg",
+    "content/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/aces-2026-production-2027-cap.png",
+    "content/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/data/aces-2026-production-by-2027-contract.csv",
+    "content/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/data/aces-2027-cap-and-maternity-exception.csv",
+    "content/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/data/data-dictionary.txt",
+    "news/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/index.html",
+    "images/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/aces-2026-production-2027-cap.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "A'ja Wilson said she is engaged and expecting her first child, and her $1,650,000 salary is the largest 2027 cap hit in the WNBA",
+      "Wilson scored 1,073 of the Aces' 4,025 points, and 2,045 points sit with players who have no 2027 contract on the Spotrac cap table",
+      "If Wilson's $1,650,000 comes off the 2027 cap, Las Vegas space moves from $2,772,400 to $4,422,400"
+    ],
+    "chosen": "A'ja Wilson said she is engaged and expecting her first child. Her $1,650,000 salary for 2027 is the largest cap hit in the WNBA, and a pregnancy exception can lift that salary off the Las Vegas Aces cap while she is out."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The engagement and pregnancy, ages, Uno meeting, February 2025 public date, and the four quotes match the Dec. 19, 2026 Vogue exclusive. The Aces X post text and 16:23 UTC timestamp were read from the post. MVP voting and 2026 averages match the Oct. 8 WNBA release. The April 15 Aces release confirms the re-signing and does not print the salary. Year-by-year dollars, the $1,650,000 cap hit, 23.57 percent, the five signed salaries, $4,227,600 committed, $2,772,400 space ranked 15th, and the 5-of-12 roster match Spotrac on Dec. 19. Regular-season totals match the Basketball-Reference Aces page: Wilson 1,073 of 4,025 points, 384 of 1,471 rebounds, 79 of 216 blocks. Not 10 because Spotrac marks the 2027 and 2028 salaries as estimates, and the pregnancy cap exception is taken from the UB Law Sports Forum report rather than the CBA text."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The Vogue story is the announcement. This page adds the 2027 cap hit, the three-way split of 2026 points, rebounds and blocks, the 59.5 percent cap-space change if Wilson's salary is exempt, and the gap between Spotrac's Aces free-agent page and the FCB free-agency board on NaLyssa Smith and Mai Yamamoto."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Two CC0 CSVs, a data dictionary, and a chart built from the Basketball-Reference team totals and the Spotrac cap table. The residual 2,045 points, 830 rebounds and 116 blocks are the team totals minus Wilson and the other four signed players. No interview."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the 2027 roster and cap, not the announcement alone. Wilson is 26.7 percent of the points and the only signed center. Players with no 2027 contract on the cap table scored 50.8 percent of the points."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi. The site already publishes Wilson, the Aces, the 2027 schedule, and the 2027 free-agency board. The piece is document work. There is no first-hand reporting."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, one-line opening, then the production table and chart. The licensed Aug. 8, 2026 photo is the hero. Cap table, CBA notes, unsigned lines, and the May 8 opener follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 19 read, CC0 downloads, and a left-off list for the missing salary on the Aces release, Spotrac's estimate rows, the 20 percent escalate note, the UB Law report, and the missing due date. Photo credit is John McClellan, CC BY-SA 4.0."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case headline. No em dashes. Quotes stay inside the Vogue wording. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the announcement in the first sentence and the cap hit in the second. The May 8 opener is dated, and TV and streaming are both marked not released."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The page keeps the printed $1,650,000 cap hit even though Spotrac also says the 2027 salary will rise to 20 percent of the cap. It does not treat Spotrac's free-agent page as complete when Smith and Yamamoto are missing from it."
+      }
+    ],
+    "info_gain": "Wilson's $1,650,000 is 23.57 percent of the $7,000,000 cap and 39.0 percent of Las Vegas's $4,227,600. She scored 26.7 percent of the 2026 points. The other four signed players scored 22.5 percent. Players with no 2027 contract on the cap table scored 50.8 percent. Exempting her salary would move cap space from $2,772,400 to $4,422,400.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:A'ja Wilson vs. Napheesa Collier of the Minnesota Lynx (August 8, 2026).jpg",
+      "author": "John McClellan",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A%27ja_Wilson_vs._Napheesa_Collier_of_the_Minnesota_Lynx_(August_8,_2026).jpg",
+      "note": "Wilson in a red Aces No. 22 jersey shooting over Napheesa Collier on Aug. 8, 2026. Original 2808x1872. Cropped to 16:9 with the ball and both heads in frame, then exported as photo.jpg at 1600x900. The same Commons file was used as a body photo on the Kelsey Mitchell cap story. Focal point center 18%."
+    }
+  ],
+  "unique": [
+    "Wilson scored 1,073 of 4,025 points (26.7 percent), 384 of 1,471 rebounds (26.1 percent) and 79 of 216 blocks (36.6 percent).",
+    "The other four players signed for 2027 scored 907 points (22.5 percent), 257 rebounds (17.5 percent) and 21 blocks (9.7 percent).",
+    "Players with no 2027 contract on the Spotrac cap table scored 2,045 points (50.8 percent).",
+    "If Wilson's $1,650,000 is exempt, listed cap space moves from $2,772,400 to $4,422,400, a 59.5 percent increase.",
+    "Spotrac's Dec. 19 Aces free-agent page lists six players and does not list NaLyssa Smith or Mai Yamamoto. The FCB free-agency board lists both as unrestricted."
+  ],
+  "unverified": [
+    "The April 15, 2026 Aces release does not print Wilson's salary. The dollars are Spotrac's, and Spotrac marks 2027 and 2028 as estimates.",
+    "Spotrac's note that the 2027 salary will rise to 20 percent of the 2027 cap is not used as the cap hit. The printed hit is $1,650,000.",
+    "The pregnancy and childbirth salary-cap exception is from the May 10, 2026 UB Law Sports Forum report, not from the May 22 league release.",
+    "Vogue and the Aces post do not give a due date or a 2027 return timeline.",
+    "National TV and streaming for the May 8, 2027 opener are not in the Dec. 14 schedule release."
+  ]
+}
