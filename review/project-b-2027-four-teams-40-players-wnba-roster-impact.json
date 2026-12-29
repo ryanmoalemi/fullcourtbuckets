@@ -1,0 +1,120 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Kelsey Mitchell leads 4 unrestricted free agents on Project B's 30-player list as the league cuts to 4 teams",
+  "url_path": "/news/project-b-2027-four-teams-40-players-wnba-roster-impact/",
+  "files": [
+    "news/project-b-2027-four-teams-40-players-wnba-roster-impact/index.html",
+    "news/project-b-2027-four-teams-40-players-wnba-roster-impact/data/project-b-2027-announced-roster.csv",
+    "news/project-b-2027-four-teams-40-players-wnba-roster-impact/data/project-b-2027-offseason-league-comparison.csv",
+    "news/project-b-2027-four-teams-40-players-wnba-roster-impact/data/data-dictionary.txt",
+    "images/articles/project-b-2027-four-teams-40-players-wnba-roster-impact/roster-footprint.webp"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Kelsey Mitchell averaged 24.7 points in 2026 and is a 2027 unrestricted free agent on Project B's named list",
+      "4 of the 30 named players are unrestricted 2027 free agents",
+      "Project B cut the January launch to 4 teams, with 10 of 40 spots still unnamed 17 days before Seoul camp"
+    ],
+    "chosen": "Kelsey Mitchell averaged 24.7 points in 2026 and is a 2027 unrestricted free agent on Project B's named list"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The 30 names are the Front Office Sports list updated Dec. 16, 2026. Scale-back facts are the Dec. 16 FOS report, the Dec. 17 Yonhap, Seoul Economic Daily and SBS reports, the Dec. 17 USA TODAY story, and the Dec. 16 A Punt report. 2026 teams, games and points are Full Court Buckets season files. 2027 status uses the Dec. 9 free-agency file, then draft year for players not on that file. Unrivaled and WNBL checks use this site's roster files. Not 10 because Project B did not confirm the 40-player count to Front Office Sports, and Munich as a team city is a Korean-media report the spokesperson declined to confirm to FOS."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The 30 names are crossed with 2026 WNBA team, 2026 points, 2027 free-agency status, Unrivaled Season 3 and the 2026-27 WNBL. Counts that the December stories did not publish: 4 unrestricted free agents, 7 rookie-scale draftees, 8 other players under contract, 4 reserved, 1 unsigned, 1 retired, 5 with no 2026 WNBA line, 0 on Unrivaled, 0 on the WNBL feed, and Minnesota with 4 players on 2026 game logs."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Each of the 30 names was matched to a Full Court Buckets player file or marked as having no page. Free-agency rows, draft years, Unrivaled's 48 and the WNBL feed were checked. The page has a chart, two CSVs and a data dictionary. No interview."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The cut is the WNBA contract and 2026 roster impact of the named list, set next to Unrivaled's Jan. 8 open and the WNBL, rather than a rewrite of the scale-back reports."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes the 2027 free-agent file, Unrivaled Season 3 rosters and WNBL rosters. No interview with Project B or the players."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Headline, byline, 16:9 photo of Kelsey Mitchell, one-line opening, then the 30-player table with circle headshots. Phone rows stack into cards. The league comparison sits below the reporting."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 20 data date, CC0 downloads, the John Mac credit, the Nia Coffey and Nia Brodie name note, and the gap between Korean reports of 40 players and FOS saying the league would not confirm that count. The how-made note is on the page."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. Quotes stay inside the reports that printed them. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the named players, whether each has a 2027 WNBA contract question, and how Project B's January dates sit next to Unrivaled, the WNBL and the May 7 WNBA open."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The judgment is specific: 4 unrestricted free agents, Mitchell at 24.7 points, no overlap with Unrivaled or the WNBL, and 10 unnamed spots. The 40-player figure is kept as a Korean-media report where FOS said the league would not confirm it."
+      }
+    ],
+    "info_gain": "Of Project B's 30 named players, 4 are 2027 unrestricted free agents, led by Kelsey Mitchell at 24.7 points. Seven are 2024-2026 draftees not on the pending free-agent file. None of the 30 is on Unrivaled Season 3 or the 2026-27 WNBL feed. 26 have a WNBA regular-season game in the 2008-2026 files.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Kelsey_Mitchell_2026.jpg",
+      "author": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kelsey_Mitchell_2026.jpg",
+      "note": "WNBA All-Star press conference, Chicago, July 25, 2026. Same licensed 16:9 file already used on the Kelsey Mitchell free-agency story. Focal point center 42%."
+    }
+  ],
+  "unique": [
+    "4 of the 30 named players are 2027 unrestricted free agents: Kelsey Mitchell, Sophie Cunningham, Betnijah Laney-Hamilton and Mai Yamamoto.",
+    "7 named players were drafted in 2024, 2025 or 2026 and are not on the Dec. 9 pending free-agent file: Cardoso, Lacan, Timpson, Jocyte, Fudd, Fam and Dugalic.",
+    "None of the 30 is on Unrivaled's 48-player Season 3 roster or the Dec. 20 WNBL feed.",
+    "26 of the 30 have at least one WNBA regular-season game in the 2008-2026 files. Wang Xuemeng, Shiori Yasuma, Veronika Vorackova and Mariona Ortiz have no player page and no season line, which matches the Front Office Sports split.",
+    "Minnesota had 4 players with 2026 games on the named list. Indiana, Washington and New York had 3 each when traded players are counted on both teams."
+  ],
+  "unverified": [
+    "The 40-player, 10-per-team count. Yonhap, SBS and Seoul Economic Daily reported it from the Seoul plans and Prentice's Dec. 17 briefing. Front Office Sports said the league would not confirm a final player count.",
+    "Macau, Singapore, Munich and Hangzhou as the four team cities. Seoul Economic Daily and SBS reported that from the briefing. A Project B spokesperson declined to confirm Munich as a tour site to Front Office Sports.",
+    "The two competition stops that are still unnamed.",
+    "The March 12, 2026 Business Wire release. The page timed out. Valencia's original dates are taken from Sports Business Journal on March 12 and from A Punt on Dec. 16, which do not match each other (March 12-22 vs March 12-21).",
+    "Unrivaled player pay or equity terms. This page does not restate them from a primary Unrivaled release.",
+    "WNBA 2027 television and streaming assignments. The Dec. 14 schedule release says that schedule will come later.",
+    "Whether Nia Coffey now uses the name Nia Brodie. The announced Project B name is Nia Coffey. This site's profile currently lists Nia Brodie.",
+    "Rookie-scale labels. They are a reading of draft year for players not on the pending free-agent file, not a league ruling on each contract."
+  ]
+}
