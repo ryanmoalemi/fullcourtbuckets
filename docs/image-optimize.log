@@ -1,8 +1,8 @@
 files rewritten: 2
-html files rewritten: 827
+html files rewritten: 828
 images missing alt: 0
 
-fallback dropped images/articles/cathy-engelbert-wnba-2027-salary-cap-tenure/photo.jpg; serving photo.webp (72778 bytes)
+fallback dropped images/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/aces-2026-production-2027-cap.png; serving aces-2026-production-2027-cap.webp (35334 bytes)
 KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
 KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
 KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
