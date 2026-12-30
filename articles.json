@@ -1,5 +1,42 @@
 [
   {
+    "slug": "unrivaled-season-3-wnba-all-stars-by-club",
+    "url": "/news/unrivaled-season-3-wnba-all-stars-by-club/",
+    "title": "Breeze and Laces hold 6 of the 13 WNBA All-Stars on Unrivaled rosters",
+    "description": "Paige Bueckers led the All-Star fan vote and is one of 13 final-roster All-Stars on Unrivaled clubs. Breeze and Laces have 3 each. Phantom and Rose have none.",
+    "category": "news",
+    "date": "2026-12-30T13:30:00-08:00",
+    "imageAlt": "Paige Bueckers in a purple Breeze jersey, looking toward the camera",
+    "imageCredit": "Paige Bueckers in Breeze gear. Photo: Unrivaled",
+    "teams": [
+      "dallas-wings",
+      "phoenix-mercury",
+      "seattle-storm",
+      "golden-state-valkyries",
+      "las-vegas-aces",
+      "minnesota-lynx",
+      "washington-mystics",
+      "toronto-tempo",
+      "atlanta-dream",
+      "new-york-liberty"
+    ],
+    "imageFocal": "center 18%",
+    "imageSourceSha": "535e3815008eb7f984bebb721f0872bdedfa8f023194c67f688e1a8c7d324c8a",
+    "image": "/images/articles/unrivaled-season-3-wnba-all-stars-by-club/hero-1200.webp",
+    "imageSource": "/images/articles/unrivaled-season-3-wnba-all-stars-by-club/photo.jpg",
+    "imageHero": "/images/articles/unrivaled-season-3-wnba-all-stars-by-club/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageHero2x": "/images/articles/unrivaled-season-3-wnba-all-stars-by-club/hero-2x.webp",
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
+    "imageOg": "/images/articles/unrivaled-season-3-wnba-all-stars-by-club/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageWidth": 1200,
+    "imageHeight": 675
+  },
+  {
     "slug": "perth-beats-geelong-96-88-three-double-doubles",
     "url": "/news/perth-beats-geelong-96-88-three-double-doubles/",
     "title": "Perth beats Geelong 96-88 as Key, Amoore and Maley post the season's only three-double-double game",
@@ -1409,7 +1446,7 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-12-02",
+    "dateModified": "2026-12-30",
     "imageSourceSha": "03d94f55777f0ff071781eba8a080406c41ab6809176d444b2b5b0426dc301f3"
   },
   {
