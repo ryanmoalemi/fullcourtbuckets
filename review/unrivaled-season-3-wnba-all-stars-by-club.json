@@ -1,0 +1,102 @@
+{
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The 22 names are the final 2026 All-Star roster on WNBA.com, checked Dec. 30, 2026, including Kahleah Copper and excluding Kelsey Plum. Club assignments match the eight Unrivaled roster pages the same day. Career All-Star counts for the 13 are the WNBA.com ASG column or the July 22 Copper release. Breeze 3, Laces 3, Hive 2, Lunar Owls 2, Vinyl 2, Mist 1, Phantom 0, Rose 0."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The page counts the final 22-player All-Star roster by Unrivaled club, which the roster story does not. It separates that 13 from the roster page's 14, which still counts Kelsey Plum after she was replaced. It also gives each of the 13 a 2026 role and a career All-Star count, and a CC0 CSV of all 22."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Eight club roster pages, the final All-Star roster, the starters and reserves releases, the Copper replacement release, and the Oct. 28 and Nov. 4 Unrivaled releases were checked. The page has two tables, two CSVs and a data dictionary."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The cut is how many final-roster All-Stars each Season 3 club has, not a rewrite of the Nov. 4 roster release."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline linked to the author page. No interview. Counts are tied to WNBA.com and Unrivaled pages."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 9,
+        "max": 10,
+        "reason": "The H1 is the finding. The byline sits under the headline and above the Bueckers photo. The club count sits under a short lead. Desktop and phone both keep the full title above the fold."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "House how-this-story-was-made note, Photo: Unrivaled credits, CC0 downloads, and a Dec. 30, 2026 data-through date."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case headline, plain sentences, no em dashes. In-article links open in a new tab. Table notes sit under each table."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 9,
+        "max": 10,
+        "reason": "A reader gets the club counts, the 13 names, the nine All-Stars who are not on a club, and links to the roster story, the Unrivaled hub and the schedule."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Specific vote total, club counts and dates. Mist, Phantom and Rose are stated as counts, without a guessed reason."
+      }
+    ],
+    "info_gain": [
+      "13 of the 22 players on the final 2026 All-Star roster are on Unrivaled club rosters as of Dec. 30, 2026",
+      "Breeze and Laces have 3 each. Hive, Lunar Owls and Vinyl have 2. Mist has 1. Phantom and Rose have 0",
+      "The 13 have 39 career All-Star selections combined, using the WNBA.com count that includes 2026",
+      "The roster story's 14 counts both Kelsey Plum and Kahleah Copper. This page uses the final 22, so Plum is out and Copper is in"
+    ],
+    "ai_flags": [
+      "A draft put both table notes under the second table. Each table now has its own note.",
+      "A draft left table headshots at full image size. The page CSS now keeps them at 32 pixels."
+    ]
+  },
+  "unique": [
+    "Breeze and Laces hold 6 of the 13 final-roster All-Stars on Unrivaled clubs.",
+    "Paige Bueckers led the 2026 fan vote with 1,045,051 votes and is one of three All-Stars on Breeze.",
+    "Mist, the defending champion, has one of the 13: Breanna Stewart. Phantom and Rose have none.",
+    "Counting the original July roster, with Plum in and Copper out, still leaves 13 on club rosters."
+  ],
+  "unverified": [
+    "Unrivaled's 80 combined WNBA All-Star selections line was not recounted and is not used.",
+    "The GPT and Gemini readability review did not run in this environment."
+  ],
+  "opening_check": {
+    "hook": "pass",
+    "hook_test": "pass",
+    "photo_match": "pass",
+    "unseen_refs": "pass",
+    "lead_candidates": [
+      "Paige Bueckers led the 2026 All-Star fan vote with 1,045,051 votes and is one of three All-Stars on Breeze.",
+      "Gabby Williams, the 2026 Finals MVP, is one of three All-Stars on Laces.",
+      "Thirteen of the 22 players on the final 2026 All-Star rosters are on Unrivaled clubs."
+    ],
+    "chosen": "Paige Bueckers led the 2026 All-Star fan vote with 1,045,051 votes and is one of three All-Stars on Breeze."
+  }
+}

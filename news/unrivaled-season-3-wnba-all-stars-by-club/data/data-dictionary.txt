@@ -1,0 +1,30 @@
+Full Court Buckets, 2026 WNBA All-Stars on Unrivaled Season 3 club rosters
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Data through Dec. 30, 2026.
+
+unrivaled-season-3-all-stars-by-club.csv
+  One row per Unrivaled club on the 2027 roster pages, checked Dec. 30, 2026.
+  club: Breeze, Laces, Hive, Lunar Owls, Vinyl, Mist, Phantom, or Rose.
+  all_stars: how many of the 22 players on the final 2026 AT&T WNBA All-Star Game roster are on that club.
+  players: those names, in the order used on this page. Blank when the count is 0.
+  head_coach: the coach named in Unrivaled's Nov. 4, 2026 roster release.
+  roster_url: the club roster page checked Dec. 30, 2026.
+
+unrivaled-season-3-all-stars.csv
+  One row per player on the final 2026 All-Star Game roster (22 rows).
+  player: WNBA.com name.
+  club: Unrivaled club if the player is on a 2027 club roster. Blank if not.
+  on_unrivaled_roster: yes or no. Club rosters only. The six-player pool is not a club roster.
+  role_2026: starter, reserve, or replacement. Kahleah Copper is the replacement for Kelsey Plum.
+  career_all_star_selections: WNBA.com count, including 2026. Copper's fifth selection is the July 22, 2026 replacement release.
+  fcb_player_page: the Full Court Buckets player page.
+
+Count rules
+  The 22 are the names on https://www.wnba.com/allstar/2026/roster, checked Dec. 30, 2026.
+  That list includes Kahleah Copper and does not include Kelsey Plum.
+  If Plum is counted and Copper is not, the total on club rosters is still 13: Breeze 2, Phantom 1.
+  Ties in the club table are listed alphabetically: Breeze before Laces; Hive, Lunar Owls, Vinyl; Phantom, Rose.
+
+Not in these files
+  Unrivaled's "80 combined WNBA All-Star selections" line. It was not recounted player by player.
+  Career All-Star counts for anyone outside the 22.

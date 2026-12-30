@@ -3,7 +3,7 @@ title: "Wings and Tempo each send 6 players to Unrivaled Season 3 rosters"
 seo_title: "Unrivaled Season 3 rosters: Wings and Tempo send 6"
 slug: unrivaled-season-3-rosters
 date: 2026-11-05
-updated: 2026-12-02
+updated: 2026-12-30
 category: news
 description: "Unrivaled Season 3 rosters: 48 players, eight clubs. The Wings and Tempo each have 6. The champion Valkyries have 5, on five clubs."
 tags:
@@ -145,7 +145,7 @@ Phantom coach Roneeka Hodges, in the same release: "I welcome the professionalis
 
 ## All-Stars, the rookie, and who is not here
 
-14 of the 48 were 2026 All-Stars. Copper is in that 14 because the commissioner named her on July 22 to replace the injured Plum. Plum had already been selected, so she stays in the 14 too. Rose is the only club with no 2026 All-Star. [Chelsea Gray](/wnba/chelsea-gray/) is on Rose. The [Oct. 28 reveal announcement](https://www.unrivaled.basketball/news/bleacher-report-hosts-unrivaled-club-roster-reveal-live-on-br-app-and-youtube-with-watch-parties-in-every-tour-city-y41g0l974v3w) calls her the 2026 Unrivaled MVP and an inaugural champion.
+14 of the 48 were 2026 All-Stars. Copper is in that 14 because the commissioner named her on July 22 to replace the injured Plum. Plum had already been selected, so she stays in the 14 too. The final All-Star Game roster has 22 players, with Copper in and Plum out, and 13 of those 22 are on these clubs. That count by club is in [Breeze and Laces hold 6 of the 13 WNBA All-Stars on Unrivaled rosters](/news/unrivaled-season-3-wnba-all-stars-by-club/). Rose is the only club with no 2026 All-Star. [Chelsea Gray](/wnba/chelsea-gray/) is on Rose. The [Oct. 28 reveal announcement](https://www.unrivaled.basketball/news/bleacher-report-hosts-unrivaled-club-roster-reveal-live-on-br-app-and-youtube-with-watch-parties-in-every-tour-city-y41g0l974v3w) calls her the 2026 Unrivaled MVP and an inaugural champion.
 
 [Olivia Miles](/wnba/olivia-miles/) received all 74 Rookie of the Year votes. She is on Hive with [Sonia Citron](/wnba/sonia-citron/). [Gabby Williams](/wnba/gabby-williams/) is the Finals MVP, on Laces with [Jackie Young](/wnba/jackie-young/). The roster release calls Williams an Unrivaled newcomer, and she has no 2026 club stats line. The [WNBA.com Game 7 blog](https://www.wnba.com/news/live-updates-2026-wnba-finals-game-7) says she scored 30 points in Game 7 and averaged 19.6 points and 2.6 steals in the series. Our recap is [Game 7](/news/dream-valkyries-finals-game-7-recap/).
 
