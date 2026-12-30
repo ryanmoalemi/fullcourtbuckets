@@ -1,7 +1,9 @@
-files rewritten: 1
-html files rewritten: 836
+files rewritten: 3
+html files rewritten: 837
 images missing alt: 0
 
+resized images/articles/cathy-engelbert-era-wnba-by-the-numbers/engelbert-era-attendance.png to (1680, 945) (83733 bytes) + engelbert-era-attendance.webp
+fallback dropped images/articles/cathy-engelbert-era-wnba-by-the-numbers/photo.jpg; serving photo.webp (63364 bytes)
 KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
 KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
 KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
