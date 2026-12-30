@@ -1,0 +1,34 @@
+Full Court Buckets data dictionary
+Barker Hangar minimum rent and the Dec. 15, 2026 Santa Monica lease parameters
+Data through Dec. 16, 2026
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+
+rent-schedule.csv
+  The city's Lease Approval Parameters set initial base rent of not less than $1,759,000 a year and annual increases of not less than 2 percent beginning no later than the third year in which rent is paid.
+  This file is the minimum case: years 1 and 2 stay at $1,759,000, and from year 3 each year is the prior year times 1.02, rounded to the nearest dollar.
+  Fifteen rows assume 15 full years of rent. The staff report also says the term is not more than 15 years from delivery, targeted for May 1, 2027, and that rent begins no later than Jan. 1, 2028. Those dates can make the last year a partial year. See the story for that reading.
+  calendar_year_if_rent_starts_jan_1_2028 is an assumption, not a date in the lease. Rent could start earlier.
+  cumulative_minus_5400000_usd turns positive in year 4. After year 3 the city is still $87,820 short of the $5,400,000 purchase cap.
+
+lease-parameters.csv
+  One row per term in the Dec. 15, 2026 staff report (agenda item 11.A) or, where noted, the Dec. 15 slides from the same item.
+  Dollar amounts are the report's floors or caps, not a signed lease. The council authorized the city manager to negotiate documents inside these parameters.
+  revenue_share is "none" because the parameters do not include one. That is an absence in the document, not a clause that says "no revenue share."
+
+growth-rates.csv
+  Two primary documents, one day apart, describe Season 2 growth in different numbers.
+  same_words = yes only when both documents use the same measure.
+  Do not average the two columns.
+
+business-timeline.csv
+  Each row names the document it comes from. Do not mix a staff-report growth rate into a release row.
+
+Sources
+  Staff report: https://santamonicacityca.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=61272&MeetingID=1508
+  Slides: https://santamonicacityca.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=21700&MeetingID=1508
+  Meeting page: https://santamonicacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1508
+  Joint release: https://www.unrivaled.basketball/news/unrivaled-the-city-of-santa-monica-announce-relocation-of-league-headquarters-to-santa-monicas-barker-hangar-nrc7mcvcn4t9
+  Season 3 Boston release (Sept. 8, 2026): https://www.unrivaled.basketball/news/unrivaled-to-open-season-three-in-boston-on-january-8-6ic6iuiz7d5k
+  Season 3 Los Angeles release (Oct. 1, 2026): https://www.unrivaled.basketball/news/unrivaled-announces-first-ever-los-angeles-tour-stop-on-season-threes-opening-night-ihtnxr8jg4kc
+
+Corrections: ryan@fullcourtbuckets.com
