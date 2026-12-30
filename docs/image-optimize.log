@@ -1,9 +1,7 @@
-files rewritten: 3
+files rewritten: 1
 html files rewritten: 835
 images missing alt: 0
 
-fallback dropped images/articles/caitlin-clark-third-coach-in-four-seasons/no1-picks-coaches-chart.png; serving no1-picks-coaches-chart.webp (63218 bytes)
-fallback dropped images/articles/caitlin-clark-third-coach-in-four-seasons/winning-coach-year1-chart.png; serving winning-coach-year1-chart.webp (47996 bytes)
 KEPT images/players/aja-wilson-portrait-v1.webp: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/aja-wilson-portrait-v1.webp'
 KEPT images/players/angel-reese-portrait-v1.avif: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.avif'
 KEPT images/players/angel-reese-portrait-v1.png: cannot identify image file '/home/runner/work/fullcourtbuckets/fullcourtbuckets/images/players/angel-reese-portrait-v1.png'
