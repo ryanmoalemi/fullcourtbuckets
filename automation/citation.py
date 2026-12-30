@@ -768,7 +768,7 @@ def liberty_sweep_block() -> str:
             ['Game 3', '83', '85'],
         ],
         caption=(
-            'Totals across three games, the same counts as the semifinal table lower on this page. '
+            'Totals across three games. '
             'Effective field-goal percentage, turnover percentage, offensive-rebound percentage, and free-throw rate '
             'are not in this story, so they are not shown.'
         ),
