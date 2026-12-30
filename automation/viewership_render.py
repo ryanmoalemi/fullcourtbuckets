@@ -464,10 +464,21 @@ def stat_cards(payload: dict) -> list[dict]:
             'scope': 'Fans per game', 'url': season['avg_attendance_source'],
             'date': season.get('avg_attendance_source_date') or '',
         })
-    espn = next((
+    espn26 = next((
+        row for row in _broadcasts(payload)
+        if row.get('season') == 2026 and row.get('network') == 'ESPN networks'
+        and row.get('avg_viewers') == 1_370_000 and row.get('games') == 29
+    ), None)
+    espn = None if espn26 else next((
         row for row in _broadcasts(payload)
         if row.get('season') == 2025 and row.get('avg_viewers') == 1_300_000 and row.get('games') == 25
     ), None)
+    if espn26:
+        cards.append({
+            'value': '1.37M', 'metric': 'Average ESPN and ABC audience', 'period': '2026 regular season',
+            'scope': '29 games, up 17% from 2025', 'url': espn26['source'],
+            'date': espn26.get('source_date') or '',
+        })
     if espn:
         cards.append({
             'value': '1.3M', 'metric': 'Average ESPN audience', 'period': '2025 regular season',

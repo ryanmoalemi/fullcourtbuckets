@@ -1849,13 +1849,13 @@
     "category": "news",
     "date": "2026-10-18",
     "image": "/images/articles/wnba-finals-bonus-2026-champions-60000/hero-1200.webp",
-    "imageAlt": "Allisha Gray of the Atlanta Dream in a red number 15 jersey, with a Minnesota Lynx player behind her",
-    "imageCredit": "Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons",
+    "imageAlt": "Gabby Williams of the Golden State Valkyries in a black jersey with VALKYRIES across the chest",
+    "imageCredit": "Gabby Williams with the Valkyries at Target Center, Aug. 24, 2026. Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons",
     "teams": [
       "atlanta-dream",
       "golden-state-valkyries"
     ],
-    "imageFocal": "center 20%",
+    "imageFocal": "center 38%",
     "imageSource": "/images/articles/wnba-finals-bonus-2026-champions-60000/photo.jpg",
     "imageHero": "/images/articles/wnba-finals-bonus-2026-champions-60000/hero-1200.webp",
     "imageHeroWidth": 1200,
@@ -1868,8 +1868,8 @@
     "imageOgHeight": 630,
     "imageWidth": 1200,
     "imageHeight": 675,
-    "dateModified": "2026-11-04",
-    "imageSourceSha": "f190152e3a0d6db4c9414c54e94abb4ca13f3e30270c92b9b11ae35fefbaf99b"
+    "dateModified": "2026-12-30",
+    "imageSourceSha": "bad26f1c29e061699f99dd651f8fd65b1bf1da66145d29d1b32acaee18232873"
   },
   {
     "slug": "dream-valkyries-finals-game-1-recap",
@@ -2017,9 +2017,9 @@
     "description": "Atlanta swept the Liberty while shooting 42.0% to New York's 47.1%. The gap was 18 turnovers. Five offseason moves I would make.",
     "category": "Opinion and roster analysis",
     "date": "2026-10-12",
-    "image": "/images/articles/liberty-offseason-five-gm-moves/ionescu-2025.webp",
-    "imageAlt": "Sabrina Ionescu of the New York Liberty in a white number 20 jersey brings the ball up against the Minnesota Lynx",
-    "imageCredit": "Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons",
+    "image": "/images/articles/liberty-offseason-five-gm-moves/wade-photo.webp",
+    "imageAlt": "James Wade in a navy suit, white shirt and floral tie, standing on the sideline with the crowd behind him during a Chicago Sky game",
+    "imageCredit": "Photo: Lorie Shaull, CC BY-SA 4.0, via Wikimedia Commons",
     "teams": [
       "new-york-liberty",
       "atlanta-dream"
@@ -2029,15 +2029,15 @@
     "imageOg": "/images/articles/liberty-offseason-five-gm-moves/og-1200.jpg",
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
-    "imageFocal": "center 0%",
-    "imageSource": "/images/articles/liberty-offseason-five-gm-moves/ionescu-2025.webp",
+    "imageFocal": "center 22%",
+    "imageSource": "/images/articles/liberty-offseason-five-gm-moves/wade-photo.webp",
     "imageHero": "/images/articles/liberty-offseason-five-gm-moves/hero-1200.webp",
     "imageHeroWidth": 1200,
     "imageHeroHeight": 675,
     "imageHero2x": "/images/articles/liberty-offseason-five-gm-moves/hero-2x.webp",
     "imageHero2xWidth": 1680,
     "imageHero2xHeight": 945,
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-30"
   },
   {
     "slug": "wnba-finals-2026-audience-growth-dream-valkyries",
