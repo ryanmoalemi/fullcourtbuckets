@@ -1,0 +1,27 @@
+Full Court Buckets dataset: WNBA 2026 franchise valuations and control transactions
+Data through: December 27, 2026
+License: CC0 1.0 Universal (free to use and republish)
+
+File 1: wnba-2026-valuations-three-outlets.csv
+- team: Active 2026 WNBA franchise name.
+- owners: Controlling owner(s) per CNBC Datawrapper table and Full Court Buckets /wnba/owners/ ledger.
+- ownership_group_type: NBA-affiliated, Independent, or Other NBA link (Toronto Tempo).
+- cnbc_2026_usd_m: CNBC 2026 franchise valuation in USD millions (published May 4, 2026; official Datawrapper table).
+- sportico_2026_usd_m: Sportico 2026 franchise valuation in USD millions (published May 1, 2026; blank for 2026 debutants Portland and Toronto).
+- forbes_2026_usd_m: Forbes 2026 franchise valuation in USD millions (published May 7, 2026 and carried into Forbes Dec. 16, 2026 global women's sports Top 25; blank for Portland and Toronto).
+- three_outlet_avg_usd_m: Unweighted mean of available 2026 valuations in USD millions.
+- spread_high_minus_low_usd_m: Highest minus lowest 2026 estimate across CNBC, Sportico and Forbes (13 common teams).
+- cnbc_2025_revenue_usd_m: CNBC estimated 2025 team revenue in USD millions.
+- implied_sale_at_sparks_705m_multiple_usd_m: Three-outlet average multiplied by 1.8155 (705 / 388.3333, the Sportico Sparks sale price divided by the Sparks 3-outlet average).
+- implied_sale_at_sparks_750m_multiple_usd_m: Three-outlet average multiplied by 1.9313 (750 / 388.3333, the Bloomberg/FOS/WSJ Sparks sale price divided by the Sparks 3-outlet average).
+- notes: Context on ownership, title, relocation or pending sale.
+
+File 2: wnba-franchise-sales-and-expansion-fees-2003-2026.csv
+- year: Year transaction or expansion fee was announced/completed.
+- team: WNBA franchise name.
+- transaction_type: Control sale, Control sale / relocation, Control sale (pending), or Expansion fee.
+- buyer: Acquiring owner or ownership group.
+- reported_price_low_usd_m: Low end of reported transaction price or fee in USD millions.
+- reported_price_high_usd_m: High end of reported transaction price or fee in USD millions.
+- primary_source: Named reporting outlet(s).
+- notes: Deal context.

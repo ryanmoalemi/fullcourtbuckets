@@ -63,7 +63,7 @@ Reese's listed 2026 salary is $350,692. Her scheduled 2027 option is $396,282. T
 
 The supermax at the same cap ceiling is $1,582,000. Both players sit $237,300 short of it unless one of them wins MVP first. Here is each 2027 path, from the listed option to the regular max to the supermax, with the Fever and Dream cap squeeze in the same frame:
 
-!chart: /images/articles/wnba-epic-extension-2027-caitlin-clark-angel-reese/clark-reese-2027-epic.jpg | Bar chart comparing Caitlin Clark and Angel Reese 2027 rookie options with the EPIC regular max of $1,344,700 and the supermax of $1,582,000. | Clark's option is $597,596. Reese's is $396,282. Both EPIC ceilings are $1,344,700. Free to use and republish (CC0). Shareable files: [PNG](/images/articles/wnba-epic-extension-2027-caitlin-clark-angel-reese/clark-reese-2027-epic.png) and [SVG](/images/articles/wnba-epic-extension-2027-caitlin-clark-angel-reese/clark-reese-2027-epic.svg).
+!chart: /images/articles/wnba-epic-extension-2027-caitlin-clark-angel-reese/clark-reese-2027-epic.jpg | Bar chart comparing Caitlin Clark and Angel Reese 2027 rookie options with the EPIC regular max of $1,344,700 and the supermax of $1,582,000. | Clark's option is $597,596. Reese's is $396,282. Both EPIC ceilings are $1,344,700. Free to use and republish (CC0). Shareable files: [WebP](/images/articles/wnba-epic-extension-2027-caitlin-clark-angel-reese/clark-reese-2027-epic.webp) and [SVG](/images/articles/wnba-epic-extension-2027-caitlin-clark-angel-reese/clark-reese-2027-epic.svg).
 
 The same three 2027 figures:
 
