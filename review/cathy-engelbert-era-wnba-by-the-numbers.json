@@ -1,0 +1,122 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "WNBA average attendance hit a record 11,474 in Cathy Engelbert's final season",
+  "url_path": "/news/cathy-engelbert-era-wnba-by-the-numbers/",
+  "files": [
+    "news/cathy-engelbert-era-wnba-by-the-numbers/index.html",
+    "news/cathy-engelbert-era-wnba-by-the-numbers/data/engelbert-era-by-the-numbers-2019-2026.csv",
+    "news/cathy-engelbert-era-wnba-by-the-numbers/data/engelbert-exit-claim-verdicts.csv",
+    "news/cathy-engelbert-era-wnba-by-the-numbers/data/data-dictionary.txt",
+    "images/articles/cathy-engelbert-era-wnba-by-the-numbers/engelbert-era-attendance.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "The WNBA averaged a record 11,474 fans a game in 2026, up 73.5% from 6,615 in 2023",
+      "The 2026 Finals averaged 1.88 million viewers, the most since 1999",
+      "The 2026 salary cap is $7.0 million, up from $1.5 million in 2025"
+    ],
+    "chosen": "The WNBA averaged a record 11,474 fans a game in 2026, up 73.5% from 6,615 in 2023. The hero is Engelbert at the 2026 All-Star event in Chicago."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "2023, 2024 and 2026 attendance averages and the 2026 Finals average are WNBA releases. The 2026 cap and $1.4 million maximum are the CBA announcement. Expansion, charters and the retirement date are WNBA releases. Quotes are from the recorded Athletic interview. Not 10 because 2019 attendance and the 2019 cap are reports, 2025 attendance does not reconcile, and media-rights dollars were never printed by the league."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The Dec. 29 FCB page covered the 2027 cap forecast. This page adds a 2019-2026 season file, a claim-by-claim verdict table, and the finding that the circulating 254% attendance figure does not match league releases. Average attendance rose 73.5% from 2023 to 2026."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "League releases, the interview recording, network viewership releases, Sportico, Sports Business Journal and the Los Angeles Times were checked. Two CC0 files, a data dictionary and a chart were built. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is a sourced season file and a verdict on each circulating claim, not a recap of the interview. Blank cells mark figures that could not be verified."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi. The site already publishes the cap story, valuations, leadership table, viewership tracker and Clark and Reese pages. The interview was read from the recording, not conducted by FCB."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Engelbert, one-line opening, then the season table and chart. Claim verdicts and methods follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Data through Dec. 30, 2026, methods, CC0 downloads, the John Mac CC BY-SA 4.0 credit, and a clear line that media-rights dollars are reports. The 2025 average is left blank because the reported total and average do not reconcile."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case headline. No em dashes. Each claim is stated once with its verdict. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the record 11,474 average in the first sentence, then the season file and the verdicts. Links go to the Dec. 29 cap story, valuations, expansion, viewership, Clark, Reese and the Fever."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "The page keeps the audit caveat, the 2025 reconciliation problem, and the difference between a league figure and a report. Some later sections still follow the claim list in order."
+      }
+    ],
+    "info_gain": "Average attendance rose from 6,615 in 2023 to a record 11,474 in 2026, up 73.5%. The 254% attendance figure circulating after Engelbert's exit interview does not appear in the league attendance releases checked here.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:260725 WNBA All Star Pregame JohnMc054 (55419461830).jpg",
+      "author": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:260725_WNBA_All_Star_Pregame_JohnMc054_(55419461830).jpg",
+      "note": "Cathy Engelbert at the 2026 WNBA All-Star event in Chicago, July 25, 2026. Cropped to 16:9 and resized to 1600x900. Head is fully in frame."
+    }
+  ],
+  "unique": [
+    "Season file for 2019-2026 covering attendance, Finals viewership and salary cap, with blank cells where a figure could not be verified.",
+    "Claim verdicts for the numbers circulating after the Dec. 29 exit interview.",
+    "The 254% attendance figure does not match league attendance releases; the verified 2023-to-2026 average change is 73.5%."
+  ],
+  "unverified": [
+    "The 2019 league attendance average was not printed in the WNBA season review checked here. The 6,535 figure is Sports Business Journal's count from box scores.",
+    "The 2019 salary cap of $996,100 is a Los Angeles Times report.",
+    "The 2025 attendance average is unresolved: Sports Business Journal printed 11,148, and 3.15 million divided by 286 games is 11,014.",
+    "Media-rights totals of $3.1 billion, $3.2 billion, $280 million and $281 million a year are Engelbert's figures or reports. The 2024 WNBA release printed no fee.",
+    "Whether the media rights were undervalued cannot be checked from a league filing."
+  ],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. Attendance, expansion, charters, the cap and the Finals audience are WNBA releases where the league printed them. Quotes are the recorded interview. Reports are labeled.",
+    "sounds_like_one_obsessive_human": "pass. The page keeps blank cells, the 2025 reconciliation problem, and the difference between Engelbert's $3.2 billion and the $3.1 billion reports.",
+    "plain_beats_polished": "pass. Sentences stay on the record attendance figure, the season file and the verdicts.",
+    "built_to_be_cited": "pass. Methods, the Dec. 30 data-through date, CC0 CSVs, a data dictionary and the chart sit with the tables."
+  },
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items: primary quotes, named sources, original dataset, photo license, and a Ready grade with Accuracy 9, Information gain 8 and Human voice 7. The GPT-then-Gemini readability script was not run because OPENAI_API_KEY and GEMINI_API_KEY were not set."
+}
