@@ -1,0 +1,116 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Caitlin Clark and Angel Reese can both hit $1.34 million in 2027, but the WNBA's MVP rule caps their EPIC deals $237,300 below supermax",
+  "url_path": "/news/wnba-epic-extension-2027-caitlin-clark-angel-reese/",
+  "files": [
+    "news/wnba-epic-extension-2027-caitlin-clark-angel-reese/index.html",
+    "news/wnba-epic-extension-2027-caitlin-clark-angel-reese/data/wnba-epic-extensions-2026-2029.csv",
+    "news/wnba-epic-extension-2027-caitlin-clark-angel-reese/data/wnba-epic-2027-cap-squeeze.csv",
+    "news/wnba-epic-extension-2027-caitlin-clark-angel-reese/data/data-dictionary.txt",
+    "images/articles/wnba-epic-extension-2027-caitlin-clark-angel-reese/clark-reese-2027-epic.jpg"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Caitlin Clark can more than double her 2027 pay to $1,344,700, a raise of $747,104",
+      "Angel Reese can more than triple hers, a raise of $948,418, to that same ceiling",
+      "The MVP rule keeps both $237,300 short of the supermax"
+    ],
+    "chosen": "Caitlin Clark can more than double her 2027 pay to $1,344,700, a raise of $747,104"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Clark $528,846 and $597,596, Reese $350,692 and $396,282, Boston $1,000,000 / $1,470,000 / $1,543,500 / $1,620,675, Bueckers and Miles scale figures, Fever $4,565,394 and Dream $6,180,830 all match the Her Hoop Stats team sheets checked Dec. 24, 2026. Boston's first EPIC signing is the Apr. 17 WNBA.com release. 2026 All-WNBA names match the Oct. 24 WNBA.com team pages. Cap math uses 17 percent and 20 percent of the $7,910,000 ceiling. Not 10 because the 2027 cap is not announced and Boston's dollars are not printed in the team release."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The page publishes a five-player EPIC ledger that did not exist as one file: Boston signed, Clark and Reese eligible in 2027, Bueckers in 2028, Miles in 2029. Clark's Year 4 raise is $747,104. Reese's is $948,418, $201,314 more, to the same $1,344,700 ceiling. Fever squeeze with Mitchell is $107,698 over. Dream is $61,648 short of a full Reese raise."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Four Her Hoop Stats team sheets, the Fever EPIC release, both 2026 All-WNBA WNBA.com pages, the 2024 All-WNBA history page, Wilson's MVP release, and Clark's Fever exit interview were checked. The page has two CSVs, a dictionary, and a shareable chart. No new interview."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The original cut is the league EPIC ledger plus the Fever and Dream squeeze at the 2027 ceiling, including the $201,314 raise gap between Reese and Clark and the MVP cap that holds both $237,300 short of supermax."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi. The site already publishes the 2027 max-salary tracker, Mitchell cap page, free-agency big board, and general managers list. No interview with Clark, Reese, or either front office."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Headline, byline, 16:9 photo of Clark, one-line opening, then the five-player ledger with circle headshots. Phone rows stack into cards. The chart and cap table sit in the data sections with their own lead-ins."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, Dec. 24 data-through date, CC0 downloads, John Mac CC BY-SA 4.0 credit, and a sources list. Boston's dollars are labeled as Her Hoop Stats figures because the WNBA.com release prints none. The how-made note is on the page."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The opening names Clark first so it matches the hero, then Reese. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets who can use EPIC, what Clark and Reese can earn in 2027, why MVP still matters, and whether Indiana or Atlanta can pay the raise without moving money."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The judgment is specific: Reese's raise is larger because the No. 7 scale starts lower, both 2027 checks can still match, and Indiana's $107,698 hole is smaller than Billings's $800,000 contract or a $190,000 discount. Clark's own Oct. 8 line is quoted. No stock phrases."
+      }
+    ],
+    "info_gain": "Five players have unlocked EPIC. Clark can raise her 2027 option by $747,104 to $1,344,700. Reese can raise hers by $948,418 to the same ceiling. Neither can reach the $1,582,000 supermax without an MVP. Indiana is $107,698 over a full Clark-plus-Mitchell roster at the cap ceiling. Atlanta is $61,648 short of a full Reese raise.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Caitlin_Clark_September_2026.jpg",
+      "author": "John Mac (John McClellan)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Caitlin_Clark_September_2026.jpg",
+      "note": "Already cropped to 16:9 in the repo as the schedule article hero. Clark in a white Fever No. 22 uniform at Minnesota, Sept. 24, 2026. Focal point center 30%."
+    }
+  ],
+  "unique": [
+    "Five-player EPIC ledger: Boston signed Apr. 17, 2026; Clark and Reese eligible for 2027; Bueckers unlocked for 2028; Miles unlocked for 2029.",
+    "Clark Year 4 raise to the 2027 regular max is +$747,104 (+125.0%, 2.25x). Reese is +$948,418 (+239.3%, 3.39x), $201,314 more than Clark.",
+    "Neither Clark nor Reese has won MVP, so both 2027 EPIC ceilings sit $237,300 short of the $1,582,000 supermax.",
+    "Fever: Clark EPIC plus Mitchell supermax plus four $280,800 minimums is $8,017,698, $107,698 over the $7,910,000 ceiling.",
+    "Dream: $886,770 effective space after three minimums. A full Reese EPIC raise leaves Atlanta $61,648 short."
+  ],
+  "unverified": [
+    "The 2027 salary cap is not announced. Every 2027 maximum uses the $7,910,000 ceiling, 13 percent above $7,000,000.",
+    "Boston's WNBA.com release does not print dollars. The $1,000,000 / $1,470,000 / $1,543,500 / $1,620,675 figures are Her Hoop Stats cap hits.",
+    "Whether Clark or Reese will sign an EPIC deal. Clark said on Oct. 8 she was not saying she would sign it or not sign it.",
+    "Whether Indiana will release Monique Billings or ask Clark to take a Boston-style discount. Those are modeled outs, not reported plans."
+  ]
+}
