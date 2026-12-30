@@ -2,11 +2,11 @@
 title: "WNBA players in the WNBL, 2026-27"
 slug: wnba-players-in-wnbl-weekly-stats
 date: 2026-12-10T00:30:00-08:00
-updated: 2026-12-29T03:13:41+11:00
+updated: 2026-12-30T18:35:41+11:00
 category: news
-description: "Season lines through Dec. 27 for all 15 WNBA players in the WNBL: team, roster tag, minutes, points and each player's latest game."
-update_line: "Through Dec. 27, 2026."
-stats_hash: "7c6d5e5b4c741aa2"
+description: "Season lines through Dec. 29 for all 15 WNBA players in the WNBL: team, roster tag, minutes, points and each player's latest game."
+update_line: "Through Dec. 29, 2026."
+stats_hash: "513686e86106ec86"
 tags:
   - wnbl
   - wnba
@@ -40,33 +40,33 @@ mobile_sort: true
 
 ## The 15 from the 2026 WNBA
 
-All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through Dec. 27. Sorted by points per game. A tie goes to points per 40. Tag is her 2026 WNBA role. The last column is her highest-scoring game in that span.
+All 15 players who logged 2026 WNBA minutes and are playing in the WNBL, through Dec. 29. Sorted by points per game. A tie goes to points per 40. Tag is her 2026 WNBA role. The last column is her highest-scoring game in that span.
 
 {#wnba-roundup}
 
-| Player | WNBL team | 2026 WNBA team | G | MPG | PPG | Tag | Dec. 21 to Dec. 27 game |
+| Player | WNBL team | 2026 WNBA team | G | MPG | PPG | Tag | Dec. 23 to Dec. 29 game |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- |
-| [Han Xu](/wnba/han-xu/) | Geelong | NY | 13 | 33.3 | 23.3 | Roster bubble | [27 pts, 10 reb, 5 ast at Southside](https://www.wnbl.com.au/game?id=69fff071-7351-11f1-bdea-47bec49b504a), Dec. 21 (W 92-70) |
-| [Isobel Borlase](/wnba/isobel-borlase/) | Bendigo | ATL | 10 | 31.9 | 21.6 | Roster bubble | [17 pts, 6 reb, 4 ast at Adelaide](https://www.wnbl.com.au/game?id=6a019c97-7351-11f1-92fc-4fa8bfc86789), Dec. 22 (W 93-63) |
+| [Han Xu](/wnba/han-xu/) | Geelong | NY | 13 | 33.3 | 23.3 | Roster bubble | Did not play |
+| [Isobel Borlase](/wnba/isobel-borlase/) | Bendigo | ATL | 10 | 31.9 | 21.6 | Roster bubble | [15 pts, 7 reb, 6 ast at Tasmania](https://www.wnbl.com.au/game?id=69fa03b8-7351-11f1-b249-8b31da9d8518), Dec. 27 (W 74-66) |
+| [Miela Sowah](/wnba/miela-sowah/) | Townsville | GS | 9 | 28.1 | 20.2 | Roster bubble | [27 pts, 6 reb, 7 ast at Southside](https://www.wnbl.com.au/game?id=69f959e3-7351-11f1-802d-0f52bff9afa0), Dec. 29 (W 98-65) |
 | [Teonni Key](/wnba/teonni-key/) | Perth | TOR | 13 | 27.9 | 19.8 | Roster bubble | Did not play |
-| [Miela Sowah](/wnba/miela-sowah/) | Townsville | GS | 8 | 27.6 | 19.4 | Roster bubble | [24 pts, 2 reb, 0 ast vs Tasmania](https://www.wnbl.com.au/game?id=69f9e635-7351-11f1-a3bb-e15a7fbb7122), Dec. 23 (W 103-85) |
 | [Shay Ciezki](/wnba/shay-ciezki/) | Adelaide | PHX | 14 | 31.1 | 18.1 | Roster bubble | [27 pts, 0 reb, 2 ast vs UC Capitals](https://www.wnbl.com.au/game?id=69fb4744-7351-11f1-9518-3513b1ecd465), Dec. 27 (W 87-74) |
 | [Georgia Amoore](/wnba/georgia-amoore/) | Perth | WSH | 12 | 30.7 | 17.4 | Rotation | Did not play |
 | [Anneli Maley](/wnba/anneli-maley/) | Perth | NY / PHX | 10 | 33.1 | 16.8 | Roster bubble | Did not play |
-| [Jade Melbourne](/wnba/jade-melbourne/) | Bendigo | SEA | 15 | 33.0 | 15.9 | Rotation | [17 pts, 6 reb, 6 ast at Adelaide](https://www.wnbl.com.au/game?id=6a019c97-7351-11f1-92fc-4fa8bfc86789), Dec. 22 (W 93-63) |
+| [Jade Melbourne](/wnba/jade-melbourne/) | Bendigo | SEA | 15 | 33.0 | 15.9 | Rotation | [8 pts, 6 reb, 5 ast at Tasmania](https://www.wnbl.com.au/game?id=69fa03b8-7351-11f1-b249-8b31da9d8518), Dec. 27 (W 74-66) |
 | [Maddy Westbeld](/wnba/maddy-westbeld/) | Adelaide | PHX / CHI | 14 | 30.7 | 13.3 | Roster bubble | [13 pts, 14 reb, 0 ast vs UC Capitals](https://www.wnbl.com.au/game?id=69fb4744-7351-11f1-9518-3513b1ecd465), Dec. 27 (W 87-74) |
-| [Madina Okot](/wnba/madina-okot/) | Tasmania | ATL | 9 | 23.5 | 13.1 | Roster bubble | [17 pts, 18 reb, 2 ast vs Bendigo](https://www.wnbl.com.au/game?id=69fa03b8-7351-11f1-b249-8b31da9d8518), Dec. 27 (L 66-74) |
 | [Nyadiew Puoch](/wnba/nyadiew-puoch/) | UC Capitals | POR | 13 | 30.0 | 13.1 | Rotation | [20 pts, 7 reb, 2 ast at Adelaide](https://www.wnbl.com.au/game?id=69fb4744-7351-11f1-9518-3513b1ecd465), Dec. 27 (L 74-87) |
 | [Kate Martin](/wnba/kate-martin/) | Bendigo | LA / CHI | 10 | 25.7 | 13.0 | Roster bubble | [14 pts, 2 reb, 0 ast at Tasmania](https://www.wnbl.com.au/game?id=69fa03b8-7351-11f1-b249-8b31da9d8518), Dec. 27 (W 74-66) |
-| [Gianna Kneepkens](/wnba/gianna-kneepkens/) | Tasmania | CON | 13 | 27.6 | 11.5 | Roster bubble | [8 pts, 3 reb, 2 ast vs Bendigo](https://www.wnbl.com.au/game?id=69fa03b8-7351-11f1-b249-8b31da9d8518), Dec. 27 (L 66-74) |
+| [Madina Okot](/wnba/madina-okot/) | Tasmania | ATL | 10 | 23.2 | 12.3 | Roster bubble | [17 pts, 18 reb, 2 ast vs Bendigo](https://www.wnbl.com.au/game?id=69fa03b8-7351-11f1-b249-8b31da9d8518), Dec. 27 (L 66-74) |
+| [Gianna Kneepkens](/wnba/gianna-kneepkens/) | Tasmania | CON | 14 | 27.9 | 11.2 | Roster bubble | [8 pts, 2 reb, 2 ast at Sydney](https://www.wnbl.com.au/game?id=69fbf75f-7351-11f1-951f-0d190ee0fbf8), Dec. 29 (W 73-69) |
 | [Stephanie Talbot](/wnba/stephanie-talbot/) | Adelaide | LV | 10 | 25.5 | 10.3 | Rotation | [16 pts, 6 reb, 6 ast vs UC Capitals](https://www.wnbl.com.au/game?id=69fb4744-7351-11f1-9518-3513b1ecd465), Dec. 27 (W 87-74) |
 | [Alex Wilson](/wnba/alex-wilson/) | Sydney | WSH | 3 | 17.4 | 6.3 | Roster bubble | Did not play |
 
 !open: wnbl-card-grid
-!card: Han Xu | Geelong, Dec. 21 | 27=PTS | 10=REB | 5=AST | 7-of-18 in the win over Southside. |  | han-xu
+!card: Miela Sowah | Townsville, Dec. 29 | 27=PTS | 6=REB | 7=AST | 10-of-18 in the win over Southside. |  | miela-sowah
 !card: Kate Martin | Bendigo, 10 games | 46.7%=3P | 130=PTS | 10=G | 21-of-45 from three. 130 points in 10 games. |  | kate-martin
 !card: Isobel Borlase | Bendigo, Dec. 27 | 15=PTS | 5-15=FG | 34:16=MIN | Bendigo won an eighth straight, 74-66 at Tasmania on Dec. 27. Borlase had 15 points, 7 rebounds and 6 assists. |  | isobel-borlase
-!card: Shyla Heal | Geelong, this week | 18=PTS | 6=G | Draft stash=Tag | Not one of the 15. 107 points in 6 games. |  | 
+!card: Isabelle Bourne | Sydney, this week | 22=PTS | 15=G | Draft stash=Tag | Not one of the 15. 229 points in 15 games. |  | 
 !close:
 
 The same 15 are on the [WNBL hub](/wnbl/). This page is the one that moves each week.
@@ -81,17 +81,17 @@ Points per 40 and true shooting, WNBL season against the 2026 WNBA regular seaso
 | --- | --- | --- | --- | --- |
 | [Han Xu](/wnba/han-xu/) | 28.0 pts, 61.6% TS | 18.4 pts, 61.3% TS | Roster bubble. 44 games, 13.7 minutes a game in 2026. | not reported |
 | [Isobel Borlase](/wnba/isobel-borlase/) | 27.1 pts, 57.9% TS | 14.8 pts, 53.9% TS | Roster bubble. 44 games, 13.0 minutes a game in 2026. | Bendigo won an eighth straight, 74-66 at Tasmania on Dec. 27. Borlase had 15 points, 7 rebounds and 6 assists. |
+| [Miela Sowah](/wnba/miela-sowah/) | 28.7 pts, 65.2% TS | 3.3 pts, 10.0% TS | Roster bubble. 7 games, 3.4 minutes a game in 2026. | not reported |
 | [Teonni Key](/wnba/teonni-key/) | 28.4 pts, 63.3% TS | 7.8 pts, 42.2% TS | Roster bubble. 39 games, 11.1 minutes a game in 2026. | not reported |
-| [Miela Sowah](/wnba/miela-sowah/) | 28.1 pts, 64.6% TS | 3.3 pts, 10.0% TS | Roster bubble. 7 games, 3.4 minutes a game in 2026. | not reported |
 | [Shay Ciezki](/wnba/shay-ciezki/) | 23.3 pts, 57.1% TS | 21.8 pts, 63.9% TS | Roster bubble. 8 games, 15.6 minutes a game in 2026. | not reported |
 | [Georgia Amoore](/wnba/georgia-amoore/) | 22.7 pts, 56.5% TS | 12.1 pts, 53.2% TS | Rotation. 44 games, 23.0 minutes a game in 2026. | not reported |
 | [Anneli Maley](/wnba/anneli-maley/) | 20.3 pts, 49.3% TS | 3.9 pts, 22.7% TS | Roster bubble. 11 games, 7.5 minutes a game in 2026. | The WNBL injury list updated Dec. 21 lists Maley out, illness, return TBC. Perth did not play from Dec. 21 to Dec. 27. |
 | [Jade Melbourne](/wnba/jade-melbourne/) | 19.2 pts, 52.9% TS | 14.8 pts, 55.2% TS | Rotation. 42 games, 24.5 minutes a game in 2026. | not reported |
 | [Maddy Westbeld](/wnba/maddy-westbeld/) | 17.3 pts, 52.0% TS | 8.7 pts, 38.6% TS | Roster bubble. 10 games, 12.0 minutes a game in 2026. | not reported |
-| [Madina Okot](/wnba/madina-okot/) | 22.3 pts, 60.6% TS | 23.7 pts, 62.2% TS | Roster bubble. 42 games, 9.1 minutes a game in 2026. | not reported |
 | [Nyadiew Puoch](/wnba/nyadiew-puoch/) | 17.4 pts, 48.4% TS | 9.3 pts, 44.8% TS | Rotation. 42 games, 18.5 minutes a game in 2026. | not reported |
 | [Kate Martin](/wnba/kate-martin/) | 20.2 pts, 63.3% TS | 13.3 pts, 53.3% TS | Roster bubble. 19 games, 7.7 minutes a game in 2026. | not reported |
-| [Gianna Kneepkens](/wnba/gianna-kneepkens/) | 16.6 pts, 58.5% TS | 13.7 pts, 49.4% TS | Roster bubble. 36 games, 10.2 minutes a game in 2026. | not reported |
+| [Madina Okot](/wnba/madina-okot/) | 21.2 pts, 57.8% TS | 23.7 pts, 62.2% TS | Roster bubble. 42 games, 9.1 minutes a game in 2026. | not reported |
+| [Gianna Kneepkens](/wnba/gianna-kneepkens/) | 16.1 pts, 59.3% TS | 13.7 pts, 49.4% TS | Roster bubble. 36 games, 10.2 minutes a game in 2026. | not reported |
 | [Stephanie Talbot](/wnba/stephanie-talbot/) | 16.2 pts, 50.7% TS | 9.2 pts, 57.4% TS | Rotation. 44 games, 17.3 minutes a game in 2026. | not reported |
 | [Alex Wilson](/wnba/alex-wilson/) | 14.6 pts, 57.8% TS | 8.3 pts, 36.8% TS | Roster bubble. 4 games, 14.5 minutes a game in 2026. | The WNBL injury list updated Dec. 21 lists Ally Wilson out with a groin injury, expected return Round 13. Sydney did not play in this window. |
 
@@ -131,14 +131,14 @@ The 2026 WNBA averages in this section are the regular-season lines on each play
 
 ## Where these numbers came from
 
-Every WNBL line on this page is the official game centre box score, the whole-game row, for the 63 regular-season games through Dec. 27, 2026. The league's public match feed is the same one wnbl.com.au uses. One preseason game is on the feed and is not in these totals. No later game had a final score when this page was built. Round 11 continues Dec. 29, 2026.
+Every WNBL line on this page is the official game centre box score, the whole-game row, for the 65 regular-season games through Dec. 29, 2026. The league's public match feed is the same one wnbl.com.au uses. One preseason game is on the feed and is not in these totals. No later game had a final score when this page was built. Round 11 continues Dec. 30, 2026.
 
-Averages are totals divided by games, rounded half up to one decimal. Points per 40, and field-goal attempts per 40, are the counting total divided by minutes, times 40. True shooting is points divided by two times (field-goal attempts plus 0.44 times free-throw attempts). Each week column is that player's highest-scoring game in that span. If she played twice, the other game is in the [download](/news/wnba-players-in-wnbl-weekly-stats/data/wnba-players-in-wnbl-through-2026-12-27.csv). The feed lists Maddy Westbeld as Madeline Westbeld.
+Averages are totals divided by games, rounded half up to one decimal. Points per 40, and field-goal attempts per 40, are the counting total divided by minutes, times 40. True shooting is points divided by two times (field-goal attempts plus 0.44 times free-throw attempts). Each week column is that player's highest-scoring game in that span. If she played twice, the other game is in the [download](/news/wnba-players-in-wnbl-weekly-stats/data/wnba-players-in-wnbl-through-2026-12-29.csv). The feed lists Maddy Westbeld as Madeline Westbeld.
 
 Tag is her 2026 WNBA role, from the counting totals on her player page on this site. Rotation means at least 20 games and 15.0 minutes a game. Roster bubble means she played that season and missed one of those bars. Draft stash means no 2026 regular-season games, so those prospects stay out of the 15. Teonni Key is 84 points in 39 games, 2.2 a game. Those figures are not from a box-score vendor.
 
 A beat line is included only when a primary report is saved for that player. The WNBL injury list updated Dec. 21 still lists Anneli Maley out, illness, return TBC, and Ally Wilson out with a groin injury, expected return Round 13. Perth and Sydney did not play from Dec. 21 to Dec. 27. Anneli Maley's 17 straight double-doubles are the official box scores, written up in [her record story](/news/anneli-maley-lauren-jackson-double-double-record/). Everyone else is not reported.
 
-Free to use and republish (CC0). Download (CC0): [WNBA players and prospects through Dec. 27 (CSV)](/news/wnba-players-in-wnbl-weekly-stats/data/wnba-players-in-wnbl-through-2026-12-27.csv). Corrections: ryan@fullcourtbuckets.com.
+Free to use and republish (CC0). Download (CC0): [WNBA players and prospects through Dec. 29 (CSV)](/news/wnba-players-in-wnbl-weekly-stats/data/wnba-players-in-wnbl-through-2026-12-29.csv). Corrections: ryan@fullcourtbuckets.com.
 
 More on these players: [Kate Martin](/news/kate-martin-wnbl-bendigo-stats/), [Gianna Kneepkens](/news/gianna-kneepkens-tasmania-jewels-wnbl-stats/), [Madina Okot and Isobel Borlase](/news/madina-okot-isobel-borlase-wnbl-stats/), [Miela Sowah](/news/miela-sowah-townsville-fire-wnbl-stats/), [Han Xu](/news/han-xu-geelong-venom-wnbl-stats/), [Anneli Maley](/news/anneli-maley-lauren-jackson-double-double-record/), [Georgia Amoore](/news/georgia-amoore-opals-point-guard-wnbl-stats/), and [Jaz Shelley and the Brondello names](/news/sandy-brondello-wnbl-wnba-prospects/).
