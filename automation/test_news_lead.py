@@ -45,6 +45,7 @@ class NewsLeadTests(unittest.TestCase):
                     'caitlin-clark-third-coach-in-four-seasons',
                     'wnba-1-billion-franchise-sale-valuations-2026',
                     'wnba-players-in-wnbl-weekly-stats',
+                    'gabby-williams-lequipe-champion-of-champions-2026',
                 )
             ):
                 # Those pages still place the lead after the marked table.
