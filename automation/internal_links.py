@@ -2419,6 +2419,8 @@ def order_news_lead(html: str, article: dict | None = None) -> str:
         'wnba-1-billion-franchise-sale-valuations-2026',
         'wnba-players-in-wnbl-weekly-stats',
         'gabby-williams-lequipe-champion-of-champions-2026',
+        # Second review, Dec. 30, 2026: keep the Engelbert photo under the title.
+        'cathy-engelbert-era-wnba-by-the-numbers',
     )
     keep_lead_under_title = slug in lead_under_title_slugs or any(
         f'{item}/hero-' in figure for item in lead_under_title_slugs

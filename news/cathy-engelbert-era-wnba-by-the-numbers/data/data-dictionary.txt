@@ -34,7 +34,7 @@ source_urls: sources, separated by |.
 data_through: date of the latest information included.
 
 Notes
-- A blank cell means the figure was not verified for this file. It is not a zero.
+- A blank cell in the CSV means the figure was not verified for this file. It is not a zero. The article table writes not verified in those cells.
 - 2020 was played in a bubble. No public attendance was released.
 - 2025 attendance is left blank in average_attendance because Sports Business Journal's printed average of 11,148 does not equal its 3.15 million total divided by 286 games.
 - Media-rights dollar figures are reports. The July 24, 2024 WNBA release named Disney, Amazon and NBCUniversal and did not print a fee.

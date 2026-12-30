@@ -31,20 +31,20 @@ The [WNBA](/wnba/) averaged a record 11,474 fans a game in 2026, up 73.5% from 6
 
 ## Engelbert era by the numbers, 2019 to 2026
 
-Average attendance rose from 6,615 in 2023 to 9,807 in 2024 and 11,474 in 2026. Here's the season file, with blank cells where a figure could not be verified:
+Average attendance rose from 6,615 in 2023 to 9,807 in 2024 and 11,474 in 2026. Here's the season file. A cell marked not verified is a figure no checked source printed cleanly:
 
 | Season | Teams | Average attendance | Total attendance | Finals average viewers | Salary cap |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 2019 | 12 | 6,535 | 1,333,093 | 386,000 | $996,100 |
-| 2020 | 12 |  |  | 447,000 | $1,300,000 |
-| 2021 | 12 |  |  | 548,000 |  |
-| 2022 | 12 |  |  | 534,000 |  |
-| 2023 | 12 | 6,615 | 1,587,488 | 728,000 |  |
-| 2024 | 12 | 9,807 | 2,353,735 | 1,600,000 |  |
-| 2025 | 13 |  | 3,150,000 | 1,500,000 | $1,500,000 |
+| 2020 | 12 | not verified | not verified | 447,000 | $1,300,000 |
+| 2021 | 12 | not verified | not verified | 548,000 | not verified |
+| 2022 | 12 | not verified | not verified | 534,000 | not verified |
+| 2023 | 12 | 6,615 | 1,587,488 | 728,000 | not verified |
+| 2024 | 12 | 9,807 | 2,353,735 | 1,600,000 | not verified |
+| 2025 | 13 | not verified | 3,150,000 | 1,500,000 | $1,500,000 |
 | 2026 | 15 | 11,474 | 3,800,000 | 1,880,000 | $7,000,000 |
 
-Data through Dec. 30, 2026. Methods: a blank cell means the figure was not verified, not that it was zero. The 2019 attendance figures are a Sports Business Journal count from official box scores. The 2020, 2021 and 2022 Finals averages, and the 2019 Finals average, are ESPN Press Room figures. The 2022 and 2023 Finals averages are Sports Media Watch reports. The 2025 total is Sports Business Journal's 3.15 million, shown here as 3,150,000. The 2026 total is the league's 3.8 million. The 2019 salary cap is a Los Angeles Times report. Sources: [WNBA 2023 recap](https://www.wnba.com/news/2023-season-record-breaking-success-recap), [WNBA 2024 release](https://www.wnba.com/news/wnba-delivers-record-setting-2024-season), [WNBA 2026 release](https://www.wnba.com/news/wnba-season-30-record-growth), [2026 Finals release](https://www.wnba.com/news/2026-wnba-finals-most-watched-since-1999), [2020 CBA transcript](https://www.wnba.com/news/transcript-wnba-wnbpa-conference-call), [2026 CBA announcement](https://www.wnba.com/news/wnba-wnbpa-tentative-cba-deal-2026). Download (CC0): [Engelbert era CSV](/news/cathy-engelbert-era-wnba-by-the-numbers/data/engelbert-era-by-the-numbers-2019-2026.csv). [Data dictionary](/news/cathy-engelbert-era-wnba-by-the-numbers/data/data-dictionary.txt). Free to use and republish (CC0).
+Data through Dec. 30, 2026. Methods: not verified means the figure was not confirmed, not that it was zero. The 2019 attendance figures are a Sports Business Journal count from official box scores. The 2020, 2021 and 2022 Finals averages, and the 2019 Finals average, are ESPN Press Room figures. The 2022 and 2023 Finals averages are Sports Media Watch reports. The 2025 total is Sports Business Journal's 3.15 million, shown here as 3,150,000. The 2026 total is the league's 3.8 million. The 2019 salary cap is a Los Angeles Times report. Sources: [WNBA 2023 recap](https://www.wnba.com/news/2023-season-record-breaking-success-recap), [WNBA 2024 release](https://www.wnba.com/news/wnba-delivers-record-setting-2024-season), [WNBA 2026 release](https://www.wnba.com/news/wnba-season-30-record-growth), [2026 Finals release](https://www.wnba.com/news/2026-wnba-finals-most-watched-since-1999), [2020 CBA transcript](https://www.wnba.com/news/transcript-wnba-wnbpa-conference-call), [2026 CBA announcement](https://www.wnba.com/news/wnba-wnbpa-tentative-cba-deal-2026). Download (CC0): [Engelbert era CSV](/news/cathy-engelbert-era-wnba-by-the-numbers/data/engelbert-era-by-the-numbers-2019-2026.csv). [Data dictionary](/news/cathy-engelbert-era-wnba-by-the-numbers/data/data-dictionary.txt). Free to use and republish (CC0).
 
 The league's [2026 season release](https://www.wnba.com/news/wnba-season-30-record-growth) said average attendance reached 11,474, up 21% from the previous high set in 2025. That 21% does not match a rise from a 2025 average near 11,000. Sports Business Journal reported a 2025 total of 3.15 million. The league's 3.8 million is about 21% above that total. The 2025 average stays blank here because Sports Business Journal's printed average of 11,148 does not equal 3.15 million divided by 286 games.
 
