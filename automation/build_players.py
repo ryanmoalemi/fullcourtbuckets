@@ -2078,7 +2078,7 @@ DESCRIPTION_MAX = 155
 TITLE_LIMIT = 70
 # viewership-attendance is an evergreen guide, not a player profile. Leave it out
 # of the orphan-player redirect pass.
-SKIP_PLAYER_DIRS = frozenset({'teams', 'assets', 'couples', 'viewership-attendance', 'team-revenue', 'owners', 'where-to-watch', 'finals', 'coaching-tracker', 'draft-lottery-2027', 'data'})
+SKIP_PLAYER_DIRS = frozenset({'teams', 'assets', 'couples', 'viewership-attendance', 'team-revenue', 'owners', 'where-to-watch', 'finals', 'coaching-tracker', 'draft-lottery-2027', 'data', 'schedule'})
 
 
 def cap_description(text, limit=DESCRIPTION_MAX) -> str:
@@ -3153,6 +3153,7 @@ def _sitemap_sections(root: Path, linking: dict, articles: list, player_rows: li
         ('/wnba/viewership-attendance/', 'WNBA viewership and attendance'),
         ('/wnba/team-revenue/', 'WNBA team revenue, ranked'),
         ('/wnba/draft-lottery-2027/', '2027 WNBA Draft Lottery'),
+        ('/wnba/schedule/', '2027 WNBA schedule: back-to-backs by team'),
         ('/wnba/data/', 'Data and research'),
     ])
     sections = []

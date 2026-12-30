@@ -1,0 +1,117 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Southside comes from 14 down to beat Perth 90-81 as Saffron Shiels records a triple-double",
+  "url_path": "/news/saffron-shiels-triple-double-flyers-upset-lynx/",
+  "files": [
+    "news/saffron-shiels-triple-double-flyers-upset-lynx/index.html",
+    "news/saffron-shiels-triple-double-flyers-upset-lynx/data/perth-southside-dec-17-2026.csv",
+    "news/saffron-shiels-triple-double-flyers-upset-lynx/data/perth-southside-dec-17-2026-lines.csv",
+    "news/saffron-shiels-triple-double-flyers-upset-lynx/data/shiels-wnbl27-log-and-triple-doubles.csv",
+    "images/articles/saffron-shiels-triple-double-flyers-upset-lynx/shiels-key-dec-17.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Saffron Shiels had 13 points, 10 rebounds and 10 assists, the second triple-double of WNBL27, in a 90-81 comeback from 14 down",
+      "Teonni Key had 19 points and 13 rebounds, 16 of them in the second quarter, and Southside still won 90-81 from 14 down",
+      "A 19-0 run turned Southside 53, Perth 63 into Southside 72, Perth 63"
+    ],
+    "chosen": "Teonni Key had 19 points and 13 rebounds, 16 of the points in the second quarter, and Southside came from 14 down to beat Perth 90-81. No licensed photo of Saffron Shiels was found on Wikimedia Commons or Flickr, so the first sentence names Key, who is in the Hameltion CC BY-SA 4.0 photo. Shiels' triple-double is the second sentence of that same opening."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The official box score is Southside Melbourne Flyers 90, Perth Lynx 81. Quarters are 25, 17, 25, 23 and 20, 32, 11, 18. Shiels is 13 points, 10 rebounds, 10 assists, 3-of-10, 1-of-4, 6-of-6, 33:13, +14. Key is 19, 13 and 2, 7-of-13, 33:55, +3, with 16 of the points in the second quarter. Amoore is 2-of-11. The play-by-play has the largest deficit at Perth 59, Southside 45, at 6:19 of the third, and a separate 19-0 from 63-53 to 63-72. A scan of all 54 completed WNBL27 regular-season box scores finds two triple-doubles, Borlase on Dec. 12 and Shiels on Dec. 17. Shiels' third game is at Townsville, not Tasmania. Not 10 because Petrik's 'a couple pick-and-rolls' is his wording, and Perth's 'fourth' is a win-percentage reading rather than a wins sort."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The AAP recap says a 12-point deficit and calls the triple-double the second-youngest in WNBL history. The play-by-play's largest hole is 14 points, at 6:19 of the third, and the 19-0 run starts later, from 63-53. The page lists all 10 assists, including the 10th on Edmanson's three at 5:02 (85-69), splits Shiels' 13 points into 6, 2, 0 and 5, and separates Southside's 4-of-18 first-half threes from 12-of-20 in the second. The 54-game scan and the 4-game log, with Townsville on Dec. 11, are not in the wire copy."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "The Dec. 17 box score and play-by-play were read, and all 54 completed regular-season box scores through Dec. 17 were checked for another triple-double. The page has a comparison chart, three CSVs and a data dictionary. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is that the triple-double was 10 assists and a 3-of-10 night, not a scoring line that matched Key's 19 and 13, and that the 14-point hole and the 19-0 run are two different stretches."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi, linked to his author page. The site already publishes Key, Amoore, Maley, Borlase, the WNBL hub, the Dec. 12 Borlase triple-double and the Maley double-double run. No WNBL beat reporting from the arena."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Key, one-line opening, then the quarter table and the comparison chart. The 19-0 log, the 10 assists, the lines with headshots, the four-game log, where to watch and the notes follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 17 read, CC0 downloads, the Hameltion CC BY-SA 4.0 credit, and a left-off list for the 12-point deficit, the second-youngest claim, the five-straight-threes line, the fourth-place wording, and the X and Instagram posts. The how-made note names WNBL box scores."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The 14-point hole and the later 19-0 run are spelled out once each. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader who wants the result gets Key's 19 and 13 and Shiels' 13, 10 and 10 in the first two sentences, then the quarter scores. Sunday and Monday tip times, TV and streaming, and the US clock are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The read is specific: 13, 10 and 10 next to Key's 19 and 13 looked like the quiet line, and the quarters say she had 6, then 2, then nothing in the third. Ernst's +25 is left on the page instead of being smoothed into her 20 points."
+      }
+    ],
+    "info_gain": "The largest deficit is 14 points, Perth 59, Southside 45, at 6:19 of the third, not the 12 in the AAP report. The 19-0 run is later, from 63-53 to 72-63, eight makes from Ernst's three at 3:04 through Cochrane's free throws at 8:50. Shiels' 13 points split 6, 2, 0 and 5. Her 10th assist is Edmanson's three at 5:02, 85-69. She is one of two triple-doubles in 54 WNBL27 box scores. Her Dec. 11 game was at Townsville.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Teonni_Key_(Jan_2024)_01.jpg",
+      "author": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Teonni_Key_(Jan_2024)_01.jpg",
+      "note": "Teonni Key in North Carolina No. 13 against Miami, Jan. 25, 2024. Commons describes the file as depicting Teonni Key. 16:9 crop from y=700 of the EXIF-upright original, photo.jpg 1600x900, about 151 KB. Focal point 62% 40%. No CC or public-domain photo of Saffron Shiels was found on Wikimedia Commons or Flickr, so the lead names Key."
+    }
+  ],
+  "unique": [
+    "The 14-point hole (59-45 at 6:19 of the third) and the 19-0 run (63-53 to 72-63, from 3:04 of the third through 8:50 of the fourth) are separate stretches, listed from the play-by-play.",
+    "All 10 of Shiels' assists, ending on Lara Edmanson's three at 5:02 that made it 85-69. Her 13 points split 6, 2, 0 and 5.",
+    "A scan of all 54 completed WNBL27 regular-season box scores finds two triple-doubles: Borlase on Dec. 12 and Shiels on Dec. 17.",
+    "Southside's four-game Shiels log is Adelaide, UC Capitals, Townsville and Perth. Ernst was +25, the high plus-minus on the sheet. Southside shot 4-of-18 from three in the first half and 12-of-20 in the second."
+  ],
+  "unverified": [
+    "The AAP line that Shiels is the second-youngest player to record a WNBL triple-double. Older seasons were not rebuilt. Dean Andrews has said Kristen Veal recorded triple-doubles as a teenager for the Canberra Capitals. That note is why the claim is not used. Veal's lines were not re-logged.",
+    "The AAP '12-point deficit.' The play-by-play reaches 57-45, a 12-point score, at 8:01 of the third, then 59-45 at 6:19. The page uses 14.",
+    "The Perth Lynx report's 'five straight threes' to 67-63. From 63-53 the log is four threes and Ernst's fadeaway.",
+    "Why Anneli Maley and Georgia Amoore missed games. Maley is not on the Dec. 17 sheet. Amoore is not on the Dec. 13 sheet. The illness wording is the WNBL reports, not the box.",
+    "Wang Siyu's reported trip to China, and injury labels for Madison Ryan, Claire Jacobs and Tess Heal. Ryan is 0:00 on the sheet. The others are not on it.",
+    "Posts on X and Instagram were not used for any number."
+  ]
+}

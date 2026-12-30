@@ -154,6 +154,13 @@ class UnrivaledPageTests(unittest.TestCase):
         page = main_html((ROOT / 'unrivaled' / 'who-is-not-playing' / 'index.html').read_text(encoding='utf-8'))
         self.assertLess(page.index('Is Caitlin Clark playing in Unrivaled 2027?'), page.index('id="tracker"'))
         self.assertEqual(page.count('<a href="/wnba/caitlin-clark/">'), 1)
+        self.assertIn('id="quick-answer"', page)
+        self.assertIn('Quick answer, the 12 by status', page)
+        self.assertIn('What changed since Dec. 3', page)
+        self.assertIn('TV: TNT and truTV. Streaming: HBO Max.', page)
+        self.assertIn('Updated Dec. 28, 2026', page)
+        self.assertIn('href="/news/kate-martin-wnbl-bendigo-stats/"', page)
+        self.assertNotIn('Dec. 3, 2026', page)
 
     def test_menu_sitemaps_and_hub_links(self):
         labels = [item['label'] for item in site_nav.build_menu(ROOT)]
@@ -222,7 +229,8 @@ class UnrivaledHeroTests(unittest.TestCase):
             at = text.index('unr-lead-photo')
             if route == up.ABSENCES:
                 self.assertLess(text.index('id="caitlin-clark"'), at, 'the Clark answer stays above the hero')
-                self.assertLess(at, text.index('id="tracker"'))
+                self.assertLess(at, text.index('id="quick-answer"'))
+                self.assertLess(text.index('id="quick-answer"'), text.index('id="tracker"'))
             else:
                 self.assertLess(at, text.index('<section'), 'hero sits above the first section')
             for key in ('og:image', 'twitter:image'):

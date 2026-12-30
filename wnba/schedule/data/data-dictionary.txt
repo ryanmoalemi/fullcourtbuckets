@@ -1,0 +1,39 @@
+2027 WNBA schedule, back-to-backs and travel stretches by team. Full Court Buckets. Data through Dec. 16, 2026 (PT). Free to use and republish (CC0).
+
+schedule_2027.csv (375 games)
+date: Game date, Eastern Time, ISO format (YYYY-MM-DD).
+visitor: Visiting team.
+home: Home team.
+network: National TV or streaming listing. Every game is TBD because the national TV and streaming schedule has not been announced.
+time_et: Scheduled start time, Eastern Time.
+note: "Commissioner's Cup" for the 49 Cup games, blank otherwise.
+game_id: Game ID in the official WNBA schedule feed.
+arena: Arena for the game.
+visitor_city / home_city: Team city or market as listed in the feed.
+Source: official 2027 WNBA schedule, https://www.wnba.com/schedule (schedule feed for season 2027), pulled and checked Dec. 16, 2026.
+
+b2b_2026_vs_2027_by_team.csv (15 teams)
+team_2027: Team name in 2027. The Houston Comets were the Connecticut Sun in 2026.
+team_2026: Team name in 2026.
+games_2026 / games_2027: Regular-season games per team (44 in 2026, 50 in 2027).
+home_2027: Home games in 2027.
+b2b_2026 / b2b_2027: Back-to-backs. A back-to-back is a team playing on two consecutive Eastern Time dates, regular season only.
+change: b2b_2027 minus b2b_2026.
+b2b_2027_HH / b2b_2027_AA / b2b_2027_HA / b2b_2027_AH: 2027 back-to-backs by where the two games are played. HH both at home, AA both on the road, HA home then road, AH road then home.
+b2b_2027_with_road_game: 2027 back-to-backs with at least one road game.
+three_in_four_2026 / three_in_four_2027: Times a team plays three games within four calendar days.
+longest_road_trip_2026 / longest_road_trip_2027: Most away games in a row with no home game in between, even if there is a break in the middle.
+road_trip_2027_dates: First and last date of the longest 2027 road trip (the first one, if tied).
+longest_home_stand_2026 / longest_home_stand_2027: Same count for home games in a row.
+longest_home_stand_2027_dates: First and last date of the longest 2027 home stand.
+longest_gap_between_games_2027_days: Days from one game date to the next game date, longest in 2027.
+min_hours_between_b2b_starts_2027: Shortest gap, in hours, between the scheduled Eastern start times of a team's 2027 back-to-back.
+first_game_2027 / last_game_2027: Team's first and last 2027 regular-season game.
+Source: official WNBA schedules for 2027 and 2026. Our count.
+
+season_lengths.csv (2022-2027)
+season, teams, games_per_team, league_regular_season_games, first_regular_season_date, last_regular_season_date.
+back_to_backs_league_total: Back-to-backs across all teams, our count.
+back_to_backs_per_team: League total divided by teams.
+source: Schedule page used.
+status: How the count was made.

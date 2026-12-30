@@ -1,208 +1,155 @@
 ---
-title: "Han Xu scores 24 with 14 rebounds as Geelong beats Tasmania, and she has 30% of the Venom's points"
-seo_title: "Han Xu: 22.5 a game, 30% of Geelong points"
+title: "Han Xu scores 27 with 10 rebounds as Geelong wins the first open-air game, and she leads the WNBL"
+seo_title: "Han Xu leads WNBL scoring at 23.3 a game"
 slug: han-xu-geelong-venom-wnbl-stats
 date: 2026-12-06T09:00:00-08:00
+updated: 2026-12-28T09:00:00-08:00
+update_line: "Updated Dec. 28, 2026, with official games through Dec. 27. First published Dec. 6."
 category: news
-description: "Han Xu had 24 and 14 as Geelong beat Tasmania 89-81. She leads the WNBL at 22.5 a game and scored 29.9% of the Venom's points, the highest share in the league."
+description: "Han Xu had 27, 10 and 5 as Geelong beat Southside 92-70. She leads the WNBL at 23.3 a game and is the first player this season to 300 points."
 tags:
   - wnbl
   - han xu
   - geelong venom
-  - madina okot
-  - gianna kneepkens
-  - tasmania jewels
+  - isobel borlase
+  - southside melbourne flyers
   - new york liberty
+  - perth lynx
 teams:
   - new-york-liberty
-  - atlanta-dream
-  - connecticut-sun
-hero_alt: "Han Xu, wearing China's white No. 15 jersey, stands on the court at the 2026 FIBA Women's Basketball World Cup in Berlin on Sept. 6, 2026"
-photo_credit: "Han Xu in China's No. 15 at the 2026 FIBA Women's Basketball World Cup in Berlin, Sept. 6, 2026. Photo: Zafer, CC BY-SA 4.0, via Wikimedia Commons"
-photo_credit_url: "https://commons.wikimedia.org/wiki/File:Han_Xu_(basketball)_15_China_20260906_(1).JPG"
+hero_alt: "Han Xu, in a black New York Liberty shirt, holds a basketball during warmups before a playoff game against the Minnesota Lynx on Sept. 27, 2026. The story is her 27-point game as Geelong beat Southside Melbourne Flyers."
+photo_credit: "Han Xu with the New York Liberty before a playoff game against the Minnesota Lynx at Target Center, Sept. 27, 2026. Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons"
+photo_credit_url: "https://commons.wikimedia.org/wiki/File:260927_Lynx_Liberty_JohnMc03_(55554089332).jpg"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 focal_y: "center 32%"
 data_table_first: true
 table_headshots: true
 sortable_tables: true
+stat_source: wnbl
 ---
 
-[Han Xu](/wnba/han-xu/) averaged 6.3 points in 13.7 minutes for the [New York Liberty](/wnba/teams/new-york-liberty/) in 2026. In the WNBL she is scoring 22.5 a game, the most in the league.
+[Han Xu](/wnba/han-xu/) scored 27 points, 10 rebounds and 5 assists as [Geelong Venom](/wnbl/#geelong-venom) beat [Southside Melbourne Flyers](/wnbl/#southside-melbourne-flyers) [92-70](https://www.wnbl.com.au/game?id=69fff071-7351-11f1-bdea-47bec49b504a) in the [WNBL](/wnbl/)'s first open-air game. She is the first player to 300 points this season, and she leads the league at 23.3 a game.
 
-On Sunday she had 24 points and 14 rebounds as Geelong beat Tasmania [89-81](https://www.wnbl.com.au/game?id=69eee7b5-7351-11f1-afe6-c3a42ee0317e), after trailing by 10 in the third quarter. [Madina Okot](/wnba/madina-okot/) and [Gianna Kneepkens](/wnba/gianna-kneepkens/) were in the Tasmania lineup. Those three scored 53 of the 170 points. Their 2026 WNBA averages add up to 15.2.
+## The WNBL scoring race
 
-## Han Xu's share of Geelong's scoring
+Han has 303 points in 13 games. [Isobel Borlase](/wnba/isobel-borlase/) is next on the per-game list at 21.6, and [Amy Atwell](/wnba/amy-atwell/) is next on total points at 277. These are the eight highest scoring averages among players with at least five games.
 
-She has scored 29.9% of Geelong's points in her 10 games, the highest share in the WNBL, and the Venom are still 5-5 with her.
+| Rank | Player | Team | G | PPG | TS% | eFG% |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| **1** | **[Han Xu](/wnba/han-xu/)** | **Geelong Venom** | **13** | **23.3** | **61.6** | **56.8** |
+| 2 | [Isobel Borlase](/wnba/isobel-borlase/) | [Bendigo Spirit](/wnbl/#bendigo-spirit) | 10 | 21.6 | 57.9 | 50.9 |
+| 3 | [Teonni Key](/wnba/teonni-key/) | [Perth Lynx](/wnbl/#perth-lynx) | 13 | 19.8 | 63.3 | 61.1 |
+| 4 | [Miela Sowah](/wnba/miela-sowah/) | [Townsville Fire](/wnbl/#townsville-fire) | 8 | 19.4 | 64.6 | 61.1 |
+| 5 | [Amy Atwell](/wnba/amy-atwell/) | [UC Capitals](/wnbl/#uc-capitals) | 15 | 18.5 | 55.3 | 46.4 |
+| 6 | [Abbey Ellis](/wnbl/players/abbey-ellis/) | Townsville Fire | 14 | 18.4 | 57.5 | 51.3 |
+| 7 | [Shay Ciezki](/wnba/shay-ciezki/) | [Adelaide Lightning](/wnbl/#adelaide-lightning) | 14 | 18.1 | 57.1 | 52.5 |
+| 8 | [Shyla Heal](/wnbl/players/shyla-heal/) | Geelong Venom | 6 | 17.8 | 57.1 | 51.8 |
+
+!note: Sources: official WNBL game centre box scores for every player with at least 5 games, 95 players in all. Data through Dec. 27, 2026. Methods: points per game is total points divided by games, rounded half up to one decimal. True shooting is points divided by two times (field-goal attempts plus 0.44 times free-throw attempts). Effective field-goal percentage is field goals made plus half the made threes, divided by field-goal attempts. Click a column header to sort. Free to use and republish (CC0). Download (CC0): [scoring race (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/wnbl27-scoring-race-top8.csv).
+
+Han's 13 games, one bar each. The number on the bar is her points. The solid line is her 23.3 average, the league lead. The dashed line is Borlase at 21.6.
+
+!chart: /images/articles/han-xu-geelong-venom-wnbl-stats/han-xu-points-by-game.png | Bar chart of Han Xu's points in each of her 13 WNBL27 games through Dec. 21, 2026. Orange bars are games of 20 or more. Gray bars are 16, 15 and 13. A solid line marks 23.3, the league scoring lead. A dashed line marks Isobel Borlase at 21.6. | Han Xu's points by game. Orange is 20 or more. The solid line is her 23.3 average. The dashed line is Borlase at 21.6. Data through Dec. 27, 2026. Source: official WNBL box scores (wnbl.com.au). Chart: Full Court Buckets. Free to use and republish (CC0).
+
+She has scored 20 or more in seven straight games: 38, 23, 20, 24, 25, 26 and 27. Ten of her 13 games are 20-point games, and seven are 25-point games. The next-highest 25-point count is four, by [Shay Ciezki](/wnba/shay-ciezki/). Her 38 on Nov. 21 is still the second-highest scoring game of the season. [Abbey Ellis](/wnbl/players/abbey-ellis/) had 47 on Oct. 20.
+
+The [WNBL's MVP ranking after 10 rounds](https://www.wnbl.com.au/news/mvp-race-spirit-star-izzy-borlase-solidifies-top-spot), published Dec. 26, has Borlase first, [Courtney Woods](/wnbl/players/courtney-woods/) second and Han third. It says she "is currently leading the League in points (23.3)" and that she had "a comprehensive 27 points, 10 rebounds, 5 assists and 1 block" in the open-air win. The box score matches those four numbers.
+
+## Her share of Geelong's points
+
+Han has scored 303 of the 1,016 points Geelong scored in her 13 games. That is 29.8%, the highest share among the 95 players with at least five games. Borlase is next at 24.2%.
 
 | Rank | Player | Team | G | Pts | Team pts | Share |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| **1** | **[Han Xu](/wnba/han-xu/)** | **Geelong Venom** | **10** | **225** | **753** | **29.9%** |
-| 2 | [Isobel Borlase](/wnba/isobel-borlase/) | Bendigo Spirit | 5 | 102 | 455 | 22.4% |
-| 3 | [Shay Ciezki](/wnba/shay-ciezki/) | Adelaide Lightning | 10 | 180 | 806 | 22.3% |
-| 4 | [Amy Atwell](/wnba/amy-atwell/) | UC Capitals | 11 | 195 | 880 | 22.2% |
-| 5 | [Miela Sowah](/wnba/miela-sowah/) | Townsville Fire | 5 | 97 | 445 | 21.8% |
-| 6 | [Tess Heal](/wnbl/players/tess-heal/) | Southside Melbourne Flyers | 7 | 114 | 535 | 21.3% |
-| 7 | [Abbey Ellis](/wnbl/players/abbey-ellis/) | Townsville Fire | 11 | 202 | 961 | 21.0% |
-| 8 | [Teonni Key](/wnba/teonni-key/) | Perth Lynx | 9 | 177 | 867 | 20.4% |
-| 9 | [Georgia Amoore](/wnba/georgia-amoore/) | Perth Lynx | 9 | 177 | 867 | 20.4% |
-| 10 | [Jade Melbourne](/wnba/jade-melbourne/) | Bendigo Spirit | 10 | 173 | 852 | 20.3% |
+| **1** | **[Han Xu](/wnba/han-xu/)** | **Geelong Venom** | **13** | **303** | **1,016** | **29.8%** |
+| 2 | [Isobel Borlase](/wnba/isobel-borlase/) | Bendigo Spirit | 10 | 216 | 892 | 24.2% |
+| 3 | [Amy Atwell](/wnba/amy-atwell/) | UC Capitals | 15 | 277 | 1,195 | 23.2% |
+| 4 | [Shay Ciezki](/wnba/shay-ciezki/) | Adelaide Lightning | 14 | 254 | 1,116 | 22.8% |
+| 5 | [Teonni Key](/wnba/teonni-key/) | Perth Lynx | 13 | 258 | 1,195 | 21.6% |
+| 6 | [Shyla Heal](/wnbl/players/shyla-heal/) | Geelong Venom | 6 | 107 | 500 | 21.4% |
+| 9 | [Miela Sowah](/wnba/miela-sowah/) | Townsville Fire | 8 | 155 | 753 | 20.6% |
+| 10 | [Abbey Ellis](/wnbl/players/abbey-ellis/) | Townsville Fire | 14 | 258 | 1,269 | 20.3% |
 
-!note: Sources: official [WNBL game centre](https://www.wnbl.com.au/stats) box scores for every player with at least 5 games, 88 players in all. Data through Dec. 6, 2026. Methods: share is her points divided by her team's points in the games she played. Rates are rounded half up. Click a column header to sort. Free to use and republish (CC0). Download (CC0): [share of team points (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/wnbl27-share-of-team-points-min5g.csv).
+!note: Sources: the same official WNBL box scores. Data through Dec. 27, 2026. Methods: share is her points divided by her team's points in the games she played, rounded half up to one decimal. Rank is among all 95 players with at least 5 games, so Sowah and Ellis sit 9th and 10th on share even though they are in the scoring top eight. Free to use and republish (CC0). Download (CC0): [share of team points for the scoring leaders (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/wnbl27-scoring-leaders-share.csv).
 
-The same 11 Geelong games, one bar each. The number on the bar is her points, not the margin.
+Geelong is 6-7 in her games and lost the one she missed, 103-90 at [Tasmania Jewels](/wnbl/#tasmania-jewels) on Oct. 15 ([box score](https://www.wnbl.com.au/game?id=69ae8846-7351-11f1-a3ab-45abfc40cea9)). The season margin is -42. Of that, -29 came in her 13 games. The Venom are 3-4 when she scores 25 or more and 3-3 when she scores fewer. A high scoring night has not been the same thing as a Geelong win.
 
-!chart: /images/articles/han-xu-geelong-venom-wnbl-stats/geelong-margin-by-game.png | Geelong's scoring margin in each WNBL27 game through Dec. 6, 2026. Orange bars are wins and gray bars are losses. The number on each bar is Han Xu's points. The open bar is Oct. 15 at Tasmania, the game she missed. | Geelong's margin, game by game. Orange is a win and gray is a loss. The number is Han Xu's points. The open bar is the game she missed. Data through Dec. 6, 2026. Source: official WNBL box scores (wnbl.com.au). Chart: Full Court Buckets. Free to use and republish (CC0).
-
-Eleven games is a short run. The bars are the final margin, not a measure of what she did on her own.
-
-She also leads the league in points per game, at 22.5 on 225 points, the most of anyone. [Isobel Borlase](/wnba/isobel-borlase/) is at 20.4 in five games. [Teonni Key](/wnba/teonni-key/) and [Georgia Amoore](/wnba/georgia-amoore/) are at 19.7. Geelong is 5-6. Perth, where Key and Amoore play, is 7-2.
-
-| Rank | Player | Team | G | PPG | Team record | Team margin |
-| --- | --- | --- | ---: | ---: | --- | ---: |
-| **1** | **[Han Xu](/wnba/han-xu/)** | **Geelong Venom** | **10** | **22.5** | **5-6** | **-52** |
-| 2 | [Isobel Borlase](/wnba/isobel-borlase/) | Bendigo Spirit | 5 | 20.4 | 4-6 | +29 |
-| 3 | [Teonni Key](/wnba/teonni-key/) | Perth Lynx | 9 | 19.7 | 7-2 | +66 |
-| 4 | [Georgia Amoore](/wnba/georgia-amoore/) | Perth Lynx | 9 | 19.7 | 7-2 | +66 |
-| 5 | [Miela Sowah](/wnba/miela-sowah/) | Townsville Fire | 5 | 19.4 | 9-2 | +130 |
-| 6 | [Anneli Maley](/wnba/anneli-maley/) | Perth Lynx | 8 | 19.0 | 7-2 | +66 |
-| 7 | [Abbey Ellis](/wnbl/players/abbey-ellis/) | Townsville Fire | 11 | 18.4 | 9-2 | +130 |
-| 8 | [Shay Ciezki](/wnba/shay-ciezki/) | Adelaide Lightning | 10 | 18.0 | 4-6 | -26 |
-| 9 | [Amy Atwell](/wnba/amy-atwell/) | UC Capitals | 11 | 17.7 | 3-8 | -109 |
-| 10 | [Jade Melbourne](/wnba/jade-melbourne/) | Bendigo Spirit | 10 | 17.3 | 4-6 | +29 |
-| 11 | [Courtney Woods](/wnbl/players/courtney-woods/) | Townsville Fire | 11 | 17.0 | 9-2 | +130 |
-| 12 | [Tess Heal](/wnbl/players/tess-heal/) | Southside Melbourne Flyers | 7 | 16.3 | 2-9 | -81 |
-
-!note: Sources: the same official WNBL box scores, players with at least 5 games, ranked by points per game. Data through Dec. 6, 2026. Methods: the team record and margin are the club's full season, not only the games she played. Key and Amoore are tied at 19.7. Key is listed first because her points per 40 are higher. Free to use and republish (CC0). Download (CC0): [top scorers and team record (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/wnbl27-top-scorers-vs-team-record.csv).
-
-She has seven games of 20 or more, the most in the league. Key, [Jade Melbourne](/wnba/jade-melbourne/) and Amoore have five each. She has four games of 25 or more. The next highest count is two. Geelong is 4-3 when she scores 20 or more and 1-2 when she scores fewer. She shoots 52.4% from the field (89 of 170), 37.5% from three (21 of 56) and 89.7% at the line (26 of 29).
-
-Geelong is 5-5 in her games and lost the one she missed, [103-90 at Tasmania on Oct. 15](https://www.wnbl.com.au/game?id=69ae8846-7351-11f1-a3ab-45abfc40cea9). The league's [round 1 report](https://www.wnbl.com.au/news/tasmania-jewels-defeat-geelong-venom-in-historic-opener) said the Venom missed her, "who was left out of the squad as she recovers from her WNBA campaign with the New York Liberty." The season margin is -52. Of that, -39 came in her 10 games.
-
-Geelong is -17 in her 334.7 minutes, which is -2.0 per 40, and -22 in the 1,665.3 minutes she sat, which is -0.5 per 40. The Venom are a minus team either way. Plus-minus also counts who else is on the floor, and [Wanglai Zhang](/wnbl/players/wanglai-zhang/) is out with a wrist injury until round 10, with [Shyla Heal](/wnbl/players/shyla-heal/) in as the [short-term replacement](https://geelongvenom.wnbl.com.au/news/heal-returns-to-venom). The [league injury list](https://www.wnbl.com.au/news/wnbl27-the-latest-injury-updates), updated Dec. 6 at 9 a.m. AEDT, lists that wrist injury. Heal has played 3 games, all since Nov. 27. [Rebecca Cole](/wnbl/players/bec-cole/) has played 4 of Geelong's 11.
-
-Her 26 turnovers outnumber her 11 assists. That is 2.6 turnovers and 1.1 assists a game. She is the player the offense runs through.
-
-## How Geelong came back on Tasmania
-
-Geelong beat Tasmania [89-81](https://www.wnbl.com.au/game?id=69eee7b5-7351-11f1-afe6-c3a42ee0317e) on Sunday at Microkeeper Arena. Tip was 3 p.m. AEDT, which was 8 p.m. PT and 11 p.m. ET on Saturday. Attendance was 1,926. It was round 8.
-
-The quarters were Geelong 21, 24, 19 and 25, and Tasmania 23, 23, 20 and 15. Tasmania led 23-21 after one quarter, 46-45 at the half, and 66-64 after three.
-
-The play-by-play shows the 10-point Tasmania lead, 54-64, on a [Stephanie Reid](/wnbl/players/stephanie-reid/) three with 3:55 left in the third quarter. In the fourth, Han's jumper with 3:56 left made it 79-77. [Rebecca Cole](/wnbl/players/bec-cole/)'s three with 3:03 left made it 82-77.
-
-Han started and played 31:35. She had 24 points on 10-of-19 shooting, 2-of-5 from three and 2-of-2 at the line, with 14 rebounds, 2 assists, 3 blocks, 3 turnovers and a +9. [Shyla Heal](/wnbl/players/shyla-heal/) had 21 off the bench, on 7-of-12 shooting and 3-of-4 from three, with a +11. Cole had 17.
-
-Okot started and had 20 points on 10-of-17 shooting, 15 rebounds and 1 block in 27:54, at -2. [Keely Froling](/wnbl/players/keely-froling/) had 15 and [Darcee Garbin](/wnbl/players/darcee-garbin/) had 14 for Tasmania. Kneepkens started and had 9 points on 3-of-11 shooting and 1-of-4 from three, with 5 rebounds, 3 assists, 2 steals, 3 turnovers and a +7 in 30:19.
-
-The WNBL named Han [Sephora Player of the Game](https://x.com/WNBL/status/2129462507312177591).
-
-Venom coach Cheryl Chambers, in the [league's match report](https://www.wnbl.com.au/news/venom-bite-back-with-clutch-fourth-quarter-display): "We certainly have lots of resilience, we never give up." She also said: "We started with turnovers and that's not the way you want to start. But we got back in it and great to get the win."
-
-Jewels coach Claudia Brassard, in that report: "We were rolling for a while, so credit to Geelong for making some big buckets when they needed it."
-
-The same report calls the middle of the table a "logjam." After Sunday, Townsville is 9-2, Perth 7-2, Sydney 7-3, Tasmania 5-4 and Geelong 5-6. Bendigo and Adelaide are 4-6, the UC Capitals are 3-8 and Southside is 2-9.
-
-Her 38 on Nov. 21 is the second-highest scoring game of the season. [Abbey Ellis](/wnbl/players/abbey-ellis/) had 47 on Oct. 20. The [league report on the 38](https://www.wnbl.com.au/news/han-xu-explodes-for-career-best-38-points-as-venom-snap-losing-streak) called it "the second-highest individual scoring effort this season" and said the Venom "snapped a three-game WNBL losing streak" in an 85-75 win over Southside. The box score that night was 38 points, 14-of-23 from the field and 8-of-8 at the line.
-
-The WNBL's [weekly MVP ranking after seven rounds](https://www.wnbl.com.au/news/mvp-race-perth-lynx-star-georgia-amoore-holds-top-spot-after-career-night), published Dec. 3, has Amoore first, [Courtney Woods](/wnbl/players/courtney-woods/) second and Han third. It says: "If she can get the Venom into the mix with the top few teams, her MVP case will only grow." A round 8 ranking was not up on Dec. 6.
-
-## Three WNBA players, one WNBL game
-
-Han plays for the Liberty, Okot for the [Atlanta Dream](/wnba/teams/atlanta-dream/) and Kneepkens for the [Connecticut Sun](/wnba/teams/connecticut-sun/). The WNBL minutes are much higher. The per-40 rates are not the same story for all three.
-
-| Player | WNBA G | WNBA min | WNBA pts | WNBA per 40 | WNBL G | WNBL min | WNBL pts | WNBL per 40 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **[Han Xu](/wnba/han-xu/)** | **44** | **13.7** | **6.3** | **18.4** | **10** | **33.5** | **22.5** | **26.9** |
-| [Madina Okot](/wnba/madina-okot/) | 42 | 9.1 | 5.4 | 23.6 | 5 | 22.0 | 13.4 | 24.3 |
-| [Gianna Kneepkens](/wnba/gianna-kneepkens/) | 36 | 10.2 | 3.5 | 13.7 | 9 | 28.7 | 12.3 | 17.2 |
-
-Okot's WNBL rate, 24.3 points per 40, sits next to her WNBA rate. The change for her is the minutes, from 9.1 to 22.0. Han's rate went from 18.4 to 26.9. Kneepkens went from 13.7 to 17.2.
-
-!note: Sources: WNBL27 from the official box scores in the game log. WNBA rows are the 2026 regular season already on each [Han Xu](/wnba/han-xu/), [Madina Okot](/wnba/madina-okot/) and [Gianna Kneepkens](/wnba/gianna-kneepkens/) page. Data through Dec. 6, 2026 for the WNBL. The player files store per-game rates, not season totals, and the pages round those rates. Okot's file stores 5.38 points a game, shown as 5.4. Points per 40 uses 5.38 and 9.1 minutes, which is 23.6. The rounded 5.4 would be 23.7. Kneepkens' file stores 10.19 minutes, shown as 10.2, and either figure is 13.7 per 40. The 15.2 above is 6.3 + 5.4 + 3.5, the three figures on the pages. WNBL per 40 uses the season totals. Free to use and republish (CC0). Download (CC0): [the three WNBL lines (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/han-okot-kneepkens-wnbl27-lines.csv).
-
-On Sunday, Okot's 15 rebounds were the second most in any WNBL game this season. [Alexandra Sharp](/wnbl/players/alexandra-sharp/) had 17 on Nov. 2. Han's 14 ties [Anneli Maley](/wnba/anneli-maley/) for the next spot. Maley has had 14 twice.
-
-## Where Han ranks in the WNBL
-
-Per 40 minutes she is third of 80 players with at least 80 minutes, at 26.9. [Teonni Key](/wnba/teonni-key/) is first at 30.3 and [Miela Sowah](/wnba/miela-sowah/) is second at 30.1. Borlase is fourth at 26.8.
-
-| Rank | Player | Team | G | Min | Pts | Pts/40 |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | [Teonni Key](/wnba/teonni-key/) | Perth Lynx | 9 | 233.4 | 177 | 30.3 |
-| 2 | [Miela Sowah](/wnba/miela-sowah/) | Townsville Fire | 5 | 129.1 | 97 | 30.1 |
-| **3** | **[Han Xu](/wnba/han-xu/)** | **Geelong Venom** | **10** | **334.7** | **225** | **26.9** |
-| 4 | [Isobel Borlase](/wnba/isobel-borlase/) | Bendigo Spirit | 5 | 152.3 | 102 | 26.8 |
-| 5 | [Georgia Amoore](/wnba/georgia-amoore/) | Perth Lynx | 9 | 289.5 | 177 | 24.5 |
-| 6 | [Madina Okot](/wnba/madina-okot/) | Tasmania Jewels | 5 | 110.2 | 67 | 24.3 |
-| 7 | [Anneli Maley](/wnba/anneli-maley/) | Perth Lynx | 8 | 256.3 | 152 | 23.7 |
-| 8 | [Shay Ciezki](/wnba/shay-ciezki/) | Adelaide Lightning | 10 | 305.8 | 180 | 23.5 |
-| 9 | [Marianna Tolo](/wnba/marianna-tolo/) | Bendigo Spirit | 8 | 190.1 | 110 | 23.1 |
-| 10 | [Kate Martin](/wnba/kate-martin/) | Bendigo Spirit | 5 | 118.6 | 68 | 22.9 |
-| 11 | [Amy Atwell](/wnba/amy-atwell/) | UC Capitals | 11 | 340.6 | 195 | 22.9 |
-| 12 | [Shyla Heal](/wnbl/players/shyla-heal/) | Geelong Venom | 3 | 82.7 | 47 | 22.7 |
-| 13 | [Rebecca Cole](/wnbl/players/bec-cole/) | Geelong Venom | 4 | 101.7 | 56 | 22.0 |
-| 14 | [Olivia Pollerd](/wnbl/players/olivia-pollerd/) | Bendigo Spirit | 10 | 236.1 | 129 | 21.9 |
-| 15 | [Abbey Ellis](/wnbl/players/abbey-ellis/) | Townsville Fire | 11 | 369.8 | 202 | 21.8 |
-
-!note: Sources: official WNBL box scores for every player with at least 80.0 minutes after rounding. Data through Dec. 6, 2026. Methods: points per 40 is total points divided by raw minutes, times 40. Rates are rounded half up. Click a column header to sort. Free to use and republish (CC0). Download (CC0): [points per 40 (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/wnbl27-points-per40-min80.csv).
-
-She has 13 blocks in 10 games, 1.3 a game. Among players with at least five games, that is fifth. [Maya Dodson](/wnbl/players/maya-dodson/) is at 1.8, Key at 1.7, [Alicia Froling](/wnbl/players/alicia-froling/) at 1.5 and [Lucy Cochrane](/wnbl/players/lucy-cochrane/) at 1.4.
+She started all 13 games. She is averaging 8.6 rebounds and 1.8 assists, and she shoots 51.1% from the field (113 of 221), 39.7% from three (25 of 63) and 91.2% at the line (52 of 57). Per 40 minutes that is 28.0 points, 10.4 rebounds and 2.2 assists. Her plus-minus is +5.
 
 ## Game by game
 
-She started all 10. The first row is the game she did not play.
+She missed the opener. Every later Geelong game is on this list. Share is her points divided by Geelong's points that night.
 
-| Date (AEDT) | Opponent | Result | Min | Pts | FG | 3P | Reb | Ast | Blk | TO | +/- |
-| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Thu., Oct. 15 | [at Tasmania Jewels](https://www.wnbl.com.au/game?id=69ae8846-7351-11f1-a3ab-45abfc40cea9) | L 90-103 |  |  |  |  |  |  |  |  |  |
-| Sat., Oct. 24 | [Southside Melbourne Flyers](https://www.wnbl.com.au/game?id=6a023032-7351-11f1-8a16-579d3219466f) | W 74-69 | 29:19 | 16 | 8-16 | 0-5 | 8 | 0 | 2 | 1 | -10 |
-| Sat., Oct. 31 | [UC Capitals](https://www.wnbl.com.au/game?id=69dc2c13-7351-11f1-bba0-8f641f68fc78) | L 68-77 | 37:26 | 25 | 9-13 | 2-5 | 12 | 0 | 2 | 5 | -10 |
-| Mon., Nov. 2 | [at Bendigo Spirit](https://www.wnbl.com.au/game?id=69e3facf-7351-11f1-9278-8d203df17987) | W 77-70 | 36:52 | 26 | 11-17 | 1-3 | 7 | 1 | 1 | 2 | +8 |
-| Thu., Nov. 5 | [Townsville Fire](https://www.wnbl.com.au/game?id=69eb20e4-7351-11f1-b7fa-e3861d03ba50) | L 67-80 | 33:33 | 25 | 10-22 | 5-10 | 4 | 0 | 1 | 3 | +4 |
-| Fri., Nov. 13 | [Perth Lynx](https://www.wnbl.com.au/game?id=69e83983-7351-11f1-b0ac-233f19ad0cd1) | L 76-95 | 30:27 | 15 | 6-15 | 1-7 | 5 | 2 | 0 | 1 | -18 |
-| Tue., Nov. 17 | [at Adelaide Lightning](https://www.wnbl.com.au/game?id=69f153c0-7351-11f1-950c-3d12b81463ca) | L 69-78 | 30:27 | 13 | 5-11 | 3-4 | 6 | 2 | 1 | 1 | -7 |
-| Sat., Nov. 21 | [Southside Melbourne Flyers](https://www.wnbl.com.au/game?id=69ea3347-7351-11f1-8c9e-bb4bbcbcb039) | W 85-75 | 35:22 | 38 | 14-23 | 2-5 | 9 | 1 | 1 | 4 | +12 |
-| Fri., Nov. 27 | [at UC Capitals](https://www.wnbl.com.au/game?id=69ee61da-7351-11f1-aed5-af6d2ee2976c) | W 72-69 | 36:09 | 23 | 8-17 | 3-7 | 12 | 3 | 0 | 2 | +9 |
-| Tue., Dec. 1 | [Townsville Fire](https://www.wnbl.com.au/game?id=69f6a692-7351-11f1-ac10-e93d858dba63) | L 76-98 | 33:31 | 20 | 8-17 | 2-5 | 8 | 0 | 2 | 4 | -14 |
-| Sun., Dec. 6 | [Tasmania Jewels](https://www.wnbl.com.au/game?id=69eee7b5-7351-11f1-afe6-c3a42ee0317e) | W 89-81 | 31:35 | 24 | 10-19 | 2-5 | 14 | 2 | 3 | 3 | +9 |
+| Date | Opponent | Site | Result | Min | Pts | Reb | Ast | FG | 3P | FT | Share |
+| --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- | ---: |
+| Sat., Oct. 24 | [Southside Melbourne Flyers](https://www.wnbl.com.au/game?id=6a023032-7351-11f1-8a16-579d3219466f) | home | W 74-69 | 29:19 | 16 | 8 | 0 | 8-16 | 0-5 | 0-2 | 21.6% |
+| Sat., Oct. 31 | [UC Capitals](https://www.wnbl.com.au/game?id=69dc2c13-7351-11f1-bba0-8f641f68fc78) | home | L 68-77 | 37:26 | 25 | 12 | 0 | 9-13 | 2-5 | 5-6 | 36.8% |
+| Mon., Nov. 2 | [Bendigo Spirit](https://www.wnbl.com.au/game?id=69e3facf-7351-11f1-9278-8d203df17987) | away | W 77-70 | 36:52 | 26 | 7 | 1 | 11-17 | 1-3 | 3-3 | 33.8% |
+| Thu., Nov. 5 | [Townsville Fire](https://www.wnbl.com.au/game?id=69eb20e4-7351-11f1-b7fa-e3861d03ba50) | home | L 67-80 | 33:33 | 25 | 4 | 0 | 10-22 | 5-10 | 0-0 | 37.3% |
+| Fri., Nov. 13 | [Perth Lynx](https://www.wnbl.com.au/game?id=69e83983-7351-11f1-b0ac-233f19ad0cd1) | home | L 76-95 | 30:27 | 15 | 5 | 2 | 6-15 | 1-7 | 2-2 | 19.7% |
+| Tue., Nov. 17 | [Adelaide Lightning](https://www.wnbl.com.au/game?id=69f153c0-7351-11f1-950c-3d12b81463ca) | away | L 69-78 | 30:27 | 13 | 6 | 2 | 5-11 | 3-4 | 0-0 | 18.8% |
+| Sat., Nov. 21 | [Southside Melbourne Flyers](https://www.wnbl.com.au/game?id=69ea3347-7351-11f1-8c9e-bb4bbcbcb039) | home | W 85-75 | 35:22 | 38 | 9 | 1 | 14-23 | 2-5 | 8-8 | 44.7% |
+| Fri., Nov. 27 | [UC Capitals](https://www.wnbl.com.au/game?id=69ee61da-7351-11f1-aed5-af6d2ee2976c) | away | W 72-69 | 36:09 | 23 | 12 | 3 | 8-17 | 3-7 | 4-4 | 31.9% |
+| Tue., Dec. 1 | [Townsville Fire](https://www.wnbl.com.au/game?id=69f6a692-7351-11f1-ac10-e93d858dba63) | home | L 76-98 | 33:31 | 20 | 8 | 0 | 8-17 | 2-5 | 2-2 | 26.3% |
+| Sun., Dec. 6 | [Tasmania Jewels](/wnbl/#tasmania-jewels) ([box](https://www.wnbl.com.au/game?id=69eee7b5-7351-11f1-afe6-c3a42ee0317e)) | home | W 89-81 | 31:35 | 24 | 14 | 2 | 10-19 | 2-5 | 2-2 | 27.0% |
+| Sat., Dec. 12 | [Bendigo Spirit](https://www.wnbl.com.au/game?id=69f43fcf-7351-11f1-b73b-0b8369d93cc9) | away | L 91-99 | 35:21 | 25 | 7 | 4 | 7-12 | 1-2 | 10-10 | 27.5% |
+| Sat., Dec. 19 | [Adelaide Lightning](https://www.wnbl.com.au/game?id=69fb43a9-7351-11f1-beb1-057fda5cf68b) | home | L 80-84 | 34:21 | 26 | 10 | 4 | 10-21 | 0-1 | 6-6 | 32.5% |
+| Mon., Dec. 21 | [Southside Melbourne Flyers](https://www.wnbl.com.au/game?id=69fff071-7351-11f1-bdea-47bec49b504a) | away | W 92-70 | 28:02 | 27 | 10 | 5 | 7-18 | 3-4 | 10-12 | 29.3% |
 
-Oct. 15 is blank because she did not play. Geelong scored 90 that night.
+!note: Sources: the official WNBL game centre box score for each game, linked in the opponent column. Data through Dec. 27, 2026. Methods: one row per game she played. The result lists Geelong's score first. Minutes are the box score's minutes and seconds. Free to use and republish (CC0). Download (CC0): [Han's game log (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/han-xu-wnbl27-games.csv), [season totals (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/han-xu-wnbl27-season-totals.csv) and [Geelong's games (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/geelong-venom-wnbl27-games.csv).
 
-!note: Sources: the official WNBL game centre box score for each game, linked in the opponent column. Data through Dec. 6, 2026. Methods: one row per Geelong game. The result lists Geelong's score first. Minutes are the box score's minutes and seconds. Free to use and republish (CC0). Download (CC0): [Han's game log (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/han-xu-wnbl27-games.csv) and [Geelong's games (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/geelong-venom-wnbl27-games.csv). Sunday's full box is a separate file: [Geelong and Tasmania, Dec. 6 (CSV)](/news/han-xu-geelong-venom-wnbl-stats/data/venom-jewels-2026-12-06-box.csv).
+Her highest share was 44.7% on the 38-point night against Southside. Her lowest was 18.8% in the 13-point game at Adelaide. The last three games were 27.5%, 32.5% and 29.3%.
 
-For the other WNBL stories, see [Okot and Borlase](/news/madina-okot-isobel-borlase-wnbl-stats/), [Miela Sowah with Townsville](/news/miela-sowah-townsville-fire-wnbl-stats/), [Kate Martin with Bendigo](/news/kate-martin-wnbl-bendigo-stats/), [Georgia Amoore against the Australian guards](/news/georgia-amoore-opals-point-guard-wnbl-stats/) and [Sandy Brondello on the WNBL prospects](/news/sandy-brondello-wnbl-wnba-prospects/). The [WNBL hub](/wnbl/) has every player.
+## The open-air win at John Cain Arena
 
-## Next game and how to watch
+Geelong beat Southside [92-70](https://www.wnbl.com.au/game?id=69fff071-7351-11f1-bdea-47bec49b504a) on Monday, Dec. 21, at John Cain Arena. The [AAP match report on wnbl.com.au](https://www.wnbl.com.au/news/han-xu-lights-up-wnbls-historic-open-air-showcase) calls it the league's first open-air game. Attendance was 6,522. The roof stayed shut at tip because of the heat, and the same report says it opened after halftime.
 
-Geelong plays at Bendigo on Saturday, Dec. 12, at 3 p.m. AEDT at Red Energy Arena. In the US that is 8 p.m. PT and 11 p.m. ET on Friday, Dec. 11. [Game centre](https://www.wnbl.com.au/game?id=69f43fcf-7351-11f1-b73b-0b8369d93cc9). Bendigo is 4-6 and has [Kate Martin](/wnba/kate-martin/) and [Isobel Borlase](/wnba/isobel-borlase/).
+The quarters were Geelong 21, 23, 24 and 24, and Southside 19, 17, 14 and 20. Geelong led 44-36 at the half and 68-50 after three.
 
-Tasmania's next game is Sunday, Dec. 13, at Perth, 7 p.m. AEDT at Perth High Performance Centre. In the US that is 12 a.m. PT and 3 a.m. ET on Sunday, Dec. 13. [Game centre](https://www.wnbl.com.au/game?id=69fb67c9-7351-11f1-a6a2-f7e8d8f93460).
+Han started and played 28:02. She had 27 points on 7-of-18 shooting, 3-of-4 from three and 10-of-12 at the line, with 10 rebounds, 5 assists, 1 block, 3 turnovers and a +28. Five of the rebounds were offensive. Those 27 points were 29.3% of Geelong's 92. [Shyla Heal](/wnbl/players/shyla-heal/) had 18 points and 5 assists. Rebecca Pizzey had 10 points and 8 rebounds. Lil Dart led Southside with 21.
 
-TV: Sunday games air on 9GO!. Saturday's game is not one of those. Stream: 9Now and ESPN via Disney+ in Australia, which the Dec. 12 game page lists as WNBL 9Now and ESPN on Disney, and the FIBA YouTube channel outside Australia, including the US. In China the games are on Douyin, Rednote and Kuaishou. That is the league's [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season), checked Dec. 6.
+The AAP report says Han was struck in the eye by [Lucy Cochrane](/wnbl/players/lucy-cochrane/) and left the court midway through the second quarter. She returned and finished the game. Han, in that report: "That's my first time playing in an open arena. I'm so excited. I love it. I hope I can play there every single game." She also said: "I just feel good (when) I can see the sky."
+
+Two days earlier, Geelong lost [84-80 to Adelaide](https://www.wnbl.com.au/game?id=69fb43a9-7351-11f1-beb1-057fda5cf68b). Han had 26 points and 10 rebounds. The [AAP report on that game](https://www.wnbl.com.au/news/talbot-triple-double-leads-lightnings-stunning-fightback) said [Maddison Rocci](/wnbl/players/maddison-rocci/) had announced her pregnancy and would miss the rest of the season. On Dec. 27 the [AAP report on Heal](https://www.wnbl.com.au/news/the-call-that-could-determine-shyla-heals-wnbl-future-geelong-venom) said Heal is weighing European offers while Geelong tries to secure a first post-season berth. Heal told AAP: "It's been a breath of fresh air coming back into Australia, and the team's been so welcoming, but all the European offers come at Christmas time, so I'll have some decisions to make."
+
+Geelong is 6-8 and sixth on the ladder, one win behind fifth-placed [Tasmania Jewels](/wnbl/#tasmania-jewels) at 6-7. [Townsville Fire](/wnbl/#townsville-fire) is 12-2. The [WNBL hub](/wnbl/) and the [weekly WNBA-in-the-WNBL tracker](/news/wnba-players-in-wnbl-weekly-stats/) carry the same official lines.
+
+The WNBL posted [The Loop](https://www.wnbl.com.au/news/the-loop-bec-allen-on-whats-next-the-wnbls-growth-its-historic-moment) with [Bec Allen](/wnba/rebecca-allen/) on Dec. 21. The episode listing names the open-air game and Han. The official page does not print a transcript, so her comments are not quoted here. Allen's WNBL decision is on the [Bec Allen story](/news/bec-allen-rules-out-wnbl-playing-return-commentary/).
+
+## Liberty minutes, then a larger WNBL role
+
+Han is on the [New York Liberty](/wnba/teams/new-york-liberty/) roster. The [Liberty roster page](https://liberty.wnba.com/roster) lists her as No. 21, and the [WNBA player profile](https://www.wnba.com/player/1629566/han-xu/profile) lists the 2026 regular season at 6.3 points, 2.5 rebounds and 0.7 assists. She was drafted by New York in 2019, 14th overall. The same WNBA profile lists her last 2026 game as Oct. 9, a semifinal loss to Atlanta. No other WNBA team appears on that profile.
+
+In the WNBL she is playing 33.3 minutes a night, against 13.7 in the 2026 WNBA regular season on her [Full Court Buckets page](/wnba/han-xu/). The scoring jump is both the minutes and the role. Last WNBL season she played for Perth, and the WNBA profile lists that year as Defensive Player of the Year and All-WNBL Second Team, at 16.2 points, 7.3 rebounds and a league-high 2.2 blocks.
+
+The [league report on her Geelong signing](https://www.wnbl.com.au/news/chinese-sensation-han-xu-commits-to-geelong-venom) said she averaged 16.2 points, 7.3 rebounds and 2.2 blocks in 18 games for the Lynx. Wednesday is her return to Perth.
+
+## Wednesday in Perth
+
+Geelong plays at [Perth Lynx](/wnbl/#perth-lynx) on Wednesday, Dec. 30, at 9 p.m. AEDT at Perth High Performance Centre. In the US that is 5 a.m. ET and 2 a.m. PT on Wednesday, Dec. 30. [Game centre](https://www.wnbl.com.au/game?id=69fdab6c-7351-11f1-8280-41ccd118dd05). Perth is 7-6 after five straight losses. The [league's Round 11 notes](https://www.wnbl.com.au/news/crunch-time-the-key-storylines-leading-into-round-11) list the game as Han's return to Perth.
+
+TV: the game record lists 9Now and ESPN on Disney. Stream: 9Now and ESPN via Disney+ in Australia. Outside Australia, including the US, the game streams on the FIBA YouTube channel. The [WNBL27 broadcast guide](https://www.wnbl.com.au/news/how-to-watch-the-wnbl27-season) says every game streams on 9Now and ESPN via Disney+, Sunday games air on 9GO!, and select games air on ESPN and ESPN2. Wednesday is not a Sunday game.
 
 ## Left off this page
 
-Why Rebecca Cole has missed 7 of Geelong's 11 games. No official Geelong or WNBL note gives a reason, so this page does not.
+The Loop quotes. The WNBL page for the Dec. 21 episode does not print a transcript, and the exact words were not confirmed from an official video or transcript, so nothing from that conversation is quoted.
 
-A Sina Sports line that Han has had 20 points in 6 of 10 games. The box scores show 7.
+A fan post on X that cited 23.3 points, 8.6 rebounds and 27, 10 and 5. Those figures match the official boxes. The post is not used as a source.
 
-A claim, from a fan account on X, that she has 500 career WNBL points. The official game feed used here does not carry a career total, so the number is not on this page.
+A Basketball Australia line that Han was 45 points clear of Teonni Key and Amy Atwell. After the games through Dec. 27 she has 303, Atwell has 277 and Key has 258. The gap to Atwell is 26.
 
-The match report's line that Han, Heal and Cole scored 20 of Geelong's 25 fourth-quarter points. The feed has team points by quarter and does not have player points by quarter. The play-by-play is a poor substitute for that split, so the 20 is left as the report's figure and is not used above.
+A 163.com line that called her the WNBA scoring leader. The official WNBL boxes show a WNBL scoring lead. The WNBA profile lists 6.3 points a game in 2026.
 
-How the MVP votes are cast. The Dec. 3 ranking is the league's published order. The voting method is not spelled out here.
+Past WNBL scoring champions. No official season-by-season scoring archive was used, so there is no historical PPG comparison.
 
-AAP's description of Sunday as Heal's fourth game back. The box scores show three games, Nov. 27, Dec. 1 and Dec. 6.
-
-Reddit discussion of the game. A direct request to Reddit was blocked. The r/WNBL listing, read another way, had no Dec. 5 or Dec. 6 thread on this game. An r/wnba search timed out.
+Why Geelong has not yet made a post-season. The Dec. 27 AAP report says the club is chasing a first berth. A club-history ledger was not rebuilt here.
 
 ## How the numbers were built
 
-Every WNBL number on this page is the sum of the official WNBL game centre box score. The feed is `get/match/<match_id>` on prod.rosetta.nbl.com.au, requested with the header `Origin: https://www.wnbl.com.au`, the same feed the site's WNBL pages use. It had 46 completed regular-season games through Dec. 6, 2026. The last of them were Southside 99, UC Capitals 78 and Geelong 89, Tasmania 81. None went to overtime.
+Every WNBL number on this page is the official WNBL game centre box score, the whole-game row. The file had 63 completed regular-season games through Dec. 27, 2026. Han's last game is Dec. 21. She did not play on Oct. 15.
 
-Minutes are the box score's minutes and seconds, summed, then rounded half up to one decimal. Plus-minus is the official per-game plus-minus, summed. A player is in the 80-player list when that rounded minute total is at least 80.0. Points per 40 and plus-minus per 40 are the season total divided by raw minutes, times 40, then rounded half up. Share of team points is her points divided by her team's points in the games she played. The off-court minutes are 2,000 minus 334.7, because each of her 10 games was 200 team minutes. The off-court margin is the 10-game team margin, -39, minus her plus-minus, -17.
+Minutes are the box score's minutes and seconds, summed, then rounded half up to one decimal. Points per 40 uses raw minutes. Share of team points is her points divided by her team's points in the games she played. A player needs at least five games to enter the scoring and share lists.
 
-The WNBA rows are not rebuilt from a public stats API. They are the 2026 regular-season rates already stored for those three players on this site. The files store averages. Points per 40 multiplies the stored rate by games played, then divides. Okot's stored scoring rate is 5.38, which her page rounds to 5.4, and that is why her per-40 figure is 23.6 rather than 23.7.
+The first-to-300 check adds each player's points in date order across those 63 games. Han reached 303 on Dec. 21. No other player had reached 300 by Dec. 27.
 
 Column definitions are in the [data dictionary](/news/han-xu-geelong-venom-wnbl-stats/data/data-dictionary.txt). The CSVs are free to use and republish (CC0).

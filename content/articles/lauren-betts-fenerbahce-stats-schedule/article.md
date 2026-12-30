@@ -2,6 +2,8 @@
 title: "Lauren Betts at Fenerbahçe: stats, schedule and how to watch"
 slug: lauren-betts-fenerbahce-stats-schedule
 date: 2026-12-10
+updated: 2026-12-28T12:00:00-08:00
+update_line: "Updated Dec. 28, 2026: Fenerbahçe lost the Turkish Cup final to Galatasaray, 55-51. Natasha Howard scored 21. The final stopped Sunday and finished Monday behind closed doors."
 category: news
 description: "Lauren Betts is with Fenerbahçe this winter. Her EuroLeague Women line is 13.2 points and 7.7 rebounds in six games, and the Cup final added six points."
 tags:
@@ -42,5 +44,7 @@ I have not confirmed a US television partner for the Turkish league or for EuroL
 ## What this says about 2027 {#wnba}
 
 I do not have a sourced quote from Betts or the Mystics about her 2027 role, so this story does not invent one. The on-court comparison is the one above: 13.2 points in 21.6 EuroLeague minutes, against 6.4 points in 17.7 WNBA minutes as a rookie. Her page has the game log. The [Turkey club page](/overseas/turkey/) has the rest of the verified Fenerbahçe and Galatasaray names.
+
+Updated Dec. 28, 2026: Fenerbahçe lost the Turkish Cup final to Galatasaray, 55-51, after the game was stopped Sunday and finished Monday behind closed doors. Betts was on the floor when the HT Spor broadcast showed the restart. Her final line is not on Fenerbahçe's recap. The result is in [Galatasaray's Turkish Cup win](/news/galatasaray-beats-fenerbahce-turkish-cup-howard-21/).
 
 Sources: [FIBA, Lauren Betts EuroLeague Women log](https://www.fiba.basketball/en/events/euroleague-women-26-27/teams/fenerbahce-tarfin/268462-lauren-betts), [Turkish Basketball Federation Cup recap](https://www.tbf.org.tr/haber/31-cumhurbaskanligi-kadinlar-basketbol-kupasi-nda-sampiyon-fenerbahce-tarfin-2026-12-09), [FIBA schedule page](https://www.fiba.basketball/en/events/euroleague-women-26-27). Related: [overseas tracker](/overseas/), [her WNBA page](/wnba/lauren-betts/).

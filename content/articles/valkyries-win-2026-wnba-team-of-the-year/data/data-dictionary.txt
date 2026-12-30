@@ -1,0 +1,36 @@
+2026 WNBA Team Business Awards and verified home attendance
+Built by Full Court Buckets. Free to use and republish (CC0 1.0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: hello@fullcourtbuckets.com
+Data through: Dec. 18, 2026.
+
+Files
+- wnba-2026-team-business-awards.csv: four rows. The three 2026 winners (Team of the Year, Social Impact, Business Executive Leadership) and the 2025 executive-award winner, for the lineage. This is not a full history of the Team Business Awards. The 2025 row is the executive award only, because that is the 2025 winner named in the Oct. 22, 2025 and Oct. 28, 2026 releases.
+- wnba-2026-home-attendance-verified-rows.csv: four rows from the FCB viewership file at /wnba/viewership-attendance/viewership-attendance.csv. One 2026 team home total (Golden State), the 2026 league benchmark, Golden State's 2025 home total, and the 2024 Indiana Fever home total.
+
+Coverage of 2026 team home attendance
+The FCB file has a full regular-season home total for 1 of the 15 teams that played in 2026: Golden State, 397,408.
+It does not have a 2026 home total for Minnesota or Connecticut, or for the other 12 teams.
+Left out on purpose:
+- Indiana Fever 2026 road average of 15,116. The file labels it road, not home.
+- Washington Mystics 2026 home attendance change of minus 16 percent. The file says the season total is not in the file.
+- Connecticut "over 8,700 fans per game" from the Oct. 28, 2026 WNBA release. That is a floor, the release does not call it a home average, and it is not in the FCB file. It is described on the Connecticut awards row and is not plotted.
+
+Calculated fields, and the inputs
+- 18,064 times 22 = 397,408.
+- Gap: 18,064 minus 11,474 = 6,590.
+- 6,590 divided by 11,474 = 0.57434, shown as 57.4 percent (one decimal).
+- 397,408 divided by 3,790,000 = 0.10486, shown as 10.5 percent. The 3,790,000 is the rounded league total, so the share uses a rounded input.
+- 22 divided by 330 = 1/15 exactly, shown as 6.7 percent.
+- 3,790,000 divided by 330 = 11,484.85. That is not the printed average of 11,474. The gap uses 11,474.
+- Two Golden State home totals: 397,408 plus 397,408 = 794,816. Two sellout seasons: 22 plus 22 = 44 regular-season home sellouts.
+- 397,408 minus 340,715 = 56,693, against the 2024 Fever home total in the file.
+
+Award sources checked Dec. 18, 2026
+- https://www.nba.com/news/wnba-announces-2026-team-business-award-winners (Dec. 17, 2026, 4:09 p.m. ET)
+- https://www.wnba.com/news/2026-wnba-executive-leadership-award (Oct. 28, 2026, 3:01 p.m. ET)
+- https://www.wnba.com/news/smith-business-executive-leadership-award-2025 (Oct. 22, 2025, 3:02 p.m. ET)
+- https://www.oursportscentral.com/services/releases/valkyries-named-the-2026-wnba-team-business-awards-team-of-the-year/n-6430562 (Golden State release, Dec. 17, 2026)
+Attendance rows keep the source URL already stored in the FCB viewership file. Those rows were checked Nov. 6, 2026, and the Golden State figures were matched to the Dec. 17, 2026 releases on Dec. 18, 2026.
+
+What this file does not do
+It does not estimate home totals for the 14 teams without one. It does not turn "over 8,700" into 8,700. It does not turn "50 percent more sellouts" or "more than 12,000 season ticket holders" into a count the release did not print.

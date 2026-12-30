@@ -3,7 +3,7 @@ title: "Liberty fire Chris DeMarco: only 3 WNBA coaches have lasted more than tw
 seo_title: "Only 3 of 15 WNBA coaches have lasted past two seasons"
 slug: wnba-head-coaches-2027
 date: 2026-11-04
-updated: 2026-12-16
+updated: 2026-12-17
 category: news
 description: "Only 3 of 15 WNBA head coaches have lasted more than two seasons. Reeve has 17 with the Lynx. Six coaches at two seasons and four at one have 16 combined."
 tags:
@@ -53,21 +53,21 @@ Source: hire dates are the dateline or publish date on the linked team or WNBA.c
 
 !chart: /images/articles/wnba-head-coaches-2027/seasons-chart.png | Bar chart of WNBA seasons with the current team. Cheryl Reeve has 17, Becky Hammon 5, Nate Tibbetts 3. Six coaches have 2 and four have 1, 16 seasons combined. New York and Los Angeles are vacant. | Seasons with the current team. Orange bars are more than two seasons. Free to use and republish (CC0).
 
-## Checked again on Dec. 16, 2026
+## Checked again on Dec. 17, 2026
 
 Two jobs are open. The [Indiana Fever](/wnba/teams/indiana-fever/) announced on Dec. 14 that Stephanie White will not return as head coach, and the [Los Angeles Sparks](/wnba/teams/los-angeles-sparks/) have not named a coach. The [New York Liberty](/wnba/teams/new-york-liberty/) hired [James Wade](/news/james-wade-liberty-head-coach/) on Dec. 10. The Nov. 4 table above is unchanged.
 
-| Team | Head coach on Dec. 16, 2026 | Date | Days |
+| Team | Head coach on Dec. 17, 2026 | Date | Days |
 | --- | --- | --- | --- |
 | [New York Liberty](/wnba/teams/new-york-liberty/) | [James Wade](/news/james-wade-liberty-head-coach/) | Hired Dec. 10, 2026 | 37, from Nov. 3 to the hire |
-| [Indiana Fever](/wnba/teams/indiana-fever/) | Vacant | [Dec. 14, 2026](https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach) | 2, open since Dec. 14 |
-| [Los Angeles Sparks](/wnba/teams/los-angeles-sparks/) | Vacant | [Sept. 25, 2026](https://sparks.wnba.com/news/los-angeles-sparks-part-ways-with-head-coach-lynne-roberts) | 82, open since Sept. 25 |
+| [Indiana Fever](/wnba/teams/indiana-fever/) | Vacant | [Dec. 14, 2026](https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach) | 3, open since Dec. 14 |
+| [Los Angeles Sparks](/wnba/teams/los-angeles-sparks/) | Vacant | [Sept. 25, 2026](https://sparks.wnba.com/news/los-angeles-sparks-part-ways-with-head-coach-lynne-roberts) | 83, open since Sept. 25 |
 
-Source: the linked team release or post. Days are calendar days through Dec. 16, 2026, for an open job, and from the opening to the hire for New York. The same counts are in the [2027 WNBA coaching tracker](/wnba/coaching-tracker/).
+Source: the linked team release or post. Days are calendar days through Dec. 17, 2026, for an open job, and from the opening to the hire for New York. The same counts are in the [2027 WNBA coaching tracker](/wnba/coaching-tracker/).
 
 The [Fever release](https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach) says White returned to Indiana in 2025 for her second stint, won the 2025 Commissioner's Cup and reached the WNBA Semifinals, and led Indiana to a franchise-record 28 regular-season wins in 2026. It says the Fever will immediately begin a search for their next head coach, and that assistant coaches Briann January, Karima Christmas-Kelly and Austin Kelly will not return for 2027. On Dec. 8, Pacers Sports & Entertainment named Becky Bonner general manager of the Fever. The [hiring release](https://fever.wnba.com/news/pacers-sports-entertainment-names-becky-bonner-general-manager-of-indiana-fever) says she will lead coaching decisions. The 15 general managers, with seasons and titles, are in [every WNBA general manager for 2027](/news/wnba-general-managers-2027/).
 
-The [Liberty release](https://liberty.wnba.com/news/james-wade-named-head-coach-of-new-york-liberty) names Wade, the 2019 WNBA Coach of the Year, as the 11th head coach in Liberty history. It says he led the Chicago Sky to the franchise's first WNBA championship in 2021 and was most recently an assistant coach with the Toronto Raptors from 2023 to 2026. The [Sparks news list](https://sparks.wnba.com/news) and the [Fever news list](https://fever.wnba.com/news) on Dec. 16 have no new head-coach announcement.
+The [Liberty release](https://liberty.wnba.com/news/james-wade-named-head-coach-of-new-york-liberty) names Wade, the 2019 WNBA Coach of the Year, as the 11th head coach in Liberty history. It says he led the Chicago Sky to the franchise's first WNBA championship in 2021 and was most recently an assistant coach with the Toronto Raptors from 2023 to 2026. The [Sparks news list](https://sparks.wnba.com/news) and the [Fever news list](https://fever.wnba.com/news) on Dec. 17 have no new head-coach announcement. On Dec. 16, Annie Costabile of [The Athletic](https://www.nytimes.com/athletic/7867168/2026/12/16/wnba-coaching-searches-sparks/) reported that the Sparks' search is in its final stages ([Silver Screen and Roll](https://www.silverscreenandroll.com/los-angeles-sparks-wnba/130272/la-sparks-news-head-coach)).
 
 The median stint among the 13 coaches still in a job is 2 seasons.
 

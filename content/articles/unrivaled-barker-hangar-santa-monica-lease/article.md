@@ -1,6 +1,6 @@
 ---
 title: "Santa Monica buys Barker Hangar and leases it to Unrivaled for at least $28.3 million"
-seo_title: "Santa Monica's Barker Hangar lease is at least $28.3 million for Unrivaled"
+seo_title: "Unrivaled's Barker Hangar lease deal"
 slug: unrivaled-barker-hangar-santa-monica-lease
 date: 2026-12-17T08:00:00-08:00
 category: news

@@ -1,0 +1,29 @@
+Full Court Buckets, Project B 2027 announced roster and offseason league comparison
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Checked: Dec. 20, 2026.
+
+project-b-2027-announced-roster.csv
+  30 rows. One row per player on Front Office Sports' Dec. 16, 2026 list of publicly announced Project B players. The latest addition on that list is Wang Xuemeng, announced Dec. 9, 2026.
+  player is the name on that list. Nia Coffey is the announced name. Full Court Buckets' profile at /wnba/nia-coffey/ currently lists her as Nia Brodie.
+  fcb_slug and fcb_page are blank when this site has no WNBA player page.
+  team_2026 is the team or teams on the player's 2026 regular-season lines in Full Court Buckets' season file. A player who changed teams shows both, in the order of those lines. Non-WNBA means no 2026 regular-season line.
+  games_2026 and ppg_2026 are 2026 regular-season games and points per game from that same file. Traded players use combined games and combined points. Points per game are rounded half up to one decimal. N/A means no 2026 regular-season line.
+  career_rs_games is regular-season games in Full Court Buckets' 2008-2026 season files.
+  status_2027 uses Full Court Buckets' Dec. 9, 2026 free-agency file when the player is on it:
+    UFA is Unrestricted on that file.
+    Reserved and Unsigned are the file's labels.
+    Retired is the file's Retiring label for Nneka Ogwumike.
+    Rookie-scale means the player was drafted in 2024, 2025 or 2026, is not on the pending free-agent file, and has a 2026 WNBA line. That is a reading of the draft year, not a league ruling on the contract.
+    Under contract means a 2026 WNBA player who is not on the pending file and was not drafted in 2024, 2025 or 2026.
+    Non-WNBA means no 2026 WNBA regular-season line. Li Meng last played in 2023. Mariona Ortiz, Veronika Voráčková, Wang Xuemeng and Shiori Yasuma have no Full Court Buckets WNBA season line.
+  fa_file_status is the raw label on the Dec. 9 free-agency file, blank when the player is not on that file.
+  unrivaled_season_3 is Yes only if the player is one of the 48 names on Unrivaled's Nov. 4, 2026 roster release, as stored in this site's Season 3 player file.
+  wnbl_2026_27 is Yes only if the player is on Full Court Buckets' 2026-27 WNBL player feed checked Dec. 20, 2026.
+  wnba_regular_season_games is Yes if career_rs_games is at least 1.
+
+project-b-2027-offseason-league-comparison.csv
+  4 rows: Project B, Unrivaled Season 3, WNBL 2026-27, and the 2027 WNBA.
+  Project B team, player and location counts are the December 2026 reports cited in the article. The league told Front Office Sports it would not confirm a final player count.
+  Unrivaled clubs, players, dates and broadcast line are Unrivaled's own pages and the Season 3 roster file.
+  WNBL teams, dates and the 121-player count are Full Court Buckets' WNBL files. Watch options are the WNBL hub.
+  WNBA dates and the 50-game season are the league's Dec. 14, 2026 schedule release. The same release says the television and streaming schedule will come later.

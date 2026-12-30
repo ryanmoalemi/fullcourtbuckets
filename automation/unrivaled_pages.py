@@ -709,12 +709,50 @@ def absences_part(root: Path, absences: dict, roster: list[dict]) -> dict:
         'Season 3, each with a status and a dated source.'
     )
     trail = [('Home', '/'), ('Unrivaled', HUB), ('Who is not playing', ABSENCES)]
+    checked = day_label(updated, weekday=False)
     clark_link = link('Caitlin Clark')
+    short_team = {
+        'Indiana Fever': 'Fever',
+        'Las Vegas Aces': 'Aces',
+        'Atlanta Dream': 'Dream',
+        'New York Liberty': 'Liberty',
+        'Chicago Sky': 'Sky',
+        'Seattle Storm': 'Storm',
+        'Los Angeles Sparks': 'Sparks',
+        'Connecticut Sun': 'Sun',
+        'Los Angeles Sparks / Chicago Sky': 'Bendigo Spirit',
+    }
+    status_groups = (
+        ('No offseason league announced', ('Caitlin Clark', "A'ja Wilson", 'Angel Reese', 'Sabrina Ionescu')),
+        ('Out for the 2027 season, injury', ('Aliyah Boston', 'Rickea Jackson', 'Ezi Magbegor')),
+        ('Signed with Project B (Front Office Sports, report)', ('Kelsey Mitchell', 'Jewell Loyd', 'Nneka Ogwumike')),
+        ('Contract ended by mutual agreement, playing in the WNBL', ('Kate Martin',)),
+        ('Player pool, plays only if assigned to a club', ('Brittney Griner',)),
+    )
+    by_name = {r['player']: r for r in rows}
+    quick_rows = []
+    for status, names in status_groups:
+        bits = []
+        for name in names:
+            row = by_name[name]
+            if name == 'Brittney Griner':
+                bits.append(link(name))
+            else:
+                label = 'Bendigo Spirit' if name == 'Kate Martin' else short_team.get(row['wnba_team_2026'], row['wnba_team_2026'])
+                bits.append(f'{link(name)} ({esc(label)})')
+        quick_rows.append(
+            f'<tr><th scope="row">{esc(status)}</th><td>{", ".join(bits)}</td><td>{len(names)}</td></tr>'
+        )
     table_rows = []
+    martin_stats = '/news/kate-martin-wnbl-bendigo-stats/'
+    martin_page = root / 'news' / 'kate-martin-wnbl-bendigo-stats' / 'index.html'
     for r in rows:
+        detail = esc(r['detail'])
+        if r['slug'] == 'kate-martin' and martin_page.is_file():
+            detail += f' See <a href="{martin_stats}">Kate Martin\'s WNBL stats with Bendigo</a>.'
         table_rows.append(
             f'<tr><th scope="row">{link(r["player"])}</th><td>{esc(r["wnba_team_2026"])}</td>'
-            f'<td>{esc(r["unrivaled_2027"])}</td><td><b>{esc(r["status"])}</b> {esc(r["detail"])}</td>'
+            f'<td>{esc(r["unrivaled_2027"])}</td><td><b>{esc(r["status"])}</b> {detail}</td>'
             f'<td>{ext(r["source_url"], r["source_label"])}<br><span class="unr-note">{esc(day_label(r["source_date"], weekday=False))}</span></td></tr>'
         )
     pool = ', '.join(link(n) for n in absences['pool'])
@@ -724,32 +762,46 @@ def absences_part(root: Path, absences: dict, roster: list[dict]) -> dict:
         + '<div class="unr-hero">'
         + '<h1>Who is not playing in Unrivaled 2027, starting with Caitlin Clark</h1>'
         + byline(updated)
-        + '<p class="lede">Twelve notable WNBA players are not on an Unrivaled Season 3 club roster. '
-        + 'Three are out injured, three signed with Project B, one left Unrivaled for the WNBL and one is in the player pool. '
-        + 'The other four, including Caitlin Clark, have no offseason league announced.</p>'
+        + '<p class="lede">Caitlin Clark is not playing in Unrivaled 2027, and neither are A\'ja Wilson, Angel Reese or Sabrina Ionescu. '
+        + 'Twelve notable WNBA players are off the Season 3 club rosters ahead of the Jan. 8 opener: four have no offseason league announced, '
+        + 'three are out injured, three signed with Project B, one is playing in the WNBL and one is in the player pool.</p>'
+        + f'<p class="unr-open">Unrivaled\'s third season tips off Friday, Jan. 8, 2027, with games in Boston and Los Angeles on TNT and truTV, streaming on HBO Max. '
+        + f'{clark_link} will not be on the floor: she is not on any of the eight club rosters Unrivaled announced Nov. 4, 2026, and she is not one of the six player-pool athletes. '
+        + f'We checked the {ext(absences["players_page"], "official players page")} again on {esc(checked)}, and her status has not changed. '
+        + 'Fever On SI, republished by Yahoo Sports on Oct. 20, 2026, reported that she will not compete anywhere this offseason, &quot;as far as we know.&quot; '
+        + 'Neither Clark nor the Fever has given a reason, so we do not state one.</p>'
         + '</div>'
         + '<section class="unr-answer" id="caitlin-clark"><h2>Is Caitlin Clark playing in Unrivaled 2027?</h2>'
         + '<p class="unr-verdict">No.</p>'
-        + f'<p>{clark_link} is not on any of the eight club rosters Unrivaled announced on Nov. 4, 2026, and she is not one of the six player-pool athletes. '
-        + f'We checked the {ext(absences["players_page"], "official players page")} again on {esc(day_label(updated, weekday=False))}.</p>'
+        + f'<p>{esc(clark["player"])} is not on any of the eight club rosters Unrivaled announced on Nov. 4, 2026, and she is not one of the six player-pool athletes. '
+        + f'We checked the {ext(absences["players_page"], "official players page")} again on {esc(checked)}.</p>'
         + f'<p>{esc(clark["detail"])} {ext(clark["source_url"], "Read the report")}.</p>'
         + '<p>Neither Clark nor the Fever has given a reason, so we do not state one.</p>'
         + '</section>'
         + hero_figure(ABSENCES)
+        + '<section class="section" id="quick-answer"><h2>Quick answer, the 12 by status</h2>'
+        + '<div class="table-scroll" role="region" aria-label="The 12 players by status" tabindex="0"><table class="unr-table">'
+        + '<thead><tr><th scope="col">Status</th><th scope="col">Players</th><th scope="col">Count</th></tr></thead>'
+        + '<tbody>' + ''.join(quick_rows) + '</tbody></table></div>'
+        + f'<p class="unr-note">Status as of {esc(checked)}. Unrivaled\'s rosters and player pool are unchanged since Nov. 4.</p></section>'
         + '<section class="section" id="tracker"><h2>All 12 players, with sources</h2>'
         + '<div class="table-scroll" role="region" aria-label="Notable players not in Unrivaled Season 3" tabindex="0"><table class="unr-table">'
-        + f'<caption>Status as of {esc(day_label(updated, weekday=False))}. Reasons are the source\'s words; we do not add motivation.</caption>'
+        + f'<caption>Status as of {esc(checked)}. Reasons are the source\'s words; we do not add motivation.</caption>'
         + '<thead><tr><th scope="col">Player</th><th scope="col">2026 WNBA team</th><th scope="col">Unrivaled 2027</th><th scope="col">Status and stated reason</th><th scope="col">Source</th></tr></thead>'
         + '<tbody>' + ''.join(table_rows) + '</tbody></table></div></section>'
+        + '<section class="section" id="what-changed"><h2>What changed since Dec. 3</h2>'
+        + f'<p>Nothing changed for these 12 players. Unrivaled has not posted a roster change since the Nov. 4 releases, and the official players page still lists the same 48 club players and six pool players (checked {esc(checked)}). '
+        + 'What is new is the calendar: Season 3 opens Jan. 8, 2027.</p></section>'
         + '<section class="section" id="player-pool"><h2>The player pool</h2>'
         + f'<p>Six players are in the Season 3 pool: {pool}. Pool players practice daily and are assigned to a club only when needed, for example after an injury, then return to the pool '
-        + f'({ext(absences["pool_source"], "Unrivaled release, Nov. 4, 2026")}).</p></section>'
+        + f'({ext(absences["pool_source"], "Unrivaled release, Nov. 4, 2026")}). Still the same six on {esc(checked)}.</p></section>'
         + '<section class="section" id="who-is-playing"><h2>Who is playing</h2>'
         + f'<p>All 48 rostered players, by club and WNBA team, are on the <a href="{HUB}#clubs">Unrivaled hub</a> and in our <a href="{ROSTER_ARTICLE}">roster story</a>. '
-        + f'Every game, with TV and streaming, is on the <a href="{SCHEDULE}">Season 3 schedule</a>.</p></section>'
+        + f'Every game, with TV and streaming, is on the <a href="{SCHEDULE}">Season 3 schedule</a>.</p>'
+        + '<p>Opening Night is Friday, Jan. 8, 2027, in Boston and Los Angeles. TV: TNT and truTV. Streaming: HBO Max.</p></section>'
         + downloads_block()
         + '<section class="section" id="method"><h2>How we check each status</h2><ul class="unr-sources">'
-        + f'<li>Roster status: {ext(absences["roster_source"], "Unrivaled 2027 roster release")} and the {ext(absences["players_page"], "official players page")}, checked {esc(day_label(updated, weekday=False))}.</li>'
+        + f'<li>Roster status: {ext(absences["roster_source"], "Unrivaled 2027 roster release")} and the {ext(absences["players_page"], "official players page")}, checked {esc(checked)}.</li>'
         + '<li>Reasons come from the league or team when one exists. Otherwise we cite the outlet and label it a report: '
         + esc(', '.join(sorted({r['source_label'] for r in reported}))) + '.</li>'
         + '<li>"No offseason league announced" means the player is not on the Unrivaled rosters or pool, the Project B list, WNBL match data or EuroLeague Women club lists on the date shown. It is not a claim about why.</li>'

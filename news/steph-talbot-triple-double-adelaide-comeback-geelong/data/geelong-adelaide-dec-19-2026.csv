@@ -1,0 +1,28 @@
+record_type,team,period,clock,player,shot,points,adelaide,geelong,note
+quarter,Adelaide Lightning,1,,,,14,,,
+quarter,Adelaide Lightning,2,,,,18,,,
+quarter,Adelaide Lightning,3,,,,28,,,
+quarter,Adelaide Lightning,4,,,,24,,,
+quarter,Geelong Venom,1,,,,27,,,
+quarter,Geelong Venom,2,,,,18,,,
+quarter,Geelong Venom,3,,,,16,,,
+quarter,Geelong Venom,4,,,,19,,,
+threes,Adelaide Lightning,H1,,,,4,15,,points column is threes made; adelaide column is threes attempted
+threes,Adelaide Lightning,H2,,,,7,10,,points column is threes made; adelaide column is threes attempted
+threes,Adelaide Lightning,game,,,,11,25,,points column is threes made; adelaide column is threes attempted
+threes,Geelong Venom,H1,,,,4,13,,points column is threes made; adelaide column is threes attempted
+threes,Geelong Venom,H2,,,,5,12,,points column is threes made; adelaide column is threes attempted
+threes,Geelong Venom,game,,,,9,25,,points column is threes made; adelaide column is threes attempted
+closing,,4,5:10,Han Xu,turnaround,2,68,73,Geelong last Xu basket
+closing,,4,4:24,Shay Ciezki,three,3,73,73,
+closing,,4,3:16,Zitina Aokuso,driving layup,2,75,75,
+closing,,4,3:00,Rebecca Cole,pull-up jumper,2,75,77,Geelong last field goal until 0:20
+closing,,4,2:09,Madeline Westbeld,three,3,78,77,Adelaide first lead since 5-4
+closing,,4,1:39,Shay Ciezki,driving layup,2,80,77,
+closing,,4,0:26,Shay Ciezki,free throw,1,81,77,
+closing,,4,0:26,Shay Ciezki,free throw,1,82,77,
+closing,,4,0:20,Lilly Rotunno,three,3,82,80,
+closing,,4,0:19,Stephanie Talbot,free throw,1,83,80,
+closing,,4,0:19,Stephanie Talbot,free throw,1,84,80,
+xu_split,Geelong Venom,,,Han Xu,2026-12-12,25,25,0,adelaide column is points through 3 quarters; geelong column is fourth-quarter points
+xu_split,Geelong Venom,,,Han Xu,2026-12-19,26,22,4,adelaide column is points through 3 quarters; geelong column is fourth-quarter points

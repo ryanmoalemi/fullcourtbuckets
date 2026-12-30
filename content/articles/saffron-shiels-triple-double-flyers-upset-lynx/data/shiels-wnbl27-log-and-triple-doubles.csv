@@ -1,0 +1,7 @@
+record_type,date,round,player,team,opponent,home,venue,result,team_score,opp_score,points,rebounds,assists,steals,blocks,turnovers,plus_minus,minutes,fgm,fga,fg3m,fg3a,ftm,fta,categories,game_id
+shiels_game,2026-12-03,8,Saffron Shiels,Southside Melbourne Flyers,Adelaide Lightning,no,SA State Basketball Centre,L,84,91,21,3,4,1,0,3,-14,26:21,8,16,2,4,3,3,,69f7952f-7351-11f1-bb8f-53a2ccab0b2a
+shiels_game,2026-12-06,8,Saffron Shiels,Southside Melbourne Flyers,UC Capitals,yes,VIC State Basketball Centre,W,99,78,17,4,1,1,0,2,14,23:25,6,15,1,4,4,8,,69f6220c-7351-11f1-a233-e13a036a9b18
+shiels_game,2026-12-11,9,Saffron Shiels,Southside Melbourne Flyers,Townsville Fire,no,Townsville Entertainment & Convention Centre,L,79,103,14,2,4,0,0,2,-1,25:33,5,9,1,2,3,3,,69f15d4c-7351-11f1-8f89-49feadbf0ca0
+shiels_game,2026-12-17,10,Saffron Shiels,Southside Melbourne Flyers,Perth Lynx,no,Perth High Performance Centre,W,90,81,13,10,10,2,0,3,14,33:13,3,10,1,4,6,6,,69fc9255-7351-11f1-8f4f-7df5d7b1deac
+triple_double,2026-12-12,9,Isobel Borlase,Bendigo Spirit,Geelong Venom,,Red Energy Arena,W,99,91,29,14,10,1,1,,17,37:43,9,22,,,,,points+rebounds+assists,69f43fcf-7351-11f1-b73b-0b8369d93cc9
+triple_double,2026-12-17,10,Saffron Shiels,Southside Melbourne Flyers,Perth Lynx,,Perth High Performance Centre,W,90,81,13,10,10,2,0,,14,33:13,3,10,,,,,points+rebounds+assists,69fc9255-7351-11f1-8f4f-7df5d7b1deac

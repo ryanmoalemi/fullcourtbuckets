@@ -1,0 +1,16 @@
+game,date,round,opponent,site,venue,bendigo_pts,opponent_pts,result,margin,borlase_played,borlase_min,borlase_pts,borlase_reb,borlase_ast,borlase_plus_minus,martin_played,martin_min,martin_pts,martin_reb,martin_ast,martin_plus_minus,game_centre
+1,2026-10-17,1,UC Capitals,away,AIS Arena,92,94,L,-2,no,,,,,,no,,,,,,https://www.wnbl.com.au/game?id=69dc1cce-7351-11f1-81cf-63a7ee8f653a
+2,2026-10-27,2,Townsville Fire,home,Red Energy Arena,68,91,L,-23,no,,,,,,no,,,,,,https://www.wnbl.com.au/game?id=69e18c87-7351-11f1-b6f0-8d74e8c1d09b
+3,2026-11-02,3,Geelong Venom,home,"Selkirk Stadium, Ballarat",70,77,L,-7,no,,,,,,no,,,,,,https://www.wnbl.com.au/game?id=69e3facf-7351-11f1-9278-8d203df17987
+4,2026-11-07,4,UC Capitals,home,Red Energy Arena,83,97,L,-14,no,,,,,,no,,,,,,https://www.wnbl.com.au/game?id=69dbcb61-7351-11f1-90e6-356ce525f133
+5,2026-11-10,4,Perth Lynx,away,Perth High Performance Centre,84,94,L,-10,no,,,,,,no,,,,,,https://www.wnbl.com.au/game?id=69dc4125-7351-11f1-a716-5d1a014d3413
+6,2026-11-14,5,Sydney Flames,home,Red Energy Arena,97,70,W,27,yes,31:26,22,4,5,22,yes,21:29,5,2,0,26,https://www.wnbl.com.au/game?id=69e60906-7351-11f1-b206-273e9abae28c
+7,2026-11-22,6,Townsville Fire,away,Townsville Entertainment & Convention Centre,72,92,L,-20,yes,29:57,18,4,6,-13,yes,25:21,11,4,3,-15,https://www.wnbl.com.au/game?id=69eb392f-7351-11f1-8742-1d5775919810
+8,2026-11-26,7,Tasmania Jewels,home,Red Energy Arena,90,69,W,21,yes,26:52,17,6,6,19,yes,24:36,19,5,0,20,https://www.wnbl.com.au/game?id=69ec20ba-7351-11f1-a1ca-6b900aeef199
+9,2026-11-29,7,Southside Melbourne Flyers,away,"State Sport Centres, Parkville",83,71,W,12,yes,36:12,23,8,8,21,yes,19:49,12,4,0,19,https://www.wnbl.com.au/game?id=69ee36b5-7351-11f1-816d-2d08c8a91f99
+10,2026-12-04,8,UC Capitals,away,AIS Arena,113,68,W,45,yes,27:51,22,6,4,38,yes,27:23,21,7,2,32,https://www.wnbl.com.au/game?id=69f073b3-7351-11f1-ad4d-d176fdac4a1f
+11,2026-12-08,8,Perth Lynx,home,Red Energy Arena,96,82,W,14,yes,33:49,33,8,6,17,yes,29:13,22,4,2,7,https://www.wnbl.com.au/game?id=69ec9c69-7351-11f1-8359-4560d9157454
+12,2026-12-12,9,Geelong Venom,home,Red Energy Arena,99,91,W,8,yes,37:43,29,14,10,17,yes,19:46,6,2,0,-28,https://www.wnbl.com.au/game?id=69f43fcf-7351-11f1-b73b-0b8369d93cc9
+13,2026-12-18,10,Sydney Flames,home,Gippsland Regional Indoor Sports Stadium,75,70,W,5,yes,30:09,20,5,5,1,yes,37:35,9,3,2,5,https://www.wnbl.com.au/game?id=69f8fd51-7351-11f1-b3f9-4ffaa5d933b3
+14,2026-12-22,10,Adelaide Lightning,away,SA State Basketball Centre,93,63,W,30,yes,30:38,17,6,4,34,yes,22:19,11,1,3,12,https://www.wnbl.com.au/game?id=6a019c97-7351-11f1-92fc-4fa8bfc86789
+15,2026-12-27,11,Tasmania Jewels,away,MyState Bank Arena,74,66,W,8,yes,34:16,15,7,6,10,yes,29:37,14,2,0,10,https://www.wnbl.com.au/game?id=69fa03b8-7351-11f1-b249-8b31da9d8518
