@@ -2,11 +2,11 @@
 title: "WNBA players in the WNBL, 2026-27"
 slug: wnba-players-in-wnbl-weekly-stats
 date: 2026-12-10T00:30:00-08:00
-updated: 2026-12-31T07:29:05+11:00
+updated: 2026-12-31T07:46:27+11:00
 category: news
 description: "Season lines through Round 11 for all 15 WNBA players in the WNBL: team, roster tag, minutes, points and each player's latest game."
 update_line: "Through Round 11."
-stats_hash: "2fc4c38449509278"
+stats_hash: "190bf606a8abd792"
 tags:
   - wnbl
   - wnba
@@ -101,7 +101,7 @@ X is field-goal attempts per 40 minutes. Y is true shooting. The menu dims the o
 
 ## Who is helping, and who had a bad week
 
-Bendigo won its eighth straight on Dec. 27. The Spirit beat Adelaide 93-63 on Dec. 22, then came back from 11 down at halftime to beat Tasmania 74-66 on Dec. 27. Through Dec. 30, Bendigo was 9-6 and third, level on wins with Sydney.
+Bendigo won its eighth straight on Dec. 27. The Spirit beat Adelaide 93-63 on Dec. 22, then came back from 11 down at halftime to beat Tasmania 74-66 on Dec. 27. Through Dec. 30, Bendigo was 9-6 and second, level on wins with Sydney.
 
 [Isobel Borlase](/wnba/isobel-borlase/) had 17 points, 6 rebounds and 4 assists at Adelaide, then 15 points, 7 rebounds and 6 assists at Tasmania. Her step-back jumper put Bendigo ahead for good. Through the Dec. 27 win at Tasmania, she was at 21.6 points, 6.8 rebounds and 6.0 assists in 10 games. The [WNBL MVP Race](https://www.wnbl.com.au/news/mvp-race-spirit-star-izzy-borlase-solidifies-top-spot) kept her No. 1 after Round 10. [Jade Melbourne](/wnba/jade-melbourne/) had 17 points, 6 rebounds and 6 assists in the Adelaide win, then 8 points, 6 rebounds and 5 assists in Tasmania. [Kate Martin](/wnba/kate-martin/) scored Bendigo's first eight points at Adelaide and hit four threes in the Tasmania win.
 
