@@ -533,6 +533,16 @@ def lead_sentence(payload: dict) -> str:
         and season.get('games_played') == 330
         and game['viewers'] == 3_310_000
     ):
+        reach = next((
+            row for row in payload.get('metrics') or []
+            if row.get('metric_id') == 'reach-2026-unique-viewers' and row.get('value') == 90_000_000
+        ), None)
+        if reach:
+            return (
+                'The WNBA drew a record 3.79 million fans to regular-season games in 2026, '
+                'and a record 90 million-plus unique viewers watched on national networks. '
+                'Its most-watched regular-season game since 1997 pulled 3.31 million TV and streaming viewers.'
+            )
         return (
             'The WNBA drew a record 3.79 million fans to regular-season games in 2026, '
             'and its most-watched regular-season game since 1997 pulled 3.31 million TV and streaming viewers.'

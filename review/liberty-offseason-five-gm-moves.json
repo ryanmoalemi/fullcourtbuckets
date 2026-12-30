@@ -1,0 +1,96 @@
+{
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Wade facts (11th coach, 81-59, +7.48 net rating over 21 playoff games, COY/EOY) from the Dec. 10 Liberty release; Prince promotion from the Dec. 21 Liberty release; Okananwa 11.6 pts/5.8 reb/29 stl in 13 games from umterps.com cumulative stats; Pierre 18.1 pts/9.4 reb, 34 OREB, 1-9 3PT in 15 games from gopack.com; lottery picks 1-7 from FCB's lottery file (WNBA); cap room is arithmetic on the listed figures."
+      },
+      {
+        "name": "Information gain",
+        "score": 7,
+        "max": 10,
+        "reason": "Cap room at the expected $7.91M ($2,685,484 for six spots, budget $435,484 under), official 2026-27 prospect lines, Prince promotion, Wade's playoff net rating in the lead."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 7,
+        "max": 10,
+        "reason": "Combines a roster budget model, contract table and official school stats."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "First-person GM plan with specific trade and draft targets."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline with photo linked to the author page."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 7,
+        "max": 10,
+        "reason": "Data table high; correction notes sit above the lead per the site's existing pattern."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Dated update note says what changed and what is still the Oct. 12 set; photo credited; How this story was made note."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain voice, no em dashes, internal links in new tabs."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "Readers get the current coach, front office and cap picture with the plan."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Opinionated first person with specific numbers."
+      }
+    ],
+    "info_gain": "Updated Liberty offseason plan with the Wade hire and cap room at the expected 2027 cap",
+    "ai_flags": [
+      "Removed 'the same counts as the semifinal table lower on this page' (unseen reference)"
+    ]
+  },
+  "unique": [
+    "Cap room math at $7.91M",
+    "Official 2026-27 lines for two draft targets",
+    "Wade and Prince front-office changes with releases"
+  ],
+  "unverified": [
+    "Liberty No. 8 pick is a board projection; league has not published picks 8-15",
+    "2027 cap not official"
+  ],
+  "opening_check": {
+    "hook": "pass",
+    "hook_test": "pass",
+    "photo_match": "pass",
+    "own_pages": "pass",
+    "unseen_refs": "pass",
+    "lead_candidates": [
+      "Wade's +7.48 playoff net rating is the best among coaches with 10+ playoff games",
+      "Wade's 2021 Sky won the title as a No. 6 seed",
+      "Liberty shot 47.1% to 42.0% in the semifinal"
+    ],
+    "chosen": "Wade's +7.48 playoff net rating is the best among coaches with 10+ playoff games"
+  }
+}

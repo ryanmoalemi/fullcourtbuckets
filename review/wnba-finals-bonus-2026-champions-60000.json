@@ -1,0 +1,93 @@
+{
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Bonus amounts and the Art. IX Sec. 2(b) cap-link clause checked against the signed CBA text; $7M 2026 cap from Art. VII; Team of the Year facts against the Dec. 17 WNBA release; L'Equipe win against franceinfo/ICI; Engelbert's 13% forecast from her recorded Dec. 29 exit interview. 2027 column is arithmetic and labeled a projection."
+      },
+      {
+        "name": "Information gain",
+        "score": 7,
+        "max": 10,
+        "reason": "Adds a 2027 bonus projection table (champion $67,800, $813,600 per roster, $3.39M schedule) that no top result publishes, plus the post-Finals honors with internal links."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 6,
+        "max": 10,
+        "reason": "Built from the full CBA text and the exit-interview video, not a feed rewrite, but the math is simple."
+      },
+      {
+        "name": "Originality",
+        "score": 7,
+        "max": 10,
+        "reason": "Own angle linking the cap forecast to the bonus escalator."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline with photo linked to Ryan Moalemi's author page."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Comparison table stays first; new table sits under the roster math; fine print and sources at the bottom; hero title above the fold."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Standard How this story was made note, photo credit, sources list, projection labeled."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Plain sentences, no em dashes, real subheads, links open in new tabs."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "Answers what the champions get and what 2027 could pay."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "Specific numbers and caveats; no stock AI phrases found."
+      }
+    ],
+    "info_gain": "2027 bonus projection tied to the CBA escalator and Engelbert's 13% forecast",
+    "ai_flags": []
+  },
+  "unique": [
+    "2027 projected bonus table at a $7.91M cap",
+    "$813,600 projected champion roster pool",
+    "Post-Finals honors (Team of the Year, L'Equipe) linked to FCB pages"
+  ],
+  "unverified": [
+    "2027 cap is not official until the league announces it after its audit"
+  ],
+  "opening_check": {
+    "hook": "pass",
+    "hook_test": "pass",
+    "photo_match": "pass",
+    "own_pages": "pass",
+    "unseen_refs": "pass",
+    "lead_candidates": [
+      "Valkyries in line for $60,000 each, up from $22,908",
+      "Finals MVP Gabby Williams in line for $30,000, six times 2025",
+      "2027 champions could get $67,800 if the cap rises 13%"
+    ],
+    "chosen": "Valkyries in line for $60,000 each, up from $22,908"
+  }
+}

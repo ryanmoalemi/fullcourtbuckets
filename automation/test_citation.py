@@ -259,7 +259,7 @@ class CitationPageTests(unittest.TestCase):
         self.assertNotIn('eFG', liberty)
         self.assertIn('$1,190,000', liberty)
         self.assertIn('$288,600', liberty)
-        self.assertIn('not a published dollar figure', liberty)
+        self.assertIn('$7,910,000 expected', liberty)
 
     def test_embed_and_cite_anchors_resolve(self):
         pages = (

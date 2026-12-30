@@ -274,7 +274,7 @@ class ViewershipPageTests(unittest.TestCase):
     def test_confirmed_network_figures(self):
         page = self.page
         csv_text = (ROOT / 'wnba' / 'viewership-attendance' / 'viewership-attendance.csv').read_text(encoding='utf-8')
-        self.assertIn('Updated Nov. 6, 2026, 11:26 a.m. PT', page)
+        self.assertIn('Updated Dec. 30, 2026, 10:00 a.m. PT', page)
         self.assertIn('1.72 million', page)
         self.assertIn('943,000', page)
         self.assertIn('525,000', page)

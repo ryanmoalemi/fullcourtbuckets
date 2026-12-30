@@ -1,0 +1,93 @@
+{
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "New rows and network averages checked against the Oct. 14 WNBA.com season release and the Sept. 25 ESPN Press Room release; CBS corrected from 1.28M (secondary) to the league's 1.27M; Fever-Aces and Liberty-Fever rows re-sourced to WNBA.com."
+      },
+      {
+        "name": "Information gain",
+        "score": 7,
+        "max": 10,
+        "reason": "Nine new top-audience rows (2026 All-Star 3.16M, Fever at Dream 2.58M, three 2.5M ABC games, ION, Prime and USA bests), official ESPN/ABC averages with game counts, 90M+ reach, 51 million-viewer and 9 two-million telecasts."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "Sourced dataset with CSV, charts and validators."
+      },
+      {
+        "name": "Originality",
+        "score": 7,
+        "max": 10,
+        "reason": "Compiled table across networks not in one place elsewhere."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Real byline linked to author page."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Key stat cards and tables on top, methods and sources at the bottom."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Every row links its source; How this story was made note; CC0 CSV."
+      },
+      {
+        "name": "Writing craft",
+        "score": 7,
+        "max": 10,
+        "reason": "Plain, generated copy; short labels."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "Answers how many watch and which games drew most."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "Data-led copy without stock AI phrases."
+      }
+    ],
+    "info_gain": "Official 2026 network averages and nine new top-audience games",
+    "ai_flags": []
+  },
+  "unique": [
+    "2026 All-Star Game and eight more 1M+ games with network sources",
+    "Official ESPN/ABC/CBS averages with game counts",
+    "League reach and million-viewer telecast counts"
+  ],
+  "unverified": [
+    "Aug. 14 ION and Aug. 20 Prime Wings-Fever home/away not stated in the release"
+  ],
+  "opening_check": {
+    "hook": "pass",
+    "hook_test": "pass",
+    "photo_match": "pass",
+    "own_pages": "pass",
+    "unseen_refs": "pass",
+    "lead_candidates": [
+      "Record 3.79M regular-season attendance",
+      "Record 90M+ unique national viewers",
+      "3.31M for Fever at Sky, most since 1997"
+    ],
+    "chosen": "Record 3.79M attendance plus record 90M+ reach"
+  }
+}
