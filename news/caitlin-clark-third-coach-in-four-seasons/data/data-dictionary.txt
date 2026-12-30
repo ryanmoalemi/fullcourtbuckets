@@ -1,0 +1,68 @@
+Caitlin Clark third coach and WNBA coaching turnover, data through Dec. 26, 2026.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: hello@fullcourtbuckets.com
+
+Files
+- no1_picks_coaching_turnover_2000_2026.csv: one row per WNBA No. 1 overall pick, 2000 through 2026, 27 rows.
+- winning_coach_firings_wnba.csv: coaches removed after a winning regular season, 11 rows.
+- winning_coach_departures_excluded.csv: winning-season departures that were not team removals, 20 rows.
+
+no1_picks_coaching_turnover_2000_2026.csv
+draft_year: WNBA draft year. The No. 1 overall pick is the player on that year's draft page.
+player: Player name.
+drafted_by: Team that made the No. 1 pick.
+first_four_seasons_window: The four WNBA seasons starting with the draft year. For Caitlin Clark that is 2024, 2025, 2026 and 2027.
+window_status: complete, in progress, or complete with seasons out of the league.
+seasons_played_in_window: Seasons in the window with at least one game played.
+teams_in_window: Teams the player was on in the window.
+season_by_season: Season, team, games, and head coach or coaches.
+coaches_in_window: Distinct head coaches, including interim coaches.
+coaches_count_incl_interims: Count of those coaches.
+coaches_count_excl_interims: Same count with interim coaches dropped.
+interim_coaches_counted: Interim coaches included in the first count.
+projected_coaches_through_window_end: For Clark, 3 once Indiana names a 2027 coach other than Christie Sides or Stephanie White. Blank when no projection is made.
+notes: Missed seasons, trades, dispersal drafts, and other counting notes.
+fcb_player_page: Full Court Buckets player page, or a note that none was found.
+source_url: Draft page, player page, and franchise season pages used for the row.
+source_date: Source pages as published through the 2026 season.
+checked_date: 2026-12-25 for the CSV rows. Fever search status was checked again on Dec. 26, 2026.
+
+Counting rules
+A coach counts if that person was head coach of the player's team that season, including an interim coach.
+A missed season while the player was still on the roster counts the team's coach that season. That applies to Ann Wauters (2003), Chiney Ogwumike (2015 and 2017), Breanna Stewart (2019) and Kelsey Plum (2020).
+Trades and folded teams are counted by where the player actually played. Lindsey Harding was drafted by Phoenix and traded to Minnesota on draft night in 2007. LaToya Thomas went from Cleveland to San Antonio in the 2004 dispersal draft. Janel McCarville went from Charlotte to New York in the 2007 dispersal draft.
+Charli Collier played 2021 and 2022, then was waived by Dallas on May 17, 2023. No coach is counted for 2023 or 2024. Collier is left out of the 23 completed windows.
+Completed windows used for the 8 of 23 count: No. 1 picks drafted from 2000 to 2023, excluding Collier. Average 2.26 coaches, median 2. Distribution: 1 coach, 3 picks; 2 coaches, 12; 3 coaches, 7; 4 coaches, 1 (Seimone Augustus).
+Without interim coaches, the average is 1.96, and 2 of 23 had three or more: Janel McCarville and Seimone Augustus.
+
+winning_coach_firings_wnba.csv
+team, season: Team and the coach's final regular season.
+departed_coach: Head coach removed before the next season.
+final_season_w, final_season_l, final_season_win_pct: Regular-season record and win percentage.
+final_season_playoff_finish: Playoff result that season.
+exit_label, exit_detail, exit_date: How the exit was described, with the source wording.
+replacement_coach: Next head coach, or TBD.
+year1_season, year1_w, year1_l: Next season. Blank when Year 1 is 2027.
+year1_win_change: Year 1 wins minus wins in the coach's final season.
+year1_playoff_result: Playoff result in Year 1.
+playoff_depth_before, playoff_depth_year1, playoff_round_change: Playoff rounds on one scale: 0 missed, 1 lost opening round, 2 lost second round, 3 lost the round before the Finals, 4 lost Finals, 5 won Finals.
+year1_status: played, or pending (2027 season).
+notes, source_url, source_date, checked_date: Notes and sources.
+
+Inclusion
+The coach finished a regular season with more wins than losses, and the team removed that coach before the next season. That covers fired, option declined, not retained, contract not renewed, reassigned, and "will not return" when reporting describes a firing.
+
+Completed Year 1 summary, 9 cases
+Wins down in 8, unchanged in 1 (1999 Liberty, 18 wins both years), up in 0.
+Average win change: -9.33. Median: -12.
+Those nine teams won 197 games in the coach's final season and 113 the next year.
+Win percentage fell in all 9 cases. The 1999 Liberty went 18-14 in a 32-game season after 18-12 in 30 games.
+Playoff round worse in 7 of 9, better in 2 of 9 (1999 Liberty, 2026 Liberty).
+Of 8 teams that made the playoffs in the coach's final season, 6 missed the playoffs in Year 1.
+No team won a title in Year 1. One reached the Finals (1999 Liberty).
+
+winning_coach_departures_excluded.csv
+Winning-season departures left out because the coach resigned, retired, left for another job, sat out a season, or finished an interim stint. Stephanie White's 2024 Connecticut exit is excluded because Sun president Jennifer Rizzotti told CT Insider that White approached her and said she wanted to leave.
+
+Search status
+On Dec. 26, 2026, the Fever news list still had no head-coach hire after the Dec. 14 release saying Stephanie White will not return. The Liberty hired James Wade on Dec. 10, 2026.
