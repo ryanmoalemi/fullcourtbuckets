@@ -8,8 +8,9 @@ the CC0 downloads in /unrivaled/data/, the main menu on every page, both
 sitemaps and the search index.
 
 House rules this file enforces:
-- Every game line reads "TV: X. Streaming: Y." TV is "not announced yet" until an
-  official league or broadcaster release names a channel for that game.
+- Every game line reads "TV: X. Streaming: Y." TV is "not yet announced" on the
+  March 5 flex games until each game is assigned to a session. Other games use
+  the night channel on the official schedule.
 - No em dashes anywhere in the output.
 - No ticket affiliate links and no betting content.
 - Every player is linked to her /wnba/<slug>/ page on first mention.
@@ -51,7 +52,15 @@ CORRECTIONS = 'hello@fullcourtbuckets.com'
 ET = ZoneInfo('America/New_York')
 CLUB_ORDER = ('Breeze', 'Hive', 'Laces', 'Lunar Owls', 'Mist', 'Phantom', 'Rose', 'Vinyl')
 TV_UNANNOUNCED = 'not announced yet'
-NUMBER_WORDS = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight', 9: 'Nine', 10: 'Ten'}
+TV_FLEX = 'not yet announced'
+NUMBER_WORDS = {
+    1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight', 9: 'Nine', 10: 'Ten',
+    22: 'Twenty-two', 30: 'Thirty', 52: 'Fifty-two', 56: 'Fifty-six',
+}
+
+
+def count_word(n: int) -> str:
+    return NUMBER_WORDS.get(n, str(n))
 ROSTER_RELEASE = 'https://www.unrivaled.basketball/news/unrivaled-announces-2027-club-rosters-j51bz0hxvcux'
 MATCHUPS_RELEASE = 'https://www.unrivaled.basketball/news/unrivaled-reveals-season-three-matchups-and-clubs-competing-in-tour-stops-ftugcxnvnpa7'
 OFFICIAL_SITE = 'https://www.unrivaled.basketball/'
@@ -80,7 +89,7 @@ COACHES = {
 HERO_DIR = 'images/unrivaled'
 HEROES = {
     HUB: ('hub', 'Chelsea Gray in a USA jersey. She plays for Rose in Unrivaled 2027.'),
-    SCHEDULE: ('schedule', 'The Unrivaled Basketball shield logo beside a grid of 56 squares, one for each Season 3 game, with the six games that have a confirmed TV channel filled in'),
+    SCHEDULE: ('schedule', 'The Unrivaled Basketball shield logo beside a grid of 56 squares, one for each Season 3 game, with the fifty-two games that have a confirmed TV channel filled in'),
     ABSENCES: ('who-is-not-playing', 'The Unrivaled Basketball shield logo lit by a spotlight above a row of 12 empty circles, one for each notable WNBA player who is not playing in Season 3'),
 }
 HERO_CREDIT = 'Graphic by Full Court Buckets. The Unrivaled name and shield are trademarks of Unrivaled Basketball.'
@@ -220,7 +229,11 @@ def roster_slugs(rows: list[dict]) -> dict[str, str]:
 
 
 def tv_label(game: dict) -> str:
-    return game.get('tv') or TV_UNANNOUNCED
+    if game.get('tv'):
+        return game['tv']
+    if game.get('flex'):
+        return TV_FLEX
+    return TV_UNANNOUNCED
 
 
 def watch_line(game: dict) -> str:
@@ -229,6 +242,14 @@ def watch_line(game: dict) -> str:
     stream = game.get('stream') or TV_UNANNOUNCED
     if game.get('tv') and not game.get('tv_source'):
         raise RuntimeError(f'TV channel without an official source: {game}')
+    return f'TV: {tv}. Streaming: {stream}.'
+
+
+def one_on_one_watch(night: dict) -> str:
+    tv = night.get('tv') or TV_UNANNOUNCED
+    stream = night.get('stream') or 'HBO Max'
+    if night.get('tv') and not night.get('tv_source'):
+        raise RuntimeError(f'1-on-1 TV channel without an official source: {night}')
     return f'TV: {tv}. Streaming: {stream}.'
 
 
@@ -331,8 +352,10 @@ def schedule_table(games: list[dict], roster: list[dict]) -> str:
         pt = esc(g['tip_pt'] + ' PT') if g.get('tip_pt') else ''
         local = f'<br>{esc(g["tip_local"])} local' if g.get('tip_local') else ''
         source_links = [ext(g['source'], 'Schedule')]
-        if g.get('tv_source'):
+        if g.get('tv_source') and g.get('tv_source') != g.get('source'):
             source_links.append(ext(g['tv_source'], 'TV release'))
+        elif g.get('tv_source'):
+            source_links.append(ext(g['tv_source'], 'Official schedule'))
         rows.append(
             f'<tr data-clubs="{esc(g["club_a"])}|{esc(g["club_b"])}" data-teams="{esc("|".join(teams))}">'
             f'<th scope="row">{esc(short_day(g["date"]))}</th>'
@@ -398,11 +421,13 @@ def hub_part(root: Path, schedule: dict, absences: dict, roster: list[dict]) -> 
         + '<p>The regular season starts Friday, Jan. 8, 2027, and ends Friday, March 5 at Sephora Arena in Miami. '
         + 'Playoff dates, the playoff venue and the championship date are not announced yet.</p>'
         + '<p>Every date on the official schedule has an HBO Max mark. A Standard or Premium subscription is required. '
-        + 'TNT and truTV simulcast the Jan. 8 games in Boston and Los Angeles and the Jan. 11 games in Detroit, along with HBO Max. '
-        + f'For every other game, the TV channel is {TV_UNANNOUNCED}. The schedule page still says TV TBD there.</p>'
-        + f'<p>On Dec. 8, 2026, {ext(BR_DEC8, "Bleacher Report")} wrote that Unrivaled and TNT Sports had set coverage on TNT, truTV and HBO Max, '
-        + 'including the Feb. 20 1-on-1 semifinals and final. We have not found a league or TNT Sports release that names a channel for each of those games, '
-        + f'so they stay {TV_UNANNOUNCED} here until the schedule or a release does.</p>'
+        + 'The official schedule now shows channel logos on each night, and both games that night share them. '
+        + '52 of 56 regular-season games have a night channel: 30 are TV: TNT and truTV. Streaming: HBO Max. '
+        + '22 are TV: truTV. Streaming: HBO Max. The four March 5 flex games stay TV: not yet announced. Streaming: HBO Max. '
+        + 'Session channels are posted for that night, and the league has not assigned each game to a session.</p>'
+        + f'<p>The 1-on-1 tournament is Feb. 18 to 20 at Sephora Arena. Feb. 18 is TV: TNT. Streaming: HBO Max. '
+        + 'Feb. 19 and Feb. 20 are TV: TNT and truTV. Streaming: HBO Max. The bracket is not announced yet. '
+        + f'Source: {ext(schedule["schedule_source"], "Unrivaled schedule")}, checked {esc(day_label(updated, weekday=False))}.</p>'
         + f'<p>{sabrina} is not on a 2027 club roster or in the player pool. Sonia Citron is. She plays for the Hive.</p>'
         + f'<ul>{opening_rows}</ul>'
         + '<p><a href="#schedule">Full 56-game schedule, with ET and PT</a></p>'
@@ -454,7 +479,7 @@ def hub_part(root: Path, schedule: dict, absences: dict, roster: list[dict]) -> 
                 f'<tr><th scope="row">{esc(short_day(g["date"]))}</th><td>{esc(g["city_label"])}</td>'
                 f'<td>{esc(g["arena"])}, {esc(g["city"])}</td><td>{esc(", ".join(clubs_here))}</td>'
                 f'<td>{esc(watch_line(g))}</td>'
-                f'<td>{ext(g["tv_source"] or schedule["schedule_source"], "Unrivaled")}</td></tr>'
+                f'<td>{ext(g["tv_source"] or schedule["schedule_source"], "Unrivaled schedule")}</td></tr>'
             )
     tour_table = (
         '<div class="table-scroll" role="region" aria-label="Season 3 tour stops" tabindex="0"><table class="unr-table">'
@@ -543,15 +568,15 @@ def hub_part(root: Path, schedule: dict, absences: dict, roster: list[dict]) -> 
         + f'<li>Who was on which club in 2026: <a href="{ROSTER_ARTICLE}">our roster story</a>, from that same release.</li>'
         + f'<li>Player pool: {ext(absences["pool_source"], "Unrivaled player pool release, Nov. 4, 2026")}.</li>'
         + f'<li>Matchups and tour-stop clubs: {ext(MATCHUPS_RELEASE, "Unrivaled release, Nov. 6, 2026")}.</li>'
-        + f'<li>Dates, tip times and the HBO Max mark: {ext(schedule["schedule_source"], "unrivaled.basketball/schedule")}, checked {esc(day_label(updated, weekday=False))}.</li>'
-        + '<li>Boston, Los Angeles and Detroit channels: the tour-stop releases linked in the schedule table.</li>'
+        + f'<li>Dates, tip times, HBO Max marks and night channel logos: {ext(schedule["schedule_source"], "unrivaled.basketball/schedule")}, checked {esc(day_label(updated, weekday=False))}.</li>'
+        + '<li>March 5 session channels are on that schedule page. Game-to-session assignments are not posted, so those four games stay TV: not yet announced. Streaming: HBO Max.</li>'
         + f'<li>Court size and the 3-on-3 setup: {ext(LAUNCH_RELEASE, "Unrivaled launch release, Nov. 20, 2024")}. '
         + f'Quarters, the winning score, the shot clock and free throws: {ext(CBS_RULES, "CBS Sports, Jan. 17, 2025")}. No 2027 rule change has been posted.</li>'
         + f'<li>Arena address: {ext(ARENA_PAGE, "Sephora Arena page")}.</li>'
         + f'<li>2025 champion and the 2026 playoff bracket: {ext(PLAYOFF_PREVIEW_2026, "Unrivaled, Feb. 28, 2026")}. '
         + f'2026 final score: {ext(PLAYOFFS_2026, "Unrivaled 2026 playoffs page")}.</li>'
         + f'<li>2026 TV partnership, which we do not copy onto unassigned 2027 games: {ext(TNT_2026, "Unrivaled and TNT Sports, Nov. 12, 2025")}.</li>'
-        + f'<li>Dec. 8 programming report, not used as a per-game channel: {ext(BR_DEC8, "Bleacher Report")}.</li>'
+        + f'<li>Dec. 8 programming report: {ext(BR_DEC8, "Bleacher Report")}. Night channels on this page follow the official schedule logos checked Dec. 28, 2026.</li>'
         + '<li>Tickets: use the official links on the Unrivaled schedule page. Full Court Buckets does not use ticket affiliate links.</li>'
         + f'<li>Data through {esc(day_label(updated, weekday=False))}. FCB gathers and verifies its own data.</li>'
         + '</ul></section>'
@@ -621,7 +646,7 @@ def schedule_part(root: Path, schedule: dict, roster: list[dict]) -> dict:
     table = schedule_table(games, roster)
     one = ''.join(
         f'<tr><th scope="row">{esc(short_day(s["date"]))}</th><td>{esc(label)}</td><td>{esc(s["arena"])}, {esc(s["city"])}</td>'
-        f'<td>TV: {TV_UNANNOUNCED}. Streaming: HBO Max.</td><td>{ext(schedule["schedule_source"], "Schedule")}</td></tr>'
+        f'<td>{esc(one_on_one_watch(s))}</td><td>{ext(s.get("tv_source") or schedule["schedule_source"], "Schedule")}</td></tr>'
         for s, label in zip(schedule['one_on_one'], (
             'Round 1, 7:00 PM ET', 'Round 2 and quarterfinals, 7:30 PM ET', 'Semifinals and final, 6:00 PM ET'))
     )
@@ -640,19 +665,20 @@ def schedule_part(root: Path, schedule: dict, roster: list[dict]) -> dict:
         + '<h1>Unrivaled 2027 schedule with TV and streaming for every game</h1>'
         + byline(updated)
         + f'<p class="lede">Season 3 has 56 regular-season games from Jan. 8 to March 5, 2027, 14 for each club. '
-        + f'{NUMBER_WORDS.get(len(tv_games), str(len(tv_games)))} games, in Boston, Los Angeles and Detroit, have a confirmed TV channel so far: TNT and truTV, streaming on HBO Max. '
-        + 'The official schedule lists HBO Max for every date and has not named a TV channel for the rest.</p>'
+        + f'{count_word(len(tv_games))} games have a night channel on the official schedule: 30 on TNT and truTV, and 22 on truTV, all streaming on HBO Max. '
+        + 'The four March 5 flex games stay TV: not yet announced. Streaming: HBO Max.</p>'
         + '</div>'
         + hero_figure(SCHEDULE)
         + '<section class="section" id="games"><h2>All 56 games</h2>' + table + '</section>'
         + '<section class="section" id="watch"><h2>How to watch Unrivaled</h2>'
-        + '<p><b>Boston (Jan. 8), Los Angeles (Jan. 8) and Detroit (Jan. 11):</b> TV: TNT and truTV (simulcast). Streaming: HBO Max. '
-        + f'Sources: {ext(schedule["games"][0]["tv_source"], "Boston release")}, '
-        + f'{ext(schedule["games"][2]["tv_source"], "Los Angeles release")}, '
-        + f'{ext(schedule["games"][4]["tv_source"], "Detroit release")}.</p>'
-        + f'<p><b>Every other game:</b> TV: {TV_UNANNOUNCED}. Streaming: HBO Max. The official schedule page shows HBO Max on every date '
-        + 'and notes that a Standard or Premium subscription is required. It still lists "TV TBD" for every date, including the three tour stops above.</p>'
-        + '<p class="unr-note">We only add a channel to a game once Unrivaled or the broadcaster announces it. When that happens, this table, the CSV and the calendar file update together.</p>'
+        + '<p><b>Nights with TNT, truTV and HBO Max:</b> TV: TNT and truTV. Streaming: HBO Max. '
+        + 'That covers 30 games, including opening night in Boston and Los Angeles.</p>'
+        + '<p><b>Nights with truTV and HBO Max:</b> TV: truTV. Streaming: HBO Max. That covers 22 games.</p>'
+        + '<p><b>March 5 flex night:</b> TV: not yet announced. Streaming: HBO Max. '
+        + 'Session 1 is truTV and HBO Max. Session 2 is TNT, truTV and HBO Max. Who plays in which session is set closer to the night.</p>'
+        + f'<p>The official schedule page shows HBO Max on every date and notes that a Standard or Premium subscription is required. '
+        + f'Source: {ext(schedule["schedule_source"], "Unrivaled schedule")}, checked {esc(day_label(updated, weekday=False))}.</p>'
+        + '<p class="unr-note">This table, the CSV and the calendar file use the same watch line for every game.</p>'
         + '</section>'
         + '<section class="section" id="one-on-one"><h2>1-on-1 tournament nights</h2>'
         + '<p>Regular-season games pause from Feb. 16 to 22. The third 1-on-1 tournament is at Sephora Arena; the bracket has not been announced.</p>'
@@ -668,7 +694,8 @@ def schedule_part(root: Path, schedule: dict, roster: list[dict]) -> dict:
         + '<tbody>' + ''.join(team_rows) + '</tbody></table></div></section>'
         + '<section class="section" id="flex-night"><h2>March 5: the flex night</h2>'
         + '<p>The regular season ends with four games at Sephora Arena on Fri., March 5: Breeze vs. Vinyl, Hive vs. Lunar Owls, Laces vs. Phantom and Mist vs. Rose. '
-        + 'Session 1 tips at 1:00 PM and 2:30 PM ET, Session 2 at 7:30 PM and 9:00 PM ET. The official page says who plays when "is set closer to the night, based on playoff implications," so the time for each matchup is not set and the matchups may change.</p>'
+        + 'Session 1 tips at 1:00 PM and 2:30 PM ET, Session 2 at 7:30 PM and 9:00 PM ET. The official page says who plays when "is set closer to the night, based on playoff implications," so the time for each matchup is not set and the matchups may change. '
+        + 'Session 1 is truTV and HBO Max. Session 2 is TNT, truTV and HBO Max. Each game stays TV: not yet announced. Streaming: HBO Max until the league assigns it to a session.</p>'
         + '</section>'
         + '<section class="section" id="tickets"><h2>Tickets</h2>'
         + f'<p>Buy through the official ticket links on the {ext(TICKETS_OFFICIAL, "Unrivaled schedule page")}. Full Court Buckets does not use ticket affiliate links.</p></section>'
@@ -914,7 +941,7 @@ def schedule_ics(schedule: dict) -> str:
             f'DTSTART:{start.strftime("%Y%m%dT%H%M%SZ")}', f'DTEND:{(start + timedelta(minutes=150)).strftime("%Y%m%dT%H%M%SZ")}',
             f'SUMMARY:{_ics_escape("Unrivaled 1-on-1 tournament: " + label)}',
             f'LOCATION:{_ics_escape(s["arena"] + ", " + s["city"])}',
-            f'DESCRIPTION:{_ics_escape("TV: " + TV_UNANNOUNCED + ". Streaming: HBO Max. Bracket not announced. Schedule: " + schedule["schedule_source"])}',
+            f'DESCRIPTION:{_ics_escape(one_on_one_watch(s) + " Bracket not announced. Schedule: " + schedule["schedule_source"])}',
             f'URL:{BASE}{SCHEDULE}', 'END:VEVENT',
         ]
     lines.append('END:VCALENDAR')
@@ -937,10 +964,10 @@ Corrections: {CORRECTIONS}
   stop: the tour-stop city, or Miami for Sephora Arena. arena, city: venue and city, state.
   tour_stop: yes for the eight tour-stop nights.
   night: promo label on the official page (club night, banner presentation, Ally nights, 305 Day). Blank if none.
-  tv: the TV channel named by an official Unrivaled release, or "{TV_UNANNOUNCED}". The official schedule page lists "TV TBD" for every date as of the checked date.
+  tv: the night channel on the official schedule, or "{TV_FLEX}" for the four March 5 flex games. Session channels are posted for March 5, and game-to-session assignments are not.
   streaming: the streaming service marked for that date on the official schedule page.
   watch_line: the same, written "TV: X. Streaming: Y."
-  tv_source: the release that names the channel. Blank when tv is "{TV_UNANNOUNCED}".
+  tv_source: the official schedule page when a night channel is posted. Blank when tv is "{TV_FLEX}".
   streaming_source, schedule_source: the official schedule page. checked: the date we read it.
 
 {SCHEDULE_ICS}
