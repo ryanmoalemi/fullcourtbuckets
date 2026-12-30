@@ -61,6 +61,8 @@ def intro_text(html: str) -> str:
         if lead:
             return _plain(lead.group(1))
     body = head[photo.end():] if photo else head
+    # A coverage-date label is metadata, not the article's opening sentence.
+    body = re.sub(r'<p\b[^>]*\bclass="update-line"[^>]*>.*?</p>', '', body, flags=re.S)
     paras = [_plain(p) for p in re.findall(r'<p\b[^>]*>(.*?)</p>', body, re.S)]
     skip = ('updated ', 'citations ', 'how this story', 'fast facts', 'sources:', 'on this page')
     paras = [p for p in paras if p and not p.lower().startswith(skip)]
