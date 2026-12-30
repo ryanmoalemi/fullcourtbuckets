@@ -40,7 +40,11 @@ class NewsLeadTests(unittest.TestCase):
                 continue  # data table first, no lead photo (test_data_table_first)
             if (
                 'data-fcb-data-table' in html
-                and article['slug'] != 'juste-jocyte-does-not-want-to-return-valkyries'
+                and article['slug'] not in (
+                    'juste-jocyte-does-not-want-to-return-valkyries',
+                    'caitlin-clark-third-coach-in-four-seasons',
+                    'wnba-1-billion-franchise-sale-valuations-2026',
+                )
             ):
                 # Those pages still place the lead after the marked table.
                 continue

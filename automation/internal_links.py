@@ -2412,9 +2412,14 @@ def order_news_lead(html: str, article: dict | None = None) -> str:
     # This news story keeps the lead under the byline, then the opening and the table.
     # Other data-table-first pages still put the table first.
     slug = str((meta or {}).get('slug') or '') if isinstance(meta, dict) else ''
-    keep_lead_under_title = (
-        slug == 'juste-jocyte-does-not-want-to-return-valkyries'
-        or 'juste-jocyte-does-not-want-to-return-valkyries/hero-' in figure
+    lead_under_title_slugs = (
+        'juste-jocyte-does-not-want-to-return-valkyries',
+        # Second review, Dec. 29, 2026: the hero photo stays under the title on these stories.
+        'caitlin-clark-third-coach-in-four-seasons',
+        'wnba-1-billion-franchise-sale-valuations-2026',
+    )
+    keep_lead_under_title = slug in lead_under_title_slugs or any(
+        f'{item}/hero-' in figure for item in lead_under_title_slugs
     )
     if table_end is not None and not keep_lead_under_title:
         # Data pages: the table comes straight after the byline; the lead photo follows it.
