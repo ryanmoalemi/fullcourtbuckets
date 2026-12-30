@@ -1,0 +1,127 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Perth beats Geelong 96-88 as Key, Amoore and Maley post the season's only three-double-double game",
+  "url_path": "/news/perth-beats-geelong-96-88-three-double-doubles/",
+  "files": [
+    "news/perth-beats-geelong-96-88-three-double-doubles/index.html",
+    "news/perth-beats-geelong-96-88-three-double-doubles/data/perth-lynx-wnbl27-games.csv",
+    "news/perth-beats-geelong-96-88-three-double-doubles/data/perth-before-skid-and-return.csv",
+    "news/perth-beats-geelong-96-88-three-double-doubles/data/perth-geelong-dec-30-2026-lines.csv",
+    "news/perth-beats-geelong-96-88-three-double-doubles/data/perth-geelong-dec-30-2026-quarters.csv",
+    "news/perth-beats-geelong-96-88-three-double-doubles/data/data-dictionary.txt",
+    "images/articles/perth-beats-geelong-96-88-three-double-doubles/perth-margin-by-game.png",
+    "images/articles/perth-beats-geelong-96-88-three-double-doubles/perth-margin-by-game.webp"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Teonni Key had 22 points and a season-high 15 rebounds, and Perth is the only WNBL27 team with three double-doubles in one game",
+      "Perth beat Geelong 96-88 and scored 96 after averaging 81.8 in a five-game losing streak",
+      "Geelong led 53-52 at half, then scored 16 points in the fourth quarter"
+    ],
+    "chosen": "Teonni Key had 22 points and 15 rebounds, her most this WNBL season, as Perth beat Geelong 96-88. Key, Georgia Amoore and Anneli Maley each had a double-double, the only time this season one team has had three in a game. The hero is Key in North Carolina's No. 13, Hameltion, CC BY-SA 4.0."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "The official box is Perth 96, Geelong 88. Quarters are 27, 25, 21, 23 and 28, 25, 19, 16. Key is 22 and 15, with 8 offensive rebounds. Amoore is 18 and 12. Maley is 20 and 12. The 66-game double-double check finds only this game with three by one team. Perth's split is 7-1 at 98.3 and 87.0, then 0-5 at 81.8 and 92.8, then 96-88. Han has 326 points in 14 games, 23.3 a game. Not 10 because the play-by-play tie count was left off and several AAP run claims were not rebuilt."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The WNBL report has the 96-88 result, the three double-doubles and the 16-point fourth quarter. It does not have the 66-game finding that this is the only three-double-double game, Key's 15 rebounds as her season high with 8 offensive, the 98.3 to 81.8 to 96 scoring split, or Perth's 14 offensive rebounds to Geelong's 4."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "All 66 completed regular-season boxes were read for the double-double check, plus Perth's 14-game log, the Dec. 30 box and play-by-play. The page has a margin chart, four CSVs and a data dictionary. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the three double-doubles as a season first, set against Perth's scoring drop from 98.3 to 81.8 and the 96-point return, with Key's rebound high as the lead number."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi. The site already publishes Key, Amoore, Maley, Han Xu, the WNBL hub and the earlier Perth and Han pages. No reporting from Perth."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Key, one-line opening, then the double-double table and the margin chart. The scoring split, quarters, Han, the injury note and where to watch follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Methods, the Dec. 30 data-through date, CC0 downloads, the Hameltion CC BY-SA 4.0 credit, and a left-off list for the AAP quarter claim, the 12-2 and 9-0 runs, coach quotes, Maley's COVID note, Ciabattoni's field-goal milestone and the nine ties."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case result headline. No em dashes. The three double-doubles are stated once, then the box and the split carry the rest. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets the 96-88 result and Key's 22 and 15 in the first sentence, then the season-first double-double finding. Saturday's tips, TV, streaming and the US clock are on the page."
+      },
+      {
+        "name": "Human voice",
+        "score": 8,
+        "max": 10,
+        "reason": "The read is specific: Geelong made all 13 free throws and still lost, Heal scored 24 and was minus 14, and Han had 23 points with six turnovers and a 0 plus-minus."
+      }
+    ],
+    "info_gain": "Perth is the only team in 66 completed WNBL27 regular-season games with three double-doubles. Key's 15 rebounds are her season high, eight of them offensive. Perth scored 98.3 a game in its 7-1 start, 81.8 in the five losses, and 96 against Geelong. Perth had 14 offensive rebounds, Geelong 4.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:Teonni Key (Jan 2024) 02.jpg",
+      "author": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Teonni_Key_(Jan_2024)_02.jpg",
+      "note": "Teonni Key in North Carolina No. 13 against Miami, Jan. 25, 2024. Commons structured data depicts Teonni Key. 16:9 crop from the 6000x4000 original, photo.jpg 6000x3375. Focal point center 28%."
+    }
+  ],
+  "unique": [
+    "A scan of all 66 completed WNBL27 regular-season games finds one team with three double-doubles in a game: Perth on Dec. 30, with Key, Amoore and Maley.",
+    "Key's 15 rebounds are her high in 14 games. She had 8 offensive rebounds. Her rebound average moved from 7.5 to 8.1.",
+    "Perth scored 98.3 a game in the first eight games, 81.8 in the five losses, and 96 against Geelong.",
+    "Perth had 14 offensive rebounds and Geelong had 4. Geelong made 13 of 13 free throws and lost by 8."
+  ],
+  "unverified": [
+    "The AAP claim that one point separated the teams at the end of every quarter. The fourth quarter ended 96-88.",
+    "The AAP 12-2 fourth-quarter run and the 9-0 third-quarter runs.",
+    "AAP coach quotes and a Xinhua quote from Key. Those quotes are not on the WNBL match report.",
+    "The AAP line that Maley was returning from COVID.",
+    "Alex Ciabattoni reaching 500 career WNBL field goals. Older seasons were not rebuilt.",
+    "The WNBL report's nine ties. The play-by-play can be counted to nine distinct tied scores after tip-off, but the league report does not define the count."
+  ],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. Scores, quarters, player lines, the 14-game log and the 66-game double-double check are the official WNBL game centre feed. The injury note and the spokesperson quote are on wnbl.com.au. WNBA teams are the Mystics, Liberty and Tempo rosters. Where to watch is the Jan. 2 game records and the WNBL27 broadcast guide.",
+    "sounds_like_one_obsessive_human": "pass. The page keeps Geelong's 13-of-13 free throws, Heal's minus 14, and Han's six turnovers.",
+    "plain_beats_polished": "pass. Sentences stay on the record, the rebounds and the box score. No filler lead-in.",
+    "built_to_be_cited": "pass. Methods, data-through date, CC0 CSVs and a data dictionary sit with the tables. The data is free to use."
+  },
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items: primary quotes, named sources, original dataset, photo license, and a Ready grade with Accuracy 9, Information gain 8 and Human voice 8."
+}

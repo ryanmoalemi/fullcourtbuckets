@@ -1,0 +1,26 @@
+Full Court Buckets: Perth Lynx 96, Geelong Venom 88, Dec. 30, 2026
+Data through Dec. 30, 2026 (Australian date).
+Source: official WNBL game centre box scores and the season match list.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+
+perth-lynx-wnbl27-games.csv: Perth's 14 completed WNBL27 regular-season games.
+date_australia: Sydney date of the game.
+site: H home, A away.
+perth_points, opp_points: final scores.
+margin: Perth points minus opponent points.
+game_id: official WNBL match id.
+source: official game centre URL.
+
+perth-before-skid-and-return.csv: Perth scoring split.
+pts_per_game, opp_pts_per_game, margin_per_game: totals divided by games, half up to one decimal.
+
+perth-geelong-dec-30-2026-lines.csv: whole-game box for every player who recorded minutes.
+starter: yes if the official box marks the player as a starter.
+
+perth-geelong-dec-30-2026-quarters.csv: quarter points and whole-game team totals.
+Team rebounds include team rebounds, so they can exceed the sum of player rebounds.
+
+Double-double: at least 10 in two of points, rebounds and assists.
+The league check covered all 66 completed WNBL27 regular-season games through Dec. 30, 2026. One preseason game was left out.
+
+Corrections: ryan@fullcourtbuckets.com
