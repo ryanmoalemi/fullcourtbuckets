@@ -34,6 +34,7 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -70,3 +71,10 @@ jobs:
               sleep $((attempt * 5))
             done
           fi
+
+      - name: Publish the weekly WNBL roundup
+        # Commits made with GITHUB_TOKEN do not trigger push workflows.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run publish-articles.yml --repo "$GITHUB_REPOSITORY" --ref main
