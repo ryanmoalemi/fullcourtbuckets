@@ -42,7 +42,7 @@ In all 66 completed WNBL27 regular-season games through Dec. 30, Perth is the on
 
 Key's 15 rebounds are her high in 14 games. Eight of them were offensive. She shot 10-of-17, and she and Amoore were both +17. Before Wednesday she was averaging 7.5 rebounds. She is now at 20.0 points and 8.1 rebounds. The [WNBL named her Player of the Game](https://x.com/WNBL/status/2138244455681658944).
 
-Amoore, on the [Washington Mystics roster](https://mystics.wnba.com/roster), had 18 points and 12 assists, with four threes on nine attempts. Maley, on the [New York Liberty roster](https://liberty.wnba.com/roster), had 20 points and 12 rebounds. Key is on the [Toronto Tempo roster](https://tempo.wnba.com/roster). Maley had a double-double in nine of Perth's first 13 games. Wednesday was the first night Key, Amoore and Maley all did it together.
+Amoore, on the [Washington Mystics roster](https://mystics.wnba.com/roster), had 18 points and 12 assists, with four threes on nine attempts. Maley, on the [New York Liberty roster](https://liberty.wnba.com/roster), had 20 points and 12 rebounds. Key is on the [Toronto Tempo roster](https://tempo.wnba.com/roster). Maley had a double-double in nine of the 10 games she played before Wednesday. Wednesday was the first night Key, Amoore and Maley all did it together.
 
 !chart: /images/articles/perth-beats-geelong-96-88-three-double-doubles/perth-margin-by-game.png | Bar chart of Perth Lynx margin in each of 14 WNBL27 games through Dec. 30, 2026. Perth won seven of the first eight, lost the next five, then beat Geelong by 8. | Perth's margin by game. Orange is a win. Gray is a loss. Data through Dec. 30, 2026. Source: official WNBL box scores. Chart: Full Court Buckets. Free to use and republish (CC0).
 
@@ -76,7 +76,7 @@ Geelong led 28-27 after the first quarter and 53-52 at half. Perth led 73-72 aft
 
 Geelong shot 6-of-18 in the fourth quarter. Perth grabbed 16 rebounds in that quarter, seven of them offensive, and finished with 44 rebounds to Geelong's 33. Perth had 14 offensive rebounds, Geelong 4. Geelong made all 13 free throws and still lost. Perth made 6 of 11.
 
-Heal led all scorers with 24 points on 8-of-21, including 3-of-12 from three, and she was -14. [Bec Cole](/wnbl/players/bec-cole/) had 16 points and five assists. [Alex Ciabattoni](/wnbl/players/alex-ciabattoni/) came off the bench with 12 points and four blocks. Peters shot 6-of-8, including 3-of-5 from three.
+Heal led all scorers with 24 points on 8-of-21, including 3-of-12 from three, and she was -14. [Bec Cole](/wnbl/players/bec-cole/) had 16 points and five assists. Peters shot 6-of-8, including 3-of-5 from three. [Alex Ciabattoni](/wnbl/players/alex-ciabattoni/) came off the Perth bench with 12 points and four blocks.
 
 ## Han Xu's return to Perth, and Pizzey off the bench
 

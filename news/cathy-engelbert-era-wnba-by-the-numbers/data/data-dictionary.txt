@@ -1,0 +1,44 @@
+Engelbert era by the numbers, 2019 to 2026
+Data through Dec. 30, 2026.
+Compiled by Full Court Buckets.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- engelbert-era-by-the-numbers-2019-2026.csv: one row per WNBA season from 2019 through 2026.
+- engelbert-exit-claim-verdicts.csv: one row per claim circulating after Cathy Engelbert's Dec. 29, 2026 exit interview.
+
+engelbert-era-by-the-numbers-2019-2026.csv columns
+season: WNBA season.
+teams: teams that played that season.
+regular_season_games: league regular-season games when a source printed the count or the schedule implies it.
+total_attendance: regular-season attendance. Blank when no checked source printed a usable total.
+average_attendance: fans per regular-season game. Blank when the figure is missing or does not reconcile.
+attendance_status: whether the figure is a WNBA release, a report, or unresolved.
+finals_games: games played in that year's Finals.
+finals_average_viewers: series average viewers when a network release or a labeled report printed one.
+finals_viewership_status: source and any disagreement between reports.
+salary_cap_usd: team salary cap when a checked source printed it.
+max_salary_usd: maximum salary when a checked source printed it.
+salary_status: source note.
+media_rights_note: what the league printed, and what reports added.
+source_urls: sources for that row, separated by |.
+data_through: date of the latest information included.
+
+engelbert-exit-claim-verdicts.csv columns
+claim: the claim.
+what_was_said_or_circulated: where the claim appeared.
+verdict: Confirmed, Needs context, or Can't verify.
+checked_figure: the figure or quote used for the verdict.
+source_urls: sources, separated by |.
+data_through: date of the latest information included.
+
+Notes
+- A blank cell in the CSV means the figure was not verified for this file. It is not a zero. The article table writes not verified in those cells.
+- 2020 was played in a bubble. No public attendance was released.
+- 2025 attendance is left blank in average_attendance because Sports Business Journal's printed average of 11,148 does not equal its 3.15 million total divided by 286 games.
+- Media-rights dollar figures are reports. The July 24, 2024 WNBA release named Disney, Amazon and NBCUniversal and did not print a fee.
+- Finals viewership definitions changed over time. Do not treat the series as one continuous Nielsen method.
+- Percentage changes in the article use the figures named in each sentence.
+
+Sources are listed in each row.

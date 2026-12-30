@@ -46,6 +46,7 @@ class NewsLeadTests(unittest.TestCase):
                     'wnba-1-billion-franchise-sale-valuations-2026',
                     'wnba-players-in-wnbl-weekly-stats',
                     'gabby-williams-lequipe-champion-of-champions-2026',
+                    'cathy-engelbert-era-wnba-by-the-numbers',
                 )
             ):
                 # Those pages still place the lead after the marked table.

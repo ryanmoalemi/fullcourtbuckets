@@ -27,6 +27,36 @@
     "imageHeight": 675
   },
   {
+    "slug": "cathy-engelbert-era-wnba-by-the-numbers",
+    "url": "/news/cathy-engelbert-era-wnba-by-the-numbers/",
+    "title": "WNBA average attendance hit a record 11,474 in Cathy Engelbert's final season",
+    "description": "The WNBA averaged a record 11,474 fans a game in 2026, up 73.5% from 2023. Engelbert's exit-interview numbers, checked against league releases.",
+    "category": "news",
+    "date": "2026-12-30T09:00:00-08:00",
+    "imageAlt": "Cathy Engelbert speaking at a wooden podium during the 2026 WNBA All-Star event in Chicago",
+    "imageCredit": "Engelbert at the 2026 WNBA All-Star event in Chicago, July 25, 2026. Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons",
+    "teams": [
+      "golden-state-valkyries",
+      "atlanta-dream",
+      "indiana-fever"
+    ],
+    "imageFocal": "center 28%",
+    "imageSourceSha": "ff521b26d5f3490b56b717f66320ed675f39b5d35652286d48be6874c4f8c926",
+    "image": "/images/articles/cathy-engelbert-era-wnba-by-the-numbers/hero-1200.webp",
+    "imageSource": "/images/articles/cathy-engelbert-era-wnba-by-the-numbers/photo.webp",
+    "imageHero": "/images/articles/cathy-engelbert-era-wnba-by-the-numbers/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageHero2x": "/images/articles/cathy-engelbert-era-wnba-by-the-numbers/hero-2x.webp",
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
+    "imageOg": "/images/articles/cathy-engelbert-era-wnba-by-the-numbers/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageWidth": 1200,
+    "imageHeight": 675
+  },
+  {
     "slug": "gabby-williams-lequipe-champion-of-champions-2026",
     "url": "/news/gabby-williams-lequipe-champion-of-champions-2026/",
     "title": "Gabby Williams becomes the first female team-sport athlete to win L'Équipe's French Champion of Champions",
