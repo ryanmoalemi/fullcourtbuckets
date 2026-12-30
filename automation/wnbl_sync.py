@@ -158,6 +158,28 @@ def patch_wnba_pages(root: Path) -> list[str]:
     return changed
 
 
+def patch_homepage_ladder(root: Path) -> None:
+    import homepage_rail
+
+    path = root / 'index.html'
+    if not path.is_file():
+        return
+    original = path.read_text(encoding='utf-8')
+    ladder = homepage_rail.render_wnbl_ladder(root)
+    if not ladder:
+        return
+    updated = re.sub(
+        r'<section class="rail-box" id="wnbl-ladder">.*?</section>',
+        lambda _match: ladder,
+        original,
+        count=1,
+        flags=re.S,
+    )
+    if updated != original:
+        path.write_text(updated, encoding='utf-8')
+        print('Updated homepage WNBL ladder.')
+
+
 def rebuild_search(root: Path) -> None:
     import search_index
     text = search_index.document(root)
@@ -222,6 +244,17 @@ def sync(root: Path = ROOT, force: bool = False) -> int:
     try:
         data.require_fifteen(players)
     except RuntimeError as exc:
+        print(f'{exc}. Trying the official per-team WNBL statistics feeds.')
+        try:
+            team_players = data.normalize_leaders(data.fetch_team_leaders(season['id']), root)
+            data.require_fifteen(team_players)
+            players = team_players
+            print(f'Using official per-team WNBL statistics ({len(players)} player rows).')
+        except (RuntimeError, OSError, ValueError) as fallback_exc:
+            print(f'Per-team WNBL statistics unavailable: {fallback_exc}')
+    try:
+        data.require_fifteen(players)
+    except RuntimeError as exc:
         # The article is already written. Do not replace the full player file with a short feed.
         print(f'WNBL pages left as they are: {exc}')
         return 0
@@ -251,6 +284,7 @@ def sync(root: Path = ROOT, force: bool = False) -> int:
     digest = data.content_hash({
         'players': players,
         'profiles': profiles,
+        'ladder': ladder['teams'],
         'curated': {slug: curated_players.get(slug) for slug in published},
     })
     updated = data.stamp_updated(root, digest, today_iso())
@@ -266,6 +300,7 @@ def sync(root: Path = ROOT, force: bool = False) -> int:
     data.write_json(root / 'data' / 'wnbl' / 'photos.json', photos)
     routes = build_pages(root, players, profiles, photos, season['label'], updated)
     patched = patch_wnba_pages(root)
+    patch_homepage_ladder(root)
     nav_changes = patch_nav(root)
     sitemap_urls = ['/wnbl/', '/wnbl/players/'] + [f'/wnbl/players/{slug}/' for slug in published]
     ensure_xml_sitemap(sitemap_urls, updated)

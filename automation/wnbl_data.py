@@ -318,6 +318,22 @@ def fetch_leaders(season_id: str) -> list:
     return list(payload.get('data') or [])
 
 
+# Team codes used by the official WNBL site's per-team statistics feed.
+TEAM_CODES = ('ADL', 'BEN', 'GEE', 'PER', 'SMF', 'SYD', 'TAS', 'TSV', 'UCC')
+
+
+def fetch_team_leaders(season_id: str) -> list:
+    rows = []
+    base = LEADERS_URL.format(season_id=season_id)
+    for code in TEAM_CODES:
+        payload = fetch_json(f'{base}/team/{code}?limit=500&offset=0')
+        team_rows = list(payload.get('data') or [])
+        if not team_rows:
+            raise RuntimeError(f'WNBL team statistics feed returned no players for {code}.')
+        rows.extend(team_rows)
+    return rows
+
+
 def jersey_text(value) -> str | None:
     """Official jersey values sometimes arrive as 4.0. Show 4."""
     if value is None or value == '':
