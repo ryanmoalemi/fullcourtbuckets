@@ -101,7 +101,7 @@ Rose won the first Unrivaled title in 2025. Its 2027 six are [Chelsea Gray](/wnb
 
 The other nine players on the final 2026 All-Star roster are [Caitlin Clark](/wnba/caitlin-clark/), [A'ja Wilson](/wnba/aja-wilson/), [Aliyah Boston](/wnba/aliyah-boston/), [Kelsey Mitchell](/wnba/kelsey-mitchell/), [Natasha Howard](/wnba/natasha-howard/), [Angel Reese](/wnba/angel-reese/), [Jonquel Jones](/wnba/jonquel-jones/), [Kiki Iriafen](/wnba/kiki-iriafen/) and [Nneka Ogwumike](/wnba/nneka-ogwumike/). Boston was a 2026 starter. Unrivaled's [Oct. 28 update](https://www.unrivaled.basketball/news/unrivaled-announces-roster-updates-ahead-of-season-three-ttpckjvtuox2) says she will miss the 2027 season while she recovers from a procedure, and that she is expected back in 2028.
 
-The full 48-player club lists, with 2026 WNBA teams, are in [Unrivaled Season 3 rosters](/news/unrivaled-season-3-rosters/). Game dates, TV and streaming are on the [Unrivaled 2027 schedule](/unrivaled/schedule/). The rest of the Season 3 pages sit on the [Unrivaled hub](/unrivaled/).
+The full 48-player club lists, with 2026 WNBA teams, are in [Unrivaled Season 3 rosters](/news/unrivaled-season-3-rosters/). Which of those 48 are 2027 WNBA free agents, and which stars share a club with them, is in the [free agency map](/news/unrivaled-free-agency-map/). Game dates, TV and streaming are on the [Unrivaled 2027 schedule](/unrivaled/schedule/). The rest of the Season 3 pages sit on the [Unrivaled hub](/unrivaled/).
 
 ## How the count was made
 

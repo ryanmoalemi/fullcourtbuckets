@@ -1,0 +1,50 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "15 of the 48 Unrivaled Season 3 players are 2027 WNBA free agents, and Phantom has 4 of them",
+  "url_path": "/news/unrivaled-free-agency-map/",
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Kelsey Plum is one of four 2027 WNBA free agents on Phantom, more than any other Unrivaled club",
+      "14 of the 15 free agents share a club with a 2026 All-Star or All-WNBA player from another WNBA team",
+      "Jackie Young is an unrestricted free agent and a 2026 All-Star on Laces, the club with 7 star pairings"
+    ],
+    "chosen": "Kelsey Plum"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {"name": "Accuracy", "score": 9, "max": 10, "reason": "Counts were recomputed from the 48-row file. The 15 free-agent statuses match the by-team tracker, the big board, and the Her Hoop Stats cap sheets checked Dec. 30, 2026."},
+      {"name": "Information gain", "score": 8, "max": 10, "reason": "The page adds a status for all 48 club players, a free-agent count for each club, and every free-agent and star pairing under one stated star rule."},
+      {"name": "Effort and replication cost", "score": 8, "max": 10, "reason": "The counts come from a 48-row file built from club rosters, cap sheets, and honor lists, with downloadable CSVs."},
+      {"name": "Originality", "score": 8, "max": 10, "reason": "Other coverage named a few pairs. This page counts every club and every pairing under one rule."},
+      {"name": "Experience and expertise", "score": 8, "max": 10, "reason": "Ryan Moalemi byline, linked author page, and contract statuses checked against the site's existing free-agent pages."},
+      {"name": "Main content and layout", "score": 8, "max": 10, "reason": "The lead names Plum and the 15-player split. Club counts come first, then pairings, then the full 48."},
+      {"name": "Transparency", "score": 8, "max": 10, "reason": "Sources, method, data-through date, CC0 downloads, photo credit, and the how-made note are on the page."},
+      {"name": "Writing craft", "score": 8, "max": 10, "reason": "Plain sentences, no em dashes, and each table is introduced before it appears."},
+      {"name": "People-first purpose", "score": 8, "max": 10, "reason": "A reader can see who is a free agent, which club they are on, and which stars share that club, without a recruiting claim."},
+      {"name": "Human voice", "score": 8, "max": 10, "reason": "The copy stays on names, counts, and the club rule. No stock AI phrasing."}
+    ],
+    "info_gain": [
+      "Status for all 48 Unrivaled Season 3 club players as of Dec. 30, 2026.",
+      "Free-agent counts by club: Phantom 4, Vinyl 0.",
+      "24 free-agent and star pairings under a stated All-Star or All-WNBA rule, with Plum counted after she was selected and replaced."
+    ],
+    "ai_flags": []
+  },
+  "unique": [
+    "A status for all 48 club players, not a short list of names.",
+    "Club-by-club free-agent counts, including reserved players.",
+    "Every free-agent and star pairing under one star rule, with the Plum sensitivity stated."
+  ],
+  "unverified": [
+    "Restricted and reserved statuses assume qualifying offers go out Jan. 30 to Feb. 3, 2027.",
+    "Temi Fagbenle is printed unrestricted to match existing Full Court Buckets pages, even though Spotrac lists 4 years of service."
+  ]
+}

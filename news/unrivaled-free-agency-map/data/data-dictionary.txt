@@ -1,0 +1,40 @@
+Full Court Buckets, Unrivaled Season 3 free agency map
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Data through Dec. 30, 2026.
+
+unrivaled-s3-free-agency-map.csv
+  One row per player on an Unrivaled Season 3 club roster. The six player-pool athletes are not included.
+  player: name as used on Full Court Buckets.
+  unrivaled_club: 2027 club on unrivaled.basketball, checked Dec. 30, 2026. The Nov. 4, 2026 release lists the same 48 names.
+  wnba_team_2026: the WNBA team that held the player's rights at the end of the 2026 season.
+  status_2027: unrestricted, restricted, reserved, or under contract.
+    unrestricted: free to sign with any team.
+    restricted: can sign an offer sheet with any team; the previous team can match it.
+    reserved: can negotiate only with the previous team unless that team releases her. Spotrac labels this ERFA.
+    under contract: a 2027 salary is listed on the team's cap sheet.
+    Restricted and reserved status assumes the previous team sends a qualifying offer from Jan. 30 to Feb. 3, 2027.
+  honors_2026: 2026 All-Star and All-WNBA honors used for the star rule. Blank if neither applies.
+  star_rule: yes if the player was named to the 2026 WNBA All-Star Game, including Kelsey Plum, who was selected and then replaced after an injury, or named to the 2026 All-WNBA first or second team.
+  free_agent_2027: yes if status_2027 is unrestricted, restricted, or reserved.
+  fcb_player_page: Full Court Buckets player page.
+  checked_date: Dec. 30, 2026.
+
+free-agents-per-club.csv
+  One row per Unrivaled club, sorted by free-agent count.
+  free_agents: unrestricted + restricted + reserved.
+  stars: players on that club who meet the star rule.
+
+free-agent-star-pairings.csv
+  One row per free agent and star on the same Unrivaled club, where the star played for a different 2026 WNBA team.
+  A free agent is not paired with herself.
+  Same-team pairs left out: Maddy Siegrist and Jessica Shepard (Dallas), Napheesa Collier and Courtney Williams (Minnesota), Temi Fagbenle and Marina Mabrey (Toronto).
+
+Sources checked Dec. 30, 2026
+  Unrivaled players and club roster pages: https://www.unrivaled.basketball/players
+  Unrivaled roster release, Nov. 4, 2026: https://www.unrivaled.basketball/news/unrivaled-announces-2027-club-rosters-j51bz0hxvcux
+  Her Hoop Stats 2027 free agent list, Sept. 25, 2026: https://herhoopstats.substack.com/p/2027-wnba-free-agents-list
+  Her Hoop Stats team cap sheets, 2027 column.
+  Spotrac 2027 free agent list: https://www.spotrac.com/wnba/free-agents
+  WNBA All-Star draft rosters, July 15, 2026: https://www.wnba.com/news/rosters-for-2026-att-wnba-all-star-game
+  WNBA Copper replacement, July 22, 2026: https://www.wnba.com/news/kahleah-copper-named-2026-all-star-game-replacement
+  CBS Sports All-WNBA list, Oct. 24, 2026: https://www.cbssports.com/wnba/news/2026-wnba-awards-winners-full-list-mvp/
