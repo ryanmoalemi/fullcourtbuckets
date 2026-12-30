@@ -2417,6 +2417,7 @@ def order_news_lead(html: str, article: dict | None = None) -> str:
         # Second review, Dec. 29, 2026: the hero photo stays under the title on these stories.
         'caitlin-clark-third-coach-in-four-seasons',
         'wnba-1-billion-franchise-sale-valuations-2026',
+        'wnba-players-in-wnbl-weekly-stats',
     )
     keep_lead_under_title = slug in lead_under_title_slugs or any(
         f'{item}/hero-' in figure for item in lead_under_title_slugs

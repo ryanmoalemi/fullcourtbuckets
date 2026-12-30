@@ -302,7 +302,7 @@ def downloads_block() -> str:
     return (
         '<section class="section" id="downloads"><h2>Data and downloads</h2>'
         '<p>Free to use and republish under '
-        f'{ext(CC0, "CC0")}. Please link back to the page you used.</p>'
+        f'{ext(CC0, "CC0")}.</p>'
         '<ul class="unr-downloads">'
         f'<li><a href="{DOWNLOADS}{SCHEDULE_CSV}" download>Season 3 schedule (CSV)</a>: 56 games, tip times, venue, TV and streaming, with a source per row.</li>'
         f'<li><a href="{DOWNLOADS}{SCHEDULE_ICS}" download>Season 3 schedule (calendar, .ics)</a>: add every game to Google Calendar, Apple Calendar or Outlook.</li>'

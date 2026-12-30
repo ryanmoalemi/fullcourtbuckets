@@ -44,6 +44,7 @@ class NewsLeadTests(unittest.TestCase):
                     'juste-jocyte-does-not-want-to-return-valkyries',
                     'caitlin-clark-third-coach-in-four-seasons',
                     'wnba-1-billion-franchise-sale-valuations-2026',
+                    'wnba-players-in-wnbl-weekly-stats',
                 )
             ):
                 # Those pages still place the lead after the marked table.
