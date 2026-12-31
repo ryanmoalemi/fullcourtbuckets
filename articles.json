@@ -1,5 +1,33 @@
 [
   {
+    "slug": "dallas-wings-oak-cliff-training-facility",
+    "url": "/news/dallas-wings-oak-cliff-training-facility/",
+    "title": "Wings' 70,700-square-foot facility would rank fourth among verified WNBA buildings",
+    "description": "The Wings facility is 70,700 square feet, fourth among verified WNBA team buildings. Dallas authorized up to $51.25 million of an $81 million estimate.",
+    "category": "news",
+    "date": "2026-12-31T12:00:00-08:00",
+    "imageAlt": "Azzi Fudd of the Dallas Wings, in a navy Dallas jersey, holds a basketball with both hands during a game",
+    "imageCredit": "Photo: John Mac, CC BY-SA 4.0, via Wikimedia Commons",
+    "teams": [
+      "dallas-wings"
+    ],
+    "imageFocal": "center 28%",
+    "imageSourceSha": "3448ce29d30baeee3bf22877755e5b59e3c390ff625adb41e2cd3e2992af67da",
+    "image": "/images/articles/dallas-wings-oak-cliff-training-facility/hero-1200.webp",
+    "imageSource": "/images/articles/dallas-wings-oak-cliff-training-facility/photo.jpg",
+    "imageHero": "/images/articles/dallas-wings-oak-cliff-training-facility/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageHero2x": "/images/articles/dallas-wings-oak-cliff-training-facility/hero-2x.webp",
+    "imageHero2xWidth": 1600,
+    "imageHero2xHeight": 900,
+    "imageOg": "/images/articles/dallas-wings-oak-cliff-training-facility/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageWidth": 1200,
+    "imageHeight": 675
+  },
+  {
     "slug": "unrivaled-season-3-wnba-all-stars-by-club",
     "url": "/news/unrivaled-season-3-wnba-all-stars-by-club/",
     "title": "Breeze and Laces hold 6 of the 13 WNBA All-Stars on Unrivaled rosters",
