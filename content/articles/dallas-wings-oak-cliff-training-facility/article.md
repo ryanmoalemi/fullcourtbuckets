@@ -2,7 +2,7 @@
 title: "Wings' 70,700-square-foot facility would rank fourth among verified WNBA buildings"
 seo_title: "Dallas Wings facility ranks 4th in size"
 slug: dallas-wings-oak-cliff-training-facility
-date: 2026-12-31T12:00:00-08:00
+date: 2026-12-31T09:57:49-08:00
 category: news
 description: "The Wings facility is 70,700 square feet, fourth among verified WNBA team buildings. Dallas authorized up to $51.25 million of an $81 million estimate."
 tags:
