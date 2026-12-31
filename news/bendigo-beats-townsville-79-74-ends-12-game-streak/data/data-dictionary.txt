@@ -1,0 +1,30 @@
+Full Court Buckets: Bendigo Spirit 79, Townsville Fire 74, Dec. 31, 2026
+Data through Dec. 31, 2026 (Australian date).
+Source: official WNBL game centre box scores and the season match list.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+
+townsville-fire-wnbl27-games.csv: Townsville's 16 completed WNBL27 regular-season games.
+bendigo-spirit-wnbl27-games.csv: Bendigo's 16 completed WNBL27 regular-season games.
+date: Sydney date of the game.
+site: H home, A away.
+points, opp_points: final scores.
+margin: team points minus opponent points.
+players_used: players marked as having participated on the official box.
+game_id: official WNBL match id.
+source: official game centre URL.
+
+townsville-12-game-win-streak.csv: Townsville's 12 straight wins from Oct. 27 through Dec. 29, 2026.
+
+townsville-bendigo-dec-31-2026-lines.csv: whole-game box for every player who recorded minutes.
+starter: yes if the official box marks the player as a starter.
+fouls: the official box fouls figure, including a technical foul. Courtney Woods has 1, a technical foul.
+
+townsville-bendigo-dec-31-2026-quarters.csv: quarter points and whole-game team totals.
+Team rebounds include team rebounds, so they can exceed the sum of player rebounds.
+
+wnbl27-ladder-through-dec-31.csv: win-loss ladder from the 67 completed regular-season games. Rank is wins, then point difference.
+
+The six-player check counted players marked participated on both teams in all 67 completed WNBL27 regular-season games. One preseason game was left out.
+Townsville's 74 points are its low in those 16 games. The previous low was 76 at Sydney on Nov. 28.
+
+Corrections: ryan@fullcourtbuckets.com
