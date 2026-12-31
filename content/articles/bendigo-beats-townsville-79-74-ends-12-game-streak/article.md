@@ -2,7 +2,7 @@
 title: "Bendigo beats Townsville 79-74 to end the Fire's 12-game winning streak"
 seo_title: "Bendigo ends Townsville 12-game streak"
 slug: bendigo-beats-townsville-79-74-ends-12-game-streak
-date: 2026-12-31T12:00:00-08:00
+date: 2026-12-31T10:17:18-08:00
 category: news
 description: "Isobel Borlase scored 27 as Bendigo beat Townsville 79-74 and ended a 12-game winning streak. Townsville scored a season-low 74 points."
 tags:
