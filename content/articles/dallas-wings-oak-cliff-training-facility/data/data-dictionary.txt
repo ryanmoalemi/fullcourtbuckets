@@ -1,0 +1,27 @@
+Dallas Wings training facility and WNBA team facility size, as of Dec. 31, 2026
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: hello@fullcourtbuckets.com
+
+Files
+- wnba-facility-square-feet.csv: WNBA team facilities with a square-footage figure from a team release, a government document, or a first-hand report, ranked by that figure.
+- wings-facility-who-pays.csv: dollar figures from Dallas City Council Resolution 26-0555, the March 25, 2026 minutes, the March 25 agenda text, and the TDLR filing.
+- wings-facility-timeline.csv: dated steps in the Wings facility project, each tied to a source.
+
+wnba-facility-square-feet.csv columns
+rank: order by square_feet, largest first. Ties keep Sparks ahead of Aces only because the Sparks figure is listed first; both are 64,000.
+team, facility: the club and the facility name used in its source.
+square_feet: the figure as published. The Sparks figure is the city's "approximately 64,000". The Wings figure is the team's 70,700.
+share_of_wings_pct: square_feet divided by 70,700, times 100, rounded to a whole number.
+status_as_of_2026_12_31: open, under construction, or purchased, using the date or season the source gives.
+what_the_figure_covers: what the source says the square footage includes. Figures are not the same measure.
+source, source_url: the document the square footage comes from.
+
+Left out of the size ranking
+Chicago Sky: the team's July 25, 2024 release says over 40,000 square feet of exclusive space. The Dec. 11, 2026 opening release does not give a new size. The Chicago Sun-Times reported 81,000 square feet on Dec. 11, 2026. The Athletic reported 80,000. The project manager's page says 80,000. Those figures do not match, and no current team or village document we opened states one size.
+Toronto Tempo: a City of Toronto report of July 7, 2026 describes an approximately 60,000-square-foot facility. Later planning coverage and the architect describe about 79,070 square feet. The building is not open.
+Portland Fire practice gym: the team's page lists a 17,000-square-foot practice gym. That is not the training-facility figure used in the ranking.
+
+wings-facility-who-pays.csv
+Amounts are dollars. The posted resolution and the council minutes do not agree on every line. Section 2 of the posted resolution caps the developer fee at $1,250,000. Sections 1 and 4, and the minutes, use $3,240,000. The minutes say council deleted the delay reimbursement. The posted resolution still contains a $653,000 reimbursement paragraph. This file records both.
+
+Cost per square foot in the story is $81,000,000 divided by 70,700, about $1,146. City share of the estimate is $54,000,000 divided by $81,000,000, two-thirds.
