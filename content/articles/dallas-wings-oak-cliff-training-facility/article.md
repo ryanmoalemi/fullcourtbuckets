@@ -1,6 +1,6 @@
 ---
 title: "Wings' 70,700-square-foot facility would rank fourth among verified WNBA buildings"
-seo_title: "Wings 70,700 sq ft ranks fourth"
+seo_title: "Dallas Wings facility ranks 4th in size"
 slug: dallas-wings-oak-cliff-training-facility
 date: 2026-12-31T12:00:00-08:00
 category: news
@@ -20,7 +20,7 @@ focal_y: "center 28%"
 data_table_first: true
 ---
 
-The [Dallas Wings](/wnba/teams/dallas-wings/) are building a 70,700-square-foot training facility that would rank fourth among the WNBA team buildings whose size we could verify. Only the [Dream](/wnba/teams/atlanta-dream/), the [Fever](/wnba/teams/indiana-fever/) and the [Liberty](/wnba/teams/new-york-liberty/) list larger figures. The Wings say it opens in April 2027.
+The [Dallas Wings](/wnba/teams/dallas-wings/) are building a 70,700-square-foot training facility that would rank fourth among the WNBA team buildings whose size we could verify. It is the team of [Azzi Fudd](/wnba/azzi-fudd/) and [Paige Bueckers](/wnba/paige-bueckers/), both on the Wings' [2027 roster](https://wings.wnba.com/roster). The Wings say it opens in April 2027.
 
 ## How 70,700 square feet ranks
 
@@ -59,12 +59,12 @@ Dallas City Council [Resolution 26-0555](https://citysecretary2.dallascityhall.c
 | Already spent by the city | $2.75 million | Subtracted to set the remaining city payment |
 | Remaining City Contribution | not to exceed $51.25 million | Paid from the Convention Center Construction Fund |
 | Developer fee | see note | Minutes and Sections 1 and 4: up to $3.24 million. Posted Section 2: lesser of 4% or $1.25 million |
-| Wings share of the estimate | about $27 million | Plus costs above the City Contribution |
+| Wings share of the estimate | about $27 million | Plus costs over the City Contribution |
 | Four soccer fields and trails | city cost | Excluded from the project budget |
 
 Source: [Resolution 26-0555](https://citysecretary2.dallascityhall.com/resolutions/2026/03-25-26/26-0555.pdf), the [March 25, 2026 council minutes](https://citysecretary2.dallascityhall.com/pdf/CC2026/032526Min.pdf), and the [March 25 agenda text](https://cityofdallas.legistar.com/LegislationDetail.aspx?FullText=1&GUID=C3341598-2477-4D35-8963-207FFEDC06D5&ID=7948750). Data through Dec. 31, 2026. Methods: city share is $54 million divided by $81 million. Cost per square foot is $81 million divided by 70,700. Free to use and republish (CC0). Download (CC0): [who pays (CSV)](/news/dallas-wings-oak-cliff-training-facility/data/wings-facility-who-pays.csv).
 
-The remaining city payments are $10 million at execution, $15 million when foundation work starts, $25 million when the foundation and early framing are done, and $1.25 million when the shell and roof, including electrical and plumbing, are done. The developer fee is due at substantial completion. If actual spending is below the City Contribution, the city payment drops to that amount. Savings below the estimated budget otherwise go to the Wings, unless the budget falls below the City Contribution, in which case the savings go to the city.
+The remaining city payments are $10 million at execution, $15 million when foundation work starts, $25 million when the foundation and early framing are done, and $1.25 million when the shell and roof, including electrical and plumbing, are done. The developer fee is due at substantial completion. If actual spending is under the City Contribution, the city payment drops to that amount. Savings under the estimated budget otherwise go to the Wings, unless the budget falls under the City Contribution, in which case the savings go to the city.
 
 The posted resolution does not match itself on the developer fee. Section 1 and Section 4 cap the fee at $3,240,000, which is 4% of $81 million. Section 2 says the fee is the lesser of 4% of actual project cost or $1,250,000. The minutes record the council authorizing $51,250,000 plus a $3,240,000 developer fee, for a total not to exceed $54,490,000. KERA added the $51.25 million, the $3.24 million fee and the $2.75 million already spent and reported a city total of $57.24 million. That sum matches those three lines. It is not a figure the resolution prints as one total.
 
@@ -107,10 +107,10 @@ The groundbreaking release lists two courts with 10 baskets, a 3,800-square-foot
 
 The city release quotes Wings CEO Greg Bibb: "We strongly believe the practice facility will provide our world-class athletes with what they need and deserve to compete at the highest level while delivering real benefit to the citizens of Dallas, especially the residents of far west Oak Cliff." City Manager Kimberly Bizor Tolbert said the vote was "another step in strengthening the City's long-term support for professional women's sports and enhancing opportunities for community engagement in southern Dallas."
 
-The groundbreaking release says the building will be the permanent training home of the Wings. It does not name the players who will train there.
+The groundbreaking release says the building will be the permanent training home of the Wings. It does not name the players who will train there. The Wings' [2027 roster](https://wings.wnba.com/roster) lists Fudd and Bueckers.
 
 ## How we got this
 
-We read Resolution 26-0555, the March 25, 2026 council minutes, the March 25 agenda text on Legistar, the city's March 25 release, the Wings' groundbreaking release, the Aug. 3 arena release, the Dec. 14 schedule release, the TDLR filing, and the Dec. 30 video. For the size ranking we reopened the Dream, Fever, Liberty, Sparks, Aces, Mercury, Storm, Fire and Valkyries sources linked in each row, plus the New York Post report on the Liberty delay and the WSB-TV report on CORE4. We compared those records with coverage from KERA, NBC 5, the Dallas Morning News as summarized by Sports Business Journal and the Oak Cliff Advocate, WFAA, The Real Deal, and the city's master-plan site. Other outlets' dollar figures are noted only where a primary document supports a different number.
+We read Resolution 26-0555, the March 25, 2026 council minutes, the March 25 agenda text on Legistar, the city's March 25 release, the Wings' groundbreaking release, the Wings' 2027 roster, the Aug. 3 arena release, the Dec. 14 schedule release, the TDLR filing, and the Dec. 30 video. For the size ranking we reopened the Dream, Fever, Liberty, Sparks, Aces, Mercury, Storm, Fire and Valkyries sources linked in each row, plus the New York Post report on the Liberty delay and the WSB-TV report on CORE4. We compared those records with coverage from KERA, NBC 5, the Dallas Morning News as summarized by Sports Business Journal and the Oak Cliff Advocate, WFAA, The Real Deal, and the city's master-plan site. Other outlets' dollar figures are noted only where a primary document supports a different number.
 
 Column definitions are in the [data dictionary](/news/dallas-wings-oak-cliff-training-facility/data/data-dictionary.txt). The files are free to use and republish (CC0). No permission or credit is required. Corrections: hello@fullcourtbuckets.com.
