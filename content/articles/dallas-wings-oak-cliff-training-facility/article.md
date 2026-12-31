@@ -24,7 +24,7 @@ The [Dallas Wings](/wnba/teams/dallas-wings/) are building a 70,700-square-foot 
 
 ## How 70,700 square feet ranks
 
-The Wings' [Sept. 26, 2025 release](https://wings.wnba.com/news/wings-city-of-dallas-hold-practice-facility-groundbreaking-ceremony) gives 70,700 square feet. That sits behind the Dream, the Fever and the Liberty. Our [Dream facility story](/news/atlanta-dream-buy-116000-square-foot-training-facility/) left out the Wings, Sky, Valkyries, Fire and Tempo.
+The Wings' [Sept. 26, 2025 release](https://wings.wnba.com/news/wings-city-of-dallas-hold-practice-facility-groundbreaking-ceremony) gives 70,700 square feet. That sits behind the [Dream](/wnba/teams/atlanta-dream/), the [Fever](/wnba/teams/indiana-fever/) and the [Liberty](/wnba/teams/new-york-liberty/). Our [Dream facility story](/news/atlanta-dream-buy-116000-square-foot-training-facility/) left out the Wings, Sky, Valkyries, Fire and Tempo.
 
 | Rank | Team | Square feet | Share of the Wings' 70,700 | Status on Dec. 31, 2026 | What the figure covers | Source |
 |---|---|---|---|---|---|---|
