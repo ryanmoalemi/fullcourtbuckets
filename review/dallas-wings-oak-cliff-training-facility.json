@@ -1,0 +1,51 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Wings' 70,700-square-foot facility would rank fourth among verified WNBA buildings",
+  "url_path": "/news/dallas-wings-oak-cliff-training-facility/",
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "The Wings' 70,700-square-foot facility would rank fourth among verified WNBA team buildings, opening April 2027",
+      "Dallas authorized up to $51.25 million of an estimated $81 million project, with the Wings covering about $27 million",
+      "The Dec. 30 aerial video shows the Oak Cliff building under construction, with the roof on"
+    ],
+    "chosen": "70,700 square feet, fourth among verified WNBA team buildings, on the team of Azzi Fudd and Paige Bueckers"
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {"name": "Accuracy", "score": 9, "max": 10, "reason": "Size, money and dates were checked against the Wings release, Resolution 26-0555, the March 25 minutes, the TDLR filing, and the other team or city pages linked in the ranking. Held back from 10 because the posted resolution disagrees with itself on the developer fee and still contains a delay-reimbursement paragraph the minutes say council deleted, and because the May 15 mobilization date is Morning News reporting we could not open."},
+      {"name": "Information gain", "score": 8, "max": 10, "reason": "A sourced size ranking that adds the Wings, Fire and Valkyries, a who-pays table from the resolution, the $55 million, $52 million, $80 million and $81 million figures tied to their sources, and the resolution's internal fee mismatch."},
+      {"name": "Effort and replication cost", "score": 8, "max": 10, "reason": "Primary PDFs, minutes, team pages and the Dec. 30 video were opened. Three CSVs and a data dictionary are downloadable."},
+      {"name": "Originality", "score": 8, "max": 10, "reason": "The ranking and the who-pays split are FCB's, and the story states a position: use 70,700, and treat fourth as a rank only among the verified figures."},
+      {"name": "Experience and expertise", "score": 8, "max": 10, "reason": "Ryan Moalemi byline. No invented first-hand claims. Video described only from frames we reviewed."},
+      {"name": "Main content and layout", "score": 8, "max": 10, "reason": "The rank is in the first paragraph. The size ranking comes first, then money, timeline, the video and the rooms."},
+      {"name": "Transparency", "score": 8, "max": 10, "reason": "Each row links a source. Methods, data-through date, CC0 downloads, the paywalled Morning News item, and the resolution mismatches are on the page."},
+      {"name": "Writing craft", "score": 8, "max": 10, "reason": "Sentence-case headline, no em dashes, no filler, and no claim that Bueckers or Fudd will train there."},
+      {"name": "People-first purpose", "score": 8, "max": 10, "reason": "A reader can see where 70,700 ranks, who pays, and what is still unresolved in the city papers."},
+      {"name": "Human voice", "score": 8, "max": 10, "reason": "Plain sentences on the documents. No stock suspense."}
+    ],
+    "info_gain": [
+      "70,700 square feet ranks fourth among the verified WNBA team facility figures on this page.",
+      "City project budget $54 million is two-thirds of the approximately $81 million estimate; about $1,146 per square foot.",
+      "Posted Resolution 26-0555 caps the developer fee at $3.24 million in Sections 1 and 4 and at $1.25 million in Section 2."
+    ],
+    "ai_flags": []
+  },
+  "unique": [
+    "Verified square-foot ranking with the Wings at 70,700, plus Fire and Valkyries rows the Dec. 3 Dream story left out.",
+    "Who-pays table from Resolution 26-0555, with the Section 2 fee mismatch and the leftover delay-reimbursement paragraph noted.",
+    "TDLR 70,540 square feet and $52 million estimate separated from the city's $81 million budget."
+  ],
+  "unverified": [
+    "May 15, 2026 mobilization and April 16, 2027 move-in are Dallas Morning News reporting, paywalled, relayed by the Oak Cliff Advocate.",
+    "Chicago Sky size reports disagree (80,000 vs 81,000) and the team's current release gives no size, so the Sky are not ranked.",
+    "The Dec. 30 X post text is matched to the downloaded 35-second video; the X page itself returned 403."
+  ]
+}

@@ -17,6 +17,7 @@ townsville-12-game-win-streak.csv: Townsville's 12 straight wins from Oct. 27 th
 
 townsville-bendigo-dec-31-2026-lines.csv: whole-game box for every player who recorded minutes.
 starter: yes if the official box marks the player as a starter.
+fouls: the official box fouls figure, including a technical foul. Courtney Woods has 1, a technical foul.
 
 townsville-bendigo-dec-31-2026-quarters.csv: quarter points and whole-game team totals.
 Team rebounds include team rebounds, so they can exceed the sum of player rebounds.
