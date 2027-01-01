@@ -2149,6 +2149,11 @@ _ARCHIVE_NOTE_RE = re.compile(
     r'\s*<p>This preview was published before the games?\..*?</p>',
     re.S,
 )
+# An update line stays with the byline, above the photo.
+_UPDATE_LINE_RE = re.compile(
+    r'\s*<p class="update-line">.*?</p>',
+    re.S,
+)
 
 
 def _splice_block(html: str, at: int, block: str) -> str:
@@ -2408,6 +2413,10 @@ def order_news_lead(html: str, article: dict | None = None) -> str:
     note_html = note.group(0) if note else ''
     if note:
         rest = rest[note.end():]
+    update = _UPDATE_LINE_RE.match(rest)
+    update_html = update.group(0) if update else ''
+    if update:
+        rest = rest[update.end():]
     table_end = _data_table_end(rest)
     # This news story keeps the lead under the byline, then the opening and the table.
     # Other data-table-first pages still put the table first.
@@ -2423,15 +2432,17 @@ def order_news_lead(html: str, article: dict | None = None) -> str:
         'cathy-engelbert-era-wnba-by-the-numbers',
         # Second review, Dec. 31, 2026: keep the Fudd photo under the Wings facility title.
         'dallas-wings-oak-cliff-training-facility',
+        # Second review, Jan. 1, 2027: keep the Borlase photo under the Bendigo-Townsville title.
+        'bendigo-beats-townsville-79-74-ends-12-game-streak',
     )
     keep_lead_under_title = slug in lead_under_title_slugs or any(
         f'{item}/hero-' in figure for item in lead_under_title_slugs
     )
     if table_end is not None and not keep_lead_under_title:
         # Data pages: the table comes straight after the byline; the lead photo follows it.
-        article = article[:h1 + len('</h1>')] + row + note_html + rest[:table_end] + figure + rest[table_end:]
+        article = article[:h1 + len('</h1>')] + row + note_html + update_html + rest[:table_end] + figure + rest[table_end:]
     else:
-        article = article[:h1 + len('</h1>')] + row + note_html + figure + rest
+        article = article[:h1 + len('</h1>')] + row + note_html + update_html + figure + rest
     html = html[:start] + article + html[end:]
     html = apply_body_photos(html)
     return place_quick_cite(install_lead_css(html))

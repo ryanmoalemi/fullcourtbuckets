@@ -4,7 +4,7 @@ seo_title: "Bendigo ends Townsville 12-game streak"
 slug: bendigo-beats-townsville-79-74-ends-12-game-streak
 date: 2026-12-31T10:17:18-08:00
 updated: 2027-01-01T09:20:00-08:00
-update_line: "Updated Jan. 1, 2027: the WNBL match report says Kate Martin left with a thigh injury after colliding with Marie Gülich, and the league injury list now lists Alex Fowler with an illness. First published Dec. 31."
+update_line: "Updated Jan. 1, 2027: the WNBL match report says Kate Martin left with a thigh injury after colliding with Marie Gülich, and the league injury list now lists Alexandra Fowler with an illness. First published Dec. 31."
 category: news
 description: "Isobel Borlase scored 27 as Bendigo beat Townsville 79-74 and ended a 12-game winning streak. Townsville scored a season-low 74 points."
 tags:
