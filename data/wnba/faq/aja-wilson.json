@@ -33,13 +33,13 @@
       ]
     },
     {
-      "question": "Who is A'ja Wilson dating?",
-      "answer": "A'ja Wilson is dating Miami Heat center Bam Adebayo. She confirmed the relationship publicly in February 2025, and as of October 2026 she is not married. In July 2026, Adebayo said he asked her father, Roscoe C. Wilson Jr., for permission to marry her.",
+      "question": "Who is A'ja Wilson engaged to?",
+      "answer": "A'ja Wilson is engaged to Miami Heat center Bam Adebayo. They announced the engagement and that they are expecting their first child together in a Vogue interview published December 19, 2026. Adebayo proposed earlier in 2026. They are not married.",
       "answer_kind": "researched",
       "sources": [
-        "https://www.glamour.com/story/aja-wilson-bam-adebayo-relationship-timeline",
-        "https://people.com/bam-adebayo-reveals-most-terrifying-question-had-to-ask-girlfriend-aja-wilson-dad-12027901",
-        "https://www.britannica.com/biography/Aja-Wilson"
+        "https://www.vogue.com/article/aja-wilson-and-bam-adebayo-pregnancy-engagement-announcement-exclusive",
+        "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
+        "https://www.latimes.com/sports/story/2026-12-21/wnba-aja-wilson-nba-bam-adebayo-engaged-expecting"
       ],
       "queries": [
         {"q": "bam adebayo a'ja wilson", "vol": 2900},
@@ -199,5 +199,5 @@
       ]
     }
   ],
-  "notes": "Questions left off the page: playing tonight (time-sensitive); injury (no injury status on the player file); net worth, wingspan, and tattoos (no verified figure). Game log stayed off because the page already prints that table and the query ranked below these 15. Dad is named in the dating answer rather than as its own question."
+  "notes": "Questions left off the page: playing tonight (time-sensitive); injury (no injury status on the player file); net worth, wingspan, and tattoos (no verified figure). Game log stayed off because the page already prints that table and the query ranked below these 15. The engagement answer does not give a due date."
 }

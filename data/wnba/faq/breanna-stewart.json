@@ -28,10 +28,12 @@
     },
     {
       "question": "Is Breanna Stewart married?",
-      "answer": "Yes. Breanna Stewart is married to Marta Xargay Casademont. They married on July 6, 2021, in Seattle.",
+      "answer": "Yes. Breanna Stewart is married to Marta Xargay Casademont. They married on July 6, 2021, in Seattle. They have four children: Ruby, born August 2021; Theo, born October 2023; Liam, born November 15, 2026; and Esme, born December 1, 2026.",
       "answer_kind": "researched",
       "sources": [
-        "https://www.espn.com/wnba/story/_/id/32033820/seattle-storm-breanna-stewart-wife-marta-xargay-casademont-announce-birth-baby-girl"
+        "https://www.espn.com/wnba/story/_/id/32033820/seattle-storm-breanna-stewart-wife-marta-xargay-casademont-announce-birth-baby-girl",
+        "https://www.espn.com/wnba/story/_/id/50715949/new-york-liberty-breanna-stewart-marta-xargay-newborns",
+        "https://www.latimes.com/sports/story/2026-12-08/ny-liberty-breanna-stewart-marta-xargay-welcome-two-babies"
       ],
       "queries": [
         {
