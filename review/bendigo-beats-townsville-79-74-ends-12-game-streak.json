@@ -36,7 +36,7 @@
         "name": "Accuracy",
         "score": 9,
         "max": 10,
-        "reason": "The official box is Townsville 74, Bendigo 79. Quarters are 24, 15, 19, 16 and 20, 19, 21, 19. Borlase is 27, 7 and 8 in 38:39. Woods is 16, 10 and 6. Martin is 11 in 13:12. Townsville's 12-game streak, 93.4 points a game, and the 74-point season low match the match list. The six-player check covers all 67 completed regular-season games. Play-by-play points match the box. Not 10 because the Gulich collision and AAP quotes were left off."
+        "reason": "The official box is Townsville 74, Bendigo 79. Quarters are 24, 15, 19, 16 and 20, 19, 21, 19. Borlase is 27, 7 and 8 in 38:39. Woods is 16, 10 and 6. Martin is 11 in 13:12. Townsville's 12-game streak, 93.4 points a game, and the 74-point season low match the match list. The six-player check covers all 67 completed regular-season games. Play-by-play points match the box. The WNBL match report names the Gülich collision, and the Dec. 31 injury list lists Fowler with an illness."
       },
       {
         "name": "Information gain",
@@ -72,7 +72,7 @@
         "name": "Transparency",
         "score": 9,
         "max": 10,
-        "reason": "Methods, the Dec. 31 data-through date, CC0 downloads, the Ailura CC BY-SA 3.0 AT credit, and a left-off list for the collision, quotes, the 17-point fourth-quarter claim, career milestones and the illness note."
+        "reason": "Methods, the Dec. 31 data-through date, CC0 downloads, the Ailura CC BY-SA 3.0 AT credit, and a left-off list for the corked-thigh wording, unused quotes, the 17-point fourth-quarter claim and career milestones."
       },
       {
         "name": "Writing craft",
@@ -112,15 +112,14 @@
     "The time-sorted play-by-play matches the box and confirms eight lead changes, 14 ties, and Griffin's block on Ellis with four seconds left."
   ],
   "unverified": [
-    "The AAP line that Martin collided with Gulich. The WNBL match report says corked thigh and does not name a collision.",
-    "AAP and basketball.com.au quotes. Those quotes are not on the WNBL match report.",
+    "Basketball.com.au's corked-thigh wording. The WNBL match report says thigh injury.",
+    "Borlase quotes from Basketball.com.au. Those quotes are not on the WNBL match report.",
     "The basketball.com.au claim that Borlase scored or set up 17 of Bendigo's 19 fourth-quarter points.",
     "Career milestones for Woods and Melbourne. Older seasons were not rebuilt.",
-    "The AAP line that Fowler was out with illness. The Dec. 30 injury list does not list her.",
-    "Martin's return date. The injury list was last updated Dec. 30 and does not list her."
+    "Martin's return date. The injury list updated Dec. 31 at 8 p.m. AEDT still does not list her."
   ],
   "trusted_source_check": {
-    "one_source_people_trust": "pass. Scores, quarters, player lines, both 16-game logs, the 67-game rotation check and the play-by-play are the official WNBL game centre feed. The corked-thigh note is the WNBL match report. WNBA teams are the Dream and Sky rosters. Where to watch is the Jan. 2 and Jan. 5 game records and the WNBL27 broadcast guide.",
+    "one_source_people_trust": "pass. Scores, quarters, player lines, both 16-game logs, the 67-game rotation check and the play-by-play are the official WNBL game centre feed. Martin's thigh injury and the Gülich collision are the WNBL match report. Fowler's illness is the WNBL injury list updated Dec. 31 at 8 p.m. AEDT. WNBA teams are the Dream and Sky rosters. Where to watch is the Jan. 2 and Jan. 5 game records and the WNBL27 broadcast guide.",
     "sounds_like_one_obsessive_human": "pass. The page keeps Townsville's 39-33 rebound edge in a loss, Woods at minus 4, and Martin's exit at 32-28.",
     "plain_beats_polished": "pass. Sentences stay on the record, the streak and the box score. No filler lead-in.",
     "built_to_be_cited": "pass. Methods, data-through date, CC0 CSVs and a data dictionary sit with the tables. The data is free to use."
