@@ -48,6 +48,7 @@ class NewsLeadTests(unittest.TestCase):
                     'gabby-williams-lequipe-champion-of-champions-2026',
                     'cathy-engelbert-era-wnba-by-the-numbers',
                     'dallas-wings-oak-cliff-training-facility',
+                    'bendigo-beats-townsville-79-74-ends-12-game-streak',
                 )
             ):
                 # Those pages still place the lead after the marked table.
