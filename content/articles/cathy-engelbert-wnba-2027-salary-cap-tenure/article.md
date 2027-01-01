@@ -104,7 +104,7 @@ Asked whether her relationship with players had improved since the [2026 CBA](ht
 
 ## Who runs the WNBA next
 
-Engelbert [said](https://www.youtube.com/watch?v=9il-gD2_ROA&t=2423s) that Mark Tatum, the NBA's deputy commissioner, would serve on an interim basis and that she hoped a new commissioner would be named in the next couple of months. She said she had written a letter for her successor and would help with the transition. Tatum also led the league on an interim basis before Engelbert started, as recorded in the [WNBA leadership table](/news/wnba-leadership-table/).
+Engelbert [said](https://www.youtube.com/watch?v=9il-gD2_ROA&t=2423s) that Mark Tatum, the NBA's deputy commissioner, would serve on an interim basis and that she hoped a new commissioner would be named in the next couple of months. She said she had written a letter for her successor and would help with the transition. Tatum started that third interim stint on Jan. 1, 2027. The day counts are on the [Tatum interim story](/news/mark-tatum-third-interim-wnba-commissioner/), and the full leadership list is on the [WNBA leadership table](/news/wnba-leadership-table/).
 
 She [predicted](https://www.youtube.com/watch?v=9il-gD2_ROA&t=1523s) that the league itself would move from rapid growth to a steadier pace, while individual teams could keep growing quickly. She named international growth, digital products and marketing as priorities.
 

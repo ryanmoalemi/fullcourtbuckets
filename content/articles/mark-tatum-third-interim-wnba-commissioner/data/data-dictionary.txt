@@ -1,0 +1,32 @@
+WNBA interim stints and the 2027 calendar facing the interim
+Data through Jan. 1, 2027.
+Compiled by Full Court Buckets.
+Free to use and republish (CC0): https://creativecommons.org/publicdomain/zero/1.0/
+Corrections: ryan@fullcourtbuckets.com
+
+Files
+- wnba-interim-stints.csv: one row per WNBA interim leadership stint.
+- wnba-2027-interim-calendar.csv: one row per confirmed 2027 date, with days from Jan. 1, 2027.
+
+wnba-interim-stints.csv columns
+name: Person who ran the league on an interim basis.
+stint: Order of that person's interim stints.
+title_during_stint: Title used in a league release during the stint, or the oversight wording from the release that opened it.
+start_date / end_date: Start and end. End is blank while Tatum's third stint is open.
+days: End date minus start date. Blank while the third stint is open.
+status: completed or ongoing.
+teams_that_season: Teams in the WNBA season tied to the stint, from a league release.
+games_during_stint: Whether regular-season games fell inside the stint.
+start_source / end_source: Primary sources for the dates.
+notes: Counting choices and title notes.
+
+wnba-2027-interim-calendar.csv columns
+event: What happens.
+date: Calendar date.
+days_from_jan_1_2027: Date minus Jan. 1, 2027.
+source: CBA article or league release.
+notes: Window details.
+
+Counting
+Days are the end date minus the start date. Jan. 1, 2011 to May 16, 2011 is 135. Nov. 9, 2015 to March 21, 2016 is 133. Oct. 2, 2018 to July 17, 2019 is 288. Tatum's first two completed stints total 421 days.
+The Granger start is counted from Jan. 1, 2011, the day after Donna Orender's announced last day of Dec. 31, 2010. The Dec. 3, 2010 WNBA release names Granger as the interim and does not print Jan. 1.

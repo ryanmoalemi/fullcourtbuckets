@@ -19,17 +19,17 @@ source_date: Dates on those sources.
 checked_date: 2026-12-16 for the Liberty, Fever and Sparks head coach seats, 2026-12-09 for the Fever general manager, and 2026-12-01 for the other rows.
 
 wnba_commissioners.csv
-One row per stint. Mark Tatum has two rows.
+One row per stint. Mark Tatum has three rows. The third started Jan. 1, 2027, and had no end date on that check.
 name: Person who led the league.
 title: President, commissioner, or the interim title.
 former_wnba_player: No for every row. None of the seven people played in the WNBA.
 background_category: NBA Front Office/Coaching or Business/Other.
 background_detail: Job before the WNBA post.
-start_date / end_date: Start and end of the stint. Donna Orender's start is 2005-04 because the announcement did not give a day. Cathy Engelbert's end is her announced retirement date, 2026-12-31.
+start_date / end_date: Start and end of the stint. Donna Orender's start is 2005-04 because the announcement did not give a day. Cathy Engelbert's end is her retirement date, 2026-12-31. Mark Tatum's third stint has a blank end date while it is open.
 tenure_years: Years in the stint when a start day and an end day are both known. Blank for Orender in the file. Counted from April 1, 2005, her tenure is 5.75 years.
 teams_at_start / teams_at_end: WNBA teams in the first and last season played under that person, from Basketball-Reference. Interim terms that covered no games are n/a.
 cbas_during_tenure: Collective bargaining agreements signed or reached during the stint.
-source_url / source_date / checked_date: Lead sources and the Dec. 1, 2026 check.
+source_url / source_date / checked_date: Lead sources. Commissioner rows were checked again Jan. 1, 2027.
 
 wnbpa_presidents.csv
 One row per president, in order, from the founding president through Elizabeth Williams.
@@ -37,4 +37,4 @@ name: President.
 start_year_or_date / end_year_or_date: Term as given by the lead source. Washington is 1999 to 2001. Williams's end is current.
 wnba_teams_played: WNBA teams on the Basketball-Reference player page.
 notable_milestones: What the lead source says she did in the job.
-source_url / source_date / checked_date: Lead sources and the Dec. 1, 2026 check.
+source_url / source_date / checked_date: Lead sources. Commissioner rows were checked again Jan. 1, 2027.

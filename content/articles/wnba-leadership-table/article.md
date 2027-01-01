@@ -3,7 +3,7 @@ title: "Only 4 of the 26 people running WNBA teams' basketball sides played in t
 seo_title: "Only 4 of 26 WNBA basketball leaders played in the league"
 slug: wnba-leadership-table
 date: 2026-12-01
-updated: 2026-12-16
+updated: 2027-01-01
 category: news
 description: "Only 4 of 26 people running WNBA teams' basketball sides played in the league, and no commissioner ever has. The Fever said on Dec. 14 that Stephanie White will not return."
 tags:
@@ -19,6 +19,8 @@ sortable_tables: true
 
 Only 4 of the 26 people running WNBA teams' basketball sides ever played in the league, and none of the 7 people who have led the WNBA as president or commissioner since 1996 did either. All 5 presidents of the players' union have. The count is as of Dec. 16, 2026. Since the Dec. 9 check, the Liberty hired James Wade as head coach on Dec. 10, and the Fever announced on Dec. 14 that Stephanie White will not return.
 
+Updated Jan. 1, 2027: Cathy Engelbert's retirement took effect Dec. 31, 2026, and Mark Tatum started a third interim stint. The league-leader rows and the commissioner CSV now record that stint. Team seats were not rechecked in this update. The day counts are on the [Jan. 1 Tatum story](/news/mark-tatum-third-interim-wnba-commissioner/).
+
 Reporters and writers can use these tables, numbers, and CSVs freely, with no permission needed. Every row lists a source and the date we checked it. We will update the tables when the Sparks, the Fever, or the league office make a hire.
 
 ## The count, as of Dec. 16, 2026
@@ -30,7 +32,7 @@ These rows cover every team basketball job, every league leader, and every WNBPA
 - **2 of 13 filled head coach seats (15.4%):** [Becky Hammon](/wnba/becky-hammon/) of the Las Vegas Aces and Sandy Brondello of the Toronto Tempo. James Wade, hired by the Liberty on Dec. 10, did not play in the WNBA. The Fever and Sparks seats are vacant.
 - **By team:** Toronto is the only franchise with former players in both jobs. Connecticut and Las Vegas have one. The other 12 teams have neither.
 - **2 jobs are open:** Sparks head coach, 82 days, since Sept. 25. Fever head coach, 2 days, since Dec. 14. The Fever general manager seat closed on Dec. 8, after 46 days. Day counts for the two coaching jobs are also in the [2027 WNBA coaching tracker](/wnba/coaching-tracker/).
-- **League office:** 0 of 7 people who have led the WNBA as president, commissioner, or interim, going back to Val Ackerman's start on Aug. 7, 1996. That is 8 stints, because Mark Tatum served twice.
+- **League office:** 0 of 7 people who have led the WNBA as president, commissioner, or interim, going back to Val Ackerman's start on Aug. 7, 1996. That is 9 stints, because Mark Tatum has served three times.
 - **Players' union:** All 5 WNBPA presidents, from Coquese Washington through [Elizabeth Williams](/wnba/elizabeth-williams/), who was elected Nov. 24, 2026.
 
 !chart: /images/articles/wnba-leadership-table/leadership-chart.png | Bar chart. WNBPA presidents are 5 of 5 former WNBA players, people in filled team basketball jobs are 4 of 26, and WNBA presidents and commissioners are 0 of 7. Of 15 teams, Toronto Tempo has former players in both jobs, the Connecticut Sun and Las Vegas Aces have one, and 12 teams have neither. | WNBPA presidents are 5 of 5, people in filled team basketball jobs are 4 of 26, and WNBA presidents and commissioners are 0 of 7. One team has former players in both jobs, two have one, and 12 have neither. Free to use and republish (CC0).
@@ -86,16 +88,17 @@ Source: the lead source linked in each row. The Fever and Liberty head coach row
 |---|---|---|---|---|---|---|---|---|---|---|
 | Val Ackerman | President | No | NBA Front Office/Coaching | 1996-08-07 | 2005-02-01 | 8.49 | 8 | 13 | 1999 (first CBA, signed Apr 29, 1999); 2003 (signed Apr 25, 2003) | [WNBA.com](https://www.wnba.com/news/wnba-history-timeline-2012) |
 | Donna Orender | President | No | Business/Other | 2005-04 | 2010-12-31 | n/a | 13 | 12 | 2008 (signed Jan 28, 2008) | [OurSports Central](https://www.oursportscentral.com/services/releases/donna-orender-named-president-of-the-wnba/n-3126800) |
-| Chris Granger | Interim president (NBA vice president took over Orender's duties) | No | NBA Front Office/Coaching | 2011-01-01 | 2011-05-16 | 0.37 | n/a | n/a | None | [San Diego Union-Tribune](https://www.sandiegouniontribune.com/2010/12/03/wnba-president-to-resign-at-end-of-year/) |
+| Chris Granger | Interim president (NBA vice president took over Orender's duties) | No | NBA Front Office/Coaching | 2011-01-01 | 2011-05-16 | 0.37 | n/a | n/a | None | [WNBA.com, archived](https://web.archive.org/web/20101206045527/http://www.wnba.com/news/orender_steps_down_101203.html) |
 | Laurel J. Richie | President | No | Business/Other | 2011-05-16 | 2015-11-09 | 4.48 | 12 | 12 | 2014 (entered Mar 5, 2014; 8 years with opt-out after 2019) | [WNBA.com](https://www.wnba.com/news/laurel-j-richie-to-depart-wnba) |
 | Mark Tatum | Interim (NBA deputy commissioner overseeing the WNBA), stint 1 | No | NBA Front Office/Coaching | 2015-11-09 | 2016-03-21 | 0.36 | n/a | n/a | None | [WNBA.com](https://www.wnba.com/news/laurel-j-richie-to-depart-wnba) |
 | Lisa Borders | President | No | Business/Other | 2016-03-21 | 2018-10-02 | 2.53 | 12 | 12 | None | [WNBA.com](https://www.wnba.com/news/lisa-borders-named-wnba-president) |
 | Mark Tatum | Interim (NBA deputy commissioner overseeing the WNBA), stint 2 | No | NBA Front Office/Coaching | 2018-10-02 | 2019-07-17 | 0.79 | 12 | 12 | None (early 2020-CBA talks began) | [WNBA.com](https://www.wnba.com/news/wnba-president-lisa-borders-steps-down-president-ceo-times-up/) |
 | Cathy Engelbert | Commissioner (first to hold the title) | No | Business/Other | 2019-07-17 | 2026-12-31 | 7.46 | 12 | 15 | 2020 (agreement announced Jan 14, 2020); 2026 (7-year deal through 2032; players ratified Mar 23, Board of Governors Mar 24, 2026) | [WNBA.com](https://www.wnba.com/news/cathy-engelbert-named-wnba-commissioner) |
+| Mark Tatum | Interim (NBA deputy commissioner), stint 3 | No | NBA Front Office/Coaching | 2027-01-01 | ongoing | n/a | 15 | n/a | None | [NBA.com video](https://www.nba.com/watch/video/nba-commissioner-adam-silver-speaks-before-emirates-nba-cup-championship) |
 
-Source: the lead source linked in each row. Data through Dec. 1, 2026. Download (CC0): [WNBA presidents and commissioners (CSV)](/news/wnba-leadership-table/data/wnba_commissioners.csv).
+Source: the lead source linked in each row. Commissioner rows updated Jan. 1, 2027. Download (CC0): [WNBA presidents and commissioners (CSV)](/news/wnba-leadership-table/data/wnba_commissioners.csv).
 
-Donna Orender's start is listed as April 2005 because the announcement did not give a day. Counted from April 1, 2005, her tenure is 5.75 years. Cathy Engelbert's end date is her announced retirement date, Dec. 31, 2026, which is 15 days from the Dec. 16 check.
+Donna Orender's start is listed as April 2005 because the announcement did not give a day. Counted from April 1, 2005, her tenure is 5.75 years. Cathy Engelbert's end date is her retirement date, Dec. 31, 2026.
 
 ## Table 3: Every WNBPA president
 
@@ -140,7 +143,7 @@ Ackerman, a former NBA league-office executive who played one professional seaso
 
 Ackerman's 8.49 years is the longest permanent tenure. Engelbert, the first person to hold the commissioner title, will reach 7.46 years on her announced exit date. The league grew from 8 teams in its first season, 1997, to 15 teams in 2026.
 
-Engelbert's retirement, effective Dec. 31, 2026, was announced on Sept. 4. As of Dec. 9, no successor has been named. The [WNBA.com news list](https://www.wnba.com/news) on Dec. 8 had no commissioner announcement. Sports Business Journal reported on Nov. 28 that the league is leaning toward a corporate hire and is not in the final stages of a choice, and on Nov. 19 that Tatum would likely serve a third interim stint if no one is in place by Dec. 31. If a former player got the job, that person would be the first in league history.
+Engelbert's retirement, effective Dec. 31, 2026, was announced on Sept. 4. On Dec. 11, Adam Silver said, "On an interim basis, Mark Tatum," after saying the role would not be filled by the end of December. As of Jan. 1, 2027, no successor has been named. The [WNBA press-release list](https://www.wnba.com/news/category/press-release) that day had no commissioner announcement. If a former player got the job, that person would be the first in league history. Day counts for Tatum's three interim stints are on the [Jan. 1 story](/news/mark-tatum-third-interim-wnba-commissioner/).
 
 ## The union has had a former player at the top from the start
 
