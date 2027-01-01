@@ -59,12 +59,12 @@
     "club_stats": [
       {
         "competition": "WNBL",
-        "gp": 10,
-        "min": 25.7,
-        "ppg": 13.0,
-        "rpg": 3.4,
-        "apg": 1.2,
-        "fg_pct": "48.4%",
+        "gp": 11,
+        "min": 24.6,
+        "ppg": 12.8,
+        "rpg": 3.5,
+        "apg": 1.1,
+        "fg_pct": "50.0%",
         "as_of": "Dec 7, 2026"
       }
     ],
