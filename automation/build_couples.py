@@ -766,7 +766,7 @@ def faq_items(cards: list[dict]) -> list[tuple[str, str]]:
     if aja and chip_text(aja, 'Engaged'):
         aja_bits.append('Adebayo proposed in 2026, and they announced the engagement on December 19, 2026.')
     if aja and chip_text(aja, 'How they met'):
-        aja_bits.append('They met at the 2021 Tokyo Olympics over a game of Uno, which led to a friendship and eventually to romance.')
+        aja_bits.append("They met at the 2021 Tokyo Olympics over a game of Uno, which led to a friendship and eventually to romance.")
     if aja and chip_text(aja, 'Together since'):
         aja_bits.append('They went public in February 2025.')
     aja_bits.append('They are not married.')
@@ -1035,10 +1035,10 @@ def render_page(cards: list[dict], items: list[tuple[str, str]], split_cards: li
         '<p class="lede"><a href="/wnba/aja-wilson/" target="_blank" rel="noopener">A\'ja Wilson</a> and Bam Adebayo are engaged and expecting their first child together. '
         'They announced it in a <a href="https://www.vogue.com/article/aja-wilson-and-bam-adebayo-pregnancy-engagement-announcement-exclusive" target="_blank" rel="noopener">Vogue</a> interview published December 19, 2026. '
         'Adebayo proposed earlier in 2026.</p>'
-        '<p class="correction">Updated January 1, 2027: A\'ja Wilson and Bam Adebayo are engaged and expecting their first child together. '
+        '<p class="correction">Updated January 1, 2027: <a href="/wnba/aja-wilson/" target="_blank" rel="noopener">A\'ja Wilson</a> and Bam Adebayo announced on December 19, 2026 that they are engaged and expecting. '
         '<a href="/wnba/breanna-stewart/" target="_blank" rel="noopener">Breanna Stewart</a> and <a href="/wnba/marta-xargay/" target="_blank" rel="noopener">Marta Xargay Casademont</a> are still married and now have four children after announcing newborns Liam, born November 15, 2026, and Esme, born December 1, 2026. '
         '<a href="/wnba/kahleah-copper/" target="_blank" rel="noopener">Kahleah Copper</a> and Michaela Mabrey announced their engagement on December 31, 2026. '
-        'On December 23, 2026, People reported that Cherelle Griner had written that she and <a href="/wnba/brittney-griner/" target="_blank" rel="noopener">Brittney Griner</a> were still married.</p>'
+        'On December 23, 2026, <a href="https://people.com/brittney-griner-estranged-wife-hints-at-cheating-as-dating-rumors-about-wnba-star-swirl-12409934/" target="_blank" rel="noopener">People</a> reported that Cherelle Griner had written that she and <a href="/wnba/brittney-griner/" target="_blank" rel="noopener">Brittney Griner</a> were still married.</p>'
         '<p class="lede">Publicly reported relationships involving current and former WNBA players. Each entry links to the report behind it.</p></section>'
         + ''.join(render_card(card) for card in cards)
         + render_former(split_cards)
