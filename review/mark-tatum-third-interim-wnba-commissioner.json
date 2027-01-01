@@ -1,0 +1,119 @@
+{
+  "site": "fullcourtbuckets.com",
+  "title": "Mark Tatum starts his third stint as interim WNBA commissioner",
+  "url_path": "/news/mark-tatum-third-interim-wnba-commissioner/",
+  "files": [
+    "news/mark-tatum-third-interim-wnba-commissioner/index.html",
+    "news/mark-tatum-third-interim-wnba-commissioner/data/wnba-interim-stints.csv",
+    "news/mark-tatum-third-interim-wnba-commissioner/data/wnba-2027-interim-calendar.csv",
+    "news/mark-tatum-third-interim-wnba-commissioner/data/data-dictionary.txt",
+    "images/articles/mark-tatum-third-interim-wnba-commissioner/interim-days.png"
+  ],
+  "opening_check": {
+    "hook": true,
+    "hook_test": true,
+    "photo_match": true,
+    "unseen_refs": true,
+    "lead_candidates": [
+      "Mark Tatum starts his third stint running the WNBA today, the only person to lead the league on an interim basis more than once",
+      "His first two stints lasted 133 days and 288 days, 421 days combined",
+      "He takes over a 15-team league ahead of a record 50-game season"
+    ],
+    "chosen": "Mark Tatum starts his third stint running the WNBA today, the only person to lead the league on an interim basis more than once. The hero is Tatum at a 2022 BAL press conference in Dakar."
+  },
+  "scorecard": {
+    "overall": 8,
+    "max": 10,
+    "stars": 4,
+    "grade": "Ready",
+    "categories": [
+      {
+        "name": "Accuracy",
+        "score": 9,
+        "max": 10,
+        "reason": "Interim dates come from WNBA releases, including archived 2010 and 2011 pages. Day counts were recomputed. Calendar dates are the 2026 CBA and WNBA releases. Silver quotes were checked against the Dec. 11 press-conference audio. Not 10 because Granger's Jan. 1 start is the day after Orender's announced last day; the 2010 release does not print Jan. 1."
+      },
+      {
+        "name": "Information gain",
+        "score": 8,
+        "max": 10,
+        "reason": "The page counts all four WNBA interim stints in days, maps the 2027 calendar from Jan. 1, and separates a March 31 naming date from the later start dates used in 2011, 2016 and 2019. Other coverage did not publish that comparison."
+      },
+      {
+        "name": "Effort and replication cost",
+        "score": 8,
+        "max": 10,
+        "reason": "League releases, archived WNBA pages, the CBA, the Silver press conference and Engelbert's recorded interview were checked. Two CC0 files and a chart were built. No courtside reporting."
+      },
+      {
+        "name": "Originality",
+        "score": 8,
+        "max": 10,
+        "reason": "The angle is the interim clock and the 2027 calendar, not a recap of Engelbert's tenure. Naming a successor and handing over the job are treated as different dates."
+      },
+      {
+        "name": "Experience and expertise",
+        "score": 7,
+        "max": 10,
+        "reason": "Byline is Ryan Moalemi. The site already publishes the leadership table and the two Engelbert stories. The press conference and interview were checked from recordings, not attended by FCB."
+      },
+      {
+        "name": "Main content and layout",
+        "score": 8,
+        "max": 10,
+        "reason": "Result headline, byline, 16:9 photo of Tatum, one-line opening, then the interim table and chart. The 2027 calendar and the prior stints follow."
+      },
+      {
+        "name": "Transparency",
+        "score": 9,
+        "max": 10,
+        "reason": "Data through Jan. 1, 2027, methods, CC0 downloads, and the VOA public-domain credit. The Granger start-date counting choice is stated."
+      },
+      {
+        "name": "Writing craft",
+        "score": 8,
+        "max": 10,
+        "reason": "Sentence-case headline. No em dashes. Quotes stay inside the words Silver and Engelbert used. In-article links open in a new tab."
+      },
+      {
+        "name": "People-first purpose",
+        "score": 8,
+        "max": 10,
+        "reason": "A reader gets who is running the WNBA, how long the last interims lasted, and which 2027 dates fall inside the search window."
+      },
+      {
+        "name": "Human voice",
+        "score": 7,
+        "max": 10,
+        "reason": "The page keeps the Granger counting caveat, the gap between naming and starting, and Silver's own 'first quarter of 27' wording. Some later sections still walk the calendar in date order."
+      }
+    ],
+    "info_gain": "Tatum's first two interim stints lasted 133 and 288 days. A successor named on March 31 would leave him at 89 days if the handoff were same-day, but prior hires started 25, 40 and 63 days after they were named.",
+    "ai_flags": []
+  },
+  "photos": [
+    {
+      "file": "File:2022-03-06 BAL Press Conference.jpg",
+      "author": "Seydina Aba Gueye, VOA Afrique",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:2022-03-06_BAL_Press_Conference.jpg",
+      "note": "Mark Tatum is the man on the right. VOA Afrique's caption names him. The Commons crop File:Mark Tatum.jpg is taken from this frame. Used the full 1597x898 frame, already 16:9."
+    }
+  ],
+  "unique": [
+    "Day counts for every WNBA interim stint: Granger 135, Tatum 133, Tatum 288, Tatum's third stint open on Jan. 1, 2027.",
+    "Days from Jan. 1, 2027 to qualifying offers, signings, the draft, tip-off, the Commissioner's Cup and All-Star weekend.",
+    "Prior announcement-to-start gaps: Richie 25 days, Borders 40, Engelbert 63. A March 31 naming is not the same as a March 31 handoff."
+  ],
+  "unverified": [
+    "The Dec. 3, 2010 WNBA release names Chris Granger as the interim after Orender's Dec. 31 exit and does not print a Jan. 1 start date. The 135-day count uses Jan. 1, the day after that exit.",
+    "No WNBA.com release on Jan. 1, 2027 separately announced Tatum's third stint. The start follows Engelbert's retirement at the end of 2026 and Silver's Dec. 11 statement."
+  ],
+  "trusted_source_check": {
+    "one_source_people_trust": "pass. Dates and quotes link league releases, the CBA, the recorded interview and the press-conference video. The Granger start-date choice is labeled.",
+    "sounds_like_one_obsessive_human": "pass. The page takes a position on the clock: a first-quarter hire can still leave Tatum in the job past the naming date.",
+    "plain_beats_polished": "pass. The answer is in the first two sentences. The photo is a real licensed frame, credited.",
+    "built_to_be_cited": "pass. Methods, the Jan. 1 data-through date, CC0 CSVs, a data dictionary and the chart sit with the tables."
+  },
+  "standards": "Scores use the google-quality-scorecard categories and the trusted-source-page-check items. Ready: opening check passed, overall 8, Accuracy 9, Information gain 8, Human voice 7."
+}

@@ -1,5 +1,31 @@
 [
   {
+    "slug": "mark-tatum-third-interim-wnba-commissioner",
+    "url": "/news/mark-tatum-third-interim-wnba-commissioner/",
+    "title": "Mark Tatum starts his third stint as interim WNBA commissioner",
+    "description": "Mark Tatum starts a third interim stint running the WNBA on Jan. 1, 2027. His first two lasted 133 and 288 days. No successor has been named.",
+    "category": "news",
+    "date": "2027-01-01T09:00:00-08:00",
+    "imageAlt": "Mark Tatum, right, at a Basketball Africa League press conference in Dakar on March 6, 2022, with Amadou Gallo Fall in the center",
+    "imageCredit": "Mark Tatum, right, at a BAL press conference in Dakar, March 6, 2022. Photo: Seydina Aba Gueye, VOA Afrique, public domain, via Wikimedia Commons",
+    "teams": [],
+    "imageFocal": "78% 32%",
+    "imageSourceSha": "3bfebfb0c858ca388c996d19d36b722ff4a9cb780968ae2fbf2ac3519ad9d66d",
+    "image": "/images/articles/mark-tatum-third-interim-wnba-commissioner/hero-1200.webp",
+    "imageSource": "/images/articles/mark-tatum-third-interim-wnba-commissioner/photo.webp",
+    "imageHero": "/images/articles/mark-tatum-third-interim-wnba-commissioner/hero-1200.webp",
+    "imageHeroWidth": 1200,
+    "imageHeroHeight": 675,
+    "imageHero2x": "/images/articles/mark-tatum-third-interim-wnba-commissioner/hero-2x.webp",
+    "imageHero2xWidth": 1584,
+    "imageHero2xHeight": 891,
+    "imageOg": "/images/articles/mark-tatum-third-interim-wnba-commissioner/og-1200.jpg",
+    "imageOgWidth": 1200,
+    "imageOgHeight": 630,
+    "imageWidth": 1200,
+    "imageHeight": 675
+  },
+  {
     "slug": "bendigo-beats-townsville-79-74-ends-12-game-streak",
     "url": "/news/bendigo-beats-townsville-79-74-ends-12-game-streak/",
     "title": "Bendigo beats Townsville 79-74 to end the Fire's 12-game winning streak",
@@ -24,7 +50,8 @@
     "imageOgWidth": 1200,
     "imageOgHeight": 630,
     "imageWidth": 1200,
-    "imageHeight": 675
+    "imageHeight": 675,
+    "dateModified": "2027-01-01T09:20:00-08:00"
   },
   {
     "slug": "dallas-wings-oak-cliff-training-facility",
@@ -1309,7 +1336,7 @@
     "imageCredit": "Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons",
     "teams": [],
     "imageFocal": "center 30%",
-    "dateModified": "2026-12-16",
+    "dateModified": "2027-01-01",
     "imageSource": "/images/articles/wnba-leadership-table/photo.jpg",
     "imageHero": "/images/articles/wnba-leadership-table/hero-1200.webp",
     "imageHeroWidth": 1200,

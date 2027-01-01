@@ -97,7 +97,7 @@ Engelbert said teams flew commercial when she arrived. The WNBA announced a full
 
 The league had 12 teams when she started. The Valkyries began play in 2025. Toronto and Portland joined in 2026. The [June 30, 2025 expansion release](https://www.wnba.com/news/wnba-expansion-cleveland-detroit-philadelphia) set Cleveland for 2028, Detroit for 2029 and Philadelphia for 2030, taking the league to 18 teams.
 
-Engelbert said Mark Tatum, the NBA's deputy commissioner, would serve as interim commissioner and that she hoped a successor would be named in the next couple of months. Tatum also filled the interim role before she started.
+Engelbert said Mark Tatum, the NBA's deputy commissioner, would serve as interim commissioner and that she hoped a successor would be named in the next couple of months. Tatum started that third interim stint on Jan. 1, 2027. The day counts are on the [Tatum interim story](/news/mark-tatum-third-interim-wnba-commissioner/).
 
 ## Methods and sources
 
