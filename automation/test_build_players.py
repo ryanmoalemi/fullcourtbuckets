@@ -461,7 +461,7 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(questions, [
             "What are A'ja Wilson's stats?",
             "Does A'ja Wilson have a signature shoe?",
-            "Who is A'ja Wilson dating?",
+            "Who is A'ja Wilson engaged to?",
             "What awards has A'ja Wilson won?",
             "How tall is A'ja Wilson?",
             "How much does A'ja Wilson make?",
@@ -487,15 +487,16 @@ class BuildTests(unittest.TestCase):
         ])
         self.assertIn('How tall is A&#x27;ja Wilson?', html)
         self.assertIn('What are A&#x27;ja Wilson&#x27;s stats?', html)
-        self.assertIn('Who is A&#x27;ja Wilson dating?', html)
+        self.assertIn('Who is A&#x27;ja Wilson engaged to?', html)
         answers = {node['name']: node['acceptedAnswer']['text'] for node in entity['mainEntity']}
         self.assertEqual(
             answers["What are A'ja Wilson's stats?"],
             "In the 2026 regular season, A'ja Wilson averaged 26.2 points, 9.4 rebounds, and 3.2 assists in 41 games for the Las Vegas Aces.",
         )
-        self.assertIn('Bam Adebayo', answers["Who is A'ja Wilson dating?"])
-        self.assertIn('not married', answers["Who is A'ja Wilson dating?"])
-        self.assertNotIn('engag', answers["Who is A'ja Wilson dating?"].casefold())
+        self.assertIn('Bam Adebayo', answers["Who is A'ja Wilson engaged to?"])
+        self.assertIn('engaged', answers["Who is A'ja Wilson engaged to?"].casefold())
+        self.assertIn('not married', answers["Who is A'ja Wilson engaged to?"])
+        self.assertNotIn('due', answers["Who is A'ja Wilson engaged to?"].casefold())
         self.assertIn('five WNBA MVP', answers["What awards has A'ja Wilson won?"])
         self.assertIn('9 regular seasons', answers["What team does A'ja Wilson play for?"])
         self.assertIn('22.3 points', answers["How does A'ja Wilson compare to Caitlin Clark?"])

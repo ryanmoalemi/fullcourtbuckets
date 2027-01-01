@@ -25,7 +25,17 @@ PAGE_URL = '/wnba/couples/'
 DATA_PATH = ROOT / 'data' / 'wnba_couples.json'
 PAGE_PATH = ROOT / 'wnba' / 'couples' / 'index.html'
 PHOTO_DIR = ROOT / 'images' / 'couples'
-CHECKED = 'December 1, 2026'
+CHECKED = 'January 1, 2027'
+MODIFIED = '2027-01-01'
+DESCRIPTION = (
+    "A'ja Wilson and Bam Adebayo are engaged and expecting their first child. "
+    "This page lists confirmed WNBA relationships with a source for each fact."
+)
+HERO_SRC = '/images/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/hero-1200.webp'
+HERO_OG = 'https://fullcourtbuckets.com/images/articles/aja-wilson-pregnancy-2026-cba-cap-aces-2027-roster/og-1200.jpg'
+HERO_ALT = "A'ja Wilson of the Las Vegas Aces, in a red No. 22 jersey, holds the ball over Napheesa Collier on Aug. 8, 2026."
+HERO_CREDIT_HREF = 'https://commons.wikimedia.org/wiki/File:A%27ja_Wilson_vs._Napheesa_Collier_of_the_Minnesota_Lynx_(August_8,_2026).jpg'
+HERO_LICENSE_HREF = 'https://creativecommons.org/licenses/by-sa/4.0/'
 UA = 'FullCourtBuckets/1.0 (https://fullcourtbuckets.com/wnba/couples/; source and photo check)'
 BROWSER_UA = (
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
@@ -38,7 +48,6 @@ OMIT = {
     ('Courtney Vandersloot', 'Allie Quigley'): {'kids'},
     ('Alyssa Thomas', 'DeWanna Bonner'): {'met', 'since'},
     ('Paige Bueckers', 'Azzi Fudd'): {'met'},
-    ("A'ja Wilson", 'Bam Adebayo'): {'extra'},
     ('Candace Parker', 'Anna Petrakova'): {'kids'},
 }
 CHIP_FIELDS = (
@@ -60,6 +69,10 @@ ALIASES = {
 }
 PAGE_CSS = """
 .couples-intro h1{font:800 clamp(42px,12vw,76px)/.95 var(--display);margin:8px 0 12px;letter-spacing:-.4px}
+.couples-hero{margin:0 0 14px}
+.couples-hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 18%;max-height:168px}
+.couples-hero figcaption{font-size:12px;color:var(--muted);margin:6px 0 0;line-height:1.4}
+.couples-hero figcaption a{color:#5b22c9;text-decoration:underline;text-underline-offset:3px}
 .lede,.rules,.checked,.method p,.faq-item p{max-width:42rem}
 .lede{font-size:16px;line-height:1.5;margin:0 0 12px}
 .rules{margin:0 0 12px;padding:2px 0 2px 14px;border-left:2px solid var(--purple);color:var(--muted)}
@@ -102,6 +115,7 @@ html body main .chips a:hover{border-color:#5b22c9;background:#f3eeff}
   .bubble{width:96px;height:96px}
   .bubble.initials{font-size:30px}
   .couple-card{padding:22px 22px 18px}
+  .couples-hero img{max-height:320px}
 }
 """
 
@@ -195,9 +209,19 @@ def split_note_html(couple: dict, partner: str, partner_slug: str | None) -> str
     href = f"/wnba/couples/#{couple_anchor(couple)}"
     text = sentence(str(couple.get('split_text') or '').strip())
     source = esc(couple.get('split_source') or 'Source')
+    extra = ''
+    update = sentence(str(couple.get('split_update') or '').strip())
+    update_src = str(couple.get('split_update_src') or '').strip()
+    if update and update_src:
+        update_source = esc(couple.get('split_update_source') or 'Source')
+        extra = (
+            f' {esc(update)} '
+            f'<a href="{esc(update_src)}" target="_blank" rel="noopener">{update_source}</a>.'
+        )
     return (
         f'<p class="relationship-note">Split from {who}. {esc(text)} '
-        f'<a href="{esc(couple["split_src"])}" target="_blank" rel="noopener">{source}</a>. '
+        f'<a href="{esc(couple["split_src"])}" target="_blank" rel="noopener">{source}</a>.'
+        f'{extra} '
         f'<a href="{esc(href)}">Couples page</a>.</p>'
     )
 
@@ -397,6 +421,15 @@ ARTICLE_CONFIRMED = {
     # Read on December 1, 2026. A direct request from this network gets a bot wall.
     'https://people.com/cameron-brink-wedding-marries-college-sweetheart-ben-felter-12263481',
     'https://www.wthr.com/article/sports/wnba/indiana-fever/indiana-fever-guard-lexie-hull-weds-longtime-boyfriend-will-matthiessen/531-1dd02638-9bc2-4dbc-b37c-235401367037',
+    # Read on January 1, 2027. Direct requests from this network can hit a bot wall.
+    'https://www.vogue.com/article/aja-wilson-and-bam-adebayo-pregnancy-engagement-announcement-exclusive',
+    'https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged',
+    'https://www.espn.com/wnba/story/_/id/50715949/new-york-liberty-breanna-stewart-marta-xargay-newborns',
+    'https://www.espn.com/wnba/story/_/id/50935192/kahleah-copper-michaela-mabrey-engagement',
+    'https://people.com/brittney-griner-estranged-wife-hints-at-cheating-as-dating-rumors-about-wnba-star-swirl-12409934/',
+    'https://www.latimes.com/sports/story/2026-12-21/wnba-aja-wilson-nba-bam-adebayo-engaged-expecting',
+    'https://www.latimes.com/sports/story/2026-12-08/ny-liberty-breanna-stewart-marta-xargay-welcome-two-babies',
+    'https://thegrio.com/2026/12/23/cherelle-griner-brittney-griner-cheating-rumors/',
 }
 
 
@@ -729,11 +762,25 @@ def faq_items(cards: list[dict]) -> list[tuple[str, str]]:
         ]
 
     aja = pair("A'ja Wilson", 'Bam Adebayo')
-    aja_bits = ["Yes. A'ja Wilson and Bam Adebayo are dating."]
+    aja_bits = ["Yes. A'ja Wilson and Bam Adebayo are engaged and expecting their first child together."]
+    if aja and chip_text(aja, 'Engaged'):
+        aja_bits.append('Adebayo proposed in 2026, and they announced the engagement on December 19, 2026.')
     if aja and chip_text(aja, 'How they met'):
-        aja_bits.append('They met at the 2021 Tokyo Olympics.')
+        aja_bits.append('They met at the 2021 Tokyo Olympics over a game of Uno, which led to a friendship and eventually to romance.')
     if aja and chip_text(aja, 'Together since'):
-        aja_bits.append('They have been together since 2021, and Wilson confirmed it publicly in February 2025.')
+        aja_bits.append('They went public in February 2025.')
+    aja_bits.append('They are not married.')
+
+    copper = pair('Kahleah Copper', 'Michaela Mabrey')
+    copper_bits = []
+    if copper:
+        copper_bits.append('Kahleah Copper is engaged to Michaela Mabrey.')
+        if chip_text(copper, 'Engaged'):
+            copper_bits.append('They announced the engagement on December 31, 2026.')
+        copper_bits.append(
+            "Mabrey is a former Notre Dame guard who spent seven seasons on Notre Dame's coaching staff."
+        )
+        copper_bits.append('She is the older sister of Toronto Tempo guard Marina Mabrey.')
 
     married_nba = []
     for card in cards:
@@ -775,7 +822,8 @@ def faq_items(cards: list[dict]) -> list[tuple[str, str]]:
             'The married couples listed here in which both partners have played in the WNBA are ' + join(both_names)
         )),
         ('Are Paige Bueckers and Azzi Fudd dating?', ' '.join(paige_bits)),
-        ("Is A'ja Wilson dating Bam Adebayo?", ' '.join(aja_bits)),
+        ("Are A'ja Wilson and Bam Adebayo engaged?", ' '.join(aja_bits)),
+        ('Who is Kahleah Copper engaged to?', ' '.join(copper_bits)),
         ('Which WNBA players are married to NBA players?', ' '.join(nba_bits)),
         ('Who is Caitlin Clark dating?', ' '.join(clark_bits)),
         ('Is Sabrina Ionescu married?', ' '.join(sabrina_bits)),
@@ -800,9 +848,27 @@ def heart() -> str:
     )
 
 
+def link_role_names(note: str) -> str:
+    """Link the first mention of a player or team that already has a page here."""
+    text = esc(note)
+    replacements = (
+        ('Marina Mabrey', '/wnba/marina-mabrey/'),
+        ('Toronto Tempo', '/wnba/teams/toronto-tempo/'),
+    )
+    for name, href in replacements:
+        needle = esc(name)
+        if needle in text:
+            text = text.replace(
+                needle,
+                f'<a href="{esc(href)}" target="_blank" rel="noopener">{needle}</a>',
+                1,
+            )
+    return text
+
+
 def render_card(card: dict) -> str:
     badge = '<p class="badge">Both have played in the WNBA</p>' if card['both_wnba'] else ''
-    role = f'<p class="role">{esc(card["b"])}: {esc(card["b_note"])}</p>' if card['b_note'] else ''
+    role = f'<p class="role">{esc(card["b"])}: {link_role_names(card["b_note"])}</p>' if card['b_note'] else ''
     chips = ''.join(
         f'<li><a href="{esc(src)}" target="_blank" rel="noopener"><span>{esc(label)}</span>{esc(text)}</a></li>'
         for label, text, src in card['chips']
@@ -831,6 +897,9 @@ def build_split_cards(former: list[dict], photos: dict[str, dict]) -> list[dict]
             'split_text': sentence(str(couple.get('split_text') or '').strip()),
             'split_src': couple['split_src'],
             'split_source': str(couple.get('split_source') or 'Source').strip(),
+            'split_update': sentence(str(couple.get('split_update') or '').strip()),
+            'split_update_src': str(couple.get('split_update_src') or '').strip(),
+            'split_update_source': str(couple.get('split_update_source') or '').strip(),
         }
         for couple in former
     ]
@@ -843,7 +912,13 @@ def render_split_card(card: dict) -> str:
         f'<div><span class="split-badge">Split</span>'
         f'<h3>{person_link(card["a"], card["slug_a"])} and {person_link(card["b"], card["slug_b"])}</h3>'
         f'<p class="split-line">{esc(card["split_text"])} Source: '
-        f'<a href="{esc(card["split_src"])}" target="_blank" rel="noopener">{esc(card["split_source"])}</a>.</p>'
+        f'<a href="{esc(card["split_src"])}" target="_blank" rel="noopener">{esc(card["split_source"])}</a>.'
+        + (
+            f' {esc(card["split_update"])} Source: '
+            f'<a href="{esc(card["split_update_src"])}" target="_blank" rel="noopener">{esc(card["split_update_source"] or "Source")}</a>.'
+            if card.get('split_update') and card.get('split_update_src') else ''
+        )
+        + '</p>'
         '</div></article>'
     )
 
@@ -894,8 +969,8 @@ def schema(cards: list[dict], items: list[tuple[str, str]]) -> str:
         {
             '@type': 'Article',
             'headline': 'WNBA couples',
-            'description': 'Confirmed WNBA relationships, with a source for each fact. Confirmed splits are marked, rumors are left out, and every couple is backed by a cited report.',
-            'dateModified': '2026-12-01',
+            'description': DESCRIPTION,
+            'dateModified': MODIFIED,
             'datePublished': '2026-09-29',
             'inLanguage': 'en',
             'author': {'@type': 'Organization', 'name': 'Full Court Buckets'},
@@ -952,8 +1027,19 @@ def render_page(cards: list[dict], items: list[tuple[str, str]], split_cards: li
         '<div class="breadcrumbs"><a href="/">Home</a><span>/</span>'
         '<a href="/wnba/">Players</a><span>/</span><span>Couples</span></div>'
         '<section class="couples-intro"><p class="eyebrow">Full Court Buckets</p><h1>WNBA couples</h1>'
-        '<p class="lede">Publicly reported relationships involving current and former WNBA players. Each entry links to the report behind it; the date of that report matters when reading a relationship status.</p>'
-        '<p class="correction">Updated December 1, 2026: Cameron Brink and Ben Felter married on November 14 at Stanford Memorial Church, with a reception at the Ritz-Carlton, Half Moon Bay. Lexie Hull married Will Matthiessen on November 21 in Cabo San Lucas. Tyasha Harris got engaged to Autumn Jones during a November trip to Paris, and Brittney Sykes got engaged to Morghan Medlock. Angel Reese and Wendell Carter Jr. are listed from his November 2025 confirmation. E! described them as a couple on October 19, 2026. Brittney Griner\'s July divorce filing is under <a href="#former-couples">Former couples</a>.</p></section>'
+        '<figure class="couples-hero">'
+        f'<img src="{esc(HERO_SRC)}" alt="{esc(HERO_ALT)}" width="1200" height="675" fetchpriority="high" decoding="async">'
+        '<figcaption>Photo: <a href="' + esc(HERO_CREDIT_HREF) + '" target="_blank" rel="noopener">John McClellan</a>, '
+        '<a href="' + esc(HERO_LICENSE_HREF) + '" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>'
+        '</figure>'
+        '<p class="lede"><a href="/wnba/aja-wilson/" target="_blank" rel="noopener">A\'ja Wilson</a> and Bam Adebayo are engaged and expecting their first child together. '
+        'They announced it in a <a href="https://www.vogue.com/article/aja-wilson-and-bam-adebayo-pregnancy-engagement-announcement-exclusive" target="_blank" rel="noopener">Vogue</a> interview published December 19, 2026. '
+        'Adebayo proposed earlier in 2026.</p>'
+        '<p class="correction">Updated January 1, 2027: A\'ja Wilson and Bam Adebayo are engaged and expecting their first child together. '
+        '<a href="/wnba/breanna-stewart/" target="_blank" rel="noopener">Breanna Stewart</a> and <a href="/wnba/marta-xargay/" target="_blank" rel="noopener">Marta Xargay Casademont</a> are still married and now have four children after announcing newborns Liam, born November 15, 2026, and Esme, born December 1, 2026. '
+        '<a href="/wnba/kahleah-copper/" target="_blank" rel="noopener">Kahleah Copper</a> and Michaela Mabrey announced their engagement on December 31, 2026. '
+        'On December 23, 2026, People reported that Cherelle Griner had written that she and <a href="/wnba/brittney-griner/" target="_blank" rel="noopener">Brittney Griner</a> were still married.</p>'
+        '<p class="lede">Publicly reported relationships involving current and former WNBA players. Each entry links to the report behind it.</p></section>'
         + ''.join(render_card(card) for card in cards)
         + render_former(split_cards)
         + render_faq(items)
@@ -964,11 +1050,11 @@ def render_page(cards: list[dict], items: list[tuple[str, str]], split_cards: li
         + render_credits(cards + split_cards)
     )
     title = 'WNBA couples: confirmed relationships, with sources'
-    description = 'Confirmed WNBA relationships, with a source for each fact. Confirmed splits are marked, rumors are left out, and every couple is backed by a cited report.'
+    description = DESCRIPTION
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
 {GA4_TAG}
 {ADSENSE_TAG}
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(description)}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{BASE}{PAGE_URL}"><link rel="icon" href="/favicon.svg"><meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{BASE}{PAGE_URL}"><meta property="og:site_name" content="Full Court Buckets"><meta name="theme-color" content="#ffffff"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" href="/assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="/wnba/assets/players.css"><link rel="stylesheet" href="/assets/site-nav.css"><style>{PAGE_CSS}</style><script type="application/ld+json">{schema(cards, items)}</script><script src="/assets/site-nav.js" defer></script></head><body><a class="skip" href="#content">Skip to content</a>{site_nav.render_header(menu, PAGE_URL)}<main id="content" class="wrap">{body}</main>{site_nav.FOOTER_HTML}</body></html>'''
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(description)}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{BASE}{PAGE_URL}"><link rel="icon" href="/favicon.svg"><meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{BASE}{PAGE_URL}"><meta property="og:site_name" content="Full Court Buckets"><meta property="og:image" content="{esc(HERO_OG)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(HERO_ALT)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{esc(HERO_OG)}"><meta name="twitter:image:alt" content="{esc(HERO_ALT)}"><meta name="theme-color" content="#ffffff"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" href="/assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="/wnba/assets/players.css"><link rel="stylesheet" href="/assets/site-nav.css"><style>{PAGE_CSS}</style><script type="application/ld+json">{schema(cards, items)}</script><script src="/assets/site-nav.js" defer></script></head><body><a class="skip" href="#content">Skip to content</a>{site_nav.render_header(menu, PAGE_URL)}<main id="content" class="wrap">{body}</main>{site_nav.FOOTER_HTML}</body></html>'''
 
 
 def patch_players(root: Path = ROOT) -> list[str]:
@@ -1039,7 +1125,7 @@ def patch_sitemaps(root: Path = ROOT) -> None:
     block = (
         '  <url>\n'
         f'    <loc>{BASE}{PAGE_URL}</loc>\n'
-        '    <lastmod>2026-12-01</lastmod>\n'
+        '    <lastmod>2027-01-01</lastmod>\n'
         '    <changefreq>weekly</changefreq>\n'
         '    <priority>0.7</priority>\n'
         '  </url>\n'
@@ -1095,6 +1181,10 @@ def main() -> None:
     for couple in former:
         ok = source_resolves(couple['split_src'], live)
         print(('Source OK ' if ok else 'Source DEAD ') + couple['split_src'])
+        update_src = str(couple.get('split_update_src') or '').strip()
+        if update_src:
+            ok_update = source_resolves(update_src, live)
+            print(('Source OK ' if ok_update else 'Source DEAD ') + update_src)
     former = [couple for couple in former if live.get(couple['split_src'])]
     photos, photo_drops = prepare_photos(couples + former)
     cards, chip_drops = build_cards(couples, photos, live)
