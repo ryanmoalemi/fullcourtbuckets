@@ -3,6 +3,8 @@ title: "Bendigo beats Townsville 79-74 to end the Fire's 12-game winning streak"
 seo_title: "Bendigo ends Townsville 12-game streak"
 slug: bendigo-beats-townsville-79-74-ends-12-game-streak
 date: 2026-12-31T10:17:18-08:00
+updated: 2027-01-01T09:20:00-08:00
+update_line: "Updated Jan. 1, 2027: the WNBL match report says Kate Martin left with a thigh injury after colliding with Marie Gülich, and the league injury list now lists Alex Fowler with an illness. First published Dec. 31."
 category: news
 description: "Isobel Borlase scored 27 as Bendigo beat Townsville 79-74 and ended a 12-game winning streak. Townsville scored a season-low 74 points."
 tags:
@@ -50,7 +52,7 @@ The [WNBL preview](https://www.wnbl.com.au/news/how-to-watch-townsville-v-bendig
 
 !chart: /images/articles/bendigo-beats-townsville-79-74-ends-12-game-streak/townsville-points-by-game.png | Bar chart of Townsville Fire points in each of 16 WNBL27 games through Dec. 31, 2026. The Fire scored 93.4 a game across 12 straight wins, including 103 twice, then scored 74 in a 79-74 loss to Bendigo. | Townsville's points by game. Orange is a win. Gray is a loss. The Dec. 31 bar is the 74-point loss. Data through Dec. 31, 2026. Source: official WNBL box scores. Chart: Full Court Buckets. Free to use and republish (CC0).
 
-Townsville used six players. In all 67 completed WNBL27 regular-season games, that is the only team-game with six players. The next-fewest is seven. Townsville used seven on Oct. 20, and Geelong and Bendigo have also used seven. [Alexandra Fowler](/wnbl/players/alexandra-fowler/) had played all 15 of Townsville's previous games and did not play Thursday. The [WNBL match report](https://www.wnbl.com.au/news/spirit-snap-fire-streak-in-new-years-eve-thriller) says the Fire played without her. [Lauren Jensen](/wnbl/players/lauren-jensen/) scored Townsville's only bench points, four of them. Townsville's bench had scored 34 in the previous game, at Southside.
+Townsville used six players. In all 67 completed WNBL27 regular-season games, that is the only team-game with six players. The next-fewest is seven. Townsville used seven on Oct. 20, and Geelong and Bendigo have also used seven. [Alexandra Fowler](/wnbl/players/alexandra-fowler/) had played all 15 of Townsville's previous games and did not play Thursday. The [WNBL match report](https://www.wnbl.com.au/news/spirit-snap-fire-streak-in-new-years-eve-thriller) says the Fire played without her. The [WNBL injury list](https://www.wnbl.com.au/news/wnbl27-the-latest-injury-updates), last updated Dec. 31 at 8 p.m. AEDT, lists Fowler with an illness and a return of TBC, replaced by [Bree Stephens](/wnbl/players/bree-stephens/). Stephens was on the bench and did not play. [Lauren Jensen](/wnbl/players/lauren-jensen/) scored Townsville's only bench points, four of them. Townsville's bench had scored 34 in the previous game, at Southside.
 
 Townsville stays first at 13-3, three wins clear of Bendigo. The Fire still lead the season series 2-1 after wins of 91-68 on Oct. 27 and 92-72 on Nov. 22.
 
@@ -79,7 +81,7 @@ Bendigo is 10-1 in the 11 games Borlase has played, scoring 88.3 and allowing 74
 
 ## Martin left after 13 minutes
 
-[Kate Martin](/wnba/kate-martin/) started and scored 11 points on 4-of-5 shooting, including 1-of-2 from three, with five rebounds in 13:12. The [WNBL match report](https://www.wnbl.com.au/news/spirit-snap-fire-streak-in-new-years-eve-thriller) says she left with a corked thigh. The official play-by-play has her last substitution out with 3:48 left in the second quarter, Bendigo ahead 32-28. She did not return. The [WNBL injury list](https://www.wnbl.com.au/news/wnbl27-the-latest-injury-updates), last updated Dec. 30, does not list her. No return date has been published.
+[Kate Martin](/wnba/kate-martin/) started and scored 11 points on 4-of-5 shooting, including 1-of-2 from three, with five rebounds in 13:12. The [WNBL match report](https://www.wnbl.com.au/news/spirit-snap-fire-streak-in-new-years-eve-thriller) says she picked up a thigh injury when she clattered into [Marie Gülich](/wnbl/players/marie-gulich/) and did not return. The official play-by-play has her last substitution out with 3:48 left in the second quarter, Bendigo ahead 32-28. The [WNBL injury list](https://www.wnbl.com.au/news/wnbl27-the-latest-injury-updates), last updated Dec. 31 at 8 p.m. AEDT, still does not list her. No return date has been published.
 
 Martin is on the [Chicago Sky roster](https://sky.wnba.com/roster) as a developmental player. The [Sky signed her](https://sky.wnba.com/news/chicago-sky-sign-kate-martin-to-developmental-contract) on Sept. 2. Her WNBL line through Dec. 27 is on the [Kate Martin WNBL page](/news/kate-martin-wnbl-bendigo-stats/). She is averaging 12.8 points in 11 games.
 
@@ -100,6 +102,8 @@ The play-by-play, sorted by time, matches the box: eight lead changes and 14 tie
 
 The WNBL report says Townsville led 74-73 with 1:45 left and Bendigo scored the last six points. The play-by-play matches that finish. Woods made two free throws at 1:45 for the 74-73 lead. Tolo's jumper, assisted by Borlase, made it 75-74 at 1:32. Melbourne's layup made it 77-74 at 1:18. With four seconds left, Ellis missed a three, Griffin blocked it and took the rebound. Borlase made two free throws with two seconds left for 79-74.
 
+The WNBL match report quotes Griffin after the win: "I feel so privileged at this point in my career to be able to play with these players, and they're actually making me want to extend it." She also said, "Tonight it became more of a defensive grind than I was anticipating."
+
 Bendigo shot 32-of-67 and Townsville 28-of-63. Townsville won the rebound count 39-33 and still lost. Bendigo had 18 assists, Townsville 15.
 
 The WNBL report says this is the third straight year Bendigo has gone to Townsville on New Year's Eve and won. That history sits outside the WNBL27 match list used here.
@@ -114,15 +118,15 @@ TV: both game records list 9Now and ESPN on Disney. Stream: 9Now and ESPN via Di
 
 ## Left off this page
 
-The AAP report says Martin hurt the thigh when she collided with Gülich. The WNBL match report says corked thigh and does not name a collision, so the collision is not used. No severity or return date is used.
+This page first said the WNBL match report called Martin's injury a corked thigh and did not name a collision. That report says thigh injury and names Gülich. Basketball.com.au's match report calls it a corked thigh. That wording is not used, because the league report does not use it. No severity or return date is used.
 
-AAP coach and player quotes are not on the WNBL match report, so they are not used. Basketball.com.au quotes from Borlase are not used for the same reason.
+Borlase quotes from Basketball.com.au are not on the WNBL match report, so they are not used. Shannon Seebohm's comments on officiating are on the WNBL match report and are left off because they do not change the verified result.
 
 Basketball.com.au said Borlase scored or set up 17 of Bendigo's 19 fourth-quarter points. The play-by-play has her scoring eight and recording three assists in the quarter. One of those assists follows Tolo's second free throw, and the feed does not mark the first free throw as assisted, so the 17-point figure is not used.
 
 The same report said Woods passed 1,700 WNBL points and Melbourne reached 1,600. Those career totals were not rebuilt from older seasons, so they are not used.
 
-The AAP report said Fowler was out with illness. The Dec. 30 injury list does not list her, and the box only shows that she did not play, so the illness note is not used.
+The Dec. 30 injury list did not list Fowler. The list updated Dec. 31 at 8 p.m. AEDT does, so the illness note is now used.
 
 Posts on X were the reason to look at the Player of the Game award. They are not used for any other number.
 
