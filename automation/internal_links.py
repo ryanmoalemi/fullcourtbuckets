@@ -2434,6 +2434,8 @@ def order_news_lead(html: str, article: dict | None = None) -> str:
         'dallas-wings-oak-cliff-training-facility',
         # Second review, Jan. 1, 2027: keep the Borlase photo under the Bendigo-Townsville title.
         'bendigo-beats-townsville-79-74-ends-12-game-streak',
+        # Second review, Jan. 1, 2027: keep the Tatum photo under the title.
+        'mark-tatum-third-interim-wnba-commissioner',
     )
     keep_lead_under_title = slug in lead_under_title_slugs or any(
         f'{item}/hero-' in figure for item in lead_under_title_slugs
