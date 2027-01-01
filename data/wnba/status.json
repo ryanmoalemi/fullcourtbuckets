@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "last_success": "2026-12-27T12:35:17+00:00",
+  "last_success": "2027-01-01T12:36:36+00:00",
   "provider": "Full Court Buckets",
   "coverage_start": 2008,
   "seasons": [
@@ -22,11 +22,12 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ],
   "player_count": 570,
-  "cadence": "weekly",
-  "in_season": false,
+  "cadence": "daily",
+  "in_season": true,
   "source_data_through": null,
   "news_connected": false,
   "transactions_connected": false
