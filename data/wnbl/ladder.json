@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:33:53+11:00",
+  "updated": "2027-01-02T18:33:00+11:00",
   "source": "https://prod.rosetta.nbl.com.au/get/wnbl/season/current",
   "season": "WNBL27",
   "teams": [
@@ -34,17 +34,17 @@
       "rank": 4,
       "name": "Perth Lynx",
       "wins": 8,
-      "losses": 6,
-      "point_diff": 43,
+      "losses": 7,
+      "point_diff": 24,
       "slug": "perth-lynx",
       "href": "/wnbl/#perth-lynx"
     },
     {
       "rank": 5,
       "name": "Tasmania Jewels",
-      "wins": 7,
+      "wins": 8,
       "losses": 7,
-      "point_diff": -30,
+      "point_diff": -11,
       "slug": "tasmania-jewels",
       "href": "/wnbl/#tasmania-jewels"
     },
